@@ -4,9 +4,11 @@ import { Physics } from '../core/physics.js';
 import { Input } from '../core/input.js';
 import { Audio } from '../core/audio.js';
 import { Save } from '../core/save.js';
-import { Bus, Clock, clamp, damp, rng } from '../core/util.js';
+import { Bus, Clock, clamp, damp, rng, detail } from '../core/util.js';
 import { U } from '../art/materials.js';
 import { Particles } from '../art/fx.js';
+import { Actor } from '../art/characters.js';
+import { Crowd } from '../art/crowd.js';
 import { UI } from '../ui/ui.js';
 import { Items } from './items.js';
 import { Enemies } from './enemies.js';
@@ -26,7 +28,8 @@ export class Game {
     this.engine = new Engine(canvas); this.phys = new Physics(); this.input = new Input(canvas); this.audio = new Audio(); this.bus = new Bus(); this.clock = new Clock(); this.fx = new Particles(this.engine.scene);
     this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) };
     this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = [];
-    this.quality(); this.ui = new UI(this); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
+    const force = new URLSearchParams(location.search).get('quality'); if (['low', 'medium', 'high'].includes(force)) this.settings.quality = force;
+    this.quality(); detail.low = this.engine.qName === 'low'; this.ui = new UI(this); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
     this.input.onLockLost = () => { if (this.mode === 'play' && this.started) this.ui.open('settings'); };
     document.addEventListener('visibilitychange', () => { if (document.hidden) { this.save(); this.audio.ctx?.suspend?.(); } else this.audio.ctx?.resume?.(); });
   }
@@ -93,10 +96,10 @@ export class Game {
     const dt = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1); this.last = ms; if (!this.paused) { this.acc = Math.min(this.acc + dt * this.speed, 0.1 * this.speed); while (this.acc >= STEP) { this.step(); this.acc -= STEP; } } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(dt);
   }
   view(dt) {
-    if (this.mode === 'play' && this.quests) { const t = this.quests.tracked(), g = t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);
+    if (this.mode === 'play' && this.quests) { const t = this.quests.tracked(), g = t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; Actor.cull(this.engine.cam.position); Crowd.cull(this.engine.cam); this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);
   }
   /** Quest is in another world: point at the way there. */
   exitTarget(g) { return g ? this.wayTo?.(g.region || 'park') || null : null; }
   /** Walking towards the arena brings the band up and the carousel tune down. */
-  stageMix(dt) { if (this.region.id !== 'park' || this.musicOverride || !this.started) return; const p = this.player.pos, d = Math.hypot(p.x, (p.z + 62) * 0.8), k = clamp(1.25 - d / 58); this._mx = damp(this._mx || 0, k, 2, dt); const v = Math.round(this._mx * 20) / 20; if (v === this._mv) return; this._mv = v; if (v > 0.02) this.audio.music('stage', 'stage', 1, v * 0.9); else this.audio.level('stage', 0); this.audio.level('main', 0.8 * (1 - v * 0.95)); }
+  stageMix(dt) { if (this.region.id !== 'park' || this.musicOverride || !this.started) return; const p = this.player.pos, d = Math.hypot(p.x, (p.z + 62) * 0.8), k = clamp(1.25 - d / 58); if (k > 0.3 && this.audio.ready && !this._song) { this._song = true; setTimeout(() => this.audio.render('concert'), 4000); /* so the show can start at once */ } this._mx = damp(this._mx || 0, k, 2, dt); const v = Math.round(this._mx * 20) / 20; if (v === this._mv) return; this._mv = v; if (v > 0.02) this.audio.music('stage', 'stage', 1, v * 0.9); else this.audio.level('stage', 0); this.audio.level('main', 0.8 * (1 - v * 0.95)); }
 }

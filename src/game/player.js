@@ -17,7 +17,13 @@ export class Player {
   setEmote(state, mood) { this.emote = state; if (mood) this.actor.setMood(mood); if (!state) this.actor.setMood('smile'); }
   bounce(v, fx = true) { this.vel.y = v; this.body.grounded = false; this.coyote = 0; this.jumping = false; this.canDouble = true; this.actor.sq = 0.3; if (fx) this.G.audio.sfx('bounce'); }
   hurt(from, msg) {
-    if (this.inv > 0 || this.G.mode !== 'play') return false; const G = this.G; this.hp--; this.inv = 1.6; G.audio.sfx('hurt'); G.camera.shake(0.35); const dx = this.pos.x - (from?.x ?? this.pos.x), dz = this.pos.z - (from?.z ?? this.pos.z), l = Math.hypot(dx, dz) || 1; this.vel.set(dx / l * 6, 6, dz / l * 6); this.body.grounded = false; this.stun = 0.35; this.actor.setMood('shock'); G.fx.burst({ x: this.pos.x, y: this.pos.y + 0.8, z: this.pos.z }, { n: 14, color: [0xff6a8a, 0xffffff], kind: 1, size: 0.25 }); G.ui.hud(); if (this.hp <= 0) G.faint(); else if (msg) G.ui.toast(msg); return true;
+    if (this.inv > 0 || this.G.mode !== 'play') return false; const G = this.G; this.hp--; this.inv = 1.6; G.audio.sfx('hurt'); G.camera.shake(0.35); const dx = this.pos.x - (from?.x ?? this.pos.x), dz = this.pos.z - (from?.z ?? this.pos.z), l = Math.hypot(dx, dz) || 1; const [kx, kz] = this.safeKnock(dx / l, dz / l); this.vel.set(kx * 6, 6, kz * 6); this.body.grounded = false; this.stun = 0.35; this.actor.setMood('shock'); G.fx.burst({ x: this.pos.x, y: this.pos.y + 0.8, z: this.pos.z }, { n: 14, color: [0xff6a8a, 0xffffff], kind: 1, size: 0.25 }); G.ui.hud(); if (this.hp <= 0) G.faint(); else if (msg) G.ui.toast(msg); return true;
+  }
+  /** Direction to be knocked in: away from the danger, but never off a ledge. */
+  safeKnock(x, z) {
+    const p = this.pos, ground = (a, b, d) => this.G.phys.heightBelow(p.x + a * d, p.z + b * d, p.y + 0.6) > p.y - 1.2;
+    for (const t of [0, 0.7, -0.7, 1.4, -1.4, 2.2, -2.2, Math.PI]) { const s = Math.sin(t), c = Math.cos(t), a = x * c - z * s, b = x * s + z * c; if ([0.7, 1.5, 2.3, 3.2, 4].every((d) => ground(a, b, d))) return [a, b]; }
+    return [0, 0];
   }
   fall() { const G = this.G; if (this.falling) return; this.falling = true; if (!G.region.soft) this.hp--; G.audio.sfx('hurt'); G.ui.hud(); if (this.hp <= 0) { this.falling = false; G.faint(); return; } G.respawn().then(() => { this.falling = false; }); }
   update(dt) {

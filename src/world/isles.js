@@ -46,6 +46,6 @@ export function buildIsles(G) {
   /* pickups */
   const T = G.items; T.line(R, [0, 0, -2], [0, 0, -5], 3); T.coin(R, 0.6, 0.7, -8.2); T.coin(R, 3, 1.5, -12.6); T.coin(R, -0.4, 2.2, -17); T.ring(R, 0, 2.6, -24.4, 2.4, 8); T.line(R, [-3, 3.6, -31.8], [3, 3.6, -31.8], 4); T.line(R, [3, 4.1, -37.4], [-3, 4.1, -37.4], 4); for (const [x, y, z] of [[7.2, 4.1, -45], [11, 4.6, -45.7], [14.7, 5.0, -44.5], [18.4, 5.3, -45.3]]) T.coin(R, x, y, z); T.line(R, [22.2, 6.6, -48.6], [27.8, 8.8, -48.6], 3); T.line(R, [33, 6, -45], [39.4, 6, -45], 4); T.line(R, [46, 9, -54], [46, 13, -54.6], 3); T.line(R, [46, 13, -59.5], [46, 16.6, -60], 3); T.ring(R, 46, 17, -70, 3.4, 10);
   T.prop(R, 'balloon', 'bal1', -8.4, 8.8, -47, { c: 0xff5fa8 }); T.prop(R, 'balloon', 'bal2', 27.8, 11.2, -43, { c: 0xffd34d }); T.prop(R, 'balloon', 'bal3', 61.5, 21.7, -72, { c: 0x5ad8ff }); T.prop(R, 'star', 'star8', 62.8, 21.5, -73.4); T.prop(R, 'heart', 'h_is1', -3, 2.6, -24); T.prop(R, 'heart', 'h_is2', 48, 6.2, -43);
-  const E = G.enemies; E.add(R, 2, 2.7, -24.4, { rad: 3 }); E.add(R, 24, 5.7, -43, { rad: 3.4 }); E.add(R, 27, 5.7, -46, { rad: 3.2 }); E.add(R, 46, 6.3, -44, { rad: 3 });
+  const E = G.enemies; E.add(R, 2, 2.7, -24.4, { rad: 3 }); E.add(R, 24, 5.7, -43, { rad: 3.4 }); E.add(R, 27, 5.7, -46, { rad: 3.2 }); E.add(R, 48, 6.3, -44, { rad: 1.8, leash: 1.6 }); /* stays clear of the landing spot */
   R.bake(); return R;
 }

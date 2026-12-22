@@ -2,11 +2,11 @@ import * as THREE from 'three';
 import { Builder } from '../art/builder.js';
 import { M, festivalize } from '../art/materials.js';
 import { glowSprite } from '../art/fx.js';
-import { TAU } from '../core/util.js';
+import { TAU, detail } from '../core/util.js';
 
 let coinMat, coinGeo;
 function coin(R) {
-  if (coinGeo) return; const b = new Builder({ phys: null, lights: [], atlas: null }, 'coin'); b.cyl(0, 0, 0, 0.27, 0.07, 0xffc02e, { rx: Math.PI / 2, mid: true, seg: 20 }); b.torus(0, 0, 0, 0.25, 0.045, 0xffa81a, { seg: 20, rs: 6 }); for (const s of [1, -1]) b.star(0, 0, s * 0.03, 0.14, 0xfff0a0, { t: 0.12, yaw: s > 0 ? 0 : Math.PI }); const g = new THREE.Group(); b.finish(g); coinGeo = g.children[0].geometry;
+  if (coinGeo) return; const b = new Builder({ phys: null, lights: [], atlas: null }, 'coin'); b.cyl(0, 0, 0, 0.27, 0.07, 0xffc02e, { rx: Math.PI / 2, mid: true, seg: detail.low ? 12 : 20 }); b.torus(0, 0, 0, 0.25, 0.045, 0xffa81a, detail.low ? { seg: 12, rs: 4 } : { seg: 20, rs: 6 }); for (const s of [1, -1]) b.star(0, 0, s * 0.03, 0.14, 0xfff0a0, { t: 0.12, yaw: s > 0 ? 0 : Math.PI }); const g = new THREE.Group(); b.finish(g); coinGeo = g.children[0].geometry;
   coinMat = festivalize(new THREE.MeshStandardMaterial({ vertexColors: true, metalness: 0.75, roughness: 0.28, envMap: M.metal.envMap, envMapIntensity: 1.6 }), { rim: 0.6, paint: 0, key: 'coin', vert: 'float ca=cos(uTime*2.6+instanceMatrix[3].x),sa=sin(uTime*2.6+instanceMatrix[3].x);transformed.xz=mat2(ca,-sa,sa,ca)*transformed.xz;transformed.y+=sin(uTime*2.+instanceMatrix[3].z)*.06;', frag: 'totalEmissiveRadiance+=diffuseColor.rgb*.45;' });
   const o = coinMat.onBeforeCompile; coinMat.onBeforeCompile = (s) => { o(s); s.vertexShader = s.vertexShader.replace('#include <beginnormal_vertex>', '#include <beginnormal_vertex>\nfloat cq=cos(uTime*2.6+instanceMatrix[3].x),sq=sin(uTime*2.6+instanceMatrix[3].x);objectNormal.xz=mat2(cq,-sq,sq,cq)*objectNormal.xz;'); };
 }

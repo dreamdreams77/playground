@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { S, sculpt, field } from './sdf.js';
 import { M } from './materials.js';
-import { clamp, damp, lerp, rng, TAU } from '../core/util.js';
+import { clamp, damp, lerp, rng, TAU, detail } from '../core/util.js';
 
 const { ell, cap, box, tor } = S;
 const BONES = ['hips', 'chest', 'head', 'armL', 'foreL', 'armR', 'foreR', 'legL', 'shinL', 'footL', 'legR', 'shinR', 'footR', 'extraL', 'extraR'];
@@ -150,9 +150,13 @@ export function humanGeometry(o = {}) {
 }
 
 /** A posable, skinned character. pose() blends towards procedural animations. */
+const V = new THREE.Vector3();
 export class Actor {
+  static all = [];
+  /** Skip drawing characters that are too far away to make out. */
+  static cull(cam) { const d = detail.low ? 42 : 80; for (const a of Actor.all) a.root.visible = a.group.getWorldPosition(V).distanceToSquared(cam) < d * d; }
   constructor(o = {}) {
-    this.o = o; const { sc, J, headF, y0 } = o.make ? o.make(joints(o), Sculptor) : humanGeometry(o); this.J = J; this.rest = J;
+    this.o = o; Actor.all.push(this); const { sc, J, headF, y0 } = o.make ? o.make(joints(o), Sculptor) : humanGeometry(o); this.J = J; this.rest = J;
     this.group = new THREE.Group(); this.root = new THREE.Group(); this.group.add(this.root); this.bones = {}; const list = [];
     for (const n of BONES) { const b = new THREE.Bone(); b.name = n; this.bones[n] = b; list.push(b); const p = PARENT[n], a = J[n], q = p ? J[p] : [0, 0, 0]; b.position.set(a[0] - q[0], a[1] - q[1], a[2] - q[2]); if (p) this.bones[p].add(b); }
     this.mesh = new THREE.SkinnedMesh(sc.build(), M.skin); this.mesh.castShadow = this.mesh.receiveShadow = true; this.mesh.frustumCulled = false; this.root.add(this.bones.hips, this.mesh); this.root.updateMatrixWorld(true); this.mesh.bind(new THREE.Skeleton(list));

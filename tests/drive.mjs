@@ -1,7 +1,7 @@
 import { serve, open, root } from './shot.mjs';
 /** Boots the game headless with manual stepping. Page helpers: sim(seconds), hold(action,on), tapKey(action). */
 export async function drive(fn, { w = 960, h = 540, touch = false, dpr = 1, port = 5200 + (process.pid % 300), quality = 'medium', begin = true, url } = {}) {
-  const srv = url ? null : await serve(port); const { b, p } = await open((url || `http://localhost:${port}/`), { w, h, touch, dpr });
+  const srv = url ? null : await serve(port); const { b, p } = await open((url || `http://localhost:${port}/?quality=${quality}`), { w, h, touch, dpr });
   try {
     await p.waitForFunction('window.G', null, { timeout: 60000 });
     await p.evaluate(async ({ begin, quality }) => {

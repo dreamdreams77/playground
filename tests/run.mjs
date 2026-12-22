@@ -4,6 +4,7 @@
  *   node tests/run.mjs isles        one chapter, from the last checkpoint before it
  *   node tests/run.mjs isles door   a range
  *   node tests/run.mjs isles --alone   one chapter from a synthetic save, no checkpoint needed
+ * Set GAME_URL to test a built copy, for example the one served by `npm run preview`.
  */
 import { drive } from './drive.mjs'; import fs from 'fs';
 const dir = new URL('./shots/ckpt/', import.meta.url).pathname; fs.mkdirSync(dir, { recursive: true }); const args = process.argv.slice(2), alone = args.includes('--alone'), [a, b] = args.filter((x) => x[0] !== '-'); let bad = 0;
@@ -13,5 +14,5 @@ await drive(async (p, shot) => {
   else { const s = JSON.parse(fs.readFileSync(dir + all[from - 1] + '.json', 'utf8')); await p.evaluate((s) => { document.getElementById('title')?.remove(); localStorage.clear(); for (const k in s) localStorage.setItem(k, s[k]); }, s); await p.reload(); await p.waitForFunction('window.G', null, { timeout: 60000 }); await p.evaluate('G.halt=true;G.engine.autoRes=false;'); await p.evaluate(`window.tick=(()=>{const ch=new MessageChannel();let r;ch.port1.onmessage=()=>r();return()=>new Promise(q=>{r=q;ch.port2.postMessage(0)})})();window.draw=()=>G.view(0);`); await p.evaluate(fs.readFileSync(new URL('./bot.js', import.meta.url), 'utf8')); await p.evaluate('(async()=>{ document.getElementById("title")?.remove(); G.begin(true); })()'); }
   for (let i = from; i <= to; i++) { try { console.log(await p.evaluate(`B.run('${all[i]}')`)); const s = await p.evaluate('(()=>{G.save();const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);o[k]=localStorage.getItem(k)}return o})()'); if (!alone) fs.writeFileSync(dir + all[i] + '.json', JSON.stringify(s)); } catch (e) { bad++; console.log(`${all[i]} FAILED: ${String(e.message).split('\n')[0]}`); console.log('    ' + (await p.evaluate('B.log.slice(-6)')).join('\n    ')); await shot('fail_' + all[i]); break; } }
   if (!bad) console.log(await p.evaluate('JSON.stringify({time:G.state.stats.time|0,quests:Object.fromEntries(Object.entries(G.state.quests).map(([k,v])=>[k,v.st])),awards:Object.keys(G.state.ach).length,coins:G.state.coins,errors:0})')); if (p.errors.length) bad++;
-}, { begin: false, quality: 'low', port: 5200 + (process.pid % 700) });
+}, { begin: false, quality: 'low', url: process.env.GAME_URL && process.env.GAME_URL + '?quality=low', port: 5200 + (process.pid % 700) });
 process.exit(bad ? 1 : 0);

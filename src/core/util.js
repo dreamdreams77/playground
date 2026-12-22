@@ -1,5 +1,7 @@
 import * as THREE from 'three';
 export const TAU = Math.PI * 2;
+/** Set before the world is built: phones get lighter crowds, trees and coins. */
+export const detail = { low: false };
 export const clamp = (v, a = 0, b = 1) => (v < a ? a : v > b ? b : v);
 export const lerp = (a, b, t) => a + (b - a) * t;
 export const smooth = (t) => { t = clamp(t); return t * t * (3 - 2 * t); };

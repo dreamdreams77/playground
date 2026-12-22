@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { humanGeometry } from './characters.js';
 import { festivalize } from './materials.js';
-import { rng, TAU } from '../core/util.js';
+import { rng, TAU, detail } from '../core/util.js';
 
 const SKIN = ['#ffd6b5', '#f0b48c', '#d9976a', '#a86b45', '#7a4a30', '#ffe0c8'], HAIR = ['#2a1a1a', '#5b3320', '#c98a3a', '#8a2f2f', '#e8d28a', '#d8509a', '#3fa0c8', '#1c1c2e'], TOP = ['#e0503a', '#3a8fe0', '#f0b43a', '#8a4fe0', '#3ac090', '#e05a9a', '#f2f0e8', '#33304a', '#ff8a4a'], PANT = ['#2d3a66', '#4a3a5a', '#6a4a3a', '#222233', '#556a8a'];
 const GEO = {};
@@ -29,19 +29,31 @@ function material() {
 const wrapFrag = (m) => { if (m._w) return m; m._w = 1; const o = m.onBeforeCompile; m.onBeforeCompile = (s, r) => { o(s, r); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vT;').replace('#include <color_fragment>', 'diffuseColor.rgb*=vT;'); }; return m; };
 
 /** Instanced festival-goers. mode: 0 idle, 1 walking, 2 cheering. */
+const FR = new THREE.Frustum(), PM = new THREE.Matrix4(), SP = new THREE.Sphere(new THREE.Vector3(), 1.5);
 export class Crowd {
+  static all = [];
   constructor(list, seed = 1, cell) {
     this.group = new THREE.Group(); this.meshes = []; const r = rng(seed), kinds = ['short', 'bob', 'bun', 'cap']; const by = {}; list.forEach((p) => { p.k ||= r.pick(kinds); (by[p.k] ||= []).push(p); }); const m = wrapFrag(material()), c = new THREE.Color();
     for (const k in by) {
       const L = by[k], g = geo(k, cell).clone(); const at = (n, s) => { const a = new THREE.InstancedBufferAttribute(new Float32Array(L.length * s), s); g.setAttribute(n, a); return a; }; const T = at('iTop', 3), H = at('iHair', 3), P = at('iPant', 3), S = at('iSkin', 3), A = at('iA', 4);
       L.forEach((p, i) => { c.set(p.top || r.pick(TOP)); T.setXYZ(i, c.r, c.g, c.b); c.set(r.pick(HAIR)); H.setXYZ(i, c.r, c.g, c.b); c.set(r.pick(PANT)); P.setXYZ(i, c.r, c.g, c.b); c.set(r.pick(SKIN)); S.setXYZ(i, c.r, c.g, c.b); A.setXYZW(i, p.mode || 0, p.ph ?? r() * 6.28, p.sp ?? 7, 0); p.s ||= r.range(0.98, 1.2); p.mesh = null; });
-      const me = new THREE.InstancedMesh(g, m, L.length); me.castShadow = false; me.receiveShadow = false; me.userData = { L, A }; L.forEach((p, i) => { p.mesh = me; p.i = i; this.place(p); }); me.computeBoundingSphere(); if (L.some((p) => p.path)) me.frustumCulled = false; this.meshes.push(me); this.group.add(me);
+      const me = new THREE.InstancedMesh(g, m, L.length); me.castShadow = false; me.receiveShadow = false; me.userData = { L, A }; L.forEach((p, i) => { p.mesh = me; p.i = i; this.place(p); }); me.frustumCulled = false; this.meshes.push(me); this.group.add(me);
     }
-    this.o = null; this.list = list; this.walk = list.filter((p) => p.path);
+    Crowd.all.push(this); this.o = null; this.list = list; this.walk = list.filter((p) => p.path);
   }
   place(p) { const o = (Crowd.o ||= new THREE.Object3D()); o.position.set(p.x, p.y || 0, p.z); o.rotation.y = p.r || 0; const k = this.keep; o.scale.setScalar(k && (p.x - k.x) ** 2 + (p.z - k.z) ** 2 < k.r * k.r ? 0 : p.s); o.updateMatrix(); p.mesh.setMatrixAt(p.i, o.matrix); }
   /** Keep a spot free of people while a scene is being filmed there (null puts everyone back). */
   clearing(x, z, r) { this.keep = r ? { x, z, r } : null; this.list.forEach((p) => this.place(p)); for (const m of this.meshes) m.instanceMatrix.needsUpdate = true; }
+  /** Draw only the people in view and near enough to see: visible ones are swapped to the front of each batch. */
+  static cull(cam) {
+    cam.updateMatrixWorld(); FR.setFromProjectionMatrix(PM.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse)); const c = cam.position, d = (detail.low ? 52 : 90) ** 2;
+    const seen = (p) => { const y = (p.y || 0) + 0.9; SP.center.set(p.x, y, p.z); return (p.x - c.x) ** 2 + (p.z - c.z) ** 2 < d && FR.intersectsSphere(SP); };
+    for (const crowd of Crowd.all) { if (!crowd.group.parent?.visible) continue; for (const m of crowd.meshes) { const L = m.userData.L; let lo = 0, hi = L.length - 1; while (lo <= hi) { if (seen(L[lo])) lo++; else if (!seen(L[hi])) hi--; else crowd.swap(m, lo++, hi--); } m.count = lo; m.visible = lo > 0; } }
+  }
+  swap(m, i, j) {
+    const L = m.userData.L, g = m.geometry.attributes; for (const a of [m.instanceMatrix, g.iTop, g.iHair, g.iPant, g.iSkin, g.iA]) { const s = a.itemSize, A = a.array; for (let k = 0; k < s; k++) { const t = A[i * s + k]; A[i * s + k] = A[j * s + k]; A[j * s + k] = t; } a.needsUpdate = true; }
+    const p = L[i]; L[i] = L[j]; L[j] = p; L[i].i = i; p.i = j;
+  }
   setMode(p, m) { p.mesh.userData.A.setX(p.i, m); p.mesh.userData.A.needsUpdate = true; }
   update(dt) {
     if (!this.walk.length) return; for (const p of this.walk) { const n = p.path[p.w], dx = n[0] + (p.ox || 0) - p.x, dz = n[1] + (p.oz || 0) - p.z, d = Math.hypot(dx, dz); if (d < 0.6) { p.w = (p.w + 1) % p.path.length; continue; } const v = p.v * dt; p.x += dx / d * v; p.z += dz / d * v; const a = Math.atan2(dx, dz); let q = a - p.r; while (q > Math.PI) q -= TAU; while (q < -Math.PI) q += TAU; p.r += q * Math.min(1, dt * 5); this.place(p); } for (const m of this.meshes) m.instanceMatrix.needsUpdate = true;

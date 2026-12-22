@@ -19,6 +19,8 @@ export const CONCERT = { bpm: 126, sections: [['intro', 4], ['riff', 4], ['verse
 /** Lead line with section labels: used by the synth and by the rhythm-game chart. */
 export function concertLead() { let bar = 0; const out = []; for (const [s, n] of CONCERT.sections) { const src = { intro: 'E4:2 E4:2 | E4:2 G4:2 | C4:2 E4:2 | D4:1 D4:1 F#4:1 A4:1', riff: RIFF, verse: VERSE, hook: HOOK, solo: SOLO, end: 'E5:1 E5:1 E5:2 | E5:4' }[s]; for (let k = 0; k < n; k += s === 'end' ? 2 : 4) for (const e of seq(src, (bar + k) * 4)) out.push({ ...e, s }); bar += n; } out.bars = bar; return out; }
 
+const INSTRUMENTS = ['kick', 'nz', 'snare', 'hat', 'bass', 'pluck', 'bell', 'organ', 'lead', 'power', 'pad', 'vox', 'chip'], LONG = 3;
+
 export class Audio {
   constructor() { this.vol = { music: 0.7, sfx: 0.9 }; this.buf = {}; this.play = {}; this.want = {}; this.mute = false; this.ready = false; }
   /** Must be called from a user gesture. */
@@ -34,7 +36,11 @@ export class Audio {
   async render(name) {
     if (this.buf[name]) return this.buf[name]; if (this[`_r${name}`]) return this[`_r${name}`];
     return (this[`_r${name}`] = (async () => {
-      const S = SONGS[name](), spb = 60 / S.bpm, dur = S.beats * spb, sr = 32000, tail = 1.6; const OC = window.OfflineAudioContext || window.webkitOfflineAudioContext; const c = new OC(2, Math.ceil((dur + tail) * sr), sr), nb = this.noise(c), out = c.createGain(); out.gain.value = S.gain ?? 0.8; const comp = c.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 4; out.connect(comp); comp.connect(c.destination);
+      const S = SONGS[name](), spb = 60 / S.bpm, dur = S.beats * spb, sr = 32000, tail = 1.6, total = Math.ceil((dur + tail) * sr), OC = window.OfflineAudioContext || window.webkitOfflineAudioContext, nb = this.noiseB;
+      // Write the score down first, then play it a few seconds at a time: one graph holding every note of a song takes minutes to render.
+      const score = [], I = Object.fromEntries(INSTRUMENTS.map((k) => [k, (...a) => score.push([k, a])]));
+      const band = (c) => {
+      const out = c.createGain(); out.connect(c.destination);
       const verb = c.createGain(); { const d1 = c.createDelay(1), d2 = c.createDelay(1), f = c.createGain(), l = c.createBiquadFilter(), w = c.createGain(); d1.delayTime.value = spb * 0.75; d2.delayTime.value = spb * 0.5; f.gain.value = 0.36; l.frequency.value = 2400; w.gain.value = 0.4; verb.connect(d1); d1.connect(l); l.connect(d2); d2.connect(f); f.connect(d1); d1.connect(w); d2.connect(w); w.connect(out); }
       const curve = new Float32Array(1024); for (let i = 0; i < 1024; i++) { const x = i / 512 - 1; curve[i] = Math.tanh(x * 5); }
       const env = (g, t, a, d, v, s = 0.0001) => { g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(v, t + a); g.gain.exponentialRampToValueAtTime(Math.max(0.0001, s * v || 0.0001), t + a + d); };
@@ -53,8 +59,17 @@ export class Audio {
         pad: (t, f, d, v) => { const g = c.createGain(), l = c.createBiquadFilter(); l.frequency.value = 1100; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + d * 0.3); g.gain.linearRampToValueAtTime(0, t + d * 1.12); l.connect(g); g.connect(out); g.connect(verb); osc('sawtooth', f, t, d * 1.15, l, -8); osc('sawtooth', f, t, d * 1.15, l, 8); },
         vox: (t, f, d, v, form = [700, 1150, 2700]) => { const g = c.createGain(); env(g, t, 0.05, d, v, 0.7); g.gain.linearRampToValueAtTime(0, t + d + 0.08); g.connect(out); g.connect(verb); for (const [i, fr] of form.entries()) { const b = c.createBiquadFilter(); b.type = 'bandpass'; b.frequency.value = fr; b.Q.value = 7; const a = c.createGain(); a.gain.value = [1, 0.7, 0.3][i] * 3; b.connect(a); a.connect(g); for (const de of [-9, 0, 9]) { const o = osc('sawtooth', f, t, d + 0.1, b, de); o.frequency.setValueAtTime(f * 0.94, t); o.frequency.linearRampToValueAtTime(f, t + 0.07); } } },
         chip: (t, f, d, v) => { const g = c.createGain(); env(g, t, 0.002, d * 0.9, v, 0.2); g.connect(out); osc('square', f, t, d, g); },
+      }; return I;
       };
       const T = (b) => b * spb; S.make({ I, T, seq: (s, t0) => seq(s, t0), spb, drums: (pat, bars, from = 0, v = 1) => { for (let b = 0; b < bars; b++) for (const [k, s] of Object.entries(pat)) [...s].forEach((ch, i) => { if (ch === '.') return; const t = T(from + b * 4 + i * 4 / s.length), a = (ch === 'X' ? 1 : 0.6) * v; if (k === 'k') I.kick(t, 0.85 * a); if (k === 's') I.snare(t, 0.6 * a); if (k === 'h') I.hat(t, 0.16 * a); if (k === 'o') I.hat(t, 0.18 * a, 0.22); if (k === 'c') I.nz(t, 0.35 * a, 0.1, 1500, 1.2); }); } });
+      const mix = [new Float32Array(total), new Float32Array(total)], SLICE = 2.5; score.sort((x, y) => x[1][0] - y[1][0]);
+      for (let k = 0, t0 = 0; k < score.length; t0 += SLICE) {
+        const part = []; let end = t0; for (; k < score.length && score[k][1][0] < t0 + SLICE; k++) { part.push(score[k]); end = Math.max(end, score[k][1][0] + LONG); } if (!part.length) continue;
+        for (const [ins, a] of part) for (const v of a.slice(1, 4)) if (ins !== 'nz' && v < 20) end = Math.max(end, a[0] + v * 1.2 + LONG);
+        const from = Math.round(t0 * sr), len = Math.min(total - from, Math.ceil((end - t0) * sr)); if (len <= 0) break; const c = new OC(2, len, sr), B = band(c); for (const [ins, a] of part) B[ins](a[0] - from / sr, ...a.slice(1));
+        const got = await c.startRendering(); for (let ch = 0; ch < 2; ch++) { const d = got.getChannelData(Math.min(ch, got.numberOfChannels - 1)), m = mix[ch]; for (let i = 0; i < len; i++) m[from + i] += d[i]; }
+      }
+      const c = new OC(2, total, sr), all = c.createBuffer(2, total, sr); mix.forEach((m, ch) => all.getChannelData(ch).set(m)); const src = c.createBufferSource(), gain = c.createGain(), comp = c.createDynamicsCompressor(); src.buffer = all; gain.gain.value = S.gain ?? 0.8; comp.threshold.value = -14; comp.ratio.value = 4; src.connect(gain); gain.connect(comp); comp.connect(c.destination); src.start();
       const full = await c.startRendering(); // fold the reverb tail back onto the start so loops are seamless
       const L = Math.round(dur * sr), b = this.ctx.createBuffer(2, L, sr); for (let ch = 0; ch < 2; ch++) { const s = full.getChannelData(ch), d = b.getChannelData(ch); d.set(s.subarray(0, L)); if (S.loop !== false) for (let i = L; i < s.length; i++) d[i - L] += s[i]; } this.buf[name] = b; return b;
     })());
@@ -94,7 +109,7 @@ const SONGS = {
     const A = 'C5:.75 D5:.25 C5:.5 A4:.5 F5:1 C5:1 | D5:.75 F5:.25 E5:.5 D5:.5 A4:2 | A#4:.5 D5:.5 F5:.5 D5:.5 G5:1 F5:1 | E5:.5 F5:.5 E5:.5 D5:.5 C5:2 | C5:.75 D5:.25 C5:.5 A4:.5 F5:1 A5:1 | G5:.5 F5:.5 E5:.5 F5:.5 D5:2 | G5:.5 F5:.5 D5:.5 A#4:.5 A4:.5 A#4:.5 D5:1 | C5:1 E5:.5 G5:.5 F5:2'; for (const e of seq(A)) for (const n of e.n) I.organ(T(e.t), hz(n), T(e.d), 0.16); for (const e of seq(A, 32)) for (const n of e.n) { I.bell(T(e.t), hz(n) * 2, T(e.d), 0.09); I.organ(T(e.t), hz(n), T(e.d), 0.07); }
     drums({ k: 'X...x...', s: '..x...x.', h: 'x.xxx.xx' }, 16, 0, 0.55); } }),
   stage: () => ({ bpm: 126, beats: 32, gain: 0.7, make(x) { rock(x, [['riff', 4], ['hook', 4]]); } }),
-  concert: () => ({ bpm: 126, beats: CONCERT.sections.reduce((a, s) => a + s[1], 0) * 4 + 4, gain: 0.75, loop: false, make(x) { rock(x, CONCERT.sections); } }),
+  concert: () => ({ bpm: 126, beats: CONCERT.sections.reduce((a, s) => a + s[1], 0) * 4 + 4, gain: 0.7, loop: false, make(x) { rock(x, CONCERT.sections); } }),
   isles: () => ({ bpm: 128, beats: 64, gain: 0.6, make({ I, T, seq, drums }) {
     const P = ['D2', 'B1', 'G2', 'A2']; const Q = { D2: ['D4', 'F#4', 'A4'], B1: ['D4', 'F#4', 'B4'], G2: ['D4', 'G4', 'B4'], A2: ['C#4', 'E4', 'A4'] }; for (let b = 0; b < 16; b++) { const c = P[b % 4]; for (const [o, m] of [[0, 1], [1.5, 1], [2, 2], [3, 1.5]]) I.bass(T(b * 4 + o), hz(c) * m, T(0.45), 0.3); const a = [0, 1, 2, 1, 0, 1, 2, 1]; a.forEach((k, i) => I.pluck(T(b * 4 + i * 0.5), hz(Q[c][k]) * (i > 3 ? 2 : 1), T(0.4), 0.07)); }
     const A = 'A5:.5 F#5:.5 D5:.5 F#5:.5 A5:1 B5:1 | A5:.5 F#5:.5 E5:.5 D5:.5 F#5:2 | G5:.5 A5:.5 B5:1 D6:.5 B5:.5 A5:1 | E5:.5 G5:.5 F#5:.5 E5:.5 A5:2'; const B = 'D6:1 B5:.5 A5:.5 F#5:1 A5:1 | B5:.5 A5:.5 F#5:.5 E5:.5 D5:2 | G5:.5 B5:.5 D6:.5 B5:.5 G5:.5 A5:.5 B5:1 | A5:.5 B5:.5 A5:.5 E5:.5 D5:2'; for (const [s, t] of [[A, 0], [A, 16], [B, 32], [B, 48]]) for (const e of seq(s, t)) { I.bell(T(e.t), hz(e.n[0]), T(e.d), 0.15); if (t > 0) I.pluck(T(e.t), hz(e.n[0]) / 2, T(e.d), 0.1, 'square'); } drums({ k: 'X..x..X.', s: '..X...X.', h: 'xxxxxxxx', c: '.......x' }, 16, 0, 0.6); } }),

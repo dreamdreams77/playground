@@ -65,11 +65,11 @@ export class Game {
   }
   music() { const id = this.region.id, m = this.musicOverride || (id === 'park' ? 'festival' : id === 'isles' ? 'isles' : 'maze'); this.audio.music('main', m, 1.4, 0.8); if (id !== 'park') this.audio.music('stage', null, 0.6); }
   async respawn() { const p = this.player, s = p.safe; this.state.stats.falls++; const m = this.mode; this.setMode('cutscene'); this.ui.bars(false); await this.fade(1, 0.3); this.region.onRespawn?.(); p.place({ ...s }); p.inv = 1.5; p.actor.setMood('smile'); await this.clock.wait(0.1); await this.fade(0, 0.3); this.setMode(m === 'cutscene' ? 'play' : m); }
-  async faint() { if (this.fainting) return; this.fainting = true; const p = this.player; this.setMode('cutscene'); p.emote = 'sad'; p.lockEmote = true; p.actor.setMood('sad'); await this.clock.wait(0.9); await this.fade(1, 0.6); p.hp = p.maxHp; p.lockEmote = false; p.setEmote(null); this.region.onRespawn?.(); p.place(this.region.spawn); this.ui.hud(); await this.clock.wait(0.2); await this.fade(0, 0.5); this.setMode('play'); this.fainting = false; this.ui.toast('Deep breath', 'Nothing is lost. Petey dusts himself off.', 'heart'); }
+  async faint() { if (this.fainting) return; this.fainting = true; const p = this.player; this.setMode('cutscene'); p.emote = 'sad'; p.lockEmote = true; p.actor.setMood('sad'); await this.clock.wait(0.9); await this.fade(1, 0.6); p.hp = p.maxHp; p.lockEmote = false; p.setEmote(null); this.region.onRespawn?.(); p.place({ ...(p.safe || this.region.spawn) }); p.inv = 3; this.ui.hud(); await this.clock.wait(0.2); await this.fade(0, 0.5); this.setMode('play'); this.fainting = false; this.ui.toast('Deep breath', 'Nothing is lost. Petey dusts himself off.', 'heart'); }
   unstick() { this.go(this.region.id, null, { portal: false }); }
 
   /* ---------- saving ---------- */
-  save() { if (!this.started || this.noSave) return false; const p = this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; if (id === 'isles') pos = { region: 'isles', ...R.isles.spawn }; return Save.store({ state: this.state, pos }); }
+  save() { if (!this.started || this.noSave) return false; const p = this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; return Save.store({ state: this.state, pos }); }
   wipe() { Save.clear(); this.state = fresh(); this.items.reset(); this.player.hp = 3; this.refresh(); this.player.hp = this.player.maxHp; }
 
   /* ---------- loop ---------- */

@@ -8,7 +8,7 @@ import { skyU } from '../art/sky.js';
 export class Region {
   constructor(id, G, { ox = 0, oz = 0, bounds, mood, atlas = 2048 } = {}) {
     this.id = id; this.G = G; this.phys = G.phys; this.ox = ox; this.oz = oz; this.group = new THREE.Group(); this.group.visible = false; G.engine.scene.add(this.group);
-    this.lights = []; this.atlas = new SignAtlas(atlas); this.signMat = new THREE.MeshBasicMaterial({ map: this.atlas.tex, transparent: true, alphaTest: 0.3, side: THREE.DoubleSide }); this.signMat.color.setScalar(0.82);
+    this.lights = []; this.atlas = new SignAtlas(atlas); this.signMat = new THREE.MeshBasicMaterial({ map: this.atlas.tex, transparent: true, alphaTest: 0.3 }); this.signMat.color.setScalar(0.82);
     this.bounds = bounds; this.mood = mood; this.updaters = []; this.killY = -14; this.items = []; this.spawn = { x: ox, y: 0, z: oz, r: Math.PI };
   }
   add(o) { this.group.add(o); return o; }

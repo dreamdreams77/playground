@@ -6,7 +6,7 @@ export class Input {
   constructor(canvas) {
     this.canvas = canvas; this.held = {}; this.edge = {}; this.raw = []; this.taps = []; this.ptr = { x: 0, y: 0, down: false };
     this.stick = { x: 0, y: 0, on: false }; this.lookX = 0; this.lookY = 0; this.zoom = 0;
-    this.touch = matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window;
+    this.touch = matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window; document.body.classList.toggle('touch', !!this.touch);
     this.mode = 'play'; this.sens = 1; this.invertY = false; this.onLockLost = null; this.lookIdle = 10;
     addEventListener('keydown', (e) => {
       if (e.target.matches?.('input,select,textarea') || (this.mode !== 'play' && /^(Space|Enter|Tab)$/.test(e.code) && e.target.matches?.('button'))) return;

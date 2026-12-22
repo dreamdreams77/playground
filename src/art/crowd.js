@@ -39,7 +39,9 @@ export class Crowd {
     }
     this.o = null; this.list = list; this.walk = list.filter((p) => p.path);
   }
-  place(p) { const o = (Crowd.o ||= new THREE.Object3D()); o.position.set(p.x, p.y || 0, p.z); o.rotation.y = p.r || 0; o.scale.setScalar(p.s); o.updateMatrix(); p.mesh.setMatrixAt(p.i, o.matrix); }
+  place(p) { const o = (Crowd.o ||= new THREE.Object3D()); o.position.set(p.x, p.y || 0, p.z); o.rotation.y = p.r || 0; const k = this.keep; o.scale.setScalar(k && (p.x - k.x) ** 2 + (p.z - k.z) ** 2 < k.r * k.r ? 0 : p.s); o.updateMatrix(); p.mesh.setMatrixAt(p.i, o.matrix); }
+  /** Keep a spot free of people while a scene is being filmed there (null puts everyone back). */
+  clearing(x, z, r) { this.keep = r ? { x, z, r } : null; this.list.forEach((p) => this.place(p)); for (const m of this.meshes) m.instanceMatrix.needsUpdate = true; }
   setMode(p, m) { p.mesh.userData.A.setX(p.i, m); p.mesh.userData.A.needsUpdate = true; }
   update(dt) {
     if (!this.walk.length) return; for (const p of this.walk) { const n = p.path[p.w], dx = n[0] + (p.ox || 0) - p.x, dz = n[1] + (p.oz || 0) - p.z, d = Math.hypot(dx, dz); if (d < 0.6) { p.w = (p.w + 1) % p.path.length; continue; } const v = p.v * dt; p.x += dx / d * v; p.z += dz / d * v; const a = Math.atan2(dx, dz); let q = a - p.r; while (q > Math.PI) q -= TAU; while (q < -Math.PI) q += TAU; p.r += q * Math.min(1, dt * 5); this.place(p); } for (const m of this.meshes) m.instanceMatrix.needsUpdate = true;

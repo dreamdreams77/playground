@@ -37,13 +37,14 @@ function hats(G) { const m = G.player.actor.mesh, a = m.geometry.attributes.colo
 /** Title screen over the living park. */
 function title(G) {
   const show = () => {
-    G.setMode('title'); G.ui.show(false); G.player.hidden = false; G.region.id !== 'park' && G.enter('park'); G.player.place({ x: 2.4, y: 0, z: 66.5, r: 0.35 }); G.player.setEmote('wave', 'happy'); G.player.lockEmote = true; G.player.inv = 0;
-    const portrait = innerWidth < innerHeight; G.camera.to((t) => (portrait ? [2.4 + Math.sin(t * 0.12) * 0.5, 2.0, 72.6] : [1.1 + Math.sin(t * 0.12) * 0.7, 1.75 + Math.sin(t * 0.09) * 0.15, 71.6]), () => (portrait ? [2.2, 1.9, 60] : [0.5, 2.0, 60]), 0);
+    G.setMode('title'); G.ui.show(false); G.player.hidden = false; G.region.id !== 'park' && G.enter('park'); G.player.place({ x: 2.4, y: 0, z: 66.5, r: 0.35 }); G.park.refs.crowd.clearing(2.2, 68.4, 3.4); G.player.setEmote('wave', 'happy'); G.player.lockEmote = true; G.player.inv = 0;
+    const portrait = innerWidth < innerHeight; G.camera.to((t) => (portrait ? [2.0 + Math.sin(t * 0.12) * 0.4, 1.9, 71.6] : [1.1 + Math.sin(t * 0.12) * 0.7, 1.75 + Math.sin(t * 0.09) * 0.15, 71.6]), () => (portrait ? [2.35, 1.0, 62] : [0.5, 2.0, 60]), 0);
     const cont = !!Object.keys(G.state.quests).length, el = document.createElement('div'); el.id = 'title'; el.innerHTML = `<div><div class="logo">${LOGO}</div><br><div class="tag">Find a way home. Eventually.</div></div><div class="menu">${cont ? '<button class="btn gold" data-a="go">Continue</button><button class="btn" data-a="new">New game</button>' : '<button class="btn gold" data-a="new">Play</button>'}<button class="btn" data-a="set">Settings</button></div><div class="foot">Best with sound. Keyboard and mouse, touch or gamepad.</div>`; G.ui.el.append(el);
     const act = async (a) => { G.audio.init(); G.audio.sfx('ui'); G.audio.music('main', 'festival', 1, 0.8); if (a === 'set') { el.style.display = 'none'; G.ui.tab = 'settings'; G.setMode('menu'); G.ui.panel(); G.ui.pn.querySelector('.tabs')?.remove(); G.ui.onClose = () => { el.style.display = ''; G.setMode('title'); }; return; } if (a === 'new' && cont) { const ok = await G.ui.modal('<h2>Start again?</h2><p>This replaces the saved adventure.</p>', [{ t: 'Keep my save', v: 0 }, { t: 'New game', v: 1, gold: 1 }]); if (!ok) return; } el.remove(); G.begin(a === 'go'); };
     el.querySelectorAll('button').forEach((b) => (b.onclick = () => act(b.dataset.a)));
   };
   G.begin = async (cont) => {
+    G.park.refs.crowd.clearing();
     G.player.lockEmote = false; G.player.setEmote(null); G.started = true; if (!cont) { G.wipe(); G.started = true; G.story.apply(); G.setMode('cutscene'); await G.fade(1, 0.4); G.camera.shot = null; G.enter('park'); G.ui.show(true); await G.story.intro(); }
     else { G.setMode('cutscene'); await G.fade(1, 0.4); G.camera.shot = null; G.camera.back = null; const p = G.saved?.pos || { region: 'park', ...G.park.spawn }; G.story.apply(); G.enter(p.region, p.x !== undefined ? p : null); G.ui.show(true); await G.fade(0, 0.5); G.setMode('play'); G.quests.checkAll(); }
   };

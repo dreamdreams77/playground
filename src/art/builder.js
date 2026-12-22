@@ -144,7 +144,8 @@ export class Builder {
   /** Flat textured panel facing local +z. */
   panel(uv, x, y, z, w, h, o = {}) {
     const g = [-w / 2, -h / 2, 0, w / 2, -h / 2, 0, w / 2, h / 2, 0, -w / 2, h / 2, 0], u = [uv[0], uv[1], uv[2], uv[1], uv[2], uv[3], uv[0], uv[3]];
-    _q.setFromEuler(_e.set(o.rx || 0, o.yaw || 0, o.rz || 0, 'YXZ')); return this.raw(g, [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1], [0, 1, 2, 0, 2, 3], new THREE.Matrix4().compose(_p.set(x, y, z), _q, _s.set(1, 1, 1)), 0xffffff, { mat: 'sign', uv: u });
+    _q.setFromEuler(_e.set(o.rx || 0, o.yaw || 0, o.rz || 0, 'YXZ')); const m = new THREE.Matrix4().compose(_p.set(x, y, z), _q, _s.set(1, 1, 1)); this.raw(g, [0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1], [0, 2, 1, 0, 3, 2], m, 0xffffff, { mat: 'sign', uv: [uv[2], uv[1], uv[0], uv[1], uv[0], uv[3], uv[2], uv[3]] }); // the back reads correctly too
+    return this.raw(g, [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1], [0, 1, 2, 0, 2, 3], m, 0xffffff, { mat: 'sign', uv: u });
   }
   /** Lettered sign centred at x,y,z; ring adds marquee bulbs. */
   sign(txt, x, y, z, h, o = {}) {

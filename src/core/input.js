@@ -1,0 +1,66 @@
+import { clamp } from './util.js';
+/** Unified keyboard + mouse, touch and gamepad input. Game code only reads the abstract state here. */
+const KEYS = { KeyW: 'up', ArrowUp: 'up', KeyS: 'down', ArrowDown: 'down', KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right', Space: 'jump', ShiftLeft: 'walk', ShiftRight: 'walk', KeyE: 'use', Enter: 'use', KeyF: 'use', KeyJ: 'journal', Tab: 'journal', KeyM: 'map', Escape: 'pause', KeyP: 'pause', KeyI: 'bag', KeyQ: 'camL', KeyC: 'camR' };
+
+export class Input {
+  constructor(canvas) {
+    this.canvas = canvas; this.held = {}; this.edge = {}; this.raw = []; this.taps = []; this.ptr = { x: 0, y: 0, down: false };
+    this.stick = { x: 0, y: 0, on: false }; this.lookX = 0; this.lookY = 0; this.zoom = 0;
+    this.touch = matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window;
+    this.mode = 'play'; this.sens = 1; this.invertY = false; this.onLockLost = null; this.lookIdle = 10;
+    addEventListener('keydown', (e) => {
+      if (e.target.matches?.('input,select,textarea') || (this.mode !== 'play' && /^(Space|Enter|Tab)$/.test(e.code) && e.target.matches?.('button'))) return;
+      const a = KEYS[e.code]; if (a || e.code.startsWith('Digit')) e.preventDefault();
+      if (e.repeat) return; if (a) this.press(a); this.raw.push(e.code); if (this.touch && a) this.setTouch(false);
+    });
+    addEventListener('keyup', (e) => { const a = KEYS[e.code]; if (a) this.held[a] = false; });
+    addEventListener('blur', () => { this.held = {}; this.stick.x = this.stick.y = 0; });
+    canvas.addEventListener('contextmenu', (e) => e.preventDefault());
+    canvas.addEventListener('pointerdown', (e) => this.down(e));
+    addEventListener('pointermove', (e) => this.moveP(e));
+    addEventListener('pointerup', (e) => this.up(e)); addEventListener('pointercancel', (e) => this.up(e));
+    canvas.addEventListener('wheel', (e) => { this.zoom += Math.sign(e.deltaY); e.preventDefault(); }, { passive: false });
+    document.addEventListener('pointerlockchange', () => { const l = document.pointerLockElement === canvas; if (this.locked && !l && this.mode === 'play') this.onLockLost?.(); this.locked = l; });
+    this.lookId = null;
+  }
+  setTouch(on) { this.touch = on; document.body.classList.toggle('touch', on); }
+  press(a) { this.held[a] = true; this.edge[a] = true; }
+  release(a) { this.held[a] = false; }
+  /** True once per press. */
+  hit(a) { if (this.edge[a]) { this.edge[a] = false; return true; } return false; }
+  flush() { this.edge = {}; this.raw.length = 0; this.taps.length = 0; }
+  ndc(e) { const r = this.canvas.getBoundingClientRect(); return { x: ((e.clientX - r.left) / r.width) * 2 - 1, y: -((e.clientY - r.top) / r.height) * 2 + 1, px: e.clientX - r.left, py: e.clientY - r.top }; }
+  down(e) {
+    if (e.pointerType === 'touch' && !this.touch) this.setTouch(true);
+    Object.assign(this.ptr, this.ndc(e)); this.ptr.down = true;
+    if (this.mode !== 'play') { this.taps.push(this.ndc(e)); return; }
+    if (e.pointerType === 'mouse') { try { const p = this.canvas.requestPointerLock?.(); p?.catch?.(() => {}); } catch { /* not allowed in this frame */ } }
+    this.lookId = e.pointerId; this.lx = e.clientX; this.ly = e.clientY;
+  }
+  moveP(e) {
+    if (e.target === this.canvas || this.ptr.down) Object.assign(this.ptr, this.ndc(e));
+    if (this.mode !== 'play') return;
+    let dx = 0, dy = 0, k = 0.0026;
+    if (this.locked) { dx = e.movementX; dy = e.movementY; }
+    else if (e.pointerId === this.lookId) { dx = e.clientX - this.lx; dy = e.clientY - this.ly; this.lx = e.clientX; this.ly = e.clientY; k = e.pointerType === 'touch' ? 0.0062 : 0.005; }
+    else return;
+    this.lookX += clamp(dx, -150, 150) * k * this.sens; this.lookY += clamp(dy, -150, 150) * k * this.sens * (this.invertY ? -1 : 1); if (dx || dy) this.lookIdle = 0;
+  }
+  up(e) { if (e.pointerId === this.lookId) this.lookId = null; this.ptr.down = false; }
+  poll(dt) {
+    this.lookIdle += dt;
+    const pad = navigator.getGamepads?.()[0]; if (!pad) return;
+    const b = (i) => pad.buttons[i]?.pressed, map = { 0: 'jump', 2: 'use', 3: 'journal', 9: 'pause', 8: 'map' };
+    this._pb ||= {};
+    for (const i in map) { if (b(i) && !this._pb[i]) this.press(map[i]); if (!b(i) && this._pb[i]) this.release(map[i]); this._pb[i] = b(i); }
+    const dz = (v) => (Math.abs(v) < 0.18 ? 0 : v); const [ax, ay, rx, ry] = pad.axes.map(dz);
+    if (ax || ay || this._ps) { this.stick.x = ax; this.stick.y = ay; this._ps = ax || ay; }
+    if (rx || ry) { this.lookX += rx * dt * 2.6; this.lookY += ry * dt * 1.8; this.lookIdle = 0; }
+  }
+  /** Movement vector in stick space: x right, y down (towards camera). */
+  axis() {
+    const h = this.held; let x = (h.right ? 1 : 0) - (h.left ? 1 : 0), y = (h.down ? 1 : 0) - (h.up ? 1 : 0);
+    if (x || y) { const l = Math.hypot(x, y), s = h.walk ? 0.45 : 1; return { x: (x / l) * s, y: (y / l) * s }; }
+    return { x: this.stick.x, y: this.stick.y };
+  }
+}

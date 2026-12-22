@@ -1,0 +1,102 @@
+import * as THREE from 'three';
+import { Engine } from '../core/engine.js';
+import { Physics } from '../core/physics.js';
+import { Input } from '../core/input.js';
+import { Audio } from '../core/audio.js';
+import { Save } from '../core/save.js';
+import { Bus, Clock, clamp, damp, rng } from '../core/util.js';
+import { U } from '../art/materials.js';
+import { Particles } from '../art/fx.js';
+import { UI } from '../ui/ui.js';
+import { Items } from './items.js';
+import { Enemies } from './enemies.js';
+import { Player } from './player.js';
+import { CameraRig } from './camera.js';
+import { Quests } from './quests.js';
+import { ReflectionPass } from '../world/mirrors.js';
+import { LEVELS, ACH } from './data.js';
+
+export const STEP = 1 / 60;
+const fresh = () => ({ v: 1, seed: (Math.random() * 1e9) | 0, got: {}, coins: 0, xp: 0, flags: {}, up: {}, hat: null, photos: {}, ach: {}, quests: {}, wins: {}, recs: {}, best: {}, stats: { time: 0, falls: 0, jumps: 0, coins: 0, wrong: 0 }, track: null, greeted: [] });
+const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
+
+/** The game object every system shares. Owns state, modes, the fixed-step loop and travel between worlds. */
+export class Game {
+  constructor(canvas) {
+    this.engine = new Engine(canvas); this.phys = new Physics(); this.input = new Input(canvas); this.audio = new Audio(); this.bus = new Bus(); this.clock = new Clock(); this.fx = new Particles(this.engine.scene);
+    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) };
+    this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = [];
+    this.quality(); this.ui = new UI(this); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
+    this.input.onLockLost = () => { if (this.mode === 'play' && this.started) this.ui.open('settings'); };
+    document.addEventListener('visibilitychange', () => { if (document.hidden) { this.save(); this.audio.ctx?.suspend?.(); } else this.audio.ctx?.resume?.(); });
+  }
+  quality() { const s = this.settings.quality; let q = s; if (s === 'auto') q = isPhone() || (navigator.hardwareConcurrency || 8) <= 4 ? 'low' : 'medium'; if (s === 'auto' && isPhone() && (navigator.deviceMemory || 4) >= 6) q = 'medium'; if (this.engine.qName !== q) this.engine.setQuality(q); this.engine.autoRes = s === 'auto' || s === 'medium'; }
+  applySettings() { const s = this.settings; this.audio.vol.music = s.music; this.audio.vol.sfx = s.sfx; this.audio.setVol(); this.input.sens = s.sens; this.input.invertY = s.invertY; this.quality(); Save.storeSettings(s); }
+  makePlayer() { this.camera = new CameraRig(this); this.player = new Player(this); this.refresh(); }
+
+  /* ---------- progression ---------- */
+  level() { let n = 0; LEVELS.forEach((l, i) => { if (this.state.xp >= l.xp) n = i; }); return n; }
+  addXp(n) { const a = this.level(); this.state.xp += n; const b = this.level(); if (b > a) { this.refresh(); this.player.hp = this.player.maxHp; this.audio.sfx('level'); this.ui.banner('Presence grows', LEVELS[b].name, LEVELS[b].perk || ''); if (b === LEVELS.length - 1) this.ach('solid'); this.fx.burst({ x: this.player.pos.x, y: this.player.pos.y + 0.8, z: this.player.pos.z }, { n: 50, color: [0xffd860, 0xff8ad0, 0x8ad8ff], kind: 1, size: 0.34, speed: 5, life: 1.2 }); } this.ui.hud(); }
+  addCoins(n) { this.state.coins += n; if (n > 0) this.state.stats.coins += n; this.ui.hud(); }
+  ach(id) { if (this.state.ach[id]) return; this.state.ach[id] = 1; this.audio.sfx('ach'); this.ui.toast('Award: ' + ACH[id][0], ACH[id][1], 'cup'); this.save(); }
+  buy(it) {
+    const s = this.state; if (s.up[it.id]) { if (it.hat) { s.hat = s.hat === it.id ? null : it.id; this.audio.sfx('ui'); this.refresh(); this.save(); return true; } return false; }
+    if (s.coins < it.cost) { this.audio.sfx('no'); this.ui.toast('Not enough coins', `${it.name} costs ${it.cost}. Coins respawn in nobody’s pockets, so go and find some.`, 'coin'); return false; } s.up[it.id] = 1; if (it.hat) s.hat = it.id; this.addCoins(-it.cost); this.audio.sfx('gate'); this.refresh(); if (it.id.startsWith('heart')) this.player.hp = this.player.maxHp; this.ach('shop'); this.ui.hud(); this.save(); return true;
+  }
+  /** Recompute everything derived from upgrades. */
+  refresh() { const s = this.state, l = this.level(), p = this.player; this.boosts.speed = (s.up.turbo ? 1.16 : 1) * (l >= 2 ? 1.06 : 1); this.boosts.double = !!s.up.spring; this.boosts.magnet = (s.up.magnet ? 2.2 : 0) + (l >= 3 ? 0.8 : 0); if (p) { p.maxHp = 3 + (l >= 1) + (l >= 4) + (s.flags.drank ? 1 : 0) + (s.up.heart1 ? 1 : 0) + (s.up.heart2 ? 1 : 0); p.hp = Math.min(p.hp, p.maxHp); this.onHat?.(s.hat); } }
+  /** The true mirror is chosen by the save's seed; the three whispers describe it exactly. */
+  truth() { const r = rng(this.state.seed); r(); return { star: r() < 0.5, shows: r() < 0.5, sings: r() < 0.5 }; }
+  clues() { const t = this.truth(); return [`“The true mirror wears a ${t.star ? 'STAR' : 'MOON'} for a crown.”`, t.shows ? '“The true mirror SHOWS you your reflection.”' : '“The true mirror does NOT show your reflection. You are not really here.”', t.sings ? '“The true mirror SINGS. Stand close and listen.”' : '“The true mirror is SILENT. The singing ones are lying.”']; }
+
+  /* ---------- modes ---------- */
+  setMode(m) { const was = this.mode; this.mode = m; this.input.mode = m; this.input.flush(); document.body.dataset.mode = m; this.ui.$('#hud').classList.toggle('play', m === 'play'); this.ui.$('#hud').classList.toggle('dim', m === 'cutscene' || m === 'minigame' || m === 'title'); if (m !== 'play') { document.exitPointerLock?.(); this.input.stick.x = this.input.stick.y = 0; this.ui.prompt(null); this.ui.marker(null); } this.ui.bars(m === 'cutscene'); return was; }
+  /** Run a scripted conversation; control always comes back afterwards. */
+  async talk(fn, face) { if (this.mode !== 'play') return; this.setMode('dialogue'); this.player.faceTo = face || null; try { await fn(); } finally { this.player.faceTo = null; if (this.mode === 'dialogue') this.setMode('play'); this.player.setEmote(null); } }
+  async scene(fn) { this.setMode('cutscene'); const p = this.player; p.ctrl = false; try { return await fn(); } finally { p.ctrl = true; p.faceTo = null; p.lockEmote = false; p.setEmote(null); this.camera.roll = 0; this.camera.release(0.8); if (this.mode === 'cutscene') this.setMode('play'); } }
+  async fade(to, dur = 0.45, col = 0x0b0620) { const f = this.engine.fx, a = f.fade; f.fadeCol.set(col); await this.clock.tween(dur, (k) => { f.fade = a + (to - a) * k; }); }
+
+  /* ---------- travel ---------- */
+  enter(id, at) { const R = this.regions[id]; if (this.region !== R) { this.region?.exit(); this.region = R; R.enter(); } const p = at || R.spawn; this.player.place(p); this.player.invertX = this.player.invertY = 1; this.player.invertX = R.backwards ? -1 : 1; this.player.invertY = R.backwards ? -1 : 1; this.engine.focus(p); this.music(); R.onEnter?.(); this.ui.hud(); }
+  async go(id, at, { portal = true, name, sub } = {}) {
+    if (this.traveling) return; this.traveling = true; const f = this.engine.fx; this.setMode('cutscene'); this.audio.sfx(portal ? 'portal' : 'whoosh'); if (portal) this.fx.burst({ x: this.player.pos.x, y: this.player.pos.y + 0.8, z: this.player.pos.z }, { n: 40, color: [0x8ad8ff, 0xb07aff], speed: 5, size: 0.25, kind: 1 });
+    f.fadeCol.set(0x1a0a3c); await this.clock.tween(portal ? 0.75 : 0.35, (k) => { if (portal) { f.warp = k * 1.6; f.chroma = k * 2; } f.fade = k; }); this.enter(id, at); await this.clock.wait(0.15); await this.clock.tween(portal ? 0.7 : 0.35, (k) => { if (portal) { f.warp = (1 - k) * 1.2; f.chroma = (1 - k) * 2; } f.fade = 1 - k; }); f.warp = f.chroma = f.fade = 0;
+    this.traveling = false; this.setMode('play'); if (name) this.ui.area(name, sub || ''); this.save();
+  }
+  music() { const id = this.region.id, m = this.musicOverride || (id === 'park' ? 'festival' : id === 'isles' ? 'isles' : 'maze'); this.audio.music('main', m, 1.4, 0.8); if (id !== 'park') this.audio.music('stage', null, 0.6); }
+  async respawn() { const p = this.player, s = p.safe; this.state.stats.falls++; const m = this.mode; this.setMode('cutscene'); this.ui.bars(false); await this.fade(1, 0.3); this.region.onRespawn?.(); p.place({ ...s }); p.inv = 1.5; p.actor.setMood('smile'); await this.clock.wait(0.1); await this.fade(0, 0.3); this.setMode(m === 'cutscene' ? 'play' : m); }
+  async faint() { if (this.fainting) return; this.fainting = true; const p = this.player; this.setMode('cutscene'); p.emote = 'sad'; p.lockEmote = true; p.actor.setMood('sad'); await this.clock.wait(0.9); await this.fade(1, 0.6); p.hp = p.maxHp; p.lockEmote = false; p.setEmote(null); this.region.onRespawn?.(); p.place(this.region.spawn); this.ui.hud(); await this.clock.wait(0.2); await this.fade(0, 0.5); this.setMode('play'); this.fainting = false; this.ui.toast('Deep breath', 'Nothing is lost. Petey dusts himself off.', 'heart'); }
+  unstick() { this.go(this.region.id, null, { portal: false }); }
+
+  /* ---------- saving ---------- */
+  save() { if (!this.started || this.noSave) return false; const p = this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; if (id === 'isles') pos = { region: 'isles', ...R.isles.spawn }; return Save.store({ state: this.state, pos }); }
+  wipe() { Save.clear(); this.state = fresh(); this.items.reset(); this.player.hp = 3; this.refresh(); this.player.hp = this.player.maxHp; }
+
+  /* ---------- loop ---------- */
+  /** One fixed simulation step. Everything gameplay-related runs in here, so tests can fast-forward it. */
+  step(dt = STEP) {
+    this.t += dt; U.uTime.value = this.t; const live = this.mode !== 'menu'; this.input.poll(dt);
+    if (this.mode === 'dialogue' || this.ui.adv) this.dialogueKeys(); if (this.mode === 'menu') { this.menuKeys(); return; } if (this.ui.mod) { this.input.edge = {}; if (this.mode === 'minigame') return; }
+    this.phys.begin(); this.clock.update(dt); this.region.update(dt, this.t); this.mini?.update(dt); this.player.update(dt); this.items.update(dt, this.t); this.enemies.update(dt); for (const f of this.tickers) f(dt, this.t); this.fx.update(dt); this.ui.tickBarks(dt);
+    if (this.mode === 'play') { this.interact(); this.hotkeys(); this.state.stats.time += dt; if ((this._sv = (this._sv || 0) + dt) > 20) { this._sv = 0; this.save(); } } else if (this.mode !== 'minigame') this.input.edge = {}; if (live) this.input.raw.length = 0; if (this.mode === 'play' || this.mode === 'cutscene') this.input.taps.length = 0;
+  }
+  dialogueKeys() { const i = this.input; if (i.hit('use') || i.hit('jump')) this.ui.adv?.(); for (const c of i.raw) if (/^Digit[1-9]$/.test(c)) this.ui.adv?.(+c[5] - 1); }
+  menuKeys() { const i = this.input; if (i.hit('pause') || i.hit('journal') || i.hit('map') || i.hit('bag')) this.ui.close(); i.edge = {}; i.raw.length = 0; }
+  hotkeys() { const i = this.input; if (i.hit('journal')) this.ui.open('quests'); else if (i.hit('map')) this.ui.open('map'); else if (i.hit('bag')) this.ui.open('bag'); else if (i.hit('pause')) this.ui.open('settings'); }
+  /** Finds the closest thing Petey can use, shows its prompt and runs it on request. */
+  interact() {
+    const p = this.player.pos; let best = null, bd = 1e9, label; for (const o of this.things) { if (o.R !== this.region) continue; const q = o.pos ? o.pos() : o; if (!q) continue; const d = Math.hypot(q.x - p.x, q.z - p.z); if (d > (o.r || 2.2) || Math.abs((q.y || 0) - p.y) > (o.h || 1.8)) continue; const s = d - (o.pri || 0); if (s >= bd) continue; const l = typeof o.label === 'function' ? o.label() : o.label; if (!l) continue; best = o; bd = s; label = l; }
+    this.near = best; this.ui.prompt(best ? label : null); if (this.input.hit('use') && best) { this.audio.sfx('ui'); Promise.resolve(best.act(best)).catch((e) => { console.error(e); if (this.mode !== 'play') this.setMode('play'); }); }
+  }
+  /** Called once per displayed frame. */
+  frame(ms) {
+    const dt = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1); this.last = ms; if (!this.paused) { this.acc = Math.min(this.acc + dt * this.speed, 0.1 * this.speed); while (this.acc >= STEP) { this.step(); this.acc -= STEP; } } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(dt);
+  }
+  view(dt) {
+    if (this.mode === 'play' && this.quests) { const t = this.quests.tracked(), g = t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);
+  }
+  /** Quest is in another world: point at the way there. */
+  exitTarget(g) { return g ? this.wayTo?.(g.region || 'park') || null : null; }
+  /** Walking towards the arena brings the band up and the carousel tune down. */
+  stageMix(dt) { if (this.region.id !== 'park' || this.musicOverride || !this.started) return; const p = this.player.pos, d = Math.hypot(p.x, (p.z + 62) * 0.8), k = clamp(1.25 - d / 58); this._mx = damp(this._mx || 0, k, 2, dt); const v = Math.round(this._mx * 20) / 20; if (v === this._mv) return; this._mv = v; if (v > 0.02) this.audio.music('stage', 'stage', 1, v * 0.9); else this.audio.level('stage', 0); this.audio.level('main', 0.8 * (1 - v * 0.95)); }
+}

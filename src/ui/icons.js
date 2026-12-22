@@ -1,0 +1,25 @@
+const S = (vb, b) => `<svg class="i" viewBox="0 0 ${vb} ${vb}" aria-hidden="true">${b}</svg>`;
+export const starPath = (cx, cy, r, k = 0.46) => { let d = ''; for (let i = 0; i < 10; i++) { const a = i / 10 * 6.2832 - 1.5708, q = i % 2 ? r * k : r; d += (i ? 'L' : 'M') + (cx + Math.cos(a) * q).toFixed(1) + ' ' + (cy + Math.sin(a) * q).toFixed(1); } return d + 'Z'; };
+export const I = {
+  star: S(32, `<path d="${starPath(16, 17, 14)}" fill="#ffc21a" stroke="#fff0a0" stroke-width="2" stroke-linejoin="round"/>`),
+  coin: S(32, `<circle cx="16" cy="16" r="14" fill="#ff9d1f"/><circle cx="16" cy="16" r="11.4" fill="#ffd042"/><path d="${starPath(16, 16.6, 7.6)}" fill="#fff3b0"/>`),
+  ticket: S(32, `<path d="M2 9h28v5a3 3 0 0 0 0 5v5H2v-5a3 3 0 0 0 0-5z" fill="#ffc21a" stroke="#a85a00" stroke-width="1.6"/><path d="${starPath(16, 17, 6)}" fill="#c4540a"/>`),
+  heart: S(32, '<path d="M16 28C4 19 2 13 4 8.500c2.500-5 9-5 12 .5 3-5.500 9.500-5.500 12-.5 2 4.500 0 10.500-12 19.500z" fill="#ff3f5f" stroke="#fff" stroke-width="2"/><path d="M8.500 10.500q1.500-3 4-2.500" stroke="#ffd0d8" stroke-width="2.400" fill="none" stroke-linecap="round"/>'),
+  shard: S(32, '<path d="M16 2l7 11-7 17-7-17z" fill="#cfe4ff" stroke="#fff" stroke-width="1.600"/><path d="M16 2v28L9 13z" fill="#8fb4f0"/>'),
+  moon: S(32, `<circle cx="16" cy="16" r="13" fill="#2a6ad0" stroke="#bfe6ff" stroke-width="2.600"/><path d="${starPath(16, 16.8, 8)}" fill="#e6f7ff"/>`),
+  book: S(32, '<rect x="5" y="4" width="22" height="24" rx="3" fill="#a85f34" stroke="#ffd98a" stroke-width="2"/><path d="M10 11h12M10 16h12M10 21h8" stroke="#fff0d0" stroke-width="2.400" stroke-linecap="round"/>'),
+  map: S(32, '<path d="M3 8l8-3 10 3 8-3v20l-8 3-10-3-8 3z" fill="#4ac08a" stroke="#fff" stroke-width="1.800" stroke-linejoin="round"/><path d="M11 5v20M21 8v20" stroke="#ffffffaa" stroke-width="1.600"/><circle cx="17" cy="14" r="3" fill="#ff4f5f"/>'),
+  menu: S(32, '<path d="M6 9h20M6 16h20M6 23h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>'),
+  check: S(32, '<path d="M6 17l7 7L27 8" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'),
+  lock: S(32, '<rect x="7" y="14" width="18" height="14" rx="3" fill="#e8c9a0"/><path d="M11 14v-4a5 5 0 0 1 10 0v4" stroke="#e8c9a0" stroke-width="3" fill="none"/>'),
+  cup: S(32, '<path d="M9 4h14v8a7 7 0 0 1-14 0z" fill="#ffc21a" stroke="#fff0a0" stroke-width="1.600"/><path d="M9 6H4c0 6 3 8 6 8M23 6h5c0 6-3 8-6 8" stroke="#ffc21a" stroke-width="2.400" fill="none"/><path d="M14 18h4v5h4v4H10v-4h4z" fill="#ff9d1f"/>'),
+  pass: S(32, '<path d="M12 2l4 7 4-7" stroke="#ff5fae" stroke-width="2.600" fill="none"/><rect x="7" y="9" width="18" height="20" rx="3" fill="#3a1f8a" stroke="#ffc83d" stroke-width="2"/><path d="' + starPath(16, 17, 5.5) + '" fill="#ffc83d"/><path d="M11 25h10" stroke="#fff" stroke-width="2"/>'),
+  glass: S(32, '<path d="M8 4h16l-3 24H11z" fill="#bfefff" stroke="#fff" stroke-width="2"/><path d="M9.300 13h13.400l-1.700 14H11z" fill="#5ac8f0"/>'),
+  note: S(32, '<path d="M8 3h16v26H8z" fill="#efe6ff" stroke="#b08aff" stroke-width="2"/><path d="M12 10h8M12 15h8M12 20h5" stroke="#7a4ae0" stroke-width="2"/>'),
+  cam: S(32, '<rect x="3" y="9" width="26" height="18" rx="4" fill="#4a4a78" stroke="#fff" stroke-width="2"/><circle cx="16" cy="18" r="6" fill="#7ad8ff" stroke="#fff" stroke-width="2"/><rect x="10" y="5" width="9" height="5" fill="#fff"/>'),
+  pin: '<svg viewBox="0 0 32 32"><path d="M16 30L5 15A12 12 0 1 1 27 15z" fill="#ffc21a" stroke="#4a1c08" stroke-width="2"/><path d="' + starPath(16, 12, 7) + '" fill="#fff"/></svg>',
+  shoe: S(32, '<path d="M4 12l9 1 4 5 10 2q3 1 2 6H4z" fill="#e02f3f" stroke="#fff" stroke-width="2"/><path d="M4 26h25" stroke="#fff" stroke-width="3"/>'),
+  spring: S(32, '<path d="M8 28h16M9 23l14-3M9 17l14-3M9 11l14-3M8 5h16" stroke="#7ad8ff" stroke-width="3.400" stroke-linecap="round"/>'),
+  magnet: S(32, '<path d="M7 5v12a9 9 0 0 0 18 0V5h-6v12a3 3 0 0 1-6 0V5z" fill="#e02f3f" stroke="#fff" stroke-width="1.800"/><path d="M7 5h6v5H7zM19 5h6v5h-6z" fill="#dfe6f5"/>'),
+  hat: S(32, '<path d="M5 20a11 11 0 0 1 22 0z" fill="var(--c,#e02f3f)" stroke="#fff" stroke-width="1.800"/><path d="M3 21h20" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/><path d="' + starPath(16, 15, 4.600) + '" fill="#fff"/>'),
+};

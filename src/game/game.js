@@ -47,7 +47,7 @@ export class Game {
   addCoins(n) { this.state.coins += n; if (n > 0) this.state.stats.coins += n; this.ui.hud(); }
   ach(id) { if (this.state.ach[id]) return; this.state.ach[id] = 1; this.audio.sfx('ach'); this.ui.toast('Award: ' + ACH[id][0], ACH[id][1], 'cup'); this.save(); }
   buy(it) {
-    const s = this.state; if (s.up[it.id]) { if (it.slot) { s[it.slot] = s[it.slot] === it.id ? null : it.id; this.audio.sfx('ui'); this.refresh(); this.save(); return true; } return false; }
+    const s = this.state; if (it.gift && !s.up[it.id]) return false; if (s.up[it.id]) { if (it.slot) { s[it.slot] = s[it.slot] === it.id ? null : it.id; this.audio.sfx('ui'); this.refresh(); this.save(); return true; } return false; }
     if (s.coins < it.cost) { this.audio.sfx('no'); this.ui.toast('Not enough coins', `${it.name} costs ${it.cost}. Coins respawn in nobody’s pockets, so go and find some.`, 'coin'); return false; } s.up[it.id] = 1; if (it.slot) s[it.slot] = it.id; this.addCoins(-it.cost); this.audio.sfx('gate'); this.refresh(); if (it.id.startsWith('heart')) this.player.hp = this.player.maxHp; this.ach('shop'); this.ui.hud(); this.save(); return true;
   }
   /** Recompute everything derived from upgrades. */
@@ -109,7 +109,7 @@ export class Game {
     const a = (this.gap ||= raw || STEP); if (raw > a * 1.5 || raw < a * 0.5) { this.debt = 0; if ((this.odd = (this.odd || 0) + 1) > 3) { this.gap = raw || STEP; this.odd = 0; } return raw; } this.odd = 0; this.gap += (raw - a) * 0.06; this.debt = (this.debt || 0) + raw - this.gap; const back = clamp(this.debt * 0.08, -a * 0.06, a * 0.06); this.debt -= back; return this.gap + back;
   }
   view(dt) {
-    if (this.race?.on) this.ui.marker(this.mode === 'play' ? this.race.target() : null); else if (this.mode === 'play' && this.quests) { const t = this.quests.tracked(), g = t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.areaMusic(dt); this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; Actor.cull(this.engine.cam.position); Crowd.cull(this.engine.cam); this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);
+    if (this.race?.on) this.ui.marker(this.mode === 'play' ? this.race.target() : null); else if (this.mode === 'play' && this.quests) { const c = this.daily?.target(), t = this.quests.tracked(), g = c !== undefined ? c : t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.areaMusic(dt); this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; Actor.cull(this.engine.cam.position); Crowd.cull(this.engine.cam); this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);
   }
   /** Quest is in another world: point at the way there. */
   exitTarget(g) { return g ? this.wayTo?.(g.region || 'park') || null : null; }

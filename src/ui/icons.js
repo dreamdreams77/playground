@@ -26,5 +26,8 @@ export const I = {
   shoe: S(32, '<path d="M4 12l9 1 4 5 10 2q3 1 2 6H4z" fill="#e02f3f" stroke="#fff" stroke-width="2"/><path d="M4 26h25" stroke="#fff" stroke-width="3"/>'),
   spring: S(32, '<path d="M8 28h16M9 23l14-3M9 17l14-3M9 11l14-3M8 5h16" stroke="#7ad8ff" stroke-width="3.400" stroke-linecap="round"/>'),
   magnet: S(32, '<path d="M7 5v12a9 9 0 0 0 18 0V5h-6v12a3 3 0 0 1-6 0V5z" fill="#e02f3f" stroke="#fff" stroke-width="1.800"/><path d="M7 5h6v5H7zM19 5h6v5h-6z" fill="#dfe6f5"/>'),
+  sun: S(32, '<path d="M16 2l3 5 6-2 0 6 6 2-4 5 3 5-6 1-1 6-5-3-5 3-1-6-6-1 3-5-4-5 6-2 0-6 6 2z" fill="#ff9d1f" stroke="#fff" stroke-width="1.200" stroke-linejoin="round" transform="translate(-.5 0)"/><circle cx="16" cy="16" r="7.500" fill="#ffe04a"/><path d="M12.500 17.500q3.500 3.500 7 0" stroke="#8a3a08" stroke-width="1.600" fill="none" stroke-linecap="round"/><circle cx="13.500" cy="14.500" r="1.100" fill="#8a3a08"/><circle cx="18.500" cy="14.500" r="1.100" fill="#8a3a08"/>'),
+  top: S(32, '<path d="M11 5q5 4 10 0l8 6-4 6-3-2v13H10V15l-3 2-4-6z" fill="#3a56d8" stroke="#fff" stroke-width="1.800" stroke-linejoin="round"/>'),
+  bag: S(32, '<path d="M12 7a4 4 0 0 1 8 0" stroke="#fff" stroke-width="2.200" fill="none"/><rect x="7" y="7" width="18" height="21" rx="6" fill="#8ac8ff" stroke="#fff" stroke-width="1.800"/><rect x="10" y="17" width="12" height="7" rx="2" fill="#fff"/>'),
   hat: S(32, '<path d="M5 20a11 11 0 0 1 22 0z" fill="var(--c,#e02f3f)" stroke="#fff" stroke-width="1.800"/><path d="M3 21h20" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/><path d="' + starPath(16, 15, 4.600) + '" fill="#fff"/>'),
 };

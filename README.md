@@ -30,7 +30,11 @@ npm run preview    # serves the built file
 | Float with the balloon | hold Space in the air | hold JUMP in the air | hold A in the air |
 | Photo mode | V | camera icon | |
 
-**Outfits.** Coins buy hats, hoodies and backpacks at the Vend-O-Tron, 22 in all. Everything can be tried on first and mixed freely, and the Bag has a button for changing what Petey wears anywhere.
+**Outfits.** Coins buy hats, hoodies and backpacks at the Vend-O-Tron, 25 in all, three of them presents. Everything can be tried on first and mixed freely, and the Bag has a button for changing what Petey wears anywhere.
+
+**Daily challenge.** Three small tasks at the top of the quests, new every day and the same for everybody, because the date alone chooses them. Finishing all three earns a stamp; three outfits come from the stamp card and cannot be bought.
+
+**Race a friend.** Every finished race can be sent as a short code of letters and digits (a few hundred). Whoever pastes it at Swift's races a see-through Petey who runs exactly that run, in the sender's outfit and under the sender's name. No server is involved: the whole run is inside the code.
 
 **Comfort options**, all off until chosen in the menu: *Gentle* bosses (more warning, and only every second hit costs a heart), *Large* touch buttons, and *Vibration* on phones that support it.
 
@@ -72,6 +76,7 @@ node tests/run.mjs isles --alone  # one chapter, from a made-up save
 node tests/reach.mjs park isles   # can every pickup be reached?
 node tests/solid.mjs              # is everything that looks solid also solid? (--bake park isles maze fills gaps)
 node tests/comfort.mjs           # comfort options, and outfits kept in saves old and new
+node tests/codes.mjs             # race codes: exact both ways, damaged ones refused
 node tests/record.mjs             # record the rival's race runs again, after changing a course
 ```
 

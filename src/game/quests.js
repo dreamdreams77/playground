@@ -27,7 +27,7 @@ export class Quests {
   /** The most useful thing to point at when nothing is chosen. */
   next() { return ORDER.find((i) => this.st(i) === 1 && QUESTS[i].main && this.target(i)) || ORDER.find((i) => this.st(i) === 1) || null; }
   tracked() { const t = this.G.state.track; return this.st(t) === 1 ? t : this.next(); }
-  track(id) { this.G.state.track = id; this.G.ui.hud(); this.G.save(); }
+  track(id) { this.G.state.track = id; if (this.G.daily) this.G.daily.mark = null; this.G.ui.hud(); this.G.save(); }
   /** Main quests still standing between Petey and the true mirror. */
   missing() { return MANDATORY.filter((i) => this.st(i) !== 2); }
   /** Where the marker should point for a quest's current step: {x,y,z,region}. */

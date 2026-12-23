@@ -40,6 +40,7 @@ export const ACH = {
   glass: ['Mirror, Mirror', 'Make a promise to Yetep'], clean: ['Not a Scratch', 'Beat Yetep without fainting once'], smash: ['Heavy Footed', 'Smash ten star crates'], vinyl: ['Crate Digger', 'Find all ten hidden records'], gold: ['Good as Gold', 'Win a gold medal'], midas: ['The Midas Touch', 'Win gold in all eleven games'], chase: ['Fool’s Gold', 'Catch the golden gloom'],
   swift: ['Fast Company', 'Win all four of Swift’s races'], photofinish: ['Photo Finish', 'Beat him when he isn’t going easy'], quick: ['Quicksilver', 'Win gold in all four races'],
   cheese: ['Say Cheese', 'Take a picture in photo mode'], feather: ['Featherweight', 'Catch 55 stars in one Sky Drop'], chef: ['Five Stars', 'Serve twelve customers in one shift'],
+  friend: ['Ghost of a Chance', 'Beat a friend’s ghost in a race'], daily: ['Same Time Tomorrow', 'Finish a daily challenge'], stamps: ['One of the Regulars', 'Fill a stamp card with daily challenges'],
   served: ['Served at Last', 'Get that gin and tonic'], somebody: ['Somebody', 'Swap eight wristbands with new friends'], honour: ['Guest of Honour', 'Take the stage for the encore as yourself'],
 };
 /** Presence: how solid Petey has become. Each level brings a perk and changes how the crowd reacts. */
@@ -56,6 +57,8 @@ export const OUTFITS = [
   { slot: 'top', id: 'topBee', name: 'Bumblebee Hoodie', desc: 'Stripes make you faster. Not really.', cost: 30 }, { slot: 'top', id: 'topTeam', name: 'Varsity Jacket', desc: 'Team Petey. Membership: one.', cost: 30 }, { slot: 'top', id: 'topSun', name: 'Sunset Hoodie', desc: 'The whole sky, in cotton.', cost: 40 }, { slot: 'top', id: 'topGold', name: 'Headliner Hoodie', desc: 'Made to be looked at.', cost: 60 },
   { slot: 'pack', id: 'packSky', name: 'Sky Backpack', desc: 'Holds exactly as much as the old one.', cost: 20 }, { slot: 'pack', id: 'packPink', name: 'Bubblegum Backpack', desc: 'Still contains one sandwich.', cost: 20 }, { slot: 'pack', id: 'case', name: 'Guitar Case', desc: 'Everyone will think you’re with the band.', cost: 35 },
   { slot: 'pack', id: 'shell', name: 'Turtle Shell', desc: 'Slow and steady. Well, steady.', cost: 40 }, { slot: 'pack', id: 'wings', name: 'Firefly Wings', desc: 'For show. Bring a balloon.', cost: 50 }, { slot: 'pack', id: 'rocket', name: 'Rocket Pack', desc: 'Out of fuel since 1974.', cost: 60 },
+  /* gift: not for sale, given for that many finished daily challenges. Race codes store clothes by their place in this list, so only ever add at the end. */
+  { slot: 'hat', id: 'flowers', name: 'Daisy Crown', desc: 'Picked fresh every morning.', gift: 2 }, { slot: 'top', id: 'topNight', name: 'Stargazer Hoodie', desc: 'Best worn outside, after dark.', gift: 4 }, { slot: 'pack', id: 'cloud', name: 'Little Cloud', desc: 'It followed him home. Chance of drizzle.', gift: 7 },
 ];
 /** Bronze, silver and gold for every game. `key` is where the best score is kept, when it is not the id. */
 export const MEDALS = {

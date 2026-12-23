@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { Builder } from '../art/builder.js';
 import { gloom } from './enemies.js';
+import { M } from '../art/materials.js';
 import { glowSprite } from '../art/fx.js';
 import { picture } from './wardrobe.js';
 import { PET_HATS } from './data.js';
@@ -19,7 +20,7 @@ const HATS = {
   wizard(b) { b.cyl(0, 0, 0, 0.34, 0.03, 0x2a2a9a, { seg: 24 }); b.cyl(0, 0.02, 0, 0.22, 0.34, 0x3a3ac0, { r2: 0.08, seg: 18 }); b.cone(0.03, 0.32, -0.02, 0.1, 0.26, 0x3a3ac0, { rz: -0.45, seg: 14 }); b.cyl(0, 0.04, 0, 0.226, 0.05, 0xffc83d, { seg: 20 }); for (const [a, y] of [[0.3, 0.14], [-0.7, 0.2], [2.4, 0.17]]) b.star(Math.sin(a) * 0.185, y, Math.cos(a) * 0.185, 0.05, 0xfff2a0, { yaw: a, t: 0.2, mat: 'glow', i: 1 }); },
   crown(b) { b.cyl(0, 0, 0, 0.2, 0.09, 0xffb81e, { mat: 'metal', seg: 20 }); for (let i = 0; i < 6; i++) { const a = (i / 6) * TAU; b.cone(Math.sin(a) * 0.18, 0.08, Math.cos(a) * 0.18, 0.05, 0.14, 0xffc838, { mat: 'metal', seg: 6 }); b.sph(Math.sin(a) * 0.2, 0.05, Math.cos(a) * 0.2, 0.028, i % 2 ? 0x3fd8ff : 0xff3f6a, { mat: 'gloss', seg: 7 }); } },
 };
-const make = (f) => { const g = new THREE.Group(), b = new Builder({ phys: null, noCol: 1, lights: [], atlas: null }, 'pethat'); f(b); b.finish(g); return g; };
+const make = (f) => { const g = new THREE.Group(), b = new Builder({ phys: null, noCol: 1, lights: [], atlas: null }, 'pethat'); f(b); b.finish(g); g.traverse((m) => { if (m.material === M.matte || m.material === M.gloss) m.material = M.skin; }); /* snow and petals do not settle on somebody who hops this much */ return g; };
 /** Smidge himself: a gloom the size of a teapot, with a lot of eye. */
 export function smidge() {
   const g = gloom('smidge'), k = g.children, [, e1, e2] = k; for (const [e, s] of [[e1, -1], [e2, 1]]) { e.visible = false; const q = make((b) => { b.sph(0, 0, 0, 0.125, 0xffffff, { mat: 'gloss', s: [1, 1.12, 0.6], seg: 14 }); b.sph(0, -0.005, 0.055, 0.078, 0x2a1048, { mat: 'gloss', s: [1, 1.1, 0.5], seg: 12 }); b.sph(0.03, 0.04, 0.088, 0.026, 0xffffff, { mat: 'glow', i: 1.2, seg: 6 }); }); q.position.set(s * 0.155, 0.45, 0.3); q.rotation.y = s * 0.3; g.add(q); g.userData[s < 0 ? 'eyeL' : 'eyeR'] = q; } for (const s of [-1, 1]) { const c = make((b) => b.sph(0, 0, 0, 0.055, 0xff8ab8, { s: [1.2, 0.7, 0.4], seg: 8 })); c.position.set(s * 0.28, 0.31, 0.275); c.rotation.y = s * 0.7; g.add(c); }

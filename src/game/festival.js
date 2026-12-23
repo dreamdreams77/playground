@@ -92,8 +92,8 @@ export function buildFestival(G) {
   /* ---- fireworks for the new year ---- */
   let sky2 = null, next = 2; const shells = [], HUE = [[0xffd860, 0xffffff], [0xff5fae, 0xffb0e0], [0x5ad8ff, 0xffffff], [0x9aff8a, 0xffe08a], [0xb48cff, 0xff8ad0]];
   const works = (dt) => {
-    sky2 ||= new Particles(G.engine.scene, 1400); if ((next -= dt) < 0) { next = 0.7 + Math.random() * 2; const a = Math.random() * TAU, d = 34 + Math.random() * 26; shells.push({ x: P.pos.x + Math.sin(a) * d, z: P.pos.z + Math.cos(a) * d, y: 4, top: 24 + Math.random() * 14, c: HUE[(Math.random() * 5) | 0] }); }
-    for (const s of [...shells]) { s.y += dt * 24; sky2.one(s.x, s.y, s.z, 0, -2, 0, 0xffe0a0, 0.5, 0.5, 0, 0, 0, 2); if (s.y > s.top) { shells.splice(shells.indexOf(s), 1); for (const [n, v, c] of [[90, 13, s.c[0]], [40, 6, s.c[1]]]) sky2.burst(s, { n, color: c, speed: v, size: 0.75, life: 1.7, grav: 3.4, up: 1, drag: 1.3, kind: 1, i: 2.4 }); const D = Math.hypot(s.x - P.pos.x, s.z - P.pos.z); if (D < 70 && G.mode === 'play') G.audio.sfx('pop'); } }
+    sky2 ||= new Particles(G.engine.scene, 1400); if ((next -= dt) < 0) { next = 0.35 + Math.random() * 1.1; const a = G.camera.yaw + Math.PI + (Math.random() - 0.5) * 2.6, d = 34 + Math.random() * 26; /* mostly where the player is looking */ shells.push({ x: P.pos.x + Math.sin(a) * d, z: P.pos.z + Math.cos(a) * d, y: 4, top: 24 + Math.random() * 14, c: HUE[(Math.random() * 5) | 0] }); }
+    for (const s of [...shells]) { s.y += dt * 24; sky2.one(s.x, s.y, s.z, 0, -2, 0, 0xffe0a0, 0.5, 0.5, 0, 0, 0, 2); if (s.y > s.top) { shells.splice(shells.indexOf(s), 1); for (const [n, v, c] of [[130, 15, s.c[0]], [50, 7, s.c[1]]]) sky2.burst(s, { n, color: c, speed: v, size: 1.25, life: 2.1, grav: 3.4, up: 1, drag: 1.3, kind: 1, i: 2.4 }); const D = Math.hypot(s.x - P.pos.x, s.z - P.pos.z); if (D < 70 && G.mode === 'play') G.audio.sfx('pop'); } }
     sky2.mat.uniforms.h.value = G.engine.canvas.height; sky2.update(dt);
   };
   let sec = 0; park.tick((dt, t) => {

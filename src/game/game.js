@@ -19,6 +19,8 @@ import { ReflectionPass } from '../world/mirrors.js';
 import { LEVELS, ACH } from './data.js';
 
 export const STEP = 1 / 60;
+/** Music zones in the park: song, then x0, z0, x1, z1. Everywhere else hears the calliope. */
+const ZONES = [['midway', -90, 30, -18, 50], ['arcade', 50, 26, 84, 54], ['food', 24, -18, 72, 18], ['wheel', -84, -13, -34, 24], ['garden', -100, -114, -56, -17], ['backstage', -34, -166, 34, -87]];
 const fresh = () => ({ v: 1, seed: (Math.random() * 1e9) | 0, got: {}, coins: 0, xp: 0, flags: {}, up: {}, hat: null, photos: {}, ach: {}, quests: {}, wins: {}, recs: {}, best: {}, stats: { time: 0, falls: 0, jumps: 0, coins: 0, wrong: 0 }, track: null, greeted: [], bands: {}, album: [] });
 const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
 
@@ -66,13 +68,16 @@ export class Game {
     f.fadeCol.set(0x1a0a3c); await this.clock.tween(portal ? 0.75 : 0.35, (k) => { if (portal) { f.warp = k * 1.6; f.chroma = k * 2; } f.fade = k; }); mid?.(); this.enter(id, at); await this.clock.wait(0.15); await this.clock.tween(portal ? 0.7 : 0.35, (k) => { if (portal) { f.warp = (1 - k) * 1.2; f.chroma = (1 - k) * 2; } f.fade = 1 - k; }); f.warp = f.chroma = f.fade = 0;
     this.traveling = false; this.setMode('play'); if (name) this.ui.area(name, sub || ''); this.save();
   }
-  music() { const id = this.region.id, m = this.musicOverride || (id === 'park' ? (this.realNow ? 'golden' : 'festival') : id === 'isles' ? 'isles' : id === 'quiet' ? (this.hush.on ? 'boss' : null) : 'maze'); this.audio.music('main', m, 1.4, 0.8); if (id !== 'park') this.audio.music('stage', null, 0.6); }
+  music() { const id = this.region.id, m = this.musicOverride || (id !== 'quiet' && id !== 'glass' && this.juke) || (id === 'park' ? (this.zone = this.where()) || (this.realNow ? 'golden' : 'festival') : id === 'isles' ? 'isles' : id === 'quiet' ? (this.hush.on ? 'boss' : null) : id === 'glass' ? (this.yetep.on ? 'glass' : null) : 'maze'); this.audio.music('main', m, 1.4, 0.8); if (id !== 'park') this.audio.music('stage', null, 0.6); }
+  /** Which corner of the park Petey is in. Leaving takes a few steps more than arriving, so the tune does not flicker. */
+  where() { const p = this.player.pos; let best = null, bd = 1e9; for (const [z, x0, z0, x1, z1] of ZONES) { const d = Math.max(x0 - p.x, p.x - x1, z0 - p.z, p.z - z1), k = d - (z === this.zone ? 5 : 0); if (k < 0 && d < bd) { bd = d; best = z; } } return best; }
+  areaMusic(dt) { if (this.region.id !== 'park' || this.musicOverride || this.juke || !this.started || this.mode !== 'play' || (this._wt = (this._wt || 0) - dt) > 0) return; this._wt = 0.5; const w = this.where(); if (w !== this.zone) { this.zone = w; const m = this.audio.want.main; this.audio.music('main', w || (this.realNow ? 'golden' : 'festival'), 2, m?.vol ?? 0.8); } }
   async respawn() { const p = this.player, s = p.safe; this.state.stats.falls++; const m = this.mode; this.setMode('cutscene'); this.ui.bars(false); await this.fade(1, 0.3); this.region.onRespawn?.(); p.place({ ...s }); p.inv = 1.5; p.actor.setMood('smile'); await this.clock.wait(0.1); await this.fade(0, 0.3); this.setMode(m === 'cutscene' ? 'play' : m); }
   async faint() { if (this.fainting) return; this.fainting = true; const p = this.player; this.setMode('cutscene'); p.emote = 'sad'; p.lockEmote = true; p.actor.setMood('sad'); await this.clock.wait(0.9); await this.fade(1, 0.6); p.hp = p.maxHp; p.lockEmote = false; p.setEmote(null); this.region.onRespawn?.(); p.place({ ...(p.safe || this.region.spawn) }); p.inv = 3; this.ui.hud(); await this.clock.wait(0.2); await this.fade(0, 0.5); this.setMode('play'); this.fainting = false; this.ui.toast('Deep breath', 'Nothing is lost. Petey dusts himself off.', 'heart'); }
   unstick() { this.go(this.region.id, null, { portal: false }); }
 
   /* ---------- saving ---------- */
-  save() { if (!this.started || this.noSave) return false; const p = this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id === 'quiet') pos = { region: 'park', x: 3, y: 0, z: -114, r: 0 }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; return Save.store({ state: this.state, pos }); }
+  save() { if (!this.started || this.noSave) return false; const p = this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id === 'quiet') pos = { region: 'park', x: 3, y: 0, z: -114, r: 0 }; if (id === 'glass') pos = { region: 'maze', x: 1200, y: 0, z: -46, r: Math.PI }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; return Save.store({ state: this.state, pos }); }
   wipe() { Save.clear(); this.state = fresh(); this.items.reset(); this.player.hp = 3; this.refresh(); this.player.hp = this.player.maxHp; }
 
   /* ---------- loop ---------- */
@@ -89,17 +94,18 @@ export class Game {
   /** Finds the closest thing Petey can use, shows its prompt and runs it on request. */
   interact() {
     const p = this.player.pos; let best = null, bd = 1e9, label; for (const o of this.things) { if (o.R !== this.region || (o.w && (o.w === 'real') !== !!this.realNow)) continue; const q = o.pos ? o.pos() : o; if (!q) continue; const d = Math.hypot(q.x - p.x, q.z - p.z); if (d > (o.r || 2.2) || Math.abs((q.y || 0) - p.y) > (o.h || 1.8)) continue; const s = d - (o.pri || 0); if (s >= bd) continue; const l = typeof o.label === 'function' ? o.label() : o.label; if (!l) continue; best = o; bd = s; label = l; }
-    this.near = best; this.ui.prompt(best ? label : null); if (this.input.hit('use') && best) { this.audio.sfx('ui'); Promise.resolve(best.act(best)).catch((e) => { console.error(e); if (this.mode !== 'play') this.setMode('play'); }); }
+    this.near = best; const slam = !best && this.player.canSlam(); this.ui.prompt(best ? label : null, slam); if (slam && this.input.hit('use')) this.player.startSlam(); if (this.input.hit('use') && best) { this.audio.sfx('ui'); Promise.resolve(best.act(best)).catch((e) => { console.error(e); if (this.mode !== 'play') this.setMode('play'); }); }
   }
+  slamHint() { return this.input.touch ? 'Jump, then tap SLAM in the air to come down hard.' : 'Jump, then press E in the air to come down hard.'; }
   /** Called once per displayed frame. */
   frame(ms) {
     const dt = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1); this.last = ms; if (!this.paused) { this.acc = Math.min(this.acc + dt * this.speed, 0.1 * this.speed); while (this.acc >= STEP) { this.step(); this.acc -= STEP; } } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(dt);
   }
   view(dt) {
-    if (this.mode === 'play' && this.quests) { const t = this.quests.tracked(), g = t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; Actor.cull(this.engine.cam.position); Crowd.cull(this.engine.cam); this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);
+    if (this.mode === 'play' && this.quests) { const t = this.quests.tracked(), g = t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.areaMusic(dt); this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; Actor.cull(this.engine.cam.position); Crowd.cull(this.engine.cam); this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);
   }
   /** Quest is in another world: point at the way there. */
   exitTarget(g) { return g ? this.wayTo?.(g.region || 'park') || null : null; }
   /** Walking towards the arena brings the band up and the carousel tune down. */
-  stageMix(dt) { if (this.region.id !== 'park' || this.musicOverride || !this.started) return; const p = this.player.pos, d = Math.hypot(p.x, (p.z + 62) * 0.8), k = clamp(1.25 - d / 58); if (k > 0.3 && this.audio.ready && !this._song) { this._song = true; setTimeout(() => this.audio.render('concert'), 4000); /* so the show can start at once */ } this._mx = damp(this._mx || 0, k, 2, dt); const v = Math.round(this._mx * 20) / 20; if (v === this._mv) return; this._mv = v; if (v > 0.02) this.audio.music('stage', 'stage', 1, v * 0.9); else this.audio.level('stage', 0); this.audio.level('main', 0.8 * (1 - v * 0.95)); }
+  stageMix(dt) { if (this.region.id !== 'park' || this.musicOverride || this.juke || !this.started) return; const p = this.player.pos, d = Math.hypot(p.x, (p.z + 62) * 0.8), k = clamp(1.25 - d / 58); if (k > 0.3 && this.audio.ready && !this._song) { this._song = true; setTimeout(() => this.audio.render('concert'), 4000); /* so the show can start at once */ } this._mx = damp(this._mx || 0, k, 2, dt); const v = Math.round(this._mx * 20) / 20; if (v === this._mv) return; this._mv = v; if (v > 0.02) this.audio.music('stage', 'stage', 1, v * 0.9); else this.audio.level('stage', 0); this.audio.level('main', 0.8 * (1 - v * 0.95)); }
 }

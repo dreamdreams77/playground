@@ -42,7 +42,7 @@ class SkyDrop extends Mini {
 export function buildSkyDrop(G) {
   const mini = (G.skydrop = new SkyDrop(G)), F = () => G.state.flags;
   const run = async () => {
-    if (!G.quests.st('drop')) G.quests.start('drop'); const r = await runMini(G, mini, { win: (q) => q.score >= NEED, title: (q, ok) => (q.score >= STAR ? 'Featherweight!' : ok ? 'What a view!' : 'Back to earth'), lines: (q, ok) => `<div class="big">${q.score} ★</div><p>${q.score >= STAR ? 'A pigeon has asked for lessons.' : ok ? `${STAR} would make it a flight to remember.` : `Catch ${NEED} to win. Pink rings are worth three and lift you up, and a bullseye is worth ten.`}</p>` });
+    if (!G.quests.st('drop')) G.quests.start('drop'); const r = await runMini(G, mini, { medal: 'drop', song: 'drop', win: (q) => q.score >= NEED, title: (q, ok) => (q.score >= STAR ? 'Featherweight!' : ok ? 'What a view!' : 'Back to earth'), lines: (q, ok) => `<div class="big">${q.score} ★</div><p>${q.score >= STAR ? 'A pigeon has asked for lessons.' : ok ? `${STAR} would make it a flight to remember.` : `Catch ${NEED} to win. Pink rings are worth three and lift you up, and a bullseye is worth ten.`}</p>` });
     G.state.best.drop = Math.max(G.state.best.drop || 0, r.score || 0); if (r.score >= STAR) G.ach('feather'); if (r.won) { const first = !F().drop; F().drop = 1; G.addCoins(first ? 10 : 4); G.quests.add('drop', 'fly'); } G.quests.checkAll(); G.save();
   };
   G.things.push({ R: G.park, x: -61.2, y: 39.9, z: -5.4, r: 2.2, h: 2.4, pri: 1, label: () => `Sky Drop${F().drop ? ' ★' : ''}`, act: run }); G.things.push({ R: G.park, x: -48.8, z: 12.0, r: 2.4, pri: 1, label: () => (G.state.got.t3 || F().drop ? `Sky Drop${F().drop ? ' ★' : ''}` : null), act: run });

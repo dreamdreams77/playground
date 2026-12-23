@@ -1,6 +1,10 @@
 const S = (vb, b) => `<svg class="i" viewBox="0 0 ${vb} ${vb}" aria-hidden="true">${b}</svg>`;
 export const starPath = (cx, cy, r, k = 0.46) => { let d = ''; for (let i = 0; i < 10; i++) { const a = i / 10 * 6.2832 - 1.5708, q = i % 2 ? r * k : r; d += (i ? 'L' : 'M') + (cx + Math.cos(a) * q).toFixed(1) + ' ' + (cy + Math.sin(a) * q).toFixed(1); } return d + 'Z'; };
 export const I = {
+  slam: S(32, '<path d="M16 3v14M10 12l6 7 6-7" stroke="#ffd042" stroke-width="4.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 27h26M5 21l3 3M27 21l-3 3" stroke="#fff" stroke-width="3" stroke-linecap="round"/>'),
+  medal: S(32, '<path d="M9 2h6l3 9h-5zM23 2h-6l-3 9h5z" fill="#d83a5a"/><circle cx="16" cy="20" r="10" fill="var(--m,#6a5a8a)" stroke="#fff" stroke-width="1.6"/><path d="' + starPath(16, 20.5, 6.2) + '" fill="#ffffffcc"/>'),
+  disc: S(32, '<circle cx="16" cy="16" r="14" fill="#1a1028" stroke="#6a5a9a" stroke-width="1.4"/><circle cx="16" cy="16" r="10.4" fill="none" stroke="#4a3a70" stroke-width="1.4"/><circle cx="16" cy="16" r="6" fill="var(--c,#ff5f8a)"/><circle cx="16" cy="16" r="1.4" fill="#1a1028"/>'),
+  note2: S(32, '<path d="M12 24V6l14-3v18" fill="none" stroke="#ffd042" stroke-width="3"/><ellipse cx="8.500" cy="24" rx="4.500" ry="3.500" fill="#ffd042"/><ellipse cx="22.500" cy="21" rx="4.500" ry="3.500" fill="#ffd042"/>'),
   star: S(32, `<path d="${starPath(16, 17, 14)}" fill="#ffc21a" stroke="#fff0a0" stroke-width="2" stroke-linejoin="round"/>`),
   coin: S(32, `<circle cx="16" cy="16" r="14" fill="#ff9d1f"/><circle cx="16" cy="16" r="11.4" fill="#ffd042"/><path d="${starPath(16, 16.6, 7.6)}" fill="#fff3b0"/>`),
   ticket: S(32, `<path d="M2 9h28v5a3 3 0 0 0 0 5v5H2v-5a3 3 0 0 0 0-5z" fill="#ffc21a" stroke="#a85a00" stroke-width="1.6"/><path d="${starPath(16, 17, 6)}" fill="#c4540a"/>`),

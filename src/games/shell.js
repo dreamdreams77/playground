@@ -28,8 +28,8 @@ export class Mini {
   cast(a = this.aim) { this.ray.setFromCamera(new THREE.Vector2(a.x, a.y), this.G.engine.cam); return this.ray.ray; }
 }
 /** Runs a minigame with retry until the player is finished with it. */
-export async function runMini(G, mini, { win, title, lines, best }) {
-  mini.open(); await mini.setup?.(); let won = false, r; for (;;) {
-    mini.reset?.(); r = await mini.attempt(); if (r.quit) break; const ok = win(r); if (ok) { won = true; G.audio.sfx('cheer'); G.audio.sfx('quest'); } else G.audio.sfx('no'); await G.clock.wait(0.5); const again = await G.ui.modal(`<h2>${title(r, ok)}</h2>${lines(r, ok)}`, [ok ? { t: 'Done', v: 0, gold: 1, auto: 1 } : { t: 'Try again', v: 1, gold: 1 }, ok ? { t: 'Play again', v: 1 } : { t: 'Leave', v: 0, auto: 1 }]); if (!again) break;
-  } mini.teardown?.(); mini.close(); return { ...r, won };
+export async function runMini(G, mini, { win, title, lines, medal, song, score = (q) => q.score }) {
+  if (song) { const o = G.musicOverride; G.musicOverride = song; G.audio.music('stage', null, 0.5); G.music(); mini.song0 = o; } mini.open(); await mini.setup?.(); let won = false, r; for (;;) {
+    mini.reset?.(); r = await mini.attempt(); if (r.quit) break; const ok = win(r), mline = medal ? G.medals.note(medal, score(r)) : ''; if (ok) { won = true; G.audio.sfx('cheer'); G.audio.sfx('quest'); } else G.audio.sfx('no'); await G.clock.wait(0.5); const again = await G.ui.modal(`<h2>${title(r, ok)}</h2>${lines(r, ok)}${mline}`, [ok ? { t: 'Done', v: 0, gold: 1, auto: 1 } : { t: 'Try again', v: 1, gold: 1 }, ok ? { t: 'Play again', v: 1 } : { t: 'Leave', v: 0, auto: 1 }]); if (!again) break;
+  } mini.teardown?.(); mini.close(); if (song) { G.musicOverride = mini.song0 ?? null; G._mv = -1; G.music(); } return { ...r, won };
 }

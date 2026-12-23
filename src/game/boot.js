@@ -18,6 +18,10 @@ import { buildBackstage } from '../games/backstage.js';
 import { buildConcert } from '../games/concert.js';
 import { LOGO } from '../ui/ui.js';
 import { I } from '../ui/icons.js';
+import { Medals } from './medals.js';
+import { buildRecords } from './records.js';
+import { buildCrates } from './crates.js';
+import { buildEvents } from './events.js';
 import { Save } from '../core/save.js';
 
 export async function boot(canvas, progress) {
@@ -26,7 +30,7 @@ export async function boot(canvas, progress) {
   await progress(0.25, 'Winding the carousel'); G.park = reg(buildPark(G));
   await progress(0.55, 'Inflating the Cloudtop Isles'); reg(buildIsles(G));
   await progress(0.66, 'Polishing the mirrors'); reg(buildMaze(G)); await progress(0.74, 'Hiding the shards'); reg(buildRoomA(G)); reg(buildRoomB(G)); reg(buildRoomC(G)); await progress(0.78, 'Asking the Hush to wait'); reg(buildQuiet(G));
-  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildPhoto(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); hats(G); G.items.build(G.regions.maze);
+  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildPhoto(G); G.medals = new Medals(G); buildCrates(G); buildRecords(G).place(); buildEvents(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); hats(G); G.items.build(G.regions.maze);
   G.story.apply(); G.refresh(); G.player.hp = G.player.maxHp; G.applySettings(); await progress(0.95, 'Taking portraits'); G.region = G.park; portraits(G); G.region = null;
   G.enter('park'); G.audio.want = {}; G.engine.adapt = ((f) => (dt) => G.mode !== 'title' && f.call(G.engine, dt))(G.engine.adapt); title(G); G.engine.fx.fade = 0; G.step(); G.view(0); await progress(1);
   const loop = (ms) => { if (!G.halt) G.frame(ms); requestAnimationFrame(loop); }; requestAnimationFrame(loop); return G;

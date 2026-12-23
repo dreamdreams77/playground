@@ -115,3 +115,7 @@ body[data-mode=photo] #hud,body[data-mode=photo] #barks,body[data-mode=photo] #a
 .album .card{padding:7px;cursor:pointer}.album img{width:100%;height:118px;object-fit:cover;border-radius:9px;display:block;margin:0}
 @media (max-width:640px){#bc{position:absolute;right:0;top:54px}.ph-bot{grid-template-columns:1fr auto;gap:8px 12px}.ph-row{grid-column:1/-1;order:4}.ph-tabs{gap:2px}.ph-tabs button{padding:12px 10px;font-size:17px}.ph-b{min-width:66px;padding:0 11px;font-size:16px}.ph-view .btn{font-size:18px;padding:10px 18px 11px}}
 @media (max-height:460px){.ph-bot{padding-top:14px}.ph-shot{width:58px;height:58px}.ph-view{gap:8px}.ph-view img{max-height:calc(100% - 96px)}}
+#tu.slam{opacity:1;background:linear-gradient(#ffe88a,#ff7a1f);font-size:17px}
+.md{display:inline-block;--m:#3a2c58}.md.m0{opacity:.45}.md.m1{--m:#c87a3a}.md.m2{--m:#aebcd6}.md.m3{--m:#ffb81a}
+.box .medal{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;font-size:16px;margin:0 0 16px}.medal svg{width:38px;height:38px;vertical-align:middle}.medal b{font:400 20px/1 'Lilita One';color:#ffe04a}
+.card small{display:block;font-size:13px;opacity:.8}.juke .card{cursor:pointer}.juke .card:disabled{cursor:default}.card.on{background:#ffc83d26;box-shadow:inset 0 0 0 2px #ffc83d}.juke .card.on svg{animation:spin 2.4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.juke .card.on:first-child svg{animation:none}

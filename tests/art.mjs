@@ -1,0 +1,14 @@
+/** Makes the picture for shared links and the app icons from the real game: node tests/art.mjs → public/ */
+import { drive } from './drive.mjs'; import fs from 'fs';
+const out = new URL('../public/', import.meta.url).pathname, job = process.argv[2];
+if (job !== 'icons') await drive(async (p) => {
+  await p.evaluate(async () => { G.ui.show(false); G.settings.season = 'none'; G.applySettings(); G.setMode('cutscene'); G.ui.bars(false); const P = G.player; P.place({ x: 1.6, y: 0, z: 63.4, r: 0.12 }); G.park.refs.crowd.clearing(1, 66, 4.6); P.lockEmote = true; P.setEmote('wave', 'happy'); G.pet.here = () => false; G.camera.to([0.6, 1.2, 66.9], [0.0, 1.45, 60], 0); await sim(1.3); document.querySelectorAll('#toasts > *').forEach((e) => e.remove());
+    const l = document.createElement('div'); l.id = 'title'; l.style.cssText = 'padding:34px 0 0 52px;display:block;background:linear-gradient(90deg,#1a0c3ccc,#1a0c3c33 45%,#0000 60%)'; const logo = (await import('/src/ui/ui.js')).LOGO; l.innerHTML = `<div class="logo" style="zoom:1.12">${logo}</div><br><div class="tag" style="font-size:27px;margin-top:30px">Find a way home. Eventually.</div><div style="position:absolute;left:62px;bottom:44px;font:400 26px 'Lilita One';color:#fff;text-shadow:0 2px 0 #1c0f38,0 0 14px #1c0f38">Play free in your browser</div>`; G.ui.el.append(l); G.view(0); });
+  await p.screenshot({ path: out + 'preview.jpg', type: 'jpeg', quality: 84 });
+}, { w: 1200, h: 630, quality: 'high', port: 5561 });
+if (job !== 'preview') await drive(async (p) => {
+  const urls = await p.evaluate(async () => {
+    const { picture } = await import('/src/game/wardrobe.js'), P = G.player; P.setEmote(null, 'happy'); P.actor.setMood('happy'); P.actor.update(0.3); const face = picture(G, P.actor.group, { w: 1024, h: 1024, y: P.actor.height * 0.7, z: 2.15, bg: 0x6a35d0, yaw: 0.28, fov: 30 }), o = {};
+    for (const [n, size, mask] of [['icon-512', 512, 0], ['icon-192', 192, 0], ['icon-mask', 512, 1], ['apple-touch-icon', 180, 2]]) { const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; if (!mask) { g.beginPath(); g.roundRect(0, 0, size, size, size * 0.22); g.clip(); } g.fillStyle = `rgb(${[...face.getContext('2d').getImageData(4, 4, 1, 1).data].slice(0, 3)})`; g.fillRect(0, 0, size, size); const k = mask === 1 ? 0.86 : 1; g.drawImage(face, (size * (1 - k)) / 2, size * (1 - k), size * k, size * k); if (!mask) { g.strokeStyle = '#ffb93a'; g.lineWidth = size * 0.05; g.beginPath(); g.roundRect(size * 0.02, size * 0.02, size * 0.96, size * 0.96, size * 0.2); g.stroke(); } o[n] = c.toDataURL('image/png'); } return o;
+  }); for (const n in urls) fs.writeFileSync(out + n + '.png', Buffer.from(urls[n].split(',')[1], 'base64'));
+}, { w: 400, h: 400, quality: 'high', port: 5562 });

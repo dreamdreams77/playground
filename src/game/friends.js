@@ -18,6 +18,7 @@ export class Recorder {
 }
 const el = (html) => { const d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstElementChild; };
 
+export const copyBox = async (box) => { try { await navigator.clipboard.writeText(box.value); return true; } catch { try { box.focus({ preventScroll: true }); box.select(); box.setSelectionRange(0, box.value.length); return document.execCommand('copy'); } catch { return false; } } };
 /** Everything about racing other people: their ghosts, the codes, and the screens for both. */
 export function buildFriends(G, S) {
   const secs = (t) => S.fmt(t / 100) + (t < 6000 ? ' seconds' : ''), ui = G.ui, st = () => G.state, mine = () => (st().runs ||= {}), list = () => (st().friends ||= []), esc = (s) => S.esc(s), F = {}, title = (r) => (r.course ? `“${r.course.name}”` : S.COURSES[r.id].name), KIT = ['', 'Turbo Soles', 'Spring Laces', 'Turbo Soles and Spring Laces'];
@@ -41,7 +42,7 @@ export function buildFriends(G, S) {
     L.unshift({ code: r.code, id: r.id, t: r.t, name: r.name, kit: r.kit, ...(r.course ? { course: r.course.name } : {}) }); L.length = Math.min(L.length, KEEP); G.audio.sfx('quest'); G.save(); return [`${r.name || 'A friend'}: ${title(r)} in ${secs(r.t)}. Tap to race!`, false];
   };
   F.message = (code) => { const r = decode(code), name = clean(st().nick || ''); return `${r.course ? `I ran ${title(r)}, a home-made race,` : `I ran ${title(r)}`} in ${secs(r.t)} in Petey: The Festival Between Worlds. Can you beat my ghost? Talk to Swift the snail, pick "Race a friend" and paste this:\n${encode({ ...r, name })}`; };
-  const copy = async (box) => { try { await navigator.clipboard.writeText(box.value); return true; } catch { try { box.focus({ preventScroll: true }); box.select(); box.setSelectionRange(0, box.value.length); return document.execCommand('copy'); } catch { return false; } } };
+  const copy = copyBox;
   const over = (m, v, r) => { G.audio.sfx('ui'); m.remove(); ui.mod = null; r(v); };
   /** The code, ready to copy into a message. */
   F.share = (code, race) => new Promise((done) => {

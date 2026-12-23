@@ -29,6 +29,7 @@ import { buildRecords } from './records.js';
 import { buildCrates } from './crates.js';
 import { buildEvents } from './events.js';
 import { buildRaces } from './races.js';
+import { buildGuide } from './guide.js';
 import { buildDaily } from './daily.js';
 import { buildFestival } from './festival.js';
 import { buildCompany } from './company.js';
@@ -43,7 +44,7 @@ export async function boot(canvas, progress) {
   await progress(0.25, 'Winding the carousel'); G.park = reg(buildPark(G));
   await progress(0.55, 'Inflating the Cloudtop Isles'); reg(buildIsles(G));
   await progress(0.66, 'Polishing the mirrors'); reg(buildMaze(G)); await progress(0.74, 'Hiding the shards'); reg(buildRoomA(G)); reg(buildRoomB(G)); reg(buildRoomC(G)); await progress(0.78, 'Asking the Hush to wait'); reg(buildQuiet(G)); reg(buildGlass(G)); reg(buildLake(G));
-  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildYetep(G); buildPhoto(G); G.medals = new Medals(G); buildCrates(G); buildRecords(G).place(); buildLakeStory(G); buildPet(G); buildEvents(G); buildRaces(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); buildDance(G); buildFishing(G); buildDaily(G); G.wardrobe = new Wardrobe(G); { const FEEL = { hurt: [70, 40, 70], boom: 60, stomp: 25, bounce: 18, crack: 35, bonk: 45, ticket: [30, 40, 60], quest: [25, 40, 25], ach: 30, glass: 40 }; G.audio.onSfx = (n) => FEEL[n] && G.started && G.buzz(FEEL[n]); } G.items.build(G.regions.maze); G.items.build(G.regions.lake);
+  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildYetep(G); buildPhoto(G); G.medals = new Medals(G); buildCrates(G); buildRecords(G).place(); buildLakeStory(G); buildPet(G); buildEvents(G); buildRaces(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); buildDance(G); buildFishing(G); buildDaily(G); buildGuide(G); G.wardrobe = new Wardrobe(G); { const FEEL = { hurt: [70, 40, 70], boom: 60, stomp: 25, bounce: 18, crack: 35, bonk: 45, ticket: [30, 40, 60], quest: [25, 40, 25], ach: 30, glass: 40 }; G.audio.onSfx = (n) => FEEL[n] && G.started && G.buzz(FEEL[n]); } G.items.build(G.regions.maze); G.items.build(G.regions.lake);
   for (const id in SOLIDS) for (const [x, z, w, d, y0, y1] of SOLIDS[id]) G.phys.box(x + G.regions[id].ox, y0, z, w, y1 - y0, d, 0, { cam: false, baked: true });
   buildFestival(G); buildCompany(G); G.story.apply(); G.refresh(); G.player.hp = G.player.maxHp; G.applySettings(); await progress(0.95, 'Taking portraits'); G.region = G.park; portraits(G); G.region = null; G.festival.begin();
   G.enter('park'); G.audio.want = {}; G.engine.adapt = ((f) => (dt) => G.mode !== 'title' && f.call(G.engine, dt))(G.engine.adapt); title(G); G.engine.fx.fade = 0; G.step(); G.view(0); await progress(1);

@@ -14,7 +14,7 @@ const joints = (k = {}) => {
 };
 const END = { hips: 'chest', chest: 'head', armL: 'foreL', foreL: 'handL', armR: 'foreR', foreR: 'handR', legL: 'shinL', shinL: 'footL', footL: 'toeL', legR: 'shinR', shinR: 'footR', footR: 'toeR' };
 
-class Sculptor {
+export class Sculptor {
   constructor(J, cell) { this.J = J; this.cell = cell; this.p = []; this.n = []; this.c = []; this.i = []; this.sw = []; this.si = []; this.tint = []; }
   put(P, N, I, color, bones, tint = 0) {
     const base = this.p.length / 3, c = new THREE.Color(), J = this.J;
@@ -28,13 +28,15 @@ class Sculptor {
   }
   sdf(prims, color, bones, o = {}) { const g = sculpt(prims, o.cell || this.cell); this.put(g.P, g.N, g.I, color, bones, o.tint); return g; }
   geo(g, color, bone, mat, tint) { g = g.clone(); if (mat) g.applyMatrix4(mat); const idx = g.index ? g.index.array : [...Array(g.attributes.position.count).keys()]; return this.put(g.attributes.position.array, g.attributes.normal.array, idx, color, [bone], tint); }
+  /** Remember which corners and faces belong to a piece of clothing, so it can be recoloured or left out later. */
+  part(name, end) { const v = this.p.length / 3, i = this.i.length, q = ((this.parts ||= {})[name] ||= [v, v, i, i]); if (end) { q[1] = v; q[3] = i; } }
   build() {
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(this.p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(this.n, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(this.c, 3));
+    const g = new THREE.BufferGeometry(); g.userData.parts = this.parts || {}; g.setAttribute('position', new THREE.Float32BufferAttribute(this.p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(this.n, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(this.c, 3));
     g.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(this.si, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(this.sw, 4)); g.setIndex(this.i); return g;
   }
 }
-const starGeo = (() => { let g; return () => { if (g) return g; const s = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + Math.PI / 2, q = i % 2 ? 0.48 : 1; s[i ? 'lineTo' : 'moveTo'](Math.cos(a) * q, Math.sin(a) * q); } g = new THREE.ExtrudeGeometry(s, { depth: 0.12, bevelEnabled: true, bevelSize: 0.08, bevelThickness: 0.08, bevelSegments: 1 }); return g; }; })();
-const mtx = (x, y, z, rx = 0, ry = 0, rz = 0, s = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz)), Array.isArray(s) ? new THREE.Vector3(...s) : new THREE.Vector3(s, s, s));
+export const starGeo = (() => { let g; return () => { if (g) return g; const s = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + Math.PI / 2, q = i % 2 ? 0.48 : 1; s[i ? 'lineTo' : 'moveTo'](Math.cos(a) * q, Math.sin(a) * q); } g = new THREE.ExtrudeGeometry(s, { depth: 0.12, bevelEnabled: true, bevelSize: 0.08, bevelThickness: 0.08, bevelSegments: 1 }); return g; }; })();
+export const mtx = (x, y, z, rx = 0, ry = 0, rz = 0, s = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz)), Array.isArray(s) ? new THREE.Vector3(...s) : new THREE.Vector3(s, s, s));
 
 /* ---------- faces ---------- */
 let mouthTex; const MOUTHS = ['smile', 'grin', 'o', 'flat', 'sad', 'talk', 'smirk', 'gasp'];
@@ -116,8 +118,8 @@ export function humanGeometry(o = {}) {
   if (o.hood) TP.push(tor([0, J.sy + 0.055, -0.03], 0.115, 0.05, { rx: -0.35, k: 0.03 }), ell([0, J.sy + 0.02, -0.12], [0.13, 0.085, 0.07], { k: 0.04 }));
   if (o.hood) TP.push(box([0, J.hy + 0.1, 0.135], [0.1, 0.05, 0.03], 0.02, { k: 0.015 }));
   if (o.skirt) sc.sdf([cap([0, J.hy + 0.04, 0], [0, J.hy - 0.13, 0], 0.16 * W, 0.225 * W)], new THREE.Color(o.skirt === 1 ? top : o.skirt), ['hips'], { tint: 2 });
-  sc.sdf(TP, o.stripe ? (c, x, y) => c.set(Math.sin(y * 62) > 0 && Math.abs(x) < 0.2 ? o.stripe : top) : top, bn, { tint: 1 });
-  if (o.hood && cell < 0.045) sc.sdf([tor([0, J.hy + 0.005, 0.003], 0.142, 0.026)], new THREE.Color(top).multiplyScalar(0.72), ['hips'], { cell: 0.022 });
+  sc.part('top'); sc.sdf(TP, o.stripe ? (c, x, y) => c.set(Math.sin(y * 62) > 0 && Math.abs(x) < 0.2 ? o.stripe : top) : top, bn, { tint: 1 });
+  if (o.hood && cell < 0.045) sc.sdf([tor([0, J.hy + 0.005, 0.003], 0.142, 0.026)], new THREE.Color(top).multiplyScalar(0.72), ['hips'], { cell: 0.022 }); sc.part('top', 1);
   if (o.vest) sc.sdf([ell([0, J.hy + 0.2 * J.T, -0.004], [0.19 * W, 0.215 * J.T, 0.153 + belly]), box([0, J.hy + 0.2, 0.2], [0.05, 0.4, 0.2], 0.02, { sub: 1, k: 0.02 }), box([0, J.hy - 0.13, 0], [0.4, 0.12, 0.4], 0.01, { sub: 1 }), box([0.3 * W, J.hy + 0.3, 0], [0.12, 0.09, 0.2], 0.03, { sub: 1 }), box([-0.3 * W, J.hy + 0.3, 0], [0.12, 0.09, 0.2], 0.03, { sub: 1 })], o.vest, ['hips', 'chest']);
   if (o.apron) sc.sdf([ell([0, J.hy + 0.1, 0.006], [0.186 * W, 0.24, 0.155 + belly]), box([0, J.hy + 0.1, -0.2], [0.4, 0.5, 0.2], 0.01, { sub: 1 }), box([0, J.hy + 0.45, 0], [0.4, 0.17, 0.4], 0.01, { sub: 1 })], o.apron, ['hips', 'chest']);
   // hands
@@ -130,14 +132,17 @@ export function humanGeometry(o = {}) {
     if (cell < 0.045) { sc.sdf([ell([a[0] * 1.02, 0.028, 0.045], [0.088, 0.03, 0.14]), box([a[0], -0.095, 0.03], [0.3, 0.1, 0.4], 0.004, { sub: 1 })], o.sole || '#f4f1ea', fb, { cell: 0.022 }); if (o.toecap) sc.sdf([ell([a[0] * 1.05, 0.055, 0.135], [0.058, 0.036, 0.045])], '#f4f1ea', fb, { cell: 0.018 }); for (let i = 0; i < 3 && o.toecap; i++) sc.sdf([cap([a[0] - 0.03, 0.128 - i * 0.012, 0.03 + i * 0.03], [a[0] + 0.03, 0.128 - i * 0.012, 0.03 + i * 0.03], 0.009)], '#f4f1ea', fb, { cell: 0.012 }); } }
   // accessories
   if (o.cap) {
+    sc.part('cap');
     const cy = hc[1] + 0.095; sc.sdf([ell([0, cy, -0.012], [0.3, 0.235, 0.298]), ell([0, cy + 0.24, -0.012], 0.024, { k: 0.01 }), box([0, cy - 0.23, 0], [0.5, 0.22, 0.5], 0.01, { sub: 1, k: 0.02, rx: -0.06 })], (c, x, y, z) => { const a = Math.atan2(x, z + 0.012), seam = Math.abs(((a / (TAU / 6)) % 1 + 1) % 1 - 0.5); c.set(o.cap).multiplyScalar(seam < 0.03 ? 0.72 : 1); }, ['head'], { cell: Math.max(0.022, cell * 0.7), tint: o.capTint || 0 });
     sc.sdf([ell([0, cy + 0.045, 0.27], [0.2, 0.024, 0.19], { rx: -0.16 }), ell([0, cy, 0], [0.272, 0.2, 0.272], { sub: 1 })], new THREE.Color(o.cap).multiplyScalar(0.88), ['head'], { cell: Math.max(0.018, cell * 0.45), tint: o.capTint || 0 });
     if (o.capStar) { sc.geo(starGeo(), o.capStar, 'head', mtx(0, cy + 0.135, 0.236, -0.55, 0, 0, 0.074)); sc.geo(starGeo(), o.capStar, 'head', mtx(0, cy + 0.1, -0.283, 0.4, Math.PI, 0, 0.072)); }
+    sc.part('cap', 1);
   }
   if (o.pack) {
+    sc.part('pack');
     const py = J.hy + 0.2, B = ['chest']; sc.sdf([box([0, py, -0.225], [0.15, 0.18, 0.085], 0.06), box([0, py - 0.07, -0.3], [0.115, 0.085, 0.04], 0.035, { k: 0.015 })], o.pack, B, { cell: 0.022 }); sc.sdf([tor([0, py + 0.185, -0.2], 0.04, 0.012, { rx: Math.PI / 2 })], '#3a3348', B, { cell: 0.012 });
     for (const q of [1, -1]) sc.sdf([cap([q * 0.1, J.sy + 0.03, -0.13], [q * 0.115, J.sy + 0.07, 0.0], 0.027), cap([q * 0.115, J.sy + 0.07, 0.0], [q * 0.11, J.sy - 0.03, 0.112], 0.027), cap([q * 0.11, J.sy - 0.03, 0.112], [q * 0.115, J.hy + 0.16, 0.136], 0.027, 0.025), cap([q * 0.115, J.hy + 0.16, 0.136], [q * 0.165, J.hy + 0.1, 0.06], 0.025, 0.022), cap([q * 0.165, J.hy + 0.1, 0.06], [q * 0.15, J.hy + 0.08, -0.16], 0.022)], '#241d33', B, { cell: 0.02 });
-    sc.geo(starGeo(), o.packStar || '#ff9d2e', 'chest', mtx(0, py - 0.065, -0.345, 0, Math.PI, 0, 0.066)); sc.geo(new THREE.BoxGeometry(0.2, 0.012, 0.012), '#8d86a5', 'chest', mtx(0, py + 0.055, -0.308));
+    sc.geo(starGeo(), o.packStar || '#ff9d2e', 'chest', mtx(0, py - 0.065, -0.345, 0, Math.PI, 0, 0.066)); sc.geo(new THREE.BoxGeometry(0.2, 0.012, 0.012), '#8d86a5', 'chest', mtx(0, py + 0.055, -0.308)); sc.part('pack', 1);
   }
   if (o.glasses) { for (const q of [1, -1]) sc.geo(new THREE.TorusGeometry(0.075, 0.012, 6, 20), o.glasses, 'head', mtx(q * 0.095, y0 + 0.235, 0.262, 0, q * 0.2)); sc.geo(new THREE.BoxGeometry(0.05, 0.012, 0.012), o.glasses, 'head', mtx(0, y0 + 0.24, 0.275)); }
   if (o.beard) sc.sdf([ell([0, y0 + 0.07, 0.1], [0.17, 0.12, 0.15]), ell([0, y0 - 0.01, 0.13], [0.1, 0.12, 0.09], { k: 0.06 }), ell([0, y0 + 0.12, 0.245], [0.1, 0.035, 0.05], { k: 0.02 }), ell([0, y0 + 0.105, 0.29], [0.055, 0.022, 0.05], { sub: 1 }), box([0, y0 + 0.3, 0.1], [0.4, 0.14, 0.4], 0.02, { sub: 1, k: 0.02 })], o.beard, ['head'], { cell: 0.022 });

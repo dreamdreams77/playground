@@ -30,6 +30,10 @@ npm run preview    # serves the built file
 | Float with the balloon | hold Space in the air | hold JUMP in the air | hold A in the air |
 | Photo mode | V | camera icon | |
 
+**Outfits.** Coins buy hats, hoodies and backpacks at the Vend-O-Tron, 22 in all. Everything can be tried on first and mixed freely, and the Bag has a button for changing what Petey wears anywhere.
+
+**Comfort options**, all off until chosen in the menu: *Gentle* bosses (more warning, and only every second hit costs a heart), *Large* touch buttons, and *Vibration* on phones that support it.
+
 The game saves by itself. Graphics quality is chosen automatically and can be changed in the menu; adding `?quality=low` (or `medium`, `high`) to the address forces it.
 
 ## What is in the park
@@ -67,6 +71,7 @@ node tests/run.mjs isles          # one chapter, from the last full run
 node tests/run.mjs isles --alone  # one chapter, from a made-up save
 node tests/reach.mjs park isles   # can every pickup be reached?
 node tests/solid.mjs              # is everything that looks solid also solid? (--bake park isles maze fills gaps)
+node tests/comfort.mjs           # comfort options, and outfits kept in saves old and new
 node tests/record.mjs             # record the rival's race runs again, after changing a course
 ```
 

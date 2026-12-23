@@ -123,6 +123,14 @@ body[data-mode=photo] #hud,body[data-mode=photo] #barks,body[data-mode=photo] #a
 @media (max-width:640px){.bossbar.glass i{width:26px}}
 body.boss #pt,body.boss #pc,body.boss #bc{display:none}
 
+/* large touch buttons */
+.big #tj{width:126px;height:126px;font-size:25px}.big #tu{width:98px;height:98px;font-size:23px;right:calc(158px + var(--sa-r))}.big #tu.slam{font-size:21px}.big #td{width:96px;height:96px;font-size:22px;right:calc(38px + var(--sa-r));bottom:calc(170px + var(--sa-b))}.big #joy{width:160px;height:160px;left:calc(20px + var(--sa-l));bottom:calc(20px + var(--sa-b))}.big #joy i{left:42px;top:42px;width:76px;height:76px}.big #prompt{font-size:21px}
+@media (max-width:560px){.big #tu{width:90px;height:90px;right:calc(135px + var(--sa-r));bottom:calc(125px + var(--sa-b))}.big #td{right:calc(38px + var(--sa-r));bottom:calc(164px + var(--sa-b))}.big #joy{width:140px;height:140px;left:calc(14px + var(--sa-l));bottom:calc(14px + var(--sa-b))}.big #joy i{left:35px;top:35px;width:70px;height:70px}.touch.big #prompt{bottom:calc(272px + var(--sa-b))}}
+/* outfits */
+.fithead{position:sticky;top:-2px;z-index:1;margin:-2px 0 8px;padding:6px 60px 6px 2px;background:#5a3222;border-radius:0 0 12px 12px}.fit{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:14px;align-items:start}.doll{position:sticky;top:66px;text-align:center}.doll canvas{display:block;width:100%;max-height:46vh;object-fit:contain;background:#4a2690;border-radius:14px;box-shadow:inset 0 0 0 3px #0004}.doll .pic{touch-action:pan-y;cursor:grab}.doll b{display:block;font:400 19px/1.15 'Lilita One';margin:8px 0 2px;color:var(--gold)}.doll p{margin:0 0 8px;font-size:14.5px;line-height:1.25}.fit .grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}.card.wear{padding:7px 7px 9px;width:100%}.card.wear .th{display:grid;place-items:center;aspect-ratio:1;border-radius:10px;background:#4a2690;overflow:hidden}.card.wear img{border:0;border-radius:0;margin:0}.card.wear b{font-size:15px;margin-top:6px}.card.try{box-shadow:inset 0 0 0 2px #fff8}.bagfit{background:#00000026;border-radius:13px;margin-bottom:9px}.why{margin:-4px 10px 8px;font-size:14px;opacity:.85}.btn:disabled{opacity:.55}
+@media (max-width:560px){.fit{grid-template-columns:132px minmax(0,1fr);gap:9px}.fit .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.card.wear b{font-size:13.5px}.fithead{gap:8px;flex-wrap:wrap}.fithead .seg{order:3;width:100%}.fithead .seg button{flex:1;padding:8px 6px}.doll{top:118px}}
+@media (max-height:460px){.doll canvas{max-height:36vh}.doll b{margin-top:4px;font-size:17px}.doll p{margin-bottom:5px;font-size:13.5px}}
+
 #td{width:72px;height:72px;right:calc(36px + var(--sa-r));bottom:calc(144px + var(--sa-b));background:linear-gradient(#7ad8ff,#2a7ae0);font-size:17px;transition:opacity .15s}#td.off{opacity:.4}
 @media (max-width:560px){#td{right:calc(134px + var(--sa-r));bottom:calc(34px + var(--sa-b))}}
 

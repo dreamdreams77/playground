@@ -21,14 +21,14 @@ import { LEVELS, ACH } from './data.js';
 export const STEP = 1 / 60;
 /** Music zones in the park: song, then x0, z0, x1, z1. Everywhere else hears the calliope. */
 const ZONES = [['midway', -90, 30, -18, 50], ['arcade', 50, 26, 84, 54], ['food', 24, -18, 72, 18], ['wheel', -84, -13, -34, 24], ['garden', -100, -114, -56, -17], ['backstage', -34, -166, 34, -87]];
-const fresh = () => ({ v: 1, seed: (Math.random() * 1e9) | 0, got: {}, coins: 0, xp: 0, flags: {}, up: {}, hat: null, photos: {}, ach: {}, quests: {}, wins: {}, recs: {}, best: {}, stats: { time: 0, falls: 0, jumps: 0, coins: 0, wrong: 0 }, track: null, greeted: [], bands: {}, album: [] });
+const fresh = () => ({ v: 1, seed: (Math.random() * 1e9) | 0, got: {}, coins: 0, xp: 0, flags: {}, up: {}, hat: null, top: null, pack: null, photos: {}, ach: {}, quests: {}, wins: {}, recs: {}, best: {}, stats: { time: 0, falls: 0, jumps: 0, coins: 0, wrong: 0 }, track: null, greeted: [], bands: {}, album: [] });
 const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
 
 /** The game object every system shares. Owns state, modes, the fixed-step loop and travel between worlds. */
 export class Game {
   constructor(canvas) {
     this.engine = new Engine(canvas); this.phys = new Physics(); this.input = new Input(canvas); this.audio = new Audio(); this.bus = new Bus(); this.clock = new Clock(); this.fx = new Particles(this.engine.scene);
-    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) };
+    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', gentle: false, big: false, buzz: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) };
     this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = [];
     const force = new URLSearchParams(location.search).get('quality'); if (['low', 'medium', 'high'].includes(force)) this.settings.quality = force;
     this.quality(); detail.low = this.engine.qName === 'low'; this.ui = new UI(this); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
@@ -36,20 +36,22 @@ export class Game {
     document.addEventListener('visibilitychange', () => { if (document.hidden) { this.save(); this.audio.ctx?.suspend?.(); } else this.audio.ctx?.resume?.(); });
   }
   quality() { const s = this.settings.quality; let q = s; if (s === 'auto') q = isPhone() || (navigator.hardwareConcurrency || 8) <= 4 ? 'low' : 'medium'; if (s === 'auto' && isPhone() && (navigator.deviceMemory || 4) >= 6) q = 'medium'; if (this.engine.qName !== q) this.engine.setQuality(q); this.engine.autoRes = s === 'auto' || s === 'medium'; }
-  applySettings() { const s = this.settings; this.audio.vol.music = s.music; this.audio.vol.sfx = s.sfx; this.audio.setVol(); this.input.sens = s.sens; this.input.invertY = s.invertY; this.quality(); Save.storeSettings(s); }
+  applySettings() { const s = this.settings; this.audio.vol.music = s.music; this.audio.vol.sfx = s.sfx; this.audio.setVol(); this.input.sens = s.sens; this.input.invertY = s.invertY; document.body.classList.toggle('big', !!s.big); if (s.buzz && !this.buzzed && this.ui) this.buzz(40); this.buzzed = s.buzz; this.quality(); Save.storeSettings(s); }
   makePlayer() { this.camera = new CameraRig(this); this.player = new Player(this); this.refresh(); }
 
   /* ---------- progression ---------- */
   level() { let n = 0; LEVELS.forEach((l, i) => { if (this.state.xp >= l.xp) n = i; }); return n; }
   addXp(n) { const a = this.level(); this.state.xp += n; const b = this.level(); if (b > a) { this.refresh(); this.player.hp = this.player.maxHp; this.audio.sfx('level'); this.ui.banner('Presence grows', LEVELS[b].name, LEVELS[b].perk || ''); if (b === LEVELS.length - 1) this.ach('solid'); this.fx.burst({ x: this.player.pos.x, y: this.player.pos.y + 0.8, z: this.player.pos.z }, { n: 50, color: [0xffd860, 0xff8ad0, 0x8ad8ff], kind: 1, size: 0.34, speed: 5, life: 1.2 }); } this.ui.hud(); }
+  /** Vibration, for phones that can and people who want it. */
+  buzz(ms) { if (!this.settings.buzz) return; try { navigator.vibrate?.(ms); } catch { /* not allowed here */ } }
   addCoins(n) { this.state.coins += n; if (n > 0) this.state.stats.coins += n; this.ui.hud(); }
   ach(id) { if (this.state.ach[id]) return; this.state.ach[id] = 1; this.audio.sfx('ach'); this.ui.toast('Award: ' + ACH[id][0], ACH[id][1], 'cup'); this.save(); }
   buy(it) {
-    const s = this.state; if (s.up[it.id]) { if (it.hat) { s.hat = s.hat === it.id ? null : it.id; this.audio.sfx('ui'); this.refresh(); this.save(); return true; } return false; }
-    if (s.coins < it.cost) { this.audio.sfx('no'); this.ui.toast('Not enough coins', `${it.name} costs ${it.cost}. Coins respawn in nobody’s pockets, so go and find some.`, 'coin'); return false; } s.up[it.id] = 1; if (it.hat) s.hat = it.id; this.addCoins(-it.cost); this.audio.sfx('gate'); this.refresh(); if (it.id.startsWith('heart')) this.player.hp = this.player.maxHp; this.ach('shop'); this.ui.hud(); this.save(); return true;
+    const s = this.state; if (s.up[it.id]) { if (it.slot) { s[it.slot] = s[it.slot] === it.id ? null : it.id; this.audio.sfx('ui'); this.refresh(); this.save(); return true; } return false; }
+    if (s.coins < it.cost) { this.audio.sfx('no'); this.ui.toast('Not enough coins', `${it.name} costs ${it.cost}. Coins respawn in nobody’s pockets, so go and find some.`, 'coin'); return false; } s.up[it.id] = 1; if (it.slot) s[it.slot] = it.id; this.addCoins(-it.cost); this.audio.sfx('gate'); this.refresh(); if (it.id.startsWith('heart')) this.player.hp = this.player.maxHp; this.ach('shop'); this.ui.hud(); this.save(); return true;
   }
   /** Recompute everything derived from upgrades. */
-  refresh() { const s = this.state, l = this.level(), p = this.player; this.boosts.speed = (s.up.turbo ? 1.16 : 1) * (l >= 2 ? 1.06 : 1); this.boosts.double = !!s.up.spring; this.boosts.magnet = (s.up.magnet ? 2.2 : 0) + (l >= 3 ? 0.8 : 0); if (p) { p.maxHp = 3 + (l >= 1) + (l >= 4) + (s.flags.drank ? 1 : 0) + (s.up.heart1 ? 1 : 0) + (s.up.heart2 ? 1 : 0); p.hp = Math.min(p.hp, p.maxHp); this.onHat?.(s.hat); } }
+  refresh() { const s = this.state, l = this.level(), p = this.player; this.boosts.speed = (s.up.turbo ? 1.16 : 1) * (l >= 2 ? 1.06 : 1); this.boosts.double = !!s.up.spring; this.boosts.magnet = (s.up.magnet ? 2.2 : 0) + (l >= 3 ? 0.8 : 0); if (p) { p.maxHp = 3 + (l >= 1) + (l >= 4) + (s.flags.drank ? 1 : 0) + (s.up.heart1 ? 1 : 0) + (s.up.heart2 ? 1 : 0); p.hp = Math.min(p.hp, p.maxHp); this.wardrobe?.wear(s); } }
   /** The true mirror is chosen by the save's seed; the three whispers describe it exactly. */
   truth() { const r = rng(this.state.seed); r(); return { star: r() < 0.5, shows: r() < 0.5, sings: r() < 0.5 }; }
   clues() { const t = this.truth(); return [`“The true mirror wears a ${t.star ? 'STAR' : 'MOON'} for a crown.”`, t.shows ? '“The true mirror SHOWS you your reflection.”' : '“The true mirror does NOT show your reflection. You are not really here.”', t.sings ? '“The true mirror SINGS. Stand close and listen.”' : '“The true mirror is SILENT. The singing ones are lying.”']; }

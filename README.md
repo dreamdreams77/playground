@@ -21,6 +21,9 @@ npm run preview    # serves the built file
 | Use, talk | E | USE | X |
 | Quests, map, menu | J, M, Esc | icons at the top | Y, Back, Start |
 | Ground slam | E in the air | USE in the air | X in the air |
+| Roll, dive in the air | R, X or right mouse button | ROLL / DIVE | B |
+| Wall jump | Space again at a wall | JUMP again at a wall | A again at a wall |
+| Float with the balloon | hold Space in the air | hold JUMP in the air | hold A in the air |
 | Photo mode | V | camera icon | |
 
 The game saves by itself. Graphics quality is chosen automatically and can be changed in the menu; adding `?quality=low` (or `medium`, `high`) to the address forces it.
@@ -31,8 +34,9 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 - **Side quests:** the Gin & Tonic Incident, the star lamps, photo-bombing, glooms, hidden medallions and high scores.
 - **Two bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors.
 - **Ground slam:** bursts star crates, flattens spiky glooms, and a jump right after it goes extra high.
-- **Medals:** bronze, silver and gold for all eleven games.
-- **Music:** a tune for every corner of the park, plus ten hidden records and eight earned ones for the jukebox in Petey's bag.
+- **Medals:** bronze, silver and gold for all eleven games and four races.
+- **Races:** Swift the snail times four courses near the main plaza: a dash round the park, a run over the rooftops, the Cloudtop Isles, and a glide from the Sky Perch. The boy from the mirror runs them too and gets faster each time he loses. Swift also hands over the balloon.
+- **Music:** a tune for every corner of the park, plus ten hidden records and nine earned ones for the jukebox in Petey's bag.
 - **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
@@ -49,7 +53,7 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 | `src/game` | player, camera, quests, story, enemies, items |
 | `src/games` | the minigames |
 | `src/ui` | interface and styles |
-| `tests` | the playthrough bot and the reachability check |
+| `tests` | the playthrough bot, the race pilot and the reachability check |
 
 ## Tests
 
@@ -58,6 +62,7 @@ npm test                          # a bot plays from New game to the credits
 node tests/run.mjs isles          # one chapter, from the last full run
 node tests/run.mjs isles --alone  # one chapter, from a made-up save
 node tests/reach.mjs park isles   # can every pickup be reached?
+node tests/record.mjs             # record the rival's race runs again, after changing a course
 ```
 
 The bot only uses the controls a player has: stick, jump, use and taps. It needs Playwright with Chromium. Set `GAME_URL` to test a built copy.

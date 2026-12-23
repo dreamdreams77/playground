@@ -127,7 +127,7 @@ export function buildStory(G) {
   G.tickers.push((dt) => {
     helloCd -= dt; if (lampT > 0 && (lampT -= dt) <= 0) { for (let i = 0; i < 5; i++) setLamp(i, 0); G.audio.sfx('back'); ui.toast('The star lamps faded', 'Light all five before the first goes out.', 'moon'); ui.hud(); } else if (lampT > 0 && Math.ceil(lampT) !== Math.ceil(lampT + dt) && lampT < 9) G.audio.sfx('clock');
     if (G.region !== park || G.mode !== 'play') return; if ((barkT -= dt) < 0) { barkT = 5 + Math.random() * 6; const p = crowdFar(); if (p) { const L = G.realNow ? REAL_BARKS : BARKS[Math.min(5, G.level())]; let t; do t = L[(Math.random() * L.length) | 0]; while (last.includes(t)); last.push(t); if (last.length > 4) last.shift(); ui.bark(p, t); } }
-    const n = AREAS.find((a) => dist2(P.pos.x, P.pos.z, a[2], a[3]) < a[4]); if (n && n[0] !== area && P.pos.y < 30) { if (area) ui.area(n[0], n[1]); area = n[0]; }
+    const n = AREAS.find((a) => dist2(P.pos.x, P.pos.z, a[2], a[3]) < a[4]); if (n && n[0] !== area && P.pos.y < 30) { if (area && !G.race?.on) ui.area(n[0], n[1]); area = n[0]; }
     if (P.body.grounded && P.pos.y > 39.5 && P.pos.x > -64 && P.pos.x < -52) { G.ach('sky'); } if (P.body.ground === park.refs.carousel.roof) G.ach('crown');
   });
   const crowdFar = () => { const L = park.refs.crowd.list.filter((p) => { const d = dist2(p.x, p.z, P.pos.x, P.pos.z); if (d > 11 || d < 2) return false; const v = new THREE.Vector3(p.x, 1.5, p.z).project(G.engine.cam); return v.z < 1 && Math.abs(v.x) < 0.8 && Math.abs(v.y) < 0.8; }); return L.length ? { ...L[(Math.random() * L.length) | 0], y: 0, h: 2.2 } : null; };

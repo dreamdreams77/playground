@@ -13,6 +13,7 @@ export const I = {
   moon: S(32, `<circle cx="16" cy="16" r="13" fill="#2a6ad0" stroke="#bfe6ff" stroke-width="2.600"/><path d="${starPath(16, 16.8, 8)}" fill="#e6f7ff"/>`),
   book: S(32, '<rect x="5" y="4" width="22" height="24" rx="3" fill="#a85f34" stroke="#ffd98a" stroke-width="2"/><path d="M10 11h12M10 16h12M10 21h8" stroke="#fff0d0" stroke-width="2.400" stroke-linecap="round"/>'),
   map: S(32, '<path d="M3 8l8-3 10 3 8-3v20l-8 3-10-3-8 3z" fill="#4ac08a" stroke="#fff" stroke-width="1.800" stroke-linejoin="round"/><path d="M11 5v20M21 8v20" stroke="#ffffffaa" stroke-width="1.600"/><circle cx="17" cy="14" r="3" fill="#ff4f5f"/>'),
+  balloon: S(32, '<path d="M16 2c6 0 9 4 9 9 0 5-4 9-7 10l1 2h-6l1-2c-3-1-7-5-7-10 0-5 3-9 9-9z" fill="#ff4f6a"/><path d="M12 6c-2 1-3 3-3 5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M16 23c-2 3 2 4 0 8" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>'),
   menu: S(32, '<path d="M6 9h20M6 16h20M6 23h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>'),
   check: S(32, '<path d="M6 17l7 7L27 8" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'),
   lock: S(32, '<rect x="7" y="14" width="18" height="14" rx="3" fill="#e8c9a0"/><path d="M11 14v-4a5 5 0 0 1 10 0v4" stroke="#e8c9a0" stroke-width="3" fill="none"/>'),

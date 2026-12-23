@@ -32,7 +32,7 @@ export function buildEvents(G) {
     return true;
   };
   park.tick((dt, t) => {
-    const live = G.mode === 'play'; if (!S.on) { if (live && G.quests.st('invisible') === 2 && P.body.grounded && P.pos.y < 1 && !G.traveling && (S.wait -= dt) < 0) { const L = ['gold', 'stars', 'balloons'].filter((k) => k !== S.last && !(k === 'gold' && G.realNow)); if (!S.start(L[(Math.random() * L.length) | 0])) S.wait = 6; } return; }
+    const live = G.mode === 'play'; if (!S.on) { if (live && G.quests.st('invisible') === 2 && P.body.grounded && P.pos.y < 1 && !G.traveling && !G.race?.on && (S.wait -= dt) < 0) { const L = ['gold', 'stars', 'balloons'].filter((k) => k !== S.last && !(k === 'gold' && G.realNow)); if (!S.start(L[(Math.random() * L.length) | 0])) S.wait = 6; } return; }
     if (!live) return; S.t += dt; left -= dt;
     if (S.on === 'gold') { if (left <= 0) { G.fx.burst({ x: gold.g.position.x, y: 0.6, z: gold.g.position.z }, { n: 20, color: 0xffd860, speed: 3 }); S.end(); G.audio.sfx('laugh'); ui.toast('It got away', 'It will be back. Greed always is.', 'star'); return; } flee(dt); if (Math.random() < 0.5) G.fx.one(gold.g.position.x, 0.5, gold.g.position.z, 0, 1, 0, 0xffd860, 0.22, 0.6, 1, 0, 1, 2); }
     if (S.on === 'stars') {

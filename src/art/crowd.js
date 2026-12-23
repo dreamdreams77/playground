@@ -41,7 +41,7 @@ export class Crowd {
     }
     Crowd.all.push(this); this.o = null; this.list = list; this.walk = list.filter((p) => p.path);
   }
-  place(p) { const o = (Crowd.o ||= new THREE.Object3D()); o.position.set(p.x, p.y || 0, p.z); o.rotation.y = p.r || 0; const k = this.keep; o.scale.setScalar(k && (p.x - k.x) ** 2 + (p.z - k.z) ** 2 < k.r * k.r ? 0 : p.s); o.updateMatrix(); p.mesh.setMatrixAt(p.i, o.matrix); }
+  place(p) { const o = (Crowd.o ||= new THREE.Object3D()); o.position.set(p.x, p.y || 0, p.z); o.rotation.y = p.r || 0; const near = (k) => k && (p.x - k.x) ** 2 + (p.z - k.z) ** 2 < k.r * k.r; o.scale.setScalar(near(this.keep) || near(this.hole) ? 0 : p.s); o.updateMatrix(); p.mesh.setMatrixAt(p.i, o.matrix); }
   /** Keep a spot free of people while a scene is being filmed there (null puts everyone back). */
   clearing(x, z, r) { this.keep = r ? { x, z, r } : null; this.list.forEach((p) => this.place(p)); for (const m of this.meshes) m.instanceMatrix.needsUpdate = true; }
   /** Draw only the people in view and near enough to see: visible ones are swapped to the front of each batch. */

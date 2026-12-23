@@ -1,0 +1,55 @@
+import * as THREE from 'three';
+import { Builder } from '../art/builder.js';
+import { Actor } from '../art/characters.js';
+import { PAL } from '../world/props.js';
+import { clamp } from '../core/util.js';
+import { Mini, runMini } from './shell.js';
+
+const LAY = { patty: ['Patty', '#7a3f22', 0.13], cheese: ['Cheese', '#ffc42e', 0.05], lettuce: ['Lettuce', '#6fd05a', 0.08], tomato: ['Tomato', '#ef4a3c', 0.07], sauce: ['Star sauce', '#ff7ac8', 0.05] }, KINDS = Object.keys(LAY), NEED = 8, STAR = 12, TIME = 80;
+const FOLK = [{ skin: '#ffc9a0', hair: 'bun', hairCol: '#7a3a20', top: '#ff6f91', pants: '#333a66' }, { skin: '#6e4630', hair: 'afro', hairCol: '#17101a', top: '#ffd34d', pants: '#3a2f6a' }, { skin: '#e0a878', hair: 'short', hairCol: '#2a1a14', top: '#5ad8c8', pants: '#2f3f7a' }, { skin: '#ffd2b0', hair: 'spiky', hairCol: '#4ab0ff', top: '#6a4ae0', pants: '#8a2f3f' }, { skin: '#8a5636', hair: 'long', hairCol: '#241420', top: '#ff9a3c', pants: '#2a2a44' }];
+/** Cosmic Burger: stack what the bubble shows, close the bun, keep three hungry people happy. */
+class Kitchen extends Mini {
+  constructor(G, at) {
+    super(G, { hint: 'Stack from the bottom up, then close the bun. Keys 1 to 5 add, 6 serves.', touchHint: 'Stack from the bottom up, then tap the bun to serve.' }); this.at = at; const R = G.park, g = (this.g = new THREE.Group()); g.position.set(at.x, 0, at.z); g.rotation.y = at.yaw; R.add(g); g.updateMatrixWorld(true);
+    this.kit = {}; const part = (id, f) => { const b = new Builder(R, 'bg' + id); f(b); const m = new THREE.Group(); b.finish(m); this.kit[id] = m; }; const disc = (c, h, r, o) => (b) => b.cyl(0, 0, 0, r, h, c, { seg: 24, ...o });
+    part('base', (b) => { b.cyl(0, 0, 0, 0.3, 0.09, 0xe8a04a, { seg: 26, r2: 0.29 }); b.cyl(0, 0.085, 0, 0.27, 0.012, 0xffe8bc, { seg: 26 }); }); part('top', (b) => { b.sph(0, 0.0, 0, 0.31, 0xe8963c, { s: [1, 0.62, 1], mat: 'gloss' }); for (let i = 0; i < 12; i++) { const a = i * 2.4, q = 0.05 + (i % 5) * 0.045; b.sph(Math.sin(a) * q, 0.19 - q * q * 0.95, Math.cos(a) * q, 0.014, 0xfff2cc); } }); part('patty', disc(0x6a341c, 0.12, 0.3)); part('cheese', (b) => b.box(0, 0, 0, 0.5, 0.035, 0.5, 0xffc42e, { mat: 'gloss', yaw: 0.6 })); part('lettuce', (b) => { for (let i = 0; i < 9; i++) { const a = i / 9 * 6.283; b.sph(Math.sin(a) * 0.23, 0.035, Math.cos(a) * 0.23, 0.12, i % 2 ? 0x6fd05a : 0x4fb848, { s: [1, 0.3, 1] }); } b.cyl(0, 0, 0, 0.24, 0.05, 0x6fd05a, { seg: 18 }); }); part('tomato', (b) => { for (const [x, z] of [[-0.12, 0.05], [0.13, 0.08], [0, -0.12]]) { b.cyl(x, 0, z, 0.16, 0.05, 0xef4a3c, { mat: 'gloss', seg: 18 }); } }); part('sauce', (b) => { b.star(0, 0.02, 0, 0.34, 0xff7ac8, { mat: 'gloss', rx: -Math.PI / 2, t: 0.12 }); });
+    this.plate = new THREE.Group(); this.plate.position.set(0, 1.04, 1.28); g.add(this.plate); this.pool = []; this.stack = []; this.guests = [-1.45, 0, 1.45].map((x, i) => { const a = new Actor({ cell: 0.042, leg: 1.1, scale: 1.06, ...FOLK[i] }); a.group.visible = false; g.add(a.group); return { a, x, want: null, t: 0, st: 'gone' }; }); g.visible = false;
+  }
+  w(x, y, z) { return new THREE.Vector3(x, y, z).applyMatrix4(this.g.matrixWorld); }
+  setup() {
+    const G = this.G, port = innerHeight > innerWidth; this.g.visible = true; G.player.pos.copy(this.w(0, 0.14, -0.5)); G.player.vel.set(0, 0, 0); G.player.hidden = true; const e = port ? [0, 2.55, -1.15] : [0, 2.15, -0.62], l = port ? [0, 1.15, 2.6] : [0, 1.18, 2.6]; G.camera.to(this.w(...e).toArray(), this.w(...l).toArray(), 0.8); G.camera.fov = port ? 14 : 6; this.el.classList.add('cook');
+    const d = (this.pan = document.createElement('div')); d.id = 'cook'; d.innerHTML = KINDS.map((k, i) => `<button data-k="${k}" aria-label="${LAY[k][0]}"><i style="background:${LAY[k][1]}" class="l-${k}"></i><span>${LAY[k][0]}</span><em>${i + 1}</em></button>`).join('') + '<button data-k="serve" class="srv" aria-label="Serve"><i class="l-top"></i><span>Serve</span><em>6</em></button>'; this.el.append(d); d.addEventListener('pointerdown', (ev) => { const b = ev.target.closest('button'); if (b) { ev.preventDefault(); ev.stopPropagation(); this.hitK(b.dataset.k); } }); d.addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b && ev.detail === 0) this.hitK(b.dataset.k); });
+    for (const q of this.guests) { q.el = document.createElement('div'); q.el.className = 'ord hide'; this.el.append(q.el); }
+  }
+  teardown() { const G = this.G, p = this.w(0, 0, 3.4); this.el.classList.remove('cook'); G.camera.fov = 0; this.clear(); for (const q of this.guests) { q.a.group.visible = false; q.st = 'gone'; } G.player.hidden = false; G.player.place({ x: p.x, y: 0, z: p.z, r: this.at.yaw + Math.PI }); this.g.visible = false; }
+  reset() { this.score = 0; this.streak = 0; this.lost = 0; this.n = 0; this.clear(); this.guests.forEach((q, i) => { q.st = 'gone'; q.t = -0.3 - i * 1.6; q.a.group.visible = false; q.el.classList.add('hide'); }); this.hud(); }
+  hud() { this.pill('s', `Served ${this.score}`); this.pill('t', `${Math.max(0, Math.ceil(TIME - (this.state === 'play' ? this.t : 0)))} s`); }
+  add(id) { const m = this.kit[id].clone(); const y = this.stack.reduce((s, q) => s + q.h, 0.1); m.position.y = y + 0.8; this.plate.add(m); this.stack.push({ id, m, y, h: LAY[id]?.[2] || 0, v: 0 }); }
+  clear() { for (const q of this.stack) this.plate.remove(q.m); this.stack = []; if (this.baseM) this.plate.remove(this.baseM); this.baseM = this.kit.base.clone(); this.plate.add(this.baseM); this.plate.position.x = 0; }
+  hitK(k) {
+    if (this.state !== 'play' || this.fly) return; const G = this.G; if (k !== 'serve') { if (this.stack.length >= 6) { G.audio.sfx('no'); return; } this.add(k); G.audio.sfx('pop', this.stack.length); return; }
+    const mine = this.stack.map((s) => s.id).join(); const q = this.guests.filter((g) => g.st === 'wait' && g.want.join() === mine).sort((a, b) => b.t / b.max - a.t / a.max)[0]; this.add('top'); if (!q) { this.streak = 0; G.audio.sfx('no'); this.pop({ x: 0, y: -0.05 }, this.stack.length < 2 ? 'Empty bun!' : 'Nobody ordered that', '#ff9ab8'); this.fly = { bad: 1, t: 0 }; return; }
+    this.fly = { q, t: 0 }; q.st = 'got'; const tip = q.t < q.max * 0.45; this.score++; this.streak++; G.audio.sfx('bell'); G.audio.sfx('coin', Math.min(10, this.streak)); this.pop(this.w(q.x, 2.3, 2.7), tip ? 'Fast!' : 'Yum!', '#8affb0'); if (this.streak % 4 === 0) this.pop({ x: 0, y: 0.35 }, `${this.streak} in a row!`); q.a.play('cheer'); q.a.setMood('happy'); q.el.classList.add('hide'); this.hud();
+  }
+  play() { const r = this.G.input.raw; for (const c of r.splice(0)) { const n = /^Digit([1-6])$/.exec(c)?.[1]; if (n) this.hitK(n === '6' ? 'serve' : KINDS[n - 1]); } this.hud(); if (this.t >= TIME) this.finish({ score: this.score, lost: this.lost }); }
+  order() { const L = clamp(2 + Math.floor(this.n / 3 + Math.random() * 1.2), 2, 5), o = ['patty']; while (o.length < L) { const k = KINDS[(Math.random() * KINDS.length) | 0]; if (o[o.length - 1] !== k) o.push(k); } this.n++; return o; }
+  always(dt) {
+    for (const s of this.stack) if (s.m.position.y > s.y) { s.v += 22 * dt; s.m.position.y = Math.max(s.y, s.m.position.y - s.v * dt); if (s.m.position.y === s.y) s.v = 0; }
+    if (this.fly) { const f = this.fly; f.t += dt; if (f.t > 0.18) { const k = (f.t - 0.18) / 0.32; if (f.bad) this.plate.position.x = Math.sin(k * 20) * 0.08 * (1 - k); else { this.plate.position.set(f.q.x * k, 1.04 + Math.sin(k * Math.PI) * 0.4 + k * 0.2, 1.28 + k * 0.9); } if (k >= 1) { this.fly = null; this.plate.position.set(0, 1.04, 1.28); this.clear(); } } }
+    for (const q of this.guests) {
+      const a = q.a, G = this.G; q.t += dt; if (q.st === 'gone') { if (q.t > 0 && this.state === 'play') { q.st = 'in'; q.t = 0; a.group.visible = true; a.setMood('smile'); } else { a.group.visible = false; continue; } }
+      const zt = 2.55, side = q.x < 0 ? -1 : 1; if (q.st === 'in') { const k = clamp(q.t / 0.9); a.group.position.set(q.x + side * (1 - k) * 1.2, 0, zt + (1 - k) * 4); a.group.rotation.y = Math.PI; a.speed = 4; a.play('move'); if (k >= 1) { q.st = 'wait'; q.t = 0; q.want = this.order(); q.max = clamp(21 - this.n * 0.35, 14, 21); a.speed = 0; a.play('idle'); q.el.innerHTML = `<div class="st"><u class="l-top"></u>${[...q.want].reverse().map((k) => `<u class="l-${k}"></u>`).join('')}<u class="l-base"></u></div><b><i></i></b>`; q.el.classList.remove('hide'); G.audio.sfx('blip', 4); } } else if (q.st === 'wait') {
+        const k = 1 - q.t / q.max; q.el.querySelector('i').style.cssText = `width:${Math.max(0, k * 100)}%;background:${k > 0.5 ? '#6fe08a' : k > 0.25 ? '#ffc42e' : '#ff5a6a'}`; if (k < 0.3 && a.face.mood !== 'sad') a.setMood('sad'); if (k <= 0 && this.state === 'play') { q.st = 'out'; q.t = 0; this.lost++; this.streak = 0; q.el.classList.add('hide'); G.audio.sfx('no'); this.pop(this.w(q.x, 2.3, 2.7), 'Too slow', '#ff9ab8'); }
+      } else if (q.st === 'got') { if (q.t > 0 && a.state !== 'cheer') a.play('cheer'); if ((q.g = (q.g || 0) + dt) > 0.9) { q.g = 0; q.st = 'out'; q.t = 0; } } else if (q.st === 'out') { const k = q.t / 1.1; a.group.position.set(q.x + side * k * 3, 0, zt + k * 4); a.group.rotation.y = side * 0.7; a.speed = 4; a.play('move'); if (k >= 1) { q.st = 'gone'; q.t = -0.25 - Math.random() * 0.5; Object.assign(q, { want: null }); } }
+      a.update(dt); if (q.st === 'wait') { const v = this.w(q.x, 2.12, 2.6).project(G.engine.cam); q.el.style.left = clamp((v.x + 1) * 50, 15, 85) + '%'; q.el.style.top = (1 - v.y) * 50 + '%'; }
+    }
+  }
+}
+export function buildKitchen(G) {
+  const at = { x: 40.6, z: -13.4, yaw: 0 }, mini = (G.kitchen = new Kitchen(G, at)), F = () => G.state.flags, real = () => G.realNow;
+  G.things.push({ R: G.park, x: at.x, z: at.z + 2.9, r: 2.3, pri: 1, label: () => `Cook at Cosmic Burger${F().cook ? ' ★' : ''}`, act: async () => {
+    if (!G.quests.st('order')) G.quests.start('order'); if (!F().cooked) { F().cooked = 1; await G.talk(async () => { G.player.setEmote('think', 'surprise'); await G.ui.say('petey', real() ? 'A paper hat, an empty grill and a sign that says BACK IN 5 MINUTES. It is dated last year.' : 'Nobody’s cooking, and that line is getting angry. They can’t see me… but I bet they’d see a burger.', { name: 'Petey' }); }, { x: at.x, z: at.z }); }
+    const r = await runMini(G, mini, { win: (q) => q.score >= NEED, title: (q, ok) => (q.score >= STAR ? 'Five stars!' : ok ? 'Order up!' : 'Burnt out'), lines: (q, ok) => `<div class="big">${q.score} served</div><p>${ok ? (real() ? 'The tip jar is full. So are the customers.' : 'Everybody agrees: best invisible cook in the village.') : `Serve ${NEED} before the time runs out. Watch the order from the bottom up.`}${ok && q.score < STAR ? ` ${STAR} would earn five stars.` : ''}</p>` });
+    G.state.best.cook = Math.max(G.state.best.cook || 0, r.score || 0); if (r.score >= STAR) G.ach('chef'); if (r.won) { const first = !F().cook; F().cook = 1; G.addCoins(first ? 12 : 4); G.quests.add('order', 'serve'); } G.quests.checkAll(); G.save();
+  } }); G.targets['order.serve'] = { x: at.x, y: 0, z: at.z + 2.9, region: 'park' };
+}

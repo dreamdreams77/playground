@@ -34,10 +34,11 @@ export class Audio {
   noise(c) { const b = c.createBuffer(1, c.sampleRate, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; }
 
   /* ---------- offline instruments ---------- */
-  async render(name) {
+  /** `song` is for tunes that are not in the game itself, like the trailer's. */
+  async render(name, song) {
     this.used = [name, ...(this.used || []).filter((n) => n !== name)]; if (this.buf[name]) return this.buf[name]; if (this[`_r${name}`]) return this[`_r${name}`];
     return (this[`_r${name}`] = (async () => {
-      const S = SONGS[name](), spb = 60 / S.bpm, dur = S.beats * spb, sr = 32000, tail = 1.6, total = Math.ceil((dur + tail) * sr), OC = window.OfflineAudioContext || window.webkitOfflineAudioContext, nb = this.noiseB;
+      const S = song || SONGS[name](), spb = 60 / S.bpm, dur = S.beats * spb, sr = 32000, tail = 1.6, total = Math.ceil((dur + tail) * sr), OC = window.OfflineAudioContext || window.webkitOfflineAudioContext, nb = this.noiseB;
       // Write the score down first, then play it a few seconds at a time: one graph holding every note of a song takes minutes to render.
       const score = [], I = Object.fromEntries(INSTRUMENTS.map((k) => [k, (...a) => score.push([k, a])]));
       const band = (c) => {
@@ -131,8 +132,8 @@ const SONGS = {
   ending: () => ({ bpm: 92, beats: 96, gain: 0.7, make({ I, T, seq, drums }) {
     const P = [['G2', 'G3', 'B3', 'D4'], ['E2', 'G3', 'B3', 'E4'], ['C2', 'G3', 'C4', 'E4'], ['D2', 'F#3', 'A3', 'D4']]; for (let b = 0; b < 24; b++) { const c = P[b % 4], full = b >= 8; I.bass(T(b * 4), hz(c[0]), T(2.8), full ? 0.28 : 0.14, 'triangle'); for (const n of c.slice(1)) I.pad(T(b * 4), hz(n), T(4), 0.045); for (let i = 0; i < 8; i++) I.pluck(T(b * 4 + i * 0.5), hz(c[1 + [0, 1, 2, 1][i % 4]]) * (i > 3 ? 2 : 1), T(0.45), 0.09); if (full) I.bass(T(b * 4 + 2.5), hz(c[0]), T(1.2), 0.22, 'triangle'); } const M = 'G5:1 B5:1 D6:2 | C6:1 B5:1 G5:2 | E5:1 G5:1 C6:1.5 B5:.5 | A5:1.5 G5:.5 A5:2 | G5:1 B5:1 D6:1.5 E6:.5 | D6:1 B5:1 G5:2 | E5:1 G5:.5 A5:.5 B5:1 C6:1 | B5:1 A5:1 G5:2'; for (const e of seq(M, 0)) I.bell(T(e.t), hz(e.n[0]), T(e.d), 0.16); for (const t of [32, 64]) for (const e of seq(M, t)) { I.lead(T(e.t), hz(e.n[0]), T(e.d), 0.055); I.bell(T(e.t), hz(e.n[0]) * (t > 32 ? 2 : 1), T(e.d), 0.08); if (t > 32) I.vox(T(e.t), hz(e.n[0]) / 2, T(e.d), 0.03, [500, 900, 2400]); } drums({ k: 'X.....x.', s: '....X...', h: 'x.x.x.x.' }, 16, 32, 0.5); } }),
 };
-function rock({ I, T, seq, drums }, sections) {
-  let bar = 0; for (const [s, n] of sections) {
+export function rock({ I, T, seq, drums }, sections, bar = 0) {
+  for (const [s, n] of sections) {
     const at = bar * 4; if (s === 'end') { for (const t of [0, 1, 2, 4]) { I.power(T(at + t), hz('E2'), T(t === 4 ? 4 : t === 2 ? 1.8 : 0.8), 0.22); I.kick(T(at + t), 0.9); I.nz(T(at + t), 0.3, 0.9, 6000, 0.4, 'highpass'); } I.vox(T(at + 4), hz('E4'), T(3.5), 0.12); for (const e of seq('E5:1 E5:1 E5:2 | E5:4', at)) I.lead(T(e.t), hz(e.n[0]), T(e.d), 0.09); bar += n; continue; }
     for (let b = 0; b < n; b++) {
       const r = PROG[b % 4], f = hz(r), t = at + b * 4; if (s === 'intro') { I.power(T(t), f, T(3.6), 0.17); if (b > 1) for (let i = 0; i < 8; i++) I.nz(T(t + i * 0.5), 0.05 + i * 0.012 * (b - 1), 0.05, 5000, 0.8, 'highpass'); }

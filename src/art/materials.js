@@ -99,7 +99,7 @@ export function initMaterials(env) {
   M.sign.color.setScalar(1.35);
   M.glass = festivalize(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.08, metalness: 0.1, transparent: true, opacity: 0.35, ...e, envMapIntensity: 1.5, depthWrite: false }), { rim: 1.2, paint: 0, key: 'glass' });
   M.leaf = festivalize(new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), {
-    rim: 0.35, paint: 0.3, key: 'leaf', cfrag: 'diffuseColor.rgb*=1.25;', frag: 'totalEmissiveRadiance+=diffuseColor.rgb*vec3(.34,.26,.5);', vertHead: 'attribute float aSway;',
+    rim: 0.35, paint: 0.3, key: 'leaf', cfrag: 'float nq=length(vViewPosition);if(nq<3.4&&fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))))>smoothstep(1.4,3.4,nq))discard;diffuseColor.rgb*=1.25;', frag: 'totalEmissiveRadiance+=diffuseColor.rgb*vec3(.34,.26,.5);', vertHead: 'attribute float aSway;',
     vert: `{vec3 ip=vec3(0.);
       #ifdef USE_INSTANCING
       ip=instanceMatrix[3].xyz;

@@ -62,6 +62,7 @@ npm test                          # a bot plays from New game to the credits
 node tests/run.mjs isles          # one chapter, from the last full run
 node tests/run.mjs isles --alone  # one chapter, from a made-up save
 node tests/reach.mjs park isles   # can every pickup be reached?
+node tests/solid.mjs              # is everything that looks solid also solid? (--bake park isles maze fills gaps)
 node tests/record.mjs             # record the rival's race runs again, after changing a course
 ```
 

@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { Game } from './game.js';
+import { SOLIDS } from '../world/solids.js';
 import { buildStory } from './story.js';
 import { buildMazeStory } from './mazestory.js';
 import { buildGolden } from './golden.js';
@@ -34,6 +35,7 @@ export async function boot(canvas, progress) {
   await progress(0.55, 'Inflating the Cloudtop Isles'); reg(buildIsles(G));
   await progress(0.66, 'Polishing the mirrors'); reg(buildMaze(G)); await progress(0.74, 'Hiding the shards'); reg(buildRoomA(G)); reg(buildRoomB(G)); reg(buildRoomC(G)); await progress(0.78, 'Asking the Hush to wait'); reg(buildQuiet(G)); reg(buildGlass(G));
   await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildYetep(G); buildPhoto(G); G.medals = new Medals(G); buildCrates(G); buildRecords(G).place(); buildEvents(G); buildRaces(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); hats(G); G.items.build(G.regions.maze);
+  for (const id in SOLIDS) for (const [x, z, w, d, y0, y1] of SOLIDS[id]) G.phys.box(x + G.regions[id].ox, y0, z, w, y1 - y0, d, 0, { cam: false, baked: true });
   G.story.apply(); G.refresh(); G.player.hp = G.player.maxHp; G.applySettings(); await progress(0.95, 'Taking portraits'); G.region = G.park; portraits(G); G.region = null;
   G.enter('park'); G.audio.want = {}; G.engine.adapt = ((f) => (dt) => G.mode !== 'title' && f.call(G.engine, dt))(G.engine.adapt); title(G); G.engine.fx.fade = 0; G.step(); G.view(0); await progress(1);
   const loop = (ms) => { requestAnimationFrame(loop); /* asked for first, so one bad frame can never freeze the game */ if (!G.halt) G.frame(ms); }; requestAnimationFrame(loop); return G;

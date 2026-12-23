@@ -3,6 +3,7 @@ import { Actor, PETEY } from '../art/characters.js';
 import { clamp, damp, dampAngle, wrapAngle } from '../core/util.js';
 import { glowDot } from '../art/textures.js';
 import { Builder } from '../art/builder.js';
+import { Crowd } from '../art/crowd.js';
 
 const JUMP = 9.2, G_UP = 25, G_DOWN = 33, RUN = 6.3;
 /** Petey: acceleration, coyote time, jump buffering, variable height, optional double jump, stomping, ground slam, wall jump, roll and dive, and a balloon to glide on. */
@@ -44,6 +45,7 @@ export class Player {
     if (b.grounded) this.airPress = false;
     if (this.buf > 0 && this.coyote > 0) { this.jump(this.slamT > 0 ? JUMP * 1.24 : JUMP); if (this.slamT > 0) { this.flip = 0.42; G.audio.sfx('bounce'); G.fx.ring(this.pos, { n: 16, color: 0xffd860, speed: 3 }); } } else if (!this.slam && this.buf > 0 && this.wallT > 0) this.kick(); else if (!this.slam && this.buf > 0 && this.canDouble && G.boosts.double && !b.grounded) { this.buf = 0; this.canDouble = false; v.y = JUMP * 0.92; this.jumping = true; this.flip = 0.42; G.audio.sfx('jump2'); G.fx.ring(this.pos, { n: 14, color: 0x9ae8ff, speed: 2.4 }); G.bus.emit('doublejump'); }
     if (this.jumping && !inp.held.jump && v.y > 3 && can && !G.auto) { v.y = 3; this.jumping = false; }
+    if (this.body.grounded && !this.hidden) this.mingle(dt);
     this.balloon(dt, can); if (this.glide) v.y = damp(v.y, this.lifted || -1.9, this.lifted ? 3.2 : v.y > 0 ? 2.2 : 7, dt); else { v.y -= (v.y > 0 ? G_UP : G_DOWN) * dt; if (slide && v.y < -2.4) v.y = damp(v.y, -2.4, 14, dt); } if (v.y < -26) v.y = -26; if (this.slam) { v.x = damp(v.x, 0, 14, dt); v.z = damp(v.z, 0, 14, dt); if (this.slam > dt) { this.slam -= dt; v.y = 0.8; } else { this.slam = dt * 0.5; v.y = -25; if (Math.random() < 0.6) G.fx.one(this.pos.x, this.pos.y + 1, this.pos.z, 0, 3, 0, 0xffe08a, 0.2, 0.3, 0, 0, 1, 2); } } if (b.grounded && v.y < 0) v.y = -2;
     const wasG = b.grounded; if (wasG) this.fallFrom = this.pos.y; else this.fallFrom = Math.max(this.fallFrom, this.pos.y); const y0 = this.pos.y; G.phys.move(b, dt); if (wasG && b.grounded) { const up = this.pos.y - y0 - (b.pvy || 0) * dt; if (Math.abs(up) > 0.03 && Math.abs(up) < 0.6) this.lift = clamp((this.lift || 0) - up, -0.5, 0.5); } /* kerbs and steps: the body snaps, the picture glides */ this.yaw += b.carryYaw || 0; if (b.carryYaw && !inp.lookIdle) G.camera.yaw += 0;
     this.touchWall(dt, mx, mz, mag);
@@ -84,6 +86,12 @@ export class Player {
   kick() {
     const v = this.vel, G = this.G; this.buf = 0; this.wallT = 0; this.lastWall = { nx: this.wnx, nz: this.wnz }; this.rx = this.wnx; this.rz = this.wnz; this.kickT = 0.2; this.dive = false; this.glide = false; this.canDive = true; this.canDouble = true; this.airPress = false; v.x = this.wnx * RUN * 1.08; v.z = this.wnz * RUN * 1.08; v.y = JUMP * 1.0; this.jumping = true; this.yaw = Math.atan2(this.wnx, this.wnz); this.actor.sq = 0.2; this.fallFrom = this.pos.y;
     G.audio.sfx('jump', 0.3); G.audio.sfx('step'); G.fx.ring({ x: this.pos.x - this.wnx * 0.3, y: this.pos.y + 0.4, z: this.pos.z - this.wnz * 0.3 }, { n: 12, color: 0xffd8f4, speed: 2.2 }); G.bus.emit('walljump');
+  }
+  /** People do not stop Petey, but he slips round them instead of walking through them. */
+  mingle(dt) {
+    const G = this.G, p = this.pos; if (G.mode !== 'play' || G.race?.on || this.falling || G.region.still) return; const k = Math.min(1, dt * 26), away = (x, y, z) => { const dx = p.x - x, dz = p.z - z; if (dx > 0.55 || dx < -0.55 || dz > 0.55 || dz < -0.55 || Math.abs(p.y - y) > 1.2) return; const d = Math.hypot(dx, dz); if (d >= 0.55) return; const n = (0.55 - d) * k, a = d > 0.02 ? 1 / d : 0; p.x += (a ? dx * a : -this.rz || 0.7) * n; p.z += (a ? dz * a : this.rx || 0.7) * n; /* and a little to the side, so he never sticks to someone standing in the way */ const s = dx * this.vel.z - dz * this.vel.x > 0 ? 1 : -1, v = this.sp || 1; p.x += this.vel.z / v * s * n * 0.8; p.z -= this.vel.x / v * s * n * 0.8; };
+    for (const c of Crowd.all) { if (!c.group.visible || c.group.parent !== G.region.group) continue; for (const q of c.list) if (!q.gone) away(q.x, q.y || 0, q.z); }
+    for (const a of Actor.all) { if (a === this.actor || a === G.race?.yet || !a.group.visible || a.group.parent !== G.region.group) continue; const q = a.group.position; away(q.x, q.y, q.z); }
   }
   /** Swift's balloon: press jump in the air and keep hold of it. `lifted` is set by updraughts. */
   balloon(dt, can) {

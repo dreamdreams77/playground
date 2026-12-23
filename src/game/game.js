@@ -85,7 +85,7 @@ export class Game {
   step(dt = STEP) {
     this.t += dt; U.uTime.value = this.t; const live = this.mode !== 'menu'; this.input.poll(dt);
     if (this.mode === 'dialogue' || this.ui.adv) this.dialogueKeys(); if (this.mode === 'menu') { this.menuKeys(); return; } if (this.ui.mod) { this.input.edge = {}; if (this.mode === 'minigame') return; }
-    this.phys.begin(); this.clock.update(dt); this.region.update(dt, this.t); this.mini?.update(dt); this.player.update(dt); this.items.update(dt, this.t); this.enemies.update(dt); for (const f of this.tickers) f(dt, this.t); this.fx.update(dt); this.ui.tickBarks(dt);
+    this.phys.begin(); this.clock.update(dt); this.region.update(dt, this.t); if (this.mini && this.mini.live !== false) this.mini.update(dt); /* not before its first reset */ this.player.update(dt); this.items.update(dt, this.t); this.enemies.update(dt); for (const f of this.tickers) f(dt, this.t); this.fx.update(dt); this.ui.tickBarks(dt);
     if (this.mode === 'play') { this.interact(); this.hotkeys(); this.state.stats.time += dt; if ((this._sv = (this._sv || 0) + dt) > 20) { this._sv = 0; this.save(); } } else if (this.mode !== 'minigame') this.input.edge = {}; if (live) this.input.raw.length = 0; if (this.mode === 'play' || this.mode === 'cutscene') this.input.taps.length = 0;
   }
   dialogueKeys() { const i = this.input; if (i.hit('use') || i.hit('jump')) this.ui.adv?.(); for (const c of i.raw) if (/^Digit[1-9]$/.test(c)) this.ui.adv?.(+c[5] - 1); }
@@ -98,8 +98,13 @@ export class Game {
   }
   slamHint() { return this.input.touch ? 'Jump, then tap SLAM in the air to come down hard.' : 'Jump, then press E in the air to come down hard.'; }
   /** Called once per displayed frame. */
+  /** Every drawn frame advances the world by its own share of time, so motion is even at 60, 90 or 120 Hz and when frames run long. */
   frame(ms) {
-    const dt = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1); this.last = ms; if (!this.paused) { this.acc = Math.min(this.acc + dt * this.speed, 0.1 * this.speed); while (this.acc >= STEP) { this.step(); this.acc -= STEP; } } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(dt);
+    const raw = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1), dt = this.even(raw); this.last = ms; if (!this.paused && dt > 0) { const all = dt * this.speed, n = Math.ceil(all / (STEP * 1.05)); for (let i = 0; i < n; i++) this.step(all / n); } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(raw);
+  }
+  /** Browser timestamps wobble by a millisecond or three although the screen itself is regular: use the typical gap and pay back the difference slowly. */
+  even(raw) {
+    const a = (this.gap ||= raw || STEP); if (raw > a * 1.5 || raw < a * 0.5) { this.debt = 0; if ((this.odd = (this.odd || 0) + 1) > 3) { this.gap = raw || STEP; this.odd = 0; } return raw; } this.odd = 0; this.gap += (raw - a) * 0.06; this.debt = (this.debt || 0) + raw - this.gap; const back = clamp(this.debt * 0.08, -a * 0.06, a * 0.06); this.debt -= back; return this.gap + back;
   }
   view(dt) {
     if (this.mode === 'play' && this.quests) { const t = this.quests.tracked(), g = t && this.quests.target(t); this.ui.marker(g && (!g.region || g.region === this.region.id) ? g : this.exitTarget(g)); } this.areaMusic(dt); this.stageMix(dt); this.engine.focus(this.mode === 'cutscene' && this.focusAt ? this.focusAt : this.player.pos); this.fx.mat.uniforms.h.value = this.engine.canvas.height; Actor.cull(this.engine.cam.position); Crowd.cull(this.engine.cam); this.region.pre?.(); this.engine.render(); this.engine.adapt(dt);

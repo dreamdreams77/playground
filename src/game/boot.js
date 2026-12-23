@@ -35,7 +35,7 @@ export async function boot(canvas, progress) {
   await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildYetep(G); buildPhoto(G); G.medals = new Medals(G); buildCrates(G); buildRecords(G).place(); buildEvents(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); hats(G); G.items.build(G.regions.maze);
   G.story.apply(); G.refresh(); G.player.hp = G.player.maxHp; G.applySettings(); await progress(0.95, 'Taking portraits'); G.region = G.park; portraits(G); G.region = null;
   G.enter('park'); G.audio.want = {}; G.engine.adapt = ((f) => (dt) => G.mode !== 'title' && f.call(G.engine, dt))(G.engine.adapt); title(G); G.engine.fx.fade = 0; G.step(); G.view(0); await progress(1);
-  const loop = (ms) => { if (!G.halt) G.frame(ms); requestAnimationFrame(loop); }; requestAnimationFrame(loop); return G;
+  const loop = (ms) => { requestAnimationFrame(loop); /* asked for first, so one bad frame can never freeze the game */ if (!G.halt) G.frame(ms); }; requestAnimationFrame(loop); return G;
 }
 /** Portraits for the interface are photographed from the real models. */
 function portraits(G) {

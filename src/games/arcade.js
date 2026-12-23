@@ -11,11 +11,11 @@ class Cab extends Mini {
     const xy = (e) => { const r = this.cv.getBoundingClientRect(); this.px = ((e.clientX - r.left) / r.width) * W; this.py = ((e.clientY - r.top) / r.height) * H; this.ptr = true; }; d.addEventListener('pointerdown', (e) => { xy(e); this.pd = true; this.clicks.push([this.px, this.py]); try { d.setPointerCapture(e.pointerId); } catch { /* synthetic */ } }); d.addEventListener('pointermove', xy); const up = () => (this.pd = false); d.addEventListener('pointerup', up); d.addEventListener('pointercancel', up);
   }
   teardown() { removeEventListener('resize', this.fit); this.G.player.hidden = false; this.G.music(); this.G._mv = -1; }
-  update(dt) { super.update(dt); if (this.g) { const g = this.g; g.setTransform(2, 0, 0, 2, 0, 0); this.draw(g); g.globalAlpha = 0.09; g.fillStyle = '#000'; for (let y = 0; y < H; y += 3) g.fillRect(0, y, W, 1); g.globalAlpha = 1; } }
+  update(dt) { this.dt = dt; super.update(dt); if (this.g) { const g = this.g; g.setTransform(2, 0, 0, 2, 0, 0); this.draw(g); g.globalAlpha = 0.09; g.fillStyle = '#000'; for (let y = 0; y < H; y += 3) g.fillRect(0, y, W, 1); g.globalAlpha = 1; } }
   text(g, t, x, y, px, col = '#fff', al = 'center') { g.font = `${px}px ${FONT}`; g.textAlign = al; g.fillStyle = col; g.fillText(t, x, y); }
   top(g, a, b) { this.text(g, a, 12, 24, 18, '#ffe04a', 'left'); this.text(g, b, W - 12, 24, 18, '#8ae8ff', 'right'); }
   sparks(x, y, c, n = 8) { this.sp ||= []; for (let i = 0; i < n; i++) { const a = Math.random() * TAU, v = 40 + Math.random() * 110; this.sp.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, t: 0.5, c }); } }
-  drawSparks(g, dt = 1 / 60) { this.sp = (this.sp || []).filter((s) => (s.t -= dt) > 0); for (const s of this.sp) { s.x += s.vx * dt; s.y += s.vy * dt; g.globalAlpha = s.t * 2; g.fillStyle = s.c; g.fillRect(s.x - 2, s.y - 2, 4, 4); } g.globalAlpha = 1; }
+  drawSparks(g, dt = this.dt || 1 / 60) { this.sp = (this.sp || []).filter((s) => (s.t -= dt) > 0); for (const s of this.sp) { s.x += s.vx * dt; s.y += s.vy * dt; g.globalAlpha = s.t * 2; g.fillStyle = s.c; g.fillRect(s.x - 2, s.y - 2, 4, 4); } g.globalAlpha = 1; }
 }
 
 class Bricks extends Cab {

@@ -22,6 +22,13 @@ export function concertLead() { let bar = 0; const out = []; for (const [s, n] o
 
 const INSTRUMENTS = ['kick', 'nz', 'snare', 'hat', 'bass', 'pluck', 'bell', 'organ', 'lead', 'power', 'pad', 'vox', 'chip'], LONG = 3;
 
+export const SONG = (name) => SONGS[name]();
+/** The tune of a song, read from its score: one note at a time, the highest that is played. Times in beats. */
+export function melody(name) {
+  const S = SONGS[name](), spb = 60 / S.bpm, by = new Map(), I = Object.fromEntries(INSTRUMENTS.map((k) => [k, ['pluck', 'bell', 'organ', 'lead', 'vox', 'chip'].includes(k) ? (t, f) => { const b = Math.round((t / spb) * 4) / 4; if (f > (by.get(b)?.f || 180)) by.set(b, { b, f }); } : () => {}]));
+  S.make({ I, T: (b) => b * spb, seq, spb, drums: () => {} }); return [...by.values()].sort((a, b) => a.b - b.b);
+}
+
 export class Audio {
   constructor() { this.vol = { music: 0.7, sfx: 0.9 }; this.buf = {}; this.play = {}; this.want = {}; this.mute = false; this.ready = false; }
   /** Must be called from a user gesture. */
@@ -88,7 +95,7 @@ export class Audio {
   /** Current beat of the stage performance (drives lights, band and LED wall). */
   beat() { const p = this.play.stage || this.play.main; return this.song ? this.song.beat() : p && this.ctx ? (this.ctx.currentTime - p.t0) * p.bpm / 60 : performance.now() / 1000 * 2.1; }
   /** One-shot playback for the concert; returns handles for the rhythm game clock. */
-  async playSong(name, delay = 0) { const b = await this.render(name), s = this.ctx.createBufferSource(), g = this.ctx.createGain(); s.buffer = b; s.connect(g); g.connect(this.mus); const t0 = this.ctx.currentTime + delay; s.start(t0); return { t0, g, stop: () => { g.gain.setTargetAtTime(0, this.ctx.currentTime, 0.15); try { s.stop(this.ctx.currentTime + 0.8); } catch { /* done */ } }, time: () => this.ctx.currentTime - t0 }; }
+  async playSong(name, delay = 0) { const b = await this.render(name), s = this.ctx.createBufferSource(), g = this.ctx.createGain(); s.buffer = b; s.loop = SONGS[name]().loop !== false; s.connect(g); g.connect(this.mus); const t0 = this.ctx.currentTime + delay; s.start(t0); return { t0, g, stop: () => { g.gain.setTargetAtTime(0, this.ctx.currentTime, 0.15); try { s.stop(this.ctx.currentTime + 0.8); } catch { /* done */ } }, time: () => this.ctx.currentTime - t0 }; }
 
   /* ---------- live sound effects ---------- */
   tone(f0, f1, d, { type = 'sine', v = 0.25, t = 0, a = 0.004 } = {}) { const c = this.ctx, T = c.currentTime + t, o = c.createOscillator(), g = c.createGain(); o.type = type; o.frequency.setValueAtTime(f0, T); if (f1 !== f0) o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), T + d); g.gain.setValueAtTime(0.0001, T); g.gain.linearRampToValueAtTime(v, T + a); g.gain.exponentialRampToValueAtTime(0.0001, T + d); o.connect(g); g.connect(this.sfxG); o.start(T); o.stop(T + d + 0.02); }

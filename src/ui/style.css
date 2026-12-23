@@ -148,3 +148,7 @@ body.race #obj,body.race #tl,body.race #tr,body.race #prompt{display:none!import
 .gname{position:absolute;left:0;top:0;padding:2px 11px 3px;border-radius:12px;background:#1c0f38c0;color:#ffe08a;font:400 16px/1.2 'Lilita One';white-space:nowrap;pointer-events:none}
 @media (max-height:480px){.rc.wide{grid-column:1/-1}.box textarea.code{height:66px}.rcs{grid-template-columns:1fr 1fr}.box:has(.rcs){width:min(760px,100%);padding:16px 20px}.rcs{margin:8px 0 12px}.rc{padding:6px 10px}.rt b{font-size:34px}}
 body.race #toasts,body.race #banner{opacity:0!important}
+
+#reel{position:absolute;left:50%;bottom:calc(64px + var(--sa-b));transform:translate(-50%,0);width:min(330px,72vw);text-align:center;font:400 27px/1.1 'Lilita One';color:#fff;text-shadow:0 2px 0 #1c0f38,0 0 8px #1c0f38;pointer-events:none}#reel.hide{display:none}#reel div{height:20px;border-radius:11px;background:#1c0f38dd;box-shadow:0 0 0 3px #ffc83d;margin-top:9px;overflow:hidden}#reel .got{height:12px;box-shadow:0 0 0 3px #8ad8ff}#reel i{display:block;height:100%;width:0;border-radius:11px;background:linear-gradient(#8aff9a,#2ac06a)}#reel .got i{background:linear-gradient(#d0f4ff,#3a9af0)}#reel.red .ten i{background:linear-gradient(#ff9a8a,#f0283a)}#reel.red b{color:#ff8a8a}#reel b{font-weight:400}
+.fishes .card img{width:100%;border-radius:10px;display:block;margin-bottom:6px}.fishes .card.off img{opacity:.8}.modal .btn small{opacity:.8;font-size:.72em;margin-left:5px}
+#mghint{transition:opacity .3s}

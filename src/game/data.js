@@ -38,10 +38,10 @@ export const ACH = {
   lamps: ['Lamplighter', 'Light the five star lamps'], photo: ['Strange Blur', 'Ruin four photographs'], gloom: ['Gloombuster', 'Squash ten glooms'], moon: ['Moonstruck', 'Find all twelve medallions'], sure: ['Sure-Footed', 'Cross the Unseen Steps without breaking a tile'], twin: ['Two of a Kind', 'Finish the room of The Other Petey'], back: ['Right Is Wrong', 'Finish the Backwards Boardwalk'],
   shop: ['Valued Customer', 'Buy something from the Vend-O-Tron'], wise: ['I Know Which One', 'Choose the true mirror on the first try'], solid: ['Nearly Home', 'Reach the highest presence level'], home: ['Home', 'Step back into the real festival'],
   hush: ['Volume Control', 'Help the Hush hear the music'], nerves: ['Never Missed a Beat', 'Beat the Hush without fainting once'],
-  glass: ['Mirror, Mirror', 'Make a promise to Yetep'], clean: ['Not a Scratch', 'Beat Yetep without fainting once'], smash: ['Heavy Footed', 'Smash ten star crates'], vinyl: ['Crate Digger', 'Find all ten hidden records'], gold: ['Good as Gold', 'Win a gold medal'], midas: ['The Midas Touch', 'Win gold in all eleven games'], chase: ['Fool’s Gold', 'Catch the golden gloom'],
+  glass: ['Mirror, Mirror', 'Make a promise to Yetep'], clean: ['Not a Scratch', 'Beat Yetep without fainting once'], smash: ['Heavy Footed', 'Smash ten star crates'], vinyl: ['Crate Digger', 'Find all ten hidden records'], gold: ['Good as Gold', 'Win a gold medal'], midas: ['The Midas Touch', 'Win gold in all thirteen games'], chase: ['Fool’s Gold', 'Catch the golden gloom'],
   swift: ['Fast Company', 'Win all four of Swift’s races'], photofinish: ['Photo Finish', 'Beat him when he isn’t going easy'], quick: ['Quicksilver', 'Win gold in all four races'],
   cheese: ['Say Cheese', 'Take a picture in photo mode'], feather: ['Featherweight', 'Catch 55 stars in one Sky Drop'], chef: ['Five Stars', 'Serve twelve customers in one shift'],
-  friend: ['Ghost of a Chance', 'Beat a friend’s ghost in a race'], encores: ['Encore', 'Win a boss rematch'], undisputed: ['Undisputed', 'Win both boss rematches'], mob: ['Flash Mob', 'Get eight people dancing at once'], kind: ['Good Company', 'Help all twelve visitors with a speech bubble'], season: ['For All Seasons', 'Wake all ten on a festival night'], daily: ['Same Time Tomorrow', 'Finish a daily challenge'], stamps: ['One of the Regulars', 'Fill a stamp card with daily challenges'],
+  friend: ['Ghost of a Chance', 'Beat a friend’s ghost in a race'], angler: ['The Whole Album', 'Catch all twelve things in the fishing pool'], mover: ['Star Power', 'Dance 90% or better at Star Step'], encores: ['Encore', 'Win a boss rematch'], undisputed: ['Undisputed', 'Win both boss rematches'], mob: ['Flash Mob', 'Get eight people dancing at once'], kind: ['Good Company', 'Help all twelve visitors with a speech bubble'], season: ['For All Seasons', 'Wake all ten on a festival night'], daily: ['Same Time Tomorrow', 'Finish a daily challenge'], stamps: ['One of the Regulars', 'Fill a stamp card with daily challenges'],
   served: ['Served at Last', 'Get that gin and tonic'], somebody: ['Somebody', 'Swap eight wristbands with new friends'], honour: ['Guest of Honour', 'Take the stage for the encore as yourself'],
 };
 /** Presence: how solid Petey has become. Each level brings a perk and changes how the crowd reacts. */
@@ -64,6 +64,16 @@ export const OUTFITS = [
   { slot: 'hat', id: 'antlers', name: 'Reindeer Antlers', desc: 'For guiding a sleigh, or a very small backpack.', prize: 'Give ten cold snowmen a hat on Snow Nights.' }, { slot: 'hat', id: 'pumpkin', name: 'Pumpkin Hat', desc: 'Slightly damp inside.', prize: 'Light ten pumpkins on Pumpkin Nights.' },
   { slot: 'top', id: 'topBlossom', name: 'Blossom Hoodie', desc: 'Smells faintly of April.', prize: 'Wake ten sleepy flowers on Blossom Nights.' }, { slot: 'pack', id: 'packLantern', name: 'Paper Lantern', desc: 'A night light that follows you.', prize: 'Send up ten lanterns on Lantern Nights.' },
   { slot: 'pack', id: 'amp', name: 'Walking Amp', desc: 'Goes up to twelve.', prize: 'Win the Hush’s rematch. Ask Shush, in the front row.' }, { slot: 'top', id: 'topGlass', name: 'Mirrorball Hoodie', desc: 'Everybody will see themselves in it.', prize: 'Win Yetep’s rematch, as hard as he can.' },
+  { slot: 'hat', id: 'bucket', name: 'Lucky Fishing Hat', desc: 'Smells of victory. And of fish.', prize: 'Catch all twelve things in the fishing pool.' },
+];
+/** What lives in the fishing pool. n: how common, pts: points, kg: from and to, fight: how hard it pulls. */
+export const FISH = [
+  { id: 'tin', name: 'Sardine Tin', n: 7, pts: 1, kg: [0.1, 0.4], size: 0.75, fight: 0.4, about: 'Empty. The sardines got away twice.' }, { id: 'boot', name: 'Left Welly', n: 6, pts: 1, kg: [0.6, 1.4], size: 0.9, fight: 0.5, about: 'Somewhere there is a very wet right foot.' },
+  { id: 'perch', name: 'Puddle Perch', n: 20, pts: 2, kg: [0.3, 1.8], size: 0.85, fight: 0.8, about: 'Common, cheerful, slightly muddy.' }, { id: 'pop', name: 'Popcorn Fish', n: 16, pts: 3, kg: [0.4, 2.2], size: 0.9, fight: 1, about: 'Lives on what people drop. Salted.' },
+  { id: 'puff', name: 'Candyfloss Puffer', n: 13, pts: 3, kg: [0.2, 1.2], size: 0.9, fight: 0.9, about: 'Do not lick it.' }, { id: 'trout', name: 'Ticket Trout', n: 11, pts: 4, kg: [0.8, 3.6], size: 1, fight: 1.3, about: 'Admits one.' },
+  { id: 'neon', name: 'Neon Tetra', n: 10, pts: 4, kg: [0.1, 0.6], size: 0.75, fight: 1.2, about: 'Escaped from the arcade.' }, { id: 'ray', name: 'Disco Ray', n: 8, pts: 5, kg: [2, 7.5], size: 1.2, fight: 1.6, about: 'It only comes up for the chorus.' },
+  { id: 'angler', name: 'Lantern Angler', n: 6, pts: 6, kg: [1.5, 6], size: 1.05, fight: 1.8, about: 'It was fishing too.' }, { id: 'koi', name: 'Moon Koi', n: 4, pts: 8, kg: [3, 9], size: 1.2, fight: 2, about: 'Always faces the moon, even in a bucket.' },
+  { id: 'mirror', name: 'Mirror Carp', n: 3.5, pts: 8, kg: [2.5, 8], size: 1.1, fight: 2.1, about: '.praC rorriM' }, { id: 'gold', name: 'Golden Sturgeon', n: 2, pts: 12, kg: [9, 24], size: 1.45, fight: 2.5, about: 'Older than the festival. Wears the crown well.' },
 ];
 /** Bronze, silver and gold for every game. `key` is where the best score is kept, when it is not the id. */
 export const MEDALS = {
@@ -72,6 +82,7 @@ export const MEDALS = {
   coaster: { name: 'Comet Coaster', at: [25, 45, 60], unit: ' stars' }, drop: { name: 'Sky Drop', at: [30, 42, 55], unit: ' stars' }, cook: { name: 'Cosmic Burger', at: [8, 12, 16], unit: ' served' }, show: { name: 'Mirror Mirror', at: [55, 75, 90], unit: '%' },
   /* rematches, in hundredths of a second as well */
   boss_hush: { name: 'The Hush, unplugged', low: true, at: [16000, 10000, 6500] }, boss_yetep: { name: 'Yetep, for real', low: true, at: [16000, 10500, 7000] },
+  fish: { name: 'Gone Fishing', at: [14, 24, 36] }, dance: { name: 'Star Step', at: [55, 85, 115] },
   /* races: hundredths of a second, and less is more */
   race_dash: { name: 'Festival Dash', low: true, at: [5800, 4700, 4000] }, race_roofs: { name: 'Rooftop Run', low: true, at: [4600, 3400, 2600] }, race_isles: { name: 'Cloudtop Dash', low: true, at: [6500, 5000, 4000] }, race_glide: { name: 'Moonlight Glide', low: true, at: [5000, 4100, 3500] },
 };

@@ -32,7 +32,7 @@ float vn(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
 const settle = (k, extra) => `if(uSn.x>0.){vec3 sN=inverseTransformDirection(normal,viewMatrix);float sh=texture2D(uSky,(vWP.xz-uSkB.xy)*uSkB.zw).r;
   float a=vn(vWP*1.7),b=vn(vWP*7.3);float up=smoothstep(.42,.78,sN.y+((a-.5)*.45+(b-.5)*.2)*(1.-uSn.y))*smoothstep(sh-.75,sh-.3,vWP.y)*uSn.x*${k};
   float fl=vn(vec3(vWP.x,vWP.y*.4,vWP.z)*15.);up*=mix(1.,smoothstep(.62,.7,fl*.8+a*.22),uSn.y);${extra}
-  diffuseColor.rgb=mix(diffuseColor.rgb,mix(uSnA,uSnB,uSn.y>.5?step(.5,vn(vWP*4.3+9.)):b*.7),up);}`;
+  diffuseColor.rgb=mix(diffuseColor.rgb,mix(uSnA,uSnB,uSn.y>.5?step(.5,vn(vWP*4.3+9.)):b*.7),up*(1.-step(abs(vWP.x),19.)*step(-86.,vWP.z)*step(vWP.z,-63.8)*step(1.9,vWP.y)*step(vWP.y,3.4)));}`; /* somebody sweeps the main stage */
 
 export function festivalize(m, { rim = 0.5, paint = 0.16, ao = false, lm = 1, vert = '', vertHead = '', frag = '', wrap = 0.35, key = '', cfrag = '', rfrag = '', nfrag = '', snow = 1, sfrag = '' } = {}) {
   m.onBeforeCompile = (s) => {

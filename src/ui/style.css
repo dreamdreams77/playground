@@ -120,6 +120,7 @@ body[data-mode=photo] #hud,body[data-mode=photo] #barks,body[data-mode=photo] #a
 .md{display:inline-block;--m:#3a2c58}.md.m0{opacity:.45}.md.m1{--m:#c87a3a}.md.m2{--m:#aebcd6}.md.m3{--m:#ffb81a}
 .box .medal{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;font-size:16px;margin:0 0 16px}.medal svg{width:38px;height:38px;vertical-align:middle}.medal b{font:400 20px/1 'Lilita One';color:#ffe04a}
 .card small{display:block;font-size:13px;opacity:.8}.juke .card{cursor:pointer}.juke .card:disabled{cursor:default}.card.on{background:#ffc83d26;box-shadow:inset 0 0 0 2px #ffc83d}.juke .card.on svg{animation:spin 2.4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.juke .card.on:first-child svg{animation:none}
+.bossbar.glub b{color:#8ad8ff}.bossbar.glub i{background:linear-gradient(#ffe08a,#ff8a3a)}.bossbar.glub i.off{background:#0a2050}.pets .card img{width:72px;height:72px;border-radius:12px;display:block;margin:0 auto 6px}.pets .card small{display:block;margin-top:5px;color:var(--gold)}
 .bossbar.glass b{color:#8affea}.bossbar.glass i{width:34px;background:linear-gradient(#b8fff4,#1fa8b8)}.bossbar.glass i.off{background:#0a2438}
 @media (max-width:640px){.bossbar.glass i{width:26px}}
 body.boss #pt,body.boss #pc,body.boss #bc{display:none}

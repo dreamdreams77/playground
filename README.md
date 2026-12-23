@@ -42,7 +42,11 @@ npm run preview    # serves the built file
 
 **Star Step and Gone Fishing.** The end of the main stage is a dance floor: pick one of four of the festival's own songs and move the way the arrows point, by key or by swipe. The steps are read from the tune itself. Beyond the midway is a fishing pool with twelve things living in it, an album to fill, and a hat for whoever fills it.
 
-**Rematches.** Shush and Yetep can both be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.
+**The Night Lake.** West of the fishing pool hangs a mirror that ripples. Behind it is a lake with nobody on it and the whole real festival shining up out of the water. Wick the lamplighter lends out a swan to pedal, and there are four lanterns to light: across lily pads that sink, up a mast, inside a cage that opens to three bells, and in a nest of glooms. Then something under the old bandstand wakes up.
+
+**Smidge.** The smallest Gloom there is comes home with Petey from the lake. He walks where Petey walked, sniffs out star crates and records nobody has found yet and leads the way to them, digs up the odd coin, and owns up to nine very small hats.
+
+**Rematches.** Shush, Yetep and the Glub can all be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.
 
 **Race a friend.** Every finished race can be sent as a short code of letters and digits (a few hundred). Whoever pastes it at Swift's races a see-through Petey who runs exactly that run, in the sender's outfit and under the sender's name. No server is involved: the whole run is inside the code.
 
@@ -54,16 +58,16 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 
 - **Main story:** win five golden tickets, help Bop the mascot, get backstage, play the Screaming Nation show, face the Hush, gather three whispers, cross the mirror maze, make peace with the boy in the glass and pick the one true mirror. The true mirror refuses to open until every one of these is finished, and it is a different mirror in each save.
 - **Side quests:** the Gin & Tonic Incident, the star lamps, photo-bombing, glooms, hidden medallions and high scores.
-- **Two bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors.
+- **Three bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors. Out on the lake is the Glub, an enormous fish who eats lanterns because he is afraid of the dark.
 - **Ground slam:** bursts star crates, flattens spiky glooms, and a jump right after it goes extra high.
 - **Medals:** bronze, silver and gold for all thirteen games and four races.
 - **Races:** Swift the snail times four courses near the main plaza: a dash round the park, a run over the rooftops, the Cloudtop Isles, and a glide from the Sky Perch. The boy from the mirror runs them too and gets faster each time he loses. Swift also hands over the balloon.
-- **Music:** a tune for every corner of the park, plus ten hidden records and nine earned ones for the jukebox in Petey's bag.
+- **Music:** a tune for every corner of the park, plus ten hidden records and eleven earned ones for the jukebox in Petey's bag.
 - **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
 - **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a beam-and-mirror puzzle and a rhythm game on the main stage.
-- **Other worlds:** the Cloudtop Isles and three mirror rooms.
+- **Other worlds:** the Cloudtop Isles, the Night Lake and three mirror rooms.
 
 ## Code map
 

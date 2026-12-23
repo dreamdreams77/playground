@@ -6,7 +6,7 @@ import { damp, dampAngle, clamp } from '../core/util.js';
 
 let geo, mats, spikes, spring; const tinted = {};
 /** Body colours at the feet and at the ears. */
-const TINT = { gloom: [[0.09, 0.03, 0.2], [0.25, 0.08, 0.6]], hopper: [[0.02, 0.12, 0.16], [0.08, 0.55, 0.5]], spiky: [[0.2, 0.03, 0.05], [0.62, 0.08, 0.14]], gold: [[0.55, 0.2, 0.02], [1.5, 0.95, 0.2]] };
+const TINT = { gloom: [[0.09, 0.03, 0.2], [0.25, 0.08, 0.6]], hopper: [[0.02, 0.12, 0.16], [0.08, 0.55, 0.5]], spiky: [[0.2, 0.03, 0.05], [0.62, 0.08, 0.14]], gold: [[0.55, 0.2, 0.02], [1.5, 0.95, 0.2]], smidge: [[0.2, 0.08, 0.5], [0.72, 0.42, 1.1]] };
 const paint = (kind) => { if (tinted[kind]) return tinted[kind]; const g = geo.clone(), p = g.attributes.position, [a, b] = TINT[kind], c = []; for (let i = 0; i < p.count; i++) { const t = clamp(p.getY(i)); c.push(...a.map((v, k) => v + (b[k] - v) * t)); } g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); return (tinted[kind] = g); };
 const part = (make) => { const b = new Builder({ phys: null, lights: [], atlas: null }, 'part'), g = new THREE.Group(); make(b); b.finish(g); return g; };
 export function gloom(kind = 'gloom') {

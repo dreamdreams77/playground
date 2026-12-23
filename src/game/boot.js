@@ -32,6 +32,9 @@ import { buildRaces } from './races.js';
 import { buildDaily } from './daily.js';
 import { buildFestival } from './festival.js';
 import { buildCompany } from './company.js';
+import { buildLake } from '../world/lake.js';
+import { buildLakeStory } from './lake.js';
+import { buildPet } from './pet.js';
 import { Save } from '../core/save.js';
 
 export async function boot(canvas, progress) {
@@ -39,8 +42,8 @@ export async function boot(canvas, progress) {
   await progress(0.12, 'Waking up Petey'); G.makePlayer();
   await progress(0.25, 'Winding the carousel'); G.park = reg(buildPark(G));
   await progress(0.55, 'Inflating the Cloudtop Isles'); reg(buildIsles(G));
-  await progress(0.66, 'Polishing the mirrors'); reg(buildMaze(G)); await progress(0.74, 'Hiding the shards'); reg(buildRoomA(G)); reg(buildRoomB(G)); reg(buildRoomC(G)); await progress(0.78, 'Asking the Hush to wait'); reg(buildQuiet(G)); reg(buildGlass(G));
-  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildYetep(G); buildPhoto(G); G.medals = new Medals(G); buildCrates(G); buildRecords(G).place(); buildEvents(G); buildRaces(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); buildDance(G); buildFishing(G); buildDaily(G); G.wardrobe = new Wardrobe(G); { const FEEL = { hurt: [70, 40, 70], boom: 60, stomp: 25, bounce: 18, crack: 35, bonk: 45, ticket: [30, 40, 60], quest: [25, 40, 25], ach: 30, glass: 40 }; G.audio.onSfx = (n) => FEEL[n] && G.started && G.buzz(FEEL[n]); } G.items.build(G.regions.maze);
+  await progress(0.66, 'Polishing the mirrors'); reg(buildMaze(G)); await progress(0.74, 'Hiding the shards'); reg(buildRoomA(G)); reg(buildRoomB(G)); reg(buildRoomC(G)); await progress(0.78, 'Asking the Hush to wait'); reg(buildQuiet(G)); reg(buildGlass(G)); reg(buildLake(G));
+  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildHush(G); buildYetep(G); buildPhoto(G); G.medals = new Medals(G); buildCrates(G); buildRecords(G).place(); buildLakeStory(G); buildPet(G); buildEvents(G); buildRaces(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildSkyDrop(G); buildKitchen(G); buildBackstage(G); buildConcert(G); buildDance(G); buildFishing(G); buildDaily(G); G.wardrobe = new Wardrobe(G); { const FEEL = { hurt: [70, 40, 70], boom: 60, stomp: 25, bounce: 18, crack: 35, bonk: 45, ticket: [30, 40, 60], quest: [25, 40, 25], ach: 30, glass: 40 }; G.audio.onSfx = (n) => FEEL[n] && G.started && G.buzz(FEEL[n]); } G.items.build(G.regions.maze); G.items.build(G.regions.lake);
   for (const id in SOLIDS) for (const [x, z, w, d, y0, y1] of SOLIDS[id]) G.phys.box(x + G.regions[id].ox, y0, z, w, y1 - y0, d, 0, { cam: false, baked: true });
   buildFestival(G); buildCompany(G); G.story.apply(); G.refresh(); G.player.hp = G.player.maxHp; G.applySettings(); await progress(0.95, 'Taking portraits'); G.region = G.park; portraits(G); G.region = null; G.festival.begin();
   G.enter('park'); G.audio.want = {}; G.engine.adapt = ((f) => (dt) => G.mode !== 'title' && f.call(G.engine, dt))(G.engine.adapt); title(G); G.engine.fx.fade = 0; G.step(); G.view(0); await progress(1);
@@ -49,7 +52,7 @@ export async function boot(canvas, progress) {
 /** Portraits for the interface are photographed from the real models. */
 function portraits(G) {
   const shot = (key, obj, y, z, bg, yaw = 0.25) => G.ui.portrait(key, picture(G, obj, { y, z, bg, yaw }).toDataURL());
-  const N = G.story.npcs; G.player.actor.update(0.016); shot('petey', G.player.actor.group, G.player.actor.height * 0.72, 2.3, 0x5a2ab0); shot('gus', N.gus.group, N.gus.height * 0.78, 2.5, 0x1f6a4a); shot('bop', N.bop.group, 0.95, 3.3, 0xc0508a); const V = G.park.refs.vesper.parent; shot('vesper', V, 1.9, 3.2, 0x2a1a6a); const B = G.park.refs.stage.band; ['riot', 'fuzz', 'low', 'crash'].forEach((k, i) => shot(k, B[i].group, B[i].height * 0.8, 2.7, [0x8a1f6a, 0x1f6a7a, 0x8a5a1a, 0x5a2a8a][i])); G.yetep.npc.update(0.016); shot('yetep', G.yetep.npc.group, G.yetep.npc.height * 0.72, 2.3, 0xd8a02a, -0.25); shot('swift', G.race.world.swift, 1.52, 3.9, 0x1f5aa0, 0.15);
+  const N = G.story.npcs; G.player.actor.update(0.016); shot('petey', G.player.actor.group, G.player.actor.height * 0.72, 2.3, 0x5a2ab0); shot('gus', N.gus.group, N.gus.height * 0.78, 2.5, 0x1f6a4a); shot('bop', N.bop.group, 0.95, 3.3, 0xc0508a); const V = G.park.refs.vesper.parent; shot('vesper', V, 1.9, 3.2, 0x2a1a6a); const B = G.park.refs.stage.band; ['riot', 'fuzz', 'low', 'crash'].forEach((k, i) => shot(k, B[i].group, B[i].height * 0.8, 2.7, [0x8a1f6a, 0x1f6a7a, 0x8a5a1a, 0x5a2a8a][i])); G.yetep.npc.update(0.016); shot('yetep', G.yetep.npc.group, G.yetep.npc.height * 0.72, 2.3, 0xd8a02a, -0.25); { const m = G.glub.model; m.jaw.rotation.x = 0.35; const q = G.glub.g.rotation.clone(); shot('glub', G.glub.g, 1.0, 13, 0x1a3a7a, 0.3); G.glub.g.rotation.copy(q); } shot('wick', G.lake.wick.group, G.lake.wick.height * 0.78, 2.5, 0x1f4a7a); G.ui.portrait('smidge', G.pet.portrait()); shot('swift', G.race.world.swift, 1.52, 3.9, 0x1f5aa0, 0.15);
 }
 /** Title screen over the living park. */
 function title(G) {

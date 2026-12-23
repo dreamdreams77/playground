@@ -25,7 +25,7 @@ export const QUESTS = {
   party: { xp: 60, coins: 40, title: 'The Guest of Honour', desc: 'Petey is back in the real festival, it is still golden hour, and every single person here can see him.', done: 'Everybody at the festival knows the name on the wristbands.', hint: 'First, get home.', all: true, steps: [{ id: 'gin', text: 'Order a gin & tonic from Gus. Again.' }, { id: 'bands', text: 'Swap friendship wristbands', n: 8 }, { id: 'photo', text: 'Take a proper photo with Dot and Mo at Star Snaps' }, { id: 'show', text: 'Meet Dot and Mo at the stage for the encore' }] },
 };
 /** Quests that only make sense in one of the two festivals. */
-export const WORLD = { party: 'real', gin: 'dusk', lamps: 'dusk', photo: 'dusk', glooms: 'dusk', hush: 'dusk' };
+export const WORLD = { party: 'real', gin: 'dusk', lamps: 'dusk', photo: 'dusk', glooms: 'dusk', hush: 'dusk', yetep: 'dusk', records: 'dusk' };
 export const ORDER = ['invisible', 'tickets', 'carnival', 'arcade', 'mascot', 'backstage', 'concert', 'hush', 'whispers', 'maze', 'yetep', 'home', 'gin', 'order', 'lamps', 'photo', 'drop', 'daredevil', 'legend', 'starcoins', 'glooms', 'records', 'party'];
 /** Everything the true mirror insists on before it will open. */
 export const MANDATORY = ['invisible', 'tickets', 'carnival', 'arcade', 'mascot', 'backstage', 'concert', 'hush', 'whispers', 'maze', 'yetep'];

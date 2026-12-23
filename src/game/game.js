@@ -28,7 +28,7 @@ const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
 export class Game {
   constructor(canvas) {
     this.engine = new Engine(canvas); this.phys = new Physics(); this.input = new Input(canvas); this.audio = new Audio(); this.bus = new Bus(); this.clock = new Clock(); this.fx = new Particles(this.engine.scene);
-    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', gentle: false, big: false, buzz: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) };
+    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', season: 'auto', gentle: false, big: false, buzz: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) };
     this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = [];
     const force = new URLSearchParams(location.search).get('quality'); if (['low', 'medium', 'high'].includes(force)) this.settings.quality = force;
     this.quality(); detail.low = this.engine.qName === 'low'; this.ui = new UI(this); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
@@ -47,7 +47,7 @@ export class Game {
   addCoins(n) { this.state.coins += n; if (n > 0) this.state.stats.coins += n; this.ui.hud(); }
   ach(id) { if (this.state.ach[id]) return; this.state.ach[id] = 1; this.audio.sfx('ach'); this.ui.toast('Award: ' + ACH[id][0], ACH[id][1], 'cup'); this.save(); }
   buy(it) {
-    const s = this.state; if (it.gift && !s.up[it.id]) return false; if (s.up[it.id]) { if (it.slot) { s[it.slot] = s[it.slot] === it.id ? null : it.id; this.audio.sfx('ui'); this.refresh(); this.save(); return true; } return false; }
+    const s = this.state; if ((it.gift || it.prize) && !s.up[it.id]) return false; if (s.up[it.id]) { if (it.slot) { s[it.slot] = s[it.slot] === it.id ? null : it.id; this.audio.sfx('ui'); this.refresh(); this.save(); return true; } return false; }
     if (s.coins < it.cost) { this.audio.sfx('no'); this.ui.toast('Not enough coins', `${it.name} costs ${it.cost}. Coins respawn in nobody’s pockets, so go and find some.`, 'coin'); return false; } s.up[it.id] = 1; if (it.slot) s[it.slot] = it.id; this.addCoins(-it.cost); this.audio.sfx('gate'); this.refresh(); if (it.id.startsWith('heart')) this.player.hp = this.player.maxHp; this.ach('shop'); this.ui.hud(); this.save(); return true;
   }
   /** Recompute everything derived from upgrades. */

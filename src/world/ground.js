@@ -10,6 +10,7 @@ export function makeGround(region, paint, { grass = 0x3a8a58, N = 1024 } = {}) {
   m.userData.uniforms = { uZone: { value: zone }, uZB: { value: new THREE.Vector4(x0, z0, 1 / W, 1 / D) }, uGrass: { value: new THREE.Color(grass) } }; m.userData.fragHead = 'uniform sampler2D uZone;uniform vec4 uZB;uniform vec3 uGrass;float gMask;';
   festivalize(m, { rim: 0, paint: 0, key: 'ground', lm: 1.0,
     cfrag: `{vec4 z=texture2D(uZone,(vWP.xz+(vn(vWP*1.3)-.5)*.9-uZB.xy)*uZB.zw);gMask=smoothstep(.35,.6,z.a);vec3 st=diffuseColor.rgb*z.rgb/max(z.a,.01)*(.82+.4*vn(vWP*.23));float gn=vn(vWP*2.3)*.5+vn(vWP*9.)*.5;vec3 gr=uGrass*(.35+.8*gn)*(.7+.6*vn(vWP*.17));diffuseColor.rgb=mix(gr,st,gMask);}`,
+    sfrag: 'up=smoothstep(sh-.75,sh-.3,vWP.y)*uSn.x*mix(1.,smoothstep(.62,.7,fl*.8+a*.22),uSn.y);up*=mix(1.,mix(smoothstep(.42,.62,a*.6+b*.25+vn(vWP*.35)*.35),.7,uSn.y),gMask);',
     rfrag: 'roughnessFactor=mix(.96,roughnessFactor,gMask);', nfrag: 'normal=normalize(mix(nonPerturbedNormal,normal,gMask));' });
   const geo = new THREE.PlaneGeometry(W, D); geo.rotateX(-Math.PI / 2); geo.translate((x0 + x1) / 2, 0, (z0 + z1) / 2); const uv = geo.attributes.uv, po = geo.attributes.position; for (let i = 0; i < uv.count; i++) uv.setXY(i, po.getX(i) / 6.2, po.getZ(i) / 6.2);
   const me = new THREE.Mesh(geo, m); me.receiveShadow = true; region.add(me); region.phys.floor(x0, z0, x1, z1, 0); return c;

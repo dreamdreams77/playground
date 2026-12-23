@@ -13,19 +13,28 @@ export const U = {
   uDC: { value: [0, 1, 2, 3].map(() => new THREE.Color(0, 0, 0)) },
   uRim: { value: new THREE.Color(0x8a6bff) },
   uWind: { value: 1 },
+  /* whatever the season lets fall: amount, how patchy (0 even .. 1 flecks), colours, and a top-down map of roofs so it stays dry underneath */
+  uSn: { value: new THREE.Vector4(0, 0, 0, 0) }, uSnA: { value: new THREE.Color(1, 1, 1) }, uSnB: { value: new THREE.Color(1, 1, 1) }, uLeaf: { value: new THREE.Vector4(1, 1, 1, 0) }, uSky: { value: null }, uSkB: { value: new THREE.Vector4(0, 0, 1, 1) },
 };
 
 const HEAD = `
 varying vec3 vWP;
 uniform float uTime; uniform sampler2D uLM; uniform vec4 uLMB; uniform float uLMI;
 uniform vec4 uDL[4]; uniform vec3 uDC[4]; uniform vec3 uRim;
+uniform vec4 uSn; uniform vec3 uSnA,uSnB; uniform vec4 uLeaf; uniform sampler2D uSky; uniform vec4 uSkB;
 float h31(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
 float vn(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
  return mix(mix(mix(h31(i),h31(i+vec3(1,0,0)),f.x),mix(h31(i+vec3(0,1,0)),h31(i+vec3(1,1,0)),f.x),f.y),
  mix(mix(h31(i+vec3(0,0,1)),h31(i+vec3(1,0,1)),f.x),mix(h31(i+vec3(0,1,1)),h31(i+vec3(1,1,1)),f.x),f.y),f.z);}
 `;
 
-export function festivalize(m, { rim = 0.5, paint = 0.16, ao = false, lm = 1, vert = '', vertHead = '', frag = '', wrap = 0.35, key = '', cfrag = '', rfrag = '', nfrag = '' } = {}) {
+/** Settled snow, petals or leaves on everything that faces up and has open sky above it. */
+const settle = (k, extra) => `if(uSn.x>0.){vec3 sN=inverseTransformDirection(normal,viewMatrix);float sh=texture2D(uSky,(vWP.xz-uSkB.xy)*uSkB.zw).r;
+  float a=vn(vWP*1.7),b=vn(vWP*7.3);float up=smoothstep(.42,.78,sN.y+((a-.5)*.45+(b-.5)*.2)*(1.-uSn.y))*smoothstep(sh-.75,sh-.3,vWP.y)*uSn.x*${k};
+  float fl=vn(vec3(vWP.x,vWP.y*.4,vWP.z)*15.);up*=mix(1.,smoothstep(.62,.7,fl*.8+a*.22),uSn.y);${extra}
+  diffuseColor.rgb=mix(diffuseColor.rgb,mix(uSnA,uSnB,uSn.y>.5?step(.5,vn(vWP*4.3+9.)):b*.7),up);}`;
+
+export function festivalize(m, { rim = 0.5, paint = 0.16, ao = false, lm = 1, vert = '', vertHead = '', frag = '', wrap = 0.35, key = '', cfrag = '', rfrag = '', nfrag = '', snow = 1, sfrag = '' } = {}) {
   m.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, U, m.userData.uniforms || {});
     s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>\nvarying vec3 vWP;uniform float uTime;\n${vertHead}`)
@@ -42,7 +51,7 @@ export function festivalize(m, { rim = 0.5, paint = 0.16, ao = false, lm = 1, ve
         ${ao ? 'diffuseColor.rgb*=mix(.62,1.,smoothstep(-.1,1.5,vWP.y));' : ''}
         ${cfrag}`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>\n${rfrag}`)
-      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>\n${nfrag}`)
+      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>\n${nfrag}\n${snow ? settle(snow.toFixed(2), sfrag) : ''}`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
         {
           vec3 wN=inverseTransformDirection(normal,viewMatrix);
@@ -60,7 +69,7 @@ export function festivalize(m, { rim = 0.5, paint = 0.16, ao = false, lm = 1, ve
           ${frag}
         }`);
   };
-  m.customProgramCacheKey = () => ['fest', rim, paint, ao, lm, wrap, key].join('|');
+  m.customProgramCacheKey = () => ['fest', rim, paint, ao, lm, wrap, key, snow].join('|');
   return m;
 }
 
@@ -93,13 +102,13 @@ export function initMaterials(env) {
   M.matte = std({ roughness: 0.82, metalness: 0, ...e, envMapIntensity: 0.4 }, { ao: true });
   M.gloss = std({ roughness: 0.28, metalness: 0, ...e, envMapIntensity: 0.7 }, { rim: 0.6, paint: 0.06, ao: true });
   M.metal = std({ roughness: 0.3, metalness: 0.85, ...e, envMapIntensity: 1.25 }, { rim: 0.8, paint: 0.05 });
-  M.skin = std({ roughness: 0.62, metalness: 0, ...e, envMapIntensity: 0.5 }, { rim: 0.75, paint: 0, wrap: 0.55 });
+  M.skin = std({ roughness: 0.62, metalness: 0, ...e, envMapIntensity: 0.5 }, { rim: 0.75, paint: 0, wrap: 0.55, snow: 0 });
   M.glow = glowMat();
   M.sign = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, alphaTest: 0.35, side: THREE.DoubleSide });
   M.sign.color.setScalar(1.35);
-  M.glass = festivalize(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.08, metalness: 0.1, transparent: true, opacity: 0.35, ...e, envMapIntensity: 1.5, depthWrite: false }), { rim: 1.2, paint: 0, key: 'glass' });
+  M.glass = festivalize(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.08, metalness: 0.1, transparent: true, opacity: 0.35, ...e, envMapIntensity: 1.5, depthWrite: false }), { rim: 1.2, paint: 0, key: 'glass', snow: 0 });
   M.leaf = festivalize(new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), {
-    rim: 0.35, paint: 0.3, key: 'leaf', cfrag: 'float nq=length(vViewPosition);if(nq<3.4&&fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))))>smoothstep(1.4,3.4,nq))discard;diffuseColor.rgb*=1.25;', frag: 'totalEmissiveRadiance+=diffuseColor.rgb*vec3(.34,.26,.5);', vertHead: 'attribute float aSway;',
+    rim: 0.35, paint: 0.3, key: 'leaf', cfrag: 'float nq=length(vViewPosition);if(nq<3.4&&fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))))>smoothstep(1.4,3.4,nq))discard;diffuseColor.rgb=mix(diffuseColor.rgb*1.25,uLeaf.rgb*(.25+2.6*dot(diffuseColor.rgb,vec3(.3,.45,.25)))*(.8+.4*vn(vWP*.8)),uLeaf.a*smoothstep(.9,1.6,vWP.y));', frag: 'totalEmissiveRadiance+=diffuseColor.rgb*vec3(.34,.26,.5);', vertHead: 'attribute float aSway;',
     vert: `{vec3 ip=vec3(0.);
       #ifdef USE_INSTANCING
       ip=instanceMatrix[3].xyz;

@@ -15,7 +15,7 @@ let mat; export const crowdU = { ghost: { value: 1 } };
 function material() {
   if (mat) return mat; mat = new THREE.MeshLambertMaterial({ vertexColors: true }); mat.userData.uniforms = crowdU; mat.userData.fragHead = 'uniform float ghost;';
   const { sy, hy, sx } = geo('short').userData;
-  return festivalize(mat, { rim: 0.9, paint: 0, key: 'crowd', vertHead: `attribute vec4 aLimb;attribute float aTint;attribute vec3 iTop,iHair,iPant,iSkin;attribute vec4 iA;varying vec3 vT;
+  return festivalize(mat, { rim: 0.9, paint: 0, key: 'crowd', snow: 0, vertHead: `attribute vec4 aLimb;attribute float aTint;attribute vec3 iTop,iHair,iPant,iSkin;attribute vec4 iA;varying vec3 vT;
       vec3 rx(vec3 p,float py,float a){float c=cos(a),s=sin(a);p.y-=py;p=vec3(p.x,p.y*c-p.z*s,p.y*s+p.z*c);p.y+=py;return p;}
       vec3 rz(vec3 p,float px,float py,float a){float c=cos(a),s=sin(a);p.x-=px;p.y-=py;p=vec3(p.x*c-p.y*s,p.x*s+p.y*c,p.z);p.x+=px;p.y+=py;return p;}`,
     vert: `{float ph=iA.y,t=uTime*iA.z+ph;vec3 p=transformed;float SY=${sy.toFixed(3)},HY=${hy.toFixed(3)},SX=${sx.toFixed(3)};

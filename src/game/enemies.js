@@ -34,7 +34,7 @@ export class Enemies {
   revive(e) { e.dead = 0; e.g.visible = true; e.g.scale.setScalar(1); e.g.position.copy(e.home); e.body.vel.set(0, 0, 0); e.st = 'walk'; e.wait = 0.8; }
   update(dt) {
     const G = this.G, P = G.player; for (const e of this.list) {
-      if (e.R !== G.region || (G.realNow && e.R.id === 'park')) continue; if (e.when && !e.when()) { e.g.visible = false; e.idle = 1; continue; } if (e.idle) { e.idle = 0; this.revive(e); e.pause = 1.2; }
+      if (e.R !== G.region || G.mode === 'photo' || (G.realNow && e.R.id === 'park')) continue; if (e.when && !e.when()) { e.g.visible = false; e.idle = 1; continue; } if (e.idle) { e.idle = 0; this.revive(e); e.pause = 1.2; }
       if (e.dead > 0) { e.dead -= dt; e.g.scale.set(1.4, Math.max(0.01, e.g.scale.y * Math.exp(-dt * 16)), 1.4); if (e.dead < e.back - 0.4) e.g.visible = false; if (e.dead <= 0) this.revive(e); continue; }
       const p = e.g.position, dx = P.pos.x - p.x, dz = P.pos.z - p.z, d = Math.hypot(dx, dz), dy = P.pos.y - p.y; if (d > 45) continue; e.t += dt; const live = G.mode === 'play', hd = Math.hypot(P.pos.x - e.home.x, P.pos.z - e.home.z), v = e.body.vel;
       if (e.kind !== 'gold') { if (live && d < 6.5 && Math.abs(dy) < 2 && hd < e.rad + e.leash) { if (e.st !== 'chase') { e.st = 'chase'; e.pause = 0.45; if (e.kind !== 'hopper') v.y = 4; G.audio.sfx('blip', -8); } e.tx = P.pos.x; e.tz = P.pos.z; } else if (e.st === 'chase') { e.st = 'walk'; e.tx = e.home.x; e.tz = e.home.z; } }

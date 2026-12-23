@@ -32,13 +32,13 @@ export class Input {
   ndc(e) { const r = this.canvas.getBoundingClientRect(); return { x: ((e.clientX - r.left) / r.width) * 2 - 1, y: -((e.clientY - r.top) / r.height) * 2 + 1, px: e.clientX - r.left, py: e.clientY - r.top }; }
   down(e) {
     if (e.pointerType === 'touch' && !this.touch) this.setTouch(true);
-    Object.assign(this.ptr, this.ndc(e)); this.ptr.down = true;
+    Object.assign(this.ptr, this.ndc(e)); this.ptr.down = true; this.ptr.id = e.pointerId;
     if (this.mode !== 'play') { this.taps.push(this.ndc(e)); return; }
     if (e.button === 2) { this.press('roll'); this.held.roll = false; return; } if (e.pointerType === 'mouse') { try { const p = this.canvas.requestPointerLock?.(); p?.catch?.(() => {}); } catch { /* not allowed in this frame */ } }
     this.lookId = e.pointerId; this.lx = e.clientX; this.ly = e.clientY;
   }
   moveP(e) {
-    if (e.target === this.canvas || this.ptr.down) Object.assign(this.ptr, this.ndc(e));
+    if (this.ptr.down ? e.pointerId === this.ptr.id : e.target === this.canvas) Object.assign(this.ptr, this.ndc(e));
     if (this.mode !== 'play') return;
     let dx = 0, dy = 0, k = 0.0026;
     if (this.locked) { dx = e.movementX; dy = e.movementY; }
@@ -46,7 +46,7 @@ export class Input {
     else return;
     this.lookX += clamp(dx, -150, 150) * k * this.sens; this.lookY += clamp(dy, -150, 150) * k * this.sens * (this.invertY ? -1 : 1); if (dx || dy) this.lookIdle = 0;
   }
-  up(e) { if (e.pointerId === this.lookId) this.lookId = null; this.ptr.down = false; }
+  up(e) { if (e.pointerId === this.lookId) this.lookId = null; if (e.pointerId === this.ptr.id) this.ptr.down = false; }
   poll(dt) {
     this.lookIdle += dt;
     const pad = navigator.getGamepads?.()[0]; if (!pad) return;

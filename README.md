@@ -12,7 +12,7 @@ The [first trailer](media/petey-trailer.mp4) and the [Night Lake trailer](media/
 
 ## Play it
 
-**[Play in the browser](https://dreamdreams77.github.io/playground/)**, on a phone or a computer. Nothing to install.
+**[Play in the browser](https://dreamdreams77.github.io/playground/)**, on a phone or a computer. Nothing to install, but it can be: *Menu → Play it like an app* puts Petey on the home screen, where the game opens full screen and works without internet.
 
 To run it from the source:
 
@@ -52,6 +52,8 @@ npm run preview    # serves the built file
 
 **Smidge.** The smallest Gloom there is comes home with Petey from the lake. He walks where Petey walked, sniffs out star crates and records nobody has found yet and leads the way to them, digs up the odd coin, and owns up to ten very small hats. He learns five tricks as he grows fond of you, plays fetch for as long as you can throw, and fits through three doors that are as tall as Petey's knee: a pantry, a music box and the inside of an arcade machine, all played as Smidge.
 
+**Boo Manor.** The house with the big purple mouth, on the way to the Ferris wheel, is a ghost train. The cart wobbles, the lamp points where Petey steers, and the ghosts are a good deal more frightened than he is. Behind the last scare is Mumble, a ghost who has mislaid their BOO. Its three letters are somewhere indoors: up a staircase of flying books, past a family of portraits who can't stand fidgeting, and on top of an organ that needs air. Then the two of them ride again, and this time Mumble does the scaring.
+
 **The festival programme.** Madame Vesper hands every newcomer a programme that suggests one good thing at a time, with a piece of the map and a hint. It moves on by itself, and it does not mind being ignored.
 
 **The Festival Album.** Twelve visitors want a picture of something in particular: the whole big wheel, a gloom with somebody unimpressed, a star jump above the clouds. The viewfinder ticks things off as they line up, and the finished pictures fill an album in the bag.
@@ -64,6 +66,8 @@ npm run preview    # serves the built file
 
 **Comfort options**, all off until chosen in the menu: *Gentle* bosses (more warning, and only every second hit costs a heart), *Large* touch buttons, and *Vibration* on phones that support it.
 
+**Move your save.** *Menu → Your adventure on another device* turns the whole adventure into a code to copy or send. Paste it into the game on another phone or computer and everything is there: quests, coins, outfits, medals and records. Only album photos stay behind. The adventure that was there before is kept, and can be brought back with one button. Nothing is uploaded anywhere.
+
 The game saves by itself. Graphics quality is chosen automatically and can be changed in the menu; adding `?quality=low` (or `medium`, `high`) to the address forces it.
 
 ## What is in the park
@@ -72,14 +76,14 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 - **Side quests:** the Gin & Tonic Incident, the star lamps, photo-bombing, glooms, hidden medallions and high scores.
 - **Three bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors. Out on the lake is the Glub, an enormous fish who eats lanterns because he is afraid of the dark.
 - **Ground slam:** bursts star crates, flattens spiky glooms, and a jump right after it goes extra high.
-- **Medals:** bronze, silver and gold for all thirteen games and four races.
+- **Medals:** bronze, silver and gold for all fourteen games and four races.
 - **Races:** Swift the snail times four courses near the main plaza: a dash round the park, a run over the rooftops, the Cloudtop Isles, and a glide from the Sky Perch. The boy from the mirror runs them too and gets faster each time he loses. Swift also hands over the balloon.
-- **Music:** a tune for every corner of the park, plus ten hidden records and eleven earned ones for the jukebox in Petey's bag.
+- **Music:** a tune for every corner of the park, plus ten hidden records and twelve earned ones for the jukebox in Petey's bag.
 - **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
-- **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a beam-and-mirror puzzle and a rhythm game on the main stage.
-- **Other worlds:** the Cloudtop Isles, the Night Lake and three mirror rooms.
+- **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a ghost train, a beam-and-mirror puzzle and a rhythm game on the main stage.
+- **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor and three mirror rooms.
 
 ## Code map
 
@@ -103,6 +107,9 @@ node tests/reach.mjs park isles   # can every pickup be reached?
 node tests/solid.mjs              # is everything that looks solid also solid? (--bake park isles maze fills gaps)
 node tests/comfort.mjs           # comfort options, and outfits kept in saves old and new
 node tests/codes.mjs             # race codes: exact both ways, damaged ones refused
+node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
+node tests/saves.mjs             # save codes: nothing lost, damaged ones refused (--built: also without internet)
+node tests/art.mjs               # draws the picture for shared links and the app icons again
 node tests/record.mjs             # record the rival's race runs again, after changing a course
 ```
 

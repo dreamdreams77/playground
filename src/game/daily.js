@@ -13,7 +13,7 @@ const POOL = [
   { id: 'bricks', of: [1300, 2400, 100], text: 'Score # at Brick Nation' }, { id: 'comet', of: [1500, 2500, 100], text: 'Score # at Comet Caper' }, { id: 'echo', of: [7, 9, 1], text: 'Reach round # in Echo Lights' }, { id: 'fish', of: [14, 22, 2], text: 'Score # at Gone Fishing' },
 ].map((q) => ({ ...q, slot: 0 })).concat([
   { id: 'coaster', of: [28, 44, 4], text: 'Catch # stars on the Comet Coaster' }, { id: 'drop', of: [30, 40, 2], text: 'Catch # stars in one Sky Drop' }, { id: 'cook', of: [8, 11, 1], text: 'Serve # customers at Cosmic Burger' }, { id: 'show', of: [60, 75, 5], text: 'Score #% playing Mirror Mirror' },
-  { id: 'dance', of: [60, 80, 5], text: 'Score # at Star Step' },
+  { id: 'dance', of: [60, 80, 5], text: 'Score # at Star Step' }, { id: 'haunt', of: [70, 110, 10], text: 'Score # on the Ghost Train' },
   { id: 'race_dash', of: [4700, 5600, 100], text: 'Finish Festival Dash in # seconds or less' }, { id: 'race_roofs', of: [3500, 4400, 100], text: 'Finish Rooftop Run in # seconds or less' }, { id: 'race_isles', of: [5000, 6200, 100], text: 'Finish Cloudtop Dash in # seconds or less' }, { id: 'race_glide', of: [4200, 4900, 100], text: 'Finish Moonlight Glide in # seconds or less' },
 ].map((q) => ({ ...q, slot: 1 })), [
   { id: 'stomp', of: [4, 8, 1], text: 'Bounce on # glooms' }, { id: 'coins', of: [15, 30, 5], text: 'Collect # coins' }, { id: 'walljump', of: [5, 10, 1], text: 'Kick off a wall # times' }, { id: 'dive', of: [8, 14, 2], text: 'Dive # times' }, { id: 'pound', of: [6, 12, 2], text: 'Slam the ground # times' },

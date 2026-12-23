@@ -46,7 +46,13 @@ npm run preview    # serves the built file
 
 **The Night Lake.** West of the fishing pool hangs a mirror that ripples. Behind it is a lake with nobody on it and the whole real festival shining up out of the water. Wick the lamplighter lends out a swan to pedal, and there are four lanterns to light: across lily pads that sink, up a mast, inside a cage that opens to three bells, and in a nest of glooms. Then something under the old bandstand wakes up.
 
-**Smidge.** The smallest Gloom there is comes home with Petey from the lake. He walks where Petey walked, sniffs out star crates and records nobody has found yet and leads the way to them, digs up the odd coin, and owns up to nine very small hats.
+**Smidge.** The smallest Gloom there is comes home with Petey from the lake. He walks where Petey walked, sniffs out star crates and records nobody has found yet and leads the way to them, digs up the odd coin, and owns up to ten very small hats. He learns five tricks as he grows fond of you, plays fetch for as long as you can throw, and fits through three doors that are as tall as Petey's knee: a pantry, a music box and the inside of an arcade machine, all played as Smidge.
+
+**The festival programme.** Madame Vesper hands every newcomer a programme that suggests one good thing at a time, with a piece of the map and a hint. It moves on by itself, and it does not mind being ignored.
+
+**The Festival Album.** Twelve visitors want a picture of something in particular: the whole big wheel, a gloom with somebody unimpressed, a star jump above the clouds. The viewfinder ticks things off as they line up, and the finished pictures fill an album in the bag.
+
+**One Last Night.** When both festivals and the lake are at peace, Wick sends a slightly damp note. Invite everybody Petey met, in both worlds, to the bandstand on the Night Lake, light five rockets, and squeeze into one last picture. A bell on the pier brings them all back.
 
 **Rematches.** Shush, Yetep and the Glub can all be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.
 

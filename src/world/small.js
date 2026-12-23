@@ -24,7 +24,7 @@ function room(G, id, ox, mood, len) {
   const mover = (g, shape, f, o = {}) => { const [x, y, z, a = 0] = f(0), c = G.phys.add(new Collider({ ...shape, x: ox + x, z, y0: y - (o.h || 0.4), y1: y, moving: true, cam: false, ...o })), m = { g, c, f, o }; R.movers.push(m); return m; };
   R.tick((dt, t) => { for (const m of R.movers) { const [x, y, z, a = 0] = m.f(t, dt, m); m.c.pose(ox + x, y, z, a); m.g.position.set(ox + x, y, z); m.g.rotation.y = a; } });
   const goal = (x, y, z, c, fn) => { const g = mk(fn); g.position.set(ox + x, y + 1.0, z); const s = glowSprite(c, 4.2, 0.6); s.position.set(ox + x, y + 1.0, z); R.add(s); R.goal = { x: ox + x, y, z, g, s }; R.tick((dt, t) => { g.position.y = y + 1.05 + Math.sin(t * 2) * 0.12; g.rotation.y = t * 1.2; }); };
-  /* the way out */ tinyDoor(b, 0, 0, 4.4, Math.PI, 3.1, mood.door); b.solid(0, 0, 4.7, 20, 30, 0.6); return { R, b, mk, mover, goal, ox };
+  /* the way out */ tinyDoor(b, 0, 0, 4.4, Math.PI, 3.1, mood.door); b.solid(0, 0, 4.7, 20, 30, 0.6); b.solidCyl(-1.24, 0, 4.12, 0.26, 0.8, { cam: false }); return { R, b, mk, mover, goal, ox };
 }
 const wrapUp = (R, b) => { b.finish(R.group); R.bake(); return R; };
 
@@ -39,7 +39,7 @@ export function buildSmallA(G) {
   for (const [x, y, z, c] of [[-11.5, 13.6, -8, PAL.red], [11.8, 13.6, -16, PAL.teal], [-11.6, 13.6, -28, PAL.blue], [11.6, 13.6, -36, PAL.orange]]) { b.cyl(x, y, z, 1.9, 4, c, { mat: 'metal', seg: 22 }); for (const h of [0.1, 3.8]) b.torus(x, y + h, z, 1.92, 0.12, 0xe8e8f0, { mat: 'metal', rx: Math.PI / 2, seg: 22 }); b.star(x, y + 2, z + 1.92, 0.9, 0xffffff, { t: 0.1 }); }
   b.light(0, 2, 12, 0xffd0a0, 1); b.light(0, -20, 14, 0xffc890, 1); b.light(0, -38, 14, 0xffc890, 1); b.light(0, -52, 14, 0xffe0a0, 1.2);
   /* a chopping board to start from */
-  b.box(0, -0.5, 1.2, 8.4, 0.5, 7.4, 0xd89a5a, { col: { cam: false } }); b.box(0, -0.52, 1.2, 8.7, 0.3, 7.7, 0x9a5a34); b.sign('PLEASE DO NOT\nEAT THE FLOOR', -3.3, 1.5, -1.7, 1.3, { px: 54, yaw: 0.3, bg: '#8a2a1f' }); b.rod([-3.3, 0, -1.75], [-3.3, 1, -1.75], 0.08, 0xf0d0a0);
+  b.box(0, -0.5, 1.2, 8.4, 0.5, 7.4, 0xd89a5a, { col: { cam: false } }); b.box(0, -0.52, 1.2, 8.7, 0.3, 7.7, 0x9a5a34); b.sign('PLEASE DO NOT\nEAT THE FLOOR', -3.3, 1.5, -1.7, 1.3, { px: 54, yaw: 0.3, bg: '#8a2a1f' }); b.solid(-3.3, 0.85, -1.7, 2.8, 1.3, 0.16, { yaw: 0.3, cam: false }); b.rod([-3.3, 0, -1.75], [-3.3, 1, -1.75], 0.08, 0xf0d0a0);
   const biscuit = (x, y, z, r = 1.55) => { b.cyl(x, y - 0.42, z, r, 0.42, 0xd89048, { r2: r * 0.95, seg: 26, c2: 0x9a5a28 }); for (let i = 0; i < 12; i++) { const a = i * 2.4, q = r * 0.82 * Math.sqrt((i + 0.6) / 12); b.sph(x + Math.sin(a) * q, y, z + Math.cos(a) * q, 0.13, 0x4a2414, { s: [1, 0.55, 1], seg: 8, mat: 'gloss' }); } b.solidCyl(x, y - 0.42, z, r, 0.42, { cam: false }); };
   biscuit(-1.4, 0.4, -5.2); biscuit(1.6, 0.9, -8.9);
   const sugar = (x, y, z, w = 1.9) => { b.box(x, y - w, z, w, w, w, 0xffffff, { c2: 0xd8e0f8, bevel: 0.12, col: { cam: false } }); b.box(x, y - w * 2.4, z, w * 0.8, w * 1.4, w * 0.8, 0xe8ecfa, { bevel: 0.12 }); }; sugar(-1.0, 1.7, -12.3); sugar(-3.9, 2.6, -14.4);
@@ -47,7 +47,7 @@ export function buildSmallA(G) {
   const jelly = (x, y, z, c, v) => { const g = mk((q) => { q.cyl(0, -1.1, 0, 1.75, 1.1, c, { mat: 'gloss', r2: 1.45, seg: 26 }); for (let i = 0; i < 10; i++) { const a = (i / 10) * TAU; q.sph(Math.sin(a) * 1.55, -0.6, Math.cos(a) * 1.55, 0.36, c, { mat: 'gloss', s: [1, 1.6, 1], seg: 10 }); } q.sph(0, 0, 0, 1.4, c, { mat: 'gloss', s: [1, 0.16, 1], seg: 20 }); q.cyl(0, -1.35, 0, 2.2, 0.25, 0xffffff, { mat: 'gloss', seg: 28 }); q.sph(0, 0.2, 0, 0.26, 0xe02040, { mat: 'gloss', seg: 12 }); }); g.position.set(ox + x, y, z); let w = 0; R.tick((dt) => { w = Math.max(0, w - dt * 1.3); const k = Math.sin(w * 26) * w * 0.28; g.scale.set(1 + k * 0.6, 1 - k, 1 + k * 0.6); }); b.solidCyl(x, y - 1.3, z, 1.75, 1.3, { cam: false, unsafe: true, bounce: v, onLand: () => { w = 1; G.audio.sfx('slurp', -4); } }); return { x: ox + x, y, z }; };
   const j1 = jelly(-1.2, 2.4, -18, 0xff4f8a, 15.5);
   /* the cheese board */
-  b.box(0, 4.7, -24, 8, 0.5, 5.4, 0xb87a48, { col: { cam: false } }); { const P = [], Y = 0xffce3a; b.at(-2.2, 5.2, -24.4, 0.5, () => { b.cyl(0, 0, 0, 2.0, 1.5, Y, { seg: 3, c2: 0xf0a020 }); for (const [x, y, z, r] of [[0.3, 0.9, 0.95, 0.3], [-0.6, 0.5, 0.95, 0.22], [0.9, 0.4, 0.92, 0.18], [0.1, 1.5, 0.1, 0.3], [-0.5, 1.5, -0.5, 0.2]]) b.sph(x, y, z, r, 0xc87a10, { seg: 10 }); }); b.solidCyl(-2.2, 5.2, -24.4, 1.35, 1.5, { cam: false }); }
+  b.box(0, 4.7, -24, 8, 0.5, 5.4, 0xb87a48, { col: { cam: false } }); { const P = [], Y = 0xffce3a; b.at(-2.2, 5.2, -24.4, 0.5, () => { b.cyl(0, 0, 0, 2.0, 1.5, Y, { seg: 3, c2: 0xf0a020 }); for (const [x, y, z, r] of [[0.3, 0.9, 0.95, 0.3], [-0.6, 0.5, 0.95, 0.22], [0.9, 0.4, 0.92, 0.18], [0.1, 1.5, 0.1, 0.3], [-0.5, 1.5, -0.5, 0.2]]) b.sph(x, y, z, r, 0xc87a10, { seg: 10 }); }); b.solidCyl(-2.2, 5.2, -24.4, 1.35, 1.5, { cam: false }); for (const [x, z] of [[-1.4, -25.8], [-1.4, -23]]) b.solidCyl(x, 5.2, z, 0.35, 1.5, { cam: false }); }
   /* a spoon for a bridge */
   b.box(1.6, 4.86, -31.2, 0.95, 0.34, 9.4, 0xe4e8f4, { mat: 'metal', col: { cam: false } }); b.sph(1.6, 5.0, -37.4, 1.7, 0xe4e8f4, { mat: 'metal', s: [1, 0.14, 1.35], seg: 24 }); b.solidCyl(1.6, 4.86, -37.2, 1.55, 0.34, { cam: false });
   /* lids adrift on the soup */

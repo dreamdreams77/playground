@@ -41,7 +41,7 @@ export class Crowd {
       L.forEach((p, i) => { c.set(p.top || r.pick(TOP)); T.setXYZ(i, c.r, c.g, c.b); c.set(r.pick(HAIR)); H.setXYZ(i, c.r, c.g, c.b); c.set(r.pick(PANT)); P.setXYZ(i, c.r, c.g, c.b); c.set(r.pick(SKIN)); S.setXYZ(i, c.r, c.g, c.b); A.setXYZW(i, p.mode || 0, p.ph ?? r() * 6.28, p.sp ?? 7, 0); p.s ||= r.range(0.98, 1.2); p.mesh = null; });
       const me = new THREE.InstancedMesh(g, m, L.length); me.castShadow = false; me.receiveShadow = false; me.userData = { L, A }; L.forEach((p, i) => { p.mesh = me; p.i = i; this.place(p); }); me.frustumCulled = false; this.meshes.push(me); this.group.add(me);
     }
-    Crowd.all.push(this); this.o = null; this.list = list; this.walk = list.filter((p) => p.path);
+    Crowd.pace ??= 1; Crowd.all.push(this); this.o = null; this.list = list; this.walk = list.filter((p) => p.path);
   }
   place(p) { const o = (Crowd.o ||= new THREE.Object3D()); o.position.set(p.x, p.y || 0, p.z); o.rotation.y = p.r || 0; const near = (k) => k && (p.x - k.x) ** 2 + (p.z - k.z) ** 2 < k.r * k.r; o.scale.setScalar(near(this.keep) || near(this.hole) ? 0 : p.s); o.updateMatrix(); p.mesh.setMatrixAt(p.i, o.matrix); }
   /** Keep a spot free of people while a scene is being filmed there (null puts everyone back). */
@@ -58,7 +58,7 @@ export class Crowd {
   }
   setMode(p, m, t = 0) { p.mesh.userData.A.setX(p.i, m); p.mesh.userData.A.setW(p.i, t); p.mesh.userData.A.needsUpdate = true; }
   update(dt) {
-    if (!this.walk.length) return; for (const p of this.walk) { if (p.hold) continue; const n = p.path[p.w], dx = n[0] + (p.ox || 0) - p.x, dz = n[1] + (p.oz || 0) - p.z, d = Math.hypot(dx, dz); if (d < 0.6) { p.w = (p.w + 1) % p.path.length; continue; } const v = p.v * dt; p.x += dx / d * v; p.z += dz / d * v; const a = Math.atan2(dx, dz); let q = a - p.r; while (q > Math.PI) q -= TAU; while (q < -Math.PI) q += TAU; p.r += q * Math.min(1, dt * 5); this.place(p); } for (const m of this.meshes) m.instanceMatrix.needsUpdate = true;
+    if (!this.walk.length) return; for (const p of this.walk) { if (p.hold) continue; const n = p.path[p.w], dx = n[0] + (p.ox || 0) - p.x, dz = n[1] + (p.oz || 0) - p.z, d = Math.hypot(dx, dz); if (d < 0.6) { p.w = (p.w + 1) % p.path.length; continue; } const v = p.v * dt * Crowd.pace; p.x += dx / d * v; p.z += dz / d * v; const a = Math.atan2(dx, dz); let q = a - p.r; while (q > Math.PI) q -= TAU; while (q < -Math.PI) q += TAU; p.r += q * Math.min(1, dt * 5); this.place(p); } for (const m of this.meshes) m.instanceMatrix.needsUpdate = true;
   }
 }
 export function walkers(routes, n, seed = 9) { const r = rng(seed), out = []; for (let i = 0; i < n; i++) { const p = r.pick(routes), w = r.int(0, p.length - 1), nx = (w + 1) % p.length, t = r(), v = r.range(1, 1.7), rev = r() < 0.5, path = rev ? [...p].reverse() : p, a = path[w], b = path[nx]; out.push({ path, w: nx, x: a[0] + (b[0] - a[0]) * t, z: a[1] + (b[1] - a[1]) * t, ox: r.range(-1.6, 1.6), oz: r.range(-1.6, 1.6), r: 0, v, mode: 1, sp: v * 5.2 }); } return out; }

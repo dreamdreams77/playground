@@ -6,7 +6,9 @@ Everything is made in code: the models, textures, music and sound effects. There
 
 [![Watch the trailer](media/trailer-poster.jpg)](media/petey-trailer.mp4)
 
-The [one-minute trailer](media/petey-trailer.mp4) is filmed entirely in the game.
+[![Watch the Night Lake trailer](media/night-lake-poster.jpg)](media/petey-night-lake.mp4)
+
+The [first trailer](media/petey-trailer.mp4) and the [Night Lake trailer](media/petey-night-lake.mp4) are filmed entirely in the game.
 
 ## Play it
 

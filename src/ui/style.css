@@ -135,6 +135,8 @@ body.boss #pt,body.boss #pc,body.boss #bc{display:none}
 @media (max-height:460px){.doll canvas{max-height:36vh}.doll b{margin-top:4px;font-size:17px}.doll p{margin-bottom:5px;font-size:13.5px}}
 
 #td{width:72px;height:72px;right:calc(36px + var(--sa-r));bottom:calc(144px + var(--sa-b));background:linear-gradient(#7ad8ff,#2a7ae0);font-size:17px;transition:opacity .15s}#td.off{opacity:.4}
+#te{width:62px;height:62px;right:calc(128px + var(--sa-r));bottom:calc(176px + var(--sa-b));background:linear-gradient(#ff9ad8,#c02a9a);font-size:13px;transition:opacity .2s,transform .2s}#te.no{opacity:0;pointer-events:none;transform:scale(.6)}.big #te{width:80px;height:80px;font-size:17px;right:calc(158px + var(--sa-r));bottom:calc(196px + var(--sa-b))}
+@media (max-width:560px){#te{right:calc(36px + var(--sa-r));bottom:calc(144px + var(--sa-b))}.big #te{right:calc(150px + var(--sa-r));bottom:calc(232px + var(--sa-b))}}
 @media (max-width:560px){#td{right:calc(134px + var(--sa-r));bottom:calc(34px + var(--sa-b))}}
 
 #race{position:absolute;left:50%;top:calc(10px + var(--sa-t));transform:translateX(-50%);text-align:center;font:400 20px/1.1 'Lilita One';text-shadow:0 2px 0 #1c0f38,0 0 12px #000;pointer-events:none;z-index:2}.rt{display:flex;gap:12px;align-items:center;justify-content:center}.rt b{font-weight:400;font-size:44px;color:#ffe04a;min-width:120px;font-variant-numeric:tabular-nums}.rt .ib{pointer-events:auto}.rs{margin-top:4px;color:#fff;display:flex;gap:14px;justify-content:center}.rs i{font-style:normal;color:#ffb0a0}.rs i.good{color:#8affc0}

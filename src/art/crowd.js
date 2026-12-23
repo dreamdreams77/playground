@@ -21,6 +21,8 @@ function material() {
     vert: `{float ph=iA.y,t=uTime*iA.z+ph;vec3 p=transformed;float SY=${sy.toFixed(3)},HY=${hy.toFixed(3)},SX=${sx.toFixed(3)};
       if(iA.x<.5){float s=sin(uTime*1.3+ph);p.x+=s*.02*p.y;p=mix(p,rx(p,SY,-.9-.3*sin(uTime*.9+ph*2.)),aLimb.y*step(3.,ph));p=mix(p,rz(p,SX,SY,-.25),aLimb.x);p=mix(p,rz(p,-SX,SY,.25),aLimb.y);}
       else if(iA.x<1.5){float s=sin(t);p=mix(p,rx(p,HY,-s*.62),aLimb.z);p=mix(p,rx(p,HY,s*.62),aLimb.w);p=mix(p,rx(rz(p,SX,SY,-.25),SY,s*.55),aLimb.x);p=mix(p,rx(rz(p,-SX,SY,.25),SY,-s*.55),aLimb.y);p.y+=abs(cos(t))*.04;}
+      else if(iA.x>3.5){float k=smoothstep(0.,.3,uTime-iA.w);p.x+=sin(uTime*2.)*.03*p.y*k;p=mix(p,rz(p,SX,SY,-.25),aLimb.x);p=mix(p,rz(p,-SX,SY,.25-(2.75+.38*sin(uTime*9.))*k),aLimb.y);}
+      else if(iA.x>2.5){float k=smoothstep(0.,.45,uTime-iA.w),q=uTime*6.6+floor(ph)*3.1416,s=sin(q),c=abs(cos(q)),st=mod(floor(ph),3.);float la=st<.5?1.5+s*.9:st<1.5?2.5+.3*s:.7+.5*s,ra=st<.5?1.5-s*.9:st<1.5?.6-.4*s:.7-.5*s;p=mix(p,rx(p,HY,-max(s,0.)*.75*k),aLimb.z);p=mix(p,rx(p,HY,-max(-s,0.)*.75*k),aLimb.w);p=mix(p,rx(rz(p,SX,SY,la*k-.25*(1.-k)),SY,s*.35*k),aLimb.x);p=mix(p,rx(rz(p,-SX,SY,-ra*k+.25*(1.-k)),SY,-s*.35*k),aLimb.y);p.x+=s*.09*p.y*k;p.y+=c*.1*k;}
       else{float s=sin(t),up=step(2.,mod(ph,6.));float a=2.45+.25*s;p=mix(p,rz(p,SX,SY,a*step(3.,mod(ph,6.))+.2),aLimb.x);p=mix(p,rz(p,-SX,SY,-a*up-.2),aLimb.y);p.y+=abs(s)*.14*(.4+.6*up);p.x+=sin(t*.5)*.05*p.y;}
       transformed=p;}
       vT=aTint<.5?color:aTint<1.5?iTop:aTint<2.5?iPant:aTint<3.5?iHair*(.6+.8*color.r):iSkin*(.35+.65*color.b/.74);`,
@@ -28,7 +30,7 @@ function material() {
 }
 const wrapFrag = (m) => { if (m._w) return m; m._w = 1; const o = m.onBeforeCompile; m.onBeforeCompile = (s, r) => { o(s, r); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vT;').replace('#include <color_fragment>', 'diffuseColor.rgb*=vT;'); }; return m; };
 
-/** Instanced festival-goers. mode: 0 idle, 1 walking, 2 cheering. */
+/** Instanced festival-goers. mode: 0 idle, 1 walking, 2 cheering, 3 dancing, 4 waving. */
 const FR = new THREE.Frustum(), PM = new THREE.Matrix4(), SP = new THREE.Sphere(new THREE.Vector3(), 1.5);
 export class Crowd {
   static all = [];
@@ -54,9 +56,9 @@ export class Crowd {
     const L = m.userData.L, g = m.geometry.attributes; for (const a of [m.instanceMatrix, g.iTop, g.iHair, g.iPant, g.iSkin, g.iA]) { const s = a.itemSize, A = a.array; for (let k = 0; k < s; k++) { const t = A[i * s + k]; A[i * s + k] = A[j * s + k]; A[j * s + k] = t; } a.needsUpdate = true; }
     const p = L[i]; L[i] = L[j]; L[j] = p; L[i].i = i; p.i = j;
   }
-  setMode(p, m) { p.mesh.userData.A.setX(p.i, m); p.mesh.userData.A.needsUpdate = true; }
+  setMode(p, m, t = 0) { p.mesh.userData.A.setX(p.i, m); p.mesh.userData.A.setW(p.i, t); p.mesh.userData.A.needsUpdate = true; }
   update(dt) {
-    if (!this.walk.length) return; for (const p of this.walk) { const n = p.path[p.w], dx = n[0] + (p.ox || 0) - p.x, dz = n[1] + (p.oz || 0) - p.z, d = Math.hypot(dx, dz); if (d < 0.6) { p.w = (p.w + 1) % p.path.length; continue; } const v = p.v * dt; p.x += dx / d * v; p.z += dz / d * v; const a = Math.atan2(dx, dz); let q = a - p.r; while (q > Math.PI) q -= TAU; while (q < -Math.PI) q += TAU; p.r += q * Math.min(1, dt * 5); this.place(p); } for (const m of this.meshes) m.instanceMatrix.needsUpdate = true;
+    if (!this.walk.length) return; for (const p of this.walk) { if (p.hold) continue; const n = p.path[p.w], dx = n[0] + (p.ox || 0) - p.x, dz = n[1] + (p.oz || 0) - p.z, d = Math.hypot(dx, dz); if (d < 0.6) { p.w = (p.w + 1) % p.path.length; continue; } const v = p.v * dt; p.x += dx / d * v; p.z += dz / d * v; const a = Math.atan2(dx, dz); let q = a - p.r; while (q > Math.PI) q -= TAU; while (q < -Math.PI) q += TAU; p.r += q * Math.min(1, dt * 5); this.place(p); } for (const m of this.meshes) m.instanceMatrix.needsUpdate = true;
   }
 }
 export function walkers(routes, n, seed = 9) { const r = rng(seed), out = []; for (let i = 0; i < n; i++) { const p = r.pick(routes), w = r.int(0, p.length - 1), nx = (w + 1) % p.length, t = r(), v = r.range(1, 1.7), rev = r() < 0.5, path = rev ? [...p].reverse() : p, a = path[w], b = path[nx]; out.push({ path, w: nx, x: a[0] + (b[0] - a[0]) * t, z: a[1] + (b[1] - a[1]) * t, ox: r.range(-1.6, 1.6), oz: r.range(-1.6, 1.6), r: 0, v, mode: 1, sp: v * 5.2 }); } return out; }

@@ -79,7 +79,7 @@ export function buildFestival(G) {
     const s = S.on && G.region === park ? SEASONS[S.on] : null; if (s) roofs(); U.uSn.value.set(s ? s.sn[0] : 0, s ? s.sn[1] : 0, 0, 0); { const c = C3.set(s ? s.leaf[0] : 0xffffff); U.uLeaf.value.set(c.r, c.g, c.b, s ? s.leaf[1] : 0); } if (!s) return; U.uSnA.value.set(s.a); U.uSnB.value.set(s.b); if (S.on === 'winter') { U.uSnA.value.multiplyScalar(0.5); U.uSnB.value.multiplyScalar(0.62); }
   };
   S.apply = () => { const id = S.want(); if (id !== S.on) { const T = S.sets[S.on]; if (T) { T.g.visible = false; T.cols.forEach((c) => (c.enabled = false)); } S.on = id; if (id) { const N = make(id); N.g.visible = true; N.cols.forEach((c) => (c.enabled = true)); } S.told = false; } show(); if (G.region) { if (G.region === park) park.enter(); else paint(); } };
-  { const en = park.enter; park.enter = () => { const m = park.mood, s = S.on && SEASONS[S.on]; if (s && !G.realNow) park.mood = { ...m, ...s.mood }; en.call(park); park.mood = m; G.region ||= null; if (S.on && !S.busy) { S.busy = true; const was = G.region; G.region = park; paint(); G.region = was; S.busy = false; } }; const ex = park.exit; park.exit = () => { ex.call(park); U.uSn.value.x = U.uLeaf.value.w = 0; }; }
+  { const en = park.enter; park.enter = () => { const m = park.mood, s = S.on && SEASONS[S.on]; if (s && !G.realNow) park.mood = { ...m, ...s.mood }; en.call(park); park.mood = m; G.region ||= null; const was = G.region; G.region = park; paint(); G.region = was; }; const ex = park.exit; park.exit = () => { ex.call(park); U.uSn.value.x = U.uLeaf.value.w = 0; }; }
   { const A = G.applySettings.bind(G); G.applySettings = () => { A(); if (S.ready && S.want() !== S.on) S.apply(); }; }
 
   /* ---- waking things up ---- */
@@ -104,5 +104,5 @@ export function buildFestival(G) {
     if (S.on === 'winter' && (S.party || ((G.settings.season || 'auto') === 'auto' && isNewYear(S.now())))) works(dt); else if (sky2) { sky2.update(dt); }
   });
   { const ap = G.story.apply; G.story.apply = () => { ap(); show(); }; }
-  S.begin = () => { S.ready = true; S.apply(); }; return S;
+  S.snow = () => U.uSn.value.x; S.begin = () => { S.ready = true; S.apply(); }; return S;
 }

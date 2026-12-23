@@ -30,9 +30,13 @@ npm run preview    # serves the built file
 | Float with the balloon | hold Space in the air | hold JUMP in the air | hold A in the air |
 | Photo mode | V | camera icon | |
 
-**Outfits.** Coins buy hats, hoodies and backpacks at the Vend-O-Tron, 25 in all, three of them presents. Everything can be tried on first and mixed freely, and the Bag has a button for changing what Petey wears anywhere.
+**Outfits.** Coins buy hats, hoodies and backpacks at the Vend-O-Tron. Some cannot be bought: they are presents for daily challenges, or prizes for something Petey does. Everything can be tried on first and mixed freely, and the Bag has a button for changing what Petey wears anywhere.
 
 **Daily challenge.** Three small tasks at the top of the quests, new every day and the same for everybody, because the date alone chooses them. Finishing all three earns a stamp; three outfits come from the stamp card and cannot be bought.
+
+**Festival nights.** The park follows the real calendar: blossom in spring, paper lanterns in midsummer, pumpkins in October, snow from December to early January, and fireworks at New Year. Snow and leaves settle everywhere except under a roof. Every season has ten things to wake up and an outfit for waking them all. The menu can also hold a favourite season, or none.
+
+**Good company.** Twelve visitors with a speech bubble need something: a lost teddy found, a dance started, somebody to walk them to the wheel. They remember it, and say so. Stand still and dance (T, or the DANCE button) and the people nearby join in one by one. Everybody has an opinion on what Petey is wearing.
 
 **Race a friend.** Every finished race can be sent as a short code of letters and digits (a few hundred). Whoever pastes it at Swift's races a see-through Petey who runs exactly that run, in the sender's outfit and under the sender's name. No server is involved: the whole run is inside the code.
 

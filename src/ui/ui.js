@@ -15,7 +15,7 @@ export class UI {
 <div id="hud" class="hide"><div id="tl"><div id="pres"><img alt=""><em>1</em></div><div><div id="hearts"></div><div id="plv"></div></div></div>
 <div id="tr"><span class="pill" id="pt" title="Golden tickets"></span><span class="pill" id="pc" title="Coins"></span><button class="ib" id="bc" aria-label="Photo mode">${I.cam}</button><button class="ib" id="bj" aria-label="Quest journal">${I.book}</button><button class="ib" id="bm" aria-label="Map">${I.map}</button><button class="ib" id="bp" aria-label="Menu">${I.menu}</button></div>
 <div id="obj"></div><div id="mark" class="hide">${I.pin}<span></span></div><div id="prompt" class="hide"></div>
-<div id="touch"><div id="joyz"><div id="joy"><i></i></div></div><button class="tb" id="tj">JUMP</button><button class="tb off" id="tu">USE</button><button class="tb" id="td">ROLL</button></div></div>
+<div id="touch"><div id="joyz"><div id="joy"><i></i></div></div><button class="tb" id="tj">JUMP</button><button class="tb off" id="tu">USE</button><button class="tb" id="td">ROLL</button><button class="tb no" id="te">DANCE</button></div></div>
 <div id="barks"></div><div id="area"></div><div id="mg" class="hide"></div><div id="toasts"></div><div id="cap"></div>`;
     this.$ = (s) => u.querySelector(s); this.q = []; this.port = {}; this.barks = []; const on = (s, f) => this.$(s).addEventListener('click', (e) => { e.stopPropagation(); G.audio.sfx('ui'); f(); });
     on('#bj', () => this.open('quests')); on('#bm', () => this.open('map')); on('#bp', () => this.open('settings')); this.$('#obj').style.pointerEvents = 'auto'; on('#obj', () => this.open('quests')); this.touch();
@@ -23,7 +23,7 @@ export class UI {
   touch() {
     const inp = this.G.input, z = this.$('#joyz'), j = this.$('#joy'), n = j.firstElementChild; let id = null, ox = 0, oy = 0; const set = (e) => { let x = (e.clientX - ox) / 50, y = (e.clientY - oy) / 50; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } inp.stick.x = x; inp.stick.y = y; n.style.transform = `translate(${x * 40}px,${y * 40}px)`; };
     z.addEventListener('pointerdown', (e) => { id = e.pointerId; try { z.setPointerCapture(id); } catch { /* synthetic */ } const r = z.getBoundingClientRect(); ox = clamp(e.clientX, 78, r.right - 40); oy = Math.min(e.clientY, r.bottom - 74); j.style.left = ox - 64 + 'px'; j.style.bottom = r.bottom - oy - 64 + 'px'; set(e); }); z.addEventListener('pointermove', (e) => e.pointerId === id && set(e)); const end = (e) => { if (e.pointerId !== id) return; id = null; inp.stick.x = inp.stick.y = 0; n.style.transform = ''; j.style.left = j.style.bottom = ''; }; z.addEventListener('pointerup', end); z.addEventListener('pointercancel', end);
-    const b = (s, a) => { const el = this.$(s); el.addEventListener('pointerdown', (e) => { e.preventDefault(); inp.press(a); }); for (const q of ['pointerup', 'pointercancel', 'pointerleave']) el.addEventListener(q, () => inp.release(a)); }; b('#tj', 'jump'); b('#tu', 'use'); b('#td', 'roll');
+    const b = (s, a) => { const el = this.$(s); el.addEventListener('pointerdown', (e) => { e.preventDefault(); inp.press(a); }); for (const q of ['pointerup', 'pointercancel', 'pointerleave']) el.addEventListener(q, () => inp.release(a)); }; b('#tj', 'jump'); b('#tu', 'use'); b('#td', 'roll'); b('#te', 'dance');
   }
   /** Portraits are real renders of the in-game models. */
   portrait(key, url) { this.port[key] = url; if (key === 'petey') this.$('#pres img').src = url; }
@@ -36,6 +36,7 @@ export class UI {
   prompt(t, slam = false) { if (t === this._p && slam === this._sl) return; this._p = t; this._sl = slam; const e = this.$('#prompt'), u = this.$('#tu'); e.classList.toggle('hide', !t); u.classList.toggle('off', !t && !slam); u.classList.toggle('slam', slam); u.textContent = slam ? 'SLAM' : 'USE'; if (t) { e.innerHTML = `<kbd>E</kbd>${t}`; } }
   /** Quest marker: projects a world position, clamped to the screen edge. */
   /** The third touch button says what it would do right now. */
+  danceBtn(on) { if (on === this._db) return; this._db = on; this.$('#te').classList.toggle('no', !on); }
   moveBtn(t, off) { if (t === this._mt && off === this._mo) return; this._mt = t; this._mo = off; const e = this.$('#td'); e.textContent = t; e.classList.toggle('off', off); }
   marker(p) {
     const m = this.$('#mark'); if (!p) { m.classList.add('hide'); return; } const G = this.G, v = (this._v ||= new THREE.Vector3()).set(p.x, (p.y || 0) + 2.7, p.z), d = Math.hypot(p.x - G.player.pos.x, p.z - G.player.pos.z); if (d < 4) { m.classList.add('hide'); return; } v.project(G.engine.cam); let x = v.x, y = v.y; if (v.z > 1) { x = -x; y = -1; const k = Math.max(Math.abs(x), 0.01); x = x / k; } const W = innerWidth, H = innerHeight, ex = 1 - 60 / W, ey = 1 - 120 / H; x = clamp(x, -ex, ex); y = clamp(y, -ey * 0.8, 1 - 2 * (x < -0.25 ? Math.min(225, H * 0.56) : Math.min(150, H * 0.36)) / H); m.classList.remove('hide'); m.style.transform = `translate(${((x + 1) / 2 * W).toFixed(1)}px,${((1 - y) / 2 * H).toFixed(1)}px) translate(-50%,-100%)`; const s = m.lastElementChild; const txt = Math.round(d) + ' m'; if (s.textContent !== txt) s.textContent = txt;

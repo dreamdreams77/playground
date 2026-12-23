@@ -12,6 +12,10 @@ The [first trailer](media/petey-trailer.mp4) and the [Night Lake trailer](media/
 
 ## Play it
 
+**[Play in the browser](https://dreamdreams77.github.io/playground/)**, on a phone or a computer. Nothing to install.
+
+To run it from the source:
+
 ```bash
 npm install
 npm run dev        # development server

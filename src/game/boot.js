@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { Game } from './game.js';
 import { buildStory } from './story.js';
 import { buildMazeStory } from './mazestory.js';
+import { buildGolden } from './golden.js';
 import { buildPark } from '../world/park.js';
 import { buildIsles } from '../world/isles.js';
 import { buildMaze, buildRoomA, buildRoomB, buildRoomC } from '../world/maze.js';
@@ -20,7 +21,7 @@ export async function boot(canvas, progress) {
   await progress(0.25, 'Winding the carousel'); G.park = reg(buildPark(G));
   await progress(0.55, 'Inflating the Cloudtop Isles'); reg(buildIsles(G));
   await progress(0.66, 'Polishing the mirrors'); reg(buildMaze(G)); await progress(0.74, 'Hiding the shards'); reg(buildRoomA(G)); reg(buildRoomB(G)); reg(buildRoomC(G));
-  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildBackstage(G); buildConcert(G); hats(G); G.items.build(G.regions.maze);
+  await progress(0.82, 'Tuning the guitars'); buildStory(G); await progress(0.9, 'Oiling the coaster'); buildMazeStory(G); buildGolden(G); buildCarnival(G); buildArcade(G); buildCoaster(G); buildBackstage(G); buildConcert(G); hats(G); G.items.build(G.regions.maze);
   G.story.apply(); G.refresh(); G.player.hp = G.player.maxHp; G.applySettings(); await progress(0.95, 'Taking portraits'); G.region = G.park; portraits(G); G.region = null;
   G.enter('park'); G.audio.want = {}; G.engine.adapt = ((f) => (dt) => G.mode !== 'title' && f.call(G.engine, dt))(G.engine.adapt); title(G); G.engine.fx.fade = 0; G.step(); G.view(0); await progress(1);
   const loop = (ms) => { if (!G.halt) G.frame(ms); requestAnimationFrame(loop); }; requestAnimationFrame(loop); return G;
@@ -40,13 +41,13 @@ function title(G) {
     G.setMode('title'); G.ui.show(false); G.player.hidden = false; G.region.id !== 'park' && G.enter('park'); G.player.place({ x: 2.4, y: 0, z: 66.5, r: 0.35 }); G.park.refs.crowd.clearing(2.2, 68.4, 3.4); G.player.setEmote('wave', 'happy'); G.player.lockEmote = true; G.player.inv = 0;
     const portrait = innerWidth < innerHeight; G.camera.to((t) => (portrait ? [2.0 + Math.sin(t * 0.12) * 0.4, 1.9, 71.6] : [1.1 + Math.sin(t * 0.12) * 0.7, 1.75 + Math.sin(t * 0.09) * 0.15, 71.6]), () => (portrait ? [2.35, 1.0, 62] : [0.5, 2.0, 60]), 0);
     const cont = !!Object.keys(G.state.quests).length, el = document.createElement('div'); el.id = 'title'; el.innerHTML = `<div><div class="logo">${LOGO}</div><br><div class="tag">Find a way home. Eventually.</div></div><div class="menu">${cont ? '<button class="btn gold" data-a="go">Continue</button><button class="btn" data-a="new">New game</button>' : '<button class="btn gold" data-a="new">Play</button>'}<button class="btn" data-a="set">Settings</button></div><div class="foot">Best with sound. Keyboard and mouse, touch or gamepad.</div>`; G.ui.el.append(el);
-    const act = async (a) => { G.audio.init(); G.audio.sfx('ui'); G.audio.music('main', 'festival', 1, 0.8); if (a === 'set') { el.style.display = 'none'; G.ui.tab = 'settings'; G.setMode('menu'); G.ui.panel(); G.ui.pn.querySelector('.tabs')?.remove(); G.ui.onClose = () => { el.style.display = ''; G.setMode('title'); }; return; } if (a === 'new' && cont) { const ok = await G.ui.modal('<h2>Start again?</h2><p>This replaces the saved adventure.</p>', [{ t: 'Keep my save', v: 0 }, { t: 'New game', v: 1, gold: 1 }]); if (!ok) return; } el.remove(); G.begin(a === 'go'); };
+    const act = async (a) => { G.audio.init(); G.audio.sfx('ui'); G.audio.music('main', G.realNow ? 'golden' : 'festival', 1, 0.8); if (a === 'set') { el.style.display = 'none'; G.ui.tab = 'settings'; G.setMode('menu'); G.ui.panel(); G.ui.pn.querySelector('.tabs')?.remove(); G.ui.onClose = () => { el.style.display = ''; G.setMode('title'); }; return; } if (a === 'new' && cont) { const ok = await G.ui.modal('<h2>Start again?</h2><p>This replaces the saved adventure.</p>', [{ t: 'Keep my save', v: 0 }, { t: 'New game', v: 1, gold: 1 }]); if (!ok) return; } el.remove(); G.begin(a === 'go'); };
     el.querySelectorAll('button').forEach((b) => (b.onclick = () => act(b.dataset.a)));
   };
   G.begin = async (cont) => {
     G.park.refs.crowd.clearing();
     G.player.lockEmote = false; G.player.setEmote(null); G.started = true; if (!cont) { G.wipe(); G.started = true; G.story.apply(); G.setMode('cutscene'); await G.fade(1, 0.4); G.camera.shot = null; G.enter('park'); G.ui.show(true); await G.story.intro(); }
-    else { G.setMode('cutscene'); await G.fade(1, 0.4); G.camera.shot = null; G.camera.back = null; const p = G.saved?.pos || { region: 'park', ...G.park.spawn }; G.story.apply(); G.enter(p.region, p.x !== undefined ? p : null); G.ui.show(true); await G.fade(0, 0.5); G.setMode('play'); G.quests.checkAll(); }
+    else { G.setMode('cutscene'); await G.fade(1, 0.4); G.camera.shot = null; G.camera.back = null; const p = G.saved?.pos || { region: 'park', ...G.park.spawn }; G.story.apply(); G.enter(p.region, p.x !== undefined ? p : null); G.ui.show(true); await G.fade(0, 0.5); G.setMode('play'); G.quests.checkAll(); G.quests.migrate(); }
   };
   G.toTitle = async () => { G.saved = Save.load() || { state: G.state, pos: { region: 'park', ...G.park.spawn } }; G.started = false; G.musicOverride = null; G.setMode('cutscene'); await G.fade(1, 0.4); G.enter('park'); G.audio.music('stage', null); show(); await G.fade(0, 0.5); };
   show();

@@ -17,8 +17,11 @@ export const QUESTS = {
   legend: { xp: 20, coins: 20, title: 'Arcade Legend', desc: 'One record is luck. Three is a legend.', done: 'P-T-Y tops all three tables.', hint: 'Beat one arcade record first.', steps: [{ id: 'cabs', text: 'Beat the record on all three cabinets', n: 3 }] },
   starcoins: { xp: 40, coins: 30, title: 'Moon Medallions', desc: 'Twelve blue medallions are hidden across every world.', done: 'All twelve. The moon would like a word.', hint: 'Look for a blue glow.', steps: [{ id: 'n', text: 'Find moon medallions', n: 12 }] },
   glooms: { xp: 20, coins: 10, title: 'Gloombuster', desc: 'Glooms are static from between the worlds. They are the only things here that can see Petey. A good jump fixes that.', done: 'Quiet, at last.', hint: 'Something is grumbling in the shadows.', steps: [{ id: 'n', text: 'Bounce on glooms', n: 10 }] },
+  party: { xp: 60, coins: 40, title: 'The Guest of Honour', desc: 'Petey is back in the real festival, it is still golden hour, and every single person here can see him.', done: 'Everybody at the festival knows the name on the wristbands.', hint: 'First, get home.', all: true, steps: [{ id: 'gin', text: 'Order a gin & tonic from Gus. Again.' }, { id: 'bands', text: 'Swap friendship wristbands', n: 8 }, { id: 'photo', text: 'Take a proper photo with Dot and Mo at Star Snaps' }, { id: 'show', text: 'Meet Dot and Mo at the stage for the encore' }] },
 };
-export const ORDER = ['invisible', 'tickets', 'carnival', 'arcade', 'mascot', 'backstage', 'concert', 'whispers', 'maze', 'home', 'gin', 'lamps', 'photo', 'daredevil', 'legend', 'starcoins', 'glooms'];
+/** Quests that only make sense in one of the two festivals. */
+export const WORLD = { party: 'real', gin: 'dusk', lamps: 'dusk', photo: 'dusk', glooms: 'dusk', hush: 'dusk' };
+export const ORDER = ['invisible', 'tickets', 'carnival', 'arcade', 'mascot', 'backstage', 'concert', 'whispers', 'maze', 'home', 'gin', 'lamps', 'photo', 'daredevil', 'legend', 'starcoins', 'glooms', 'party'];
 /** Everything the true mirror insists on before it will open. */
 export const MANDATORY = ['invisible', 'tickets', 'carnival', 'arcade', 'mascot', 'backstage', 'concert', 'whispers', 'maze'];
 
@@ -27,6 +30,7 @@ export const ACH = {
   champ: ['Clean Sweep', 'Win all four midway games'], record: ['New High Score', 'Beat an arcade record'], legend: ['Arcade Legend', 'Hold all three arcade records'], dare: ['Hands Up', 'Catch 45 stars on the Comet Coaster'], hop: ['Hop Along Home', 'Reunite Bop with the balloons'], rock: ['Ghost in the Band', 'Finish the concert'], encore: ['Encore!', 'Score 90% or better in the concert'],
   lamps: ['Lamplighter', 'Light the five star lamps'], photo: ['Strange Blur', 'Ruin four photographs'], gloom: ['Gloombuster', 'Bounce on ten glooms'], moon: ['Moonstruck', 'Find all twelve medallions'], sure: ['Sure-Footed', 'Cross the Unseen Steps without breaking a tile'], twin: ['Two of a Kind', 'Finish the room of The Other Petey'], back: ['Right Is Wrong', 'Finish the Backwards Boardwalk'],
   shop: ['Valued Customer', 'Buy something from the Vend-O-Tron'], wise: ['I Know Which One', 'Choose the true mirror on the first try'], solid: ['Nearly Home', 'Reach the highest presence level'], home: ['Home', 'Step back into the real festival'],
+  served: ['Served at Last', 'Get that gin and tonic'], somebody: ['Somebody', 'Swap eight wristbands with new friends'], honour: ['Guest of Honour', 'Take the stage for the encore as yourself'],
 };
 /** Presence: how solid Petey has become. Each level brings a perk and changes how the crowd reacts. */
 export const LEVELS = [{ name: 'Unseen', xp: 0 }, { name: 'A Chill in the Air', xp: 60, perk: 'One more heart' }, { name: 'Flicker', xp: 140, perk: 'Petey runs faster' }, { name: 'Half-There', xp: 240, perk: 'Coins drift towards Petey' }, { name: 'Almost Solid', xp: 360, perk: 'One more heart' }, { name: 'Nearly Home', xp: 500, perk: 'People can almost see him' }];
@@ -47,3 +51,11 @@ export const BARKS = [
 export const HELLOS = [
   ['Hi! Excuse me, do you know what time the —', 'Ugh, my ears are ringing.'], ['Hello! Helloooo!', 'Did you hear a mosquito?'], ['Nice hat! I also have a hat!', 'So anyway, I told her: that’s not a llama.'], ['Excuse me, I think I’m a bit lost.', 'Smells like popcorn over here. And… laundry?'], ['Blink twice if you can hear me.', 'My contact lenses are SO dry.'], ['I can juggle. Look! No? Nobody?', 'Is it bedtime? It feels like bedtime.'], ['I’m going to stand here until you notice me.', 'Let’s move. There’s a draught.'],
 ];
+
+/** The real festival, after the way home: everybody can see him, and everybody has something to say. */
+export const REAL_BARKS = ['Hey, Petey! Love the hat!', 'Is that the kid from the big screen?', 'You were missing for TEN minutes!', 'Oh! After you. Sorry!', 'That’s him! That’s the red cap!', 'Best night ever, right?', 'My photo has no blur in it. I sort of miss the blur.', 'High five! …Nice.', 'Somebody said there was a ghost. As if.', 'Did you see the band look at him?', 'Drink some water, everyone!', 'It’s warm again. Lovely.'];
+export const REAL_HELLOS = [
+  ['Hi! Do you know what time the encore is?', 'Hello! Sunset, I think. Love your backpack, by the way.'], ['Hello! Helloooo!', 'Hello! HELLOOOO! I like this game!'], ['Nice hat! I also have a hat!', 'We have HATS! Hat friends!'], ['Excuse me, I was a bit lost.', 'You don’t look lost to me. You look like you live here.'], ['Blink twice if you can hear me.', '*blink* *blink* Did I do it right?'], ['I can juggle. Look!', 'Whoa! …You dropped two. Still: whoa!'], ['I’m going to stand here until you notice me.', 'I noticed you from all the way over there. It’s the grin.'],
+];
+/** People Petey greeted back when he was invisible. Part of them remembers. */
+export const REMEMBER = ['Have we met? I have the strangest feeling that I owe you a hello.', 'Funny. I walked past here earlier and thought somebody waved. Was that you?', 'I’m so sorry, were you talking to me before? I could have sworn it was a mosquito.', 'You! I dreamed about that hat. While I was awake. Standing right here.'];

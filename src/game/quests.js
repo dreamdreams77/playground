@@ -1,6 +1,6 @@
-import { QUESTS, ORDER, MANDATORY } from './data.js';
+import { QUESTS, ORDER, MANDATORY, WORLD } from './data.js';
 /** Quest state machine: unlock chain, progress, completion and navigation targets. */
-const UNLOCK = { invisible: ['tickets', 'carnival', 'arcade', 'mascot', 'whispers', 'gin', 'glooms'], mascot: ['backstage'], backstage: ['concert'], tickets: ['maze'], maze: ['home'], arcade: ['legend'] };
+const UNLOCK = { invisible: ['tickets', 'carnival', 'arcade', 'mascot', 'whispers', 'gin', 'glooms'], mascot: ['backstage'], backstage: ['concert'], tickets: ['maze'], maze: ['home'], arcade: ['legend'], home: ['party'] };
 export class Quests {
   constructor(G) { this.G = G; }
   get s() { return this.G.state.quests; }
@@ -17,9 +17,11 @@ export class Quests {
   /** Advance a counted step. */
   add(id, step, n = 1) { if (this.st(id) !== 1) return; const e = this.s[id], x = QUESTS[id].steps.find((k) => k.id === step), was = e.p[step] || 0; if (was >= (x.n || 1)) return; e.p[step] = was + n; this.G.audio.sfx('quest'); if (x.n > 1 && e.p[step] < x.n) this.G.ui.toast(QUESTS[id].title, `${x.text}: ${e.p[step]} of ${x.n}`, 'check'); this.check(id); this.G.ui.hud(); this.G.save(); }
   check(id) { if (this.st(id) === 1 && !this.step(id)) this.finish(id); }
+  /** Saves from before a quest existed pick it up as soon as they have earned it. */
+  migrate() { for (const id in UNLOCK) if (this.st(id) === 2) for (const n of UNLOCK[id]) this.start(n, n !== 'party'); }
   checkAll() { for (const id of ORDER) this.check(id); this.G.ui.hud(); }
   finish(id) {
-    const G = this.G, q = QUESTS[id]; this.s[id].st = 2; G.audio.sfx('quest'); if (id !== 'home') G.ui.banner('Quest complete', q.title, [q.xp && `+${q.xp} presence`, q.coins && `+${q.coins} coins`].filter(Boolean).join('   ')); if (q.coins) G.addCoins(q.coins); G.addXp(q.xp); for (const n of UNLOCK[id] || []) this.start(n);
+    const G = this.G, q = QUESTS[id]; this.s[id].st = 2; G.audio.sfx('quest'); if (id !== 'home') G.ui.banner('Quest complete', q.title, [q.xp && `+${q.xp} presence`, q.coins && `+${q.coins} coins`].filter(Boolean).join('   ')); if (q.coins) G.addCoins(q.coins); G.addXp(q.xp); for (const n of UNLOCK[id] || []) if (n !== 'party') this.start(n);
     if (G.state.track === id || this.st(G.state.track) !== 1) G.state.track = this.next(); G.bus.emit('done', id); G.ui.hud(); G.save();
   }
   /** The most useful thing to point at when nothing is chosen. */
@@ -29,5 +31,5 @@ export class Quests {
   /** Main quests still standing between Petey and the true mirror. */
   missing() { return MANDATORY.filter((i) => this.st(i) !== 2); }
   /** Where the marker should point for a quest's current step: {x,y,z,region}. */
-  target(id) { const s = this.step(id); if (!s) return null; const t = this.G.targets?.[`${id}.${s.id}`] ?? this.G.targets?.[id]; return typeof t === 'function' ? t() : t || null; }
+  target(id) { const s = this.step(id); if (!s) return null; if (this.G.state.flags.done && WORLD[id] && (WORLD[id] === 'real') !== !!this.G.realNow) return this.G.targets.mirror; /* the other festival is one mirror away */ const t = this.G.targets?.[`${id}.${s.id}`] ?? this.G.targets?.[id]; return typeof t === 'function' ? t() : t || null; }
 }

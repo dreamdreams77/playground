@@ -19,7 +19,7 @@ import { ReflectionPass } from '../world/mirrors.js';
 import { LEVELS, ACH } from './data.js';
 
 export const STEP = 1 / 60;
-const fresh = () => ({ v: 1, seed: (Math.random() * 1e9) | 0, got: {}, coins: 0, xp: 0, flags: {}, up: {}, hat: null, photos: {}, ach: {}, quests: {}, wins: {}, recs: {}, best: {}, stats: { time: 0, falls: 0, jumps: 0, coins: 0, wrong: 0 }, track: null, greeted: [] });
+const fresh = () => ({ v: 1, seed: (Math.random() * 1e9) | 0, got: {}, coins: 0, xp: 0, flags: {}, up: {}, hat: null, photos: {}, ach: {}, quests: {}, wins: {}, recs: {}, best: {}, stats: { time: 0, falls: 0, jumps: 0, coins: 0, wrong: 0 }, track: null, greeted: [], bands: {}, album: [] });
 const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
 
 /** The game object every system shares. Owns state, modes, the fixed-step loop and travel between worlds. */
@@ -61,12 +61,12 @@ export class Game {
 
   /* ---------- travel ---------- */
   enter(id, at) { const R = this.regions[id]; if (this.region !== R) { this.region?.exit(); this.region = R; R.enter(); } const p = at || R.spawn; this.player.place(p); this.player.invertX = this.player.invertY = 1; this.player.invertX = R.backwards ? -1 : 1; this.player.invertY = R.backwards ? -1 : 1; this.engine.focus(p); this.music(); R.onEnter?.(); this.ui.hud(); }
-  async go(id, at, { portal = true, name, sub } = {}) {
+  async go(id, at, { portal = true, name, sub, mid } = {}) {
     if (this.traveling) return; this.traveling = true; const f = this.engine.fx; this.setMode('cutscene'); this.audio.sfx(portal ? 'portal' : 'whoosh'); if (portal) this.fx.burst({ x: this.player.pos.x, y: this.player.pos.y + 0.8, z: this.player.pos.z }, { n: 40, color: [0x8ad8ff, 0xb07aff], speed: 5, size: 0.25, kind: 1 });
-    f.fadeCol.set(0x1a0a3c); await this.clock.tween(portal ? 0.75 : 0.35, (k) => { if (portal) { f.warp = k * 1.6; f.chroma = k * 2; } f.fade = k; }); this.enter(id, at); await this.clock.wait(0.15); await this.clock.tween(portal ? 0.7 : 0.35, (k) => { if (portal) { f.warp = (1 - k) * 1.2; f.chroma = (1 - k) * 2; } f.fade = 1 - k; }); f.warp = f.chroma = f.fade = 0;
+    f.fadeCol.set(0x1a0a3c); await this.clock.tween(portal ? 0.75 : 0.35, (k) => { if (portal) { f.warp = k * 1.6; f.chroma = k * 2; } f.fade = k; }); mid?.(); this.enter(id, at); await this.clock.wait(0.15); await this.clock.tween(portal ? 0.7 : 0.35, (k) => { if (portal) { f.warp = (1 - k) * 1.2; f.chroma = (1 - k) * 2; } f.fade = 1 - k; }); f.warp = f.chroma = f.fade = 0;
     this.traveling = false; this.setMode('play'); if (name) this.ui.area(name, sub || ''); this.save();
   }
-  music() { const id = this.region.id, m = this.musicOverride || (id === 'park' ? 'festival' : id === 'isles' ? 'isles' : 'maze'); this.audio.music('main', m, 1.4, 0.8); if (id !== 'park') this.audio.music('stage', null, 0.6); }
+  music() { const id = this.region.id, m = this.musicOverride || (id === 'park' ? (this.realNow ? 'golden' : 'festival') : id === 'isles' ? 'isles' : 'maze'); this.audio.music('main', m, 1.4, 0.8); if (id !== 'park') this.audio.music('stage', null, 0.6); }
   async respawn() { const p = this.player, s = p.safe; this.state.stats.falls++; const m = this.mode; this.setMode('cutscene'); this.ui.bars(false); await this.fade(1, 0.3); this.region.onRespawn?.(); p.place({ ...s }); p.inv = 1.5; p.actor.setMood('smile'); await this.clock.wait(0.1); await this.fade(0, 0.3); this.setMode(m === 'cutscene' ? 'play' : m); }
   async faint() { if (this.fainting) return; this.fainting = true; const p = this.player; this.setMode('cutscene'); p.emote = 'sad'; p.lockEmote = true; p.actor.setMood('sad'); await this.clock.wait(0.9); await this.fade(1, 0.6); p.hp = p.maxHp; p.lockEmote = false; p.setEmote(null); this.region.onRespawn?.(); p.place({ ...(p.safe || this.region.spawn) }); p.inv = 3; this.ui.hud(); await this.clock.wait(0.2); await this.fade(0, 0.5); this.setMode('play'); this.fainting = false; this.ui.toast('Deep breath', 'Nothing is lost. Petey dusts himself off.', 'heart'); }
   unstick() { this.go(this.region.id, null, { portal: false }); }
@@ -88,7 +88,7 @@ export class Game {
   hotkeys() { const i = this.input; if (i.hit('journal')) this.ui.open('quests'); else if (i.hit('map')) this.ui.open('map'); else if (i.hit('bag')) this.ui.open('bag'); else if (i.hit('pause')) this.ui.open('settings'); }
   /** Finds the closest thing Petey can use, shows its prompt and runs it on request. */
   interact() {
-    const p = this.player.pos; let best = null, bd = 1e9, label; for (const o of this.things) { if (o.R !== this.region) continue; const q = o.pos ? o.pos() : o; if (!q) continue; const d = Math.hypot(q.x - p.x, q.z - p.z); if (d > (o.r || 2.2) || Math.abs((q.y || 0) - p.y) > (o.h || 1.8)) continue; const s = d - (o.pri || 0); if (s >= bd) continue; const l = typeof o.label === 'function' ? o.label() : o.label; if (!l) continue; best = o; bd = s; label = l; }
+    const p = this.player.pos; let best = null, bd = 1e9, label; for (const o of this.things) { if (o.R !== this.region || (o.w && (o.w === 'real') !== !!this.realNow)) continue; const q = o.pos ? o.pos() : o; if (!q) continue; const d = Math.hypot(q.x - p.x, q.z - p.z); if (d > (o.r || 2.2) || Math.abs((q.y || 0) - p.y) > (o.h || 1.8)) continue; const s = d - (o.pri || 0); if (s >= bd) continue; const l = typeof o.label === 'function' ? o.label() : o.label; if (!l) continue; best = o; bd = s; label = l; }
     this.near = best; this.ui.prompt(best ? label : null); if (this.input.hit('use') && best) { this.audio.sfx('ui'); Promise.resolve(best.act(best)).catch((e) => { console.error(e); if (this.mode !== 'play') this.setMode('play'); }); }
   }
   /** Called once per displayed frame. */

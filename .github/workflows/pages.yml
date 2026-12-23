@@ -1,24 +1,21 @@
 # Builds the game and puts it on GitHub Pages whenever main changes.
 # Best with Settings > Pages > Source set to "GitHub Actions". While it is "Deploy from a branch", GitHub also
-# puts the raw source there after every push, so this runs once more when that has finished.
+# puts the raw source there after every push, so this waits for that to finish and goes on top.
 name: Put the game on GitHub Pages
 
 on:
   push:
     branches: [main]
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
 concurrency:
-  group: pages
+  group: petey-pages
   cancel-in-progress: false
 
 jobs:
@@ -35,6 +32,18 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Let the plain Pages build of this commit finish first
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 15
+          for i in $(seq 1 40); do
+            left=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&per_page=20" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed")] | length')
+            echo "still running: $left"
+            [ "$left" = 0 ] && break
+            sleep 10
+          done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

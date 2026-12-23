@@ -28,6 +28,7 @@ const PLAN = [
   { id: 'home', q: 'home', pic: [0, -145], size: 0, title: 'Go home', why: 'Eight mirrors. You know which one.', tip: 'Your whispers are in the bag, in case you need them.' },
   { id: 'party', q: 'party', pic: [46, -4], size: 1, title: 'Be seen', why: 'It is golden hour in the real festival, and Petey is the guest of honour.', tip: 'Start with that gin and tonic.' },
   { id: 'lake', q: 'lake', pic: [-86, 14], size: 2, title: 'Row out on the Night Lake', why: 'One of the park’s mirrors is dripping. Behind it are four lanterns, a swan and something large.', tip: 'It is west of the fishing pool.' },
+  { id: 'small', q: 'small', begin: 1, pic: [41, -16], size: 1, title: 'Open a very small door', why: 'There are three of them, about as tall as your knee. You know somebody who would fit.', tip: 'You need Smidge for this. The Night Lake is where people meet him.' },
 ];
 const SIZE = ['A quick one', 'Take your time', 'A big adventure'];
 

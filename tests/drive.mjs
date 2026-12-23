@@ -3,7 +3,7 @@ import { serve, open, root } from './shot.mjs';
 export async function drive(fn, { w = 960, h = 540, touch = false, dpr = 1, port = 5200 + (process.pid % 300), quality = 'medium', begin = true, url } = {}) {
   const srv = url ? null : await serve(port); const { b, p } = await open((url || `http://localhost:${port}/?quality=${quality}`), { w, h, touch, dpr });
   try {
-    await p.waitForFunction('window.G', null, { timeout: 60000 });
+    const up = p.waitForFunction('window.G', null, { timeout: 60000 }); up.catch(() => 0); let over = false; up.then(() => (over = true), () => (over = true)); while (!over) { if (p.errors.some((e) => /Error:/.test(e))) throw new Error('the game did not start: ' + p.errors[0].slice(0, 300)); await new Promise((r) => setTimeout(r, 200)); } await up;
     await p.evaluate(async ({ begin, quality }) => {
       const G = window.G; G.halt = true; G.engine.autoRes = false; G.noSave = false; if (quality) { G.settings.quality = quality; G.quality(); G.engine.autoRes = false; }
       const ch = new MessageChannel(); let res; ch.port1.onmessage = () => res(); window.tick = () => new Promise((r) => { res = r; ch.port2.postMessage(0); });

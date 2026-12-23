@@ -46,7 +46,15 @@ export class Engine {
       void main(){vec3 c=(s(vec2(-2,0))+s(vec2(2,0))+s(vec2(0,-2))+s(vec2(0,2))+2.*(s(vec2(-1,1))+s(vec2(1,1))+s(vec2(1,-1))+s(vec2(-1,-1))))/12.;
       gl_FragColor=vec4(texture2D(b,vUv).rgb+c*k,1.);}`,
       { t: { value: null }, b: { value: null }, px: { value: new THREE.Vector2() }, k: { value: 0.9 } });
-    this.mOut = mk(`varying vec2 vUv;uniform sampler2D t,b;uniform float bloom,fade,flash,warp,sat,time,chroma,warm,asp;uniform vec3 fadeCol;
+    this.mOut = mk(`varying vec2 vUv;uniform sampler2D t,b;uniform float bloom,fade,flash,warp,sat,time,chroma,warm,asp,filt;uniform vec3 fadeCol;
+      vec3 lens(vec3 c,vec2 u){float l=dot(c,vec3(.3,.59,.11)),e=length(u-.5);
+        if(filt<1.5)return mix(c,c*vec3(1.16,1.01,.76)+vec3(.075,.03,.0),.95);
+        if(filt<2.5)return mix(vec3(l)*vec3(.42,.62,1.22),c,.3)*(1.08-e*.6);
+        if(filt<3.5)return clamp(mix(vec3(l),1.-(1.-c)*(1.-vec3(.17,.05,.15)),1.3),0.,1.);
+        if(filt<4.5)return vec3(smoothstep(.05,.92,l)*(1.12-e*.75)+(fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2))+time)*43758.5)-.5)*.07);
+        if(filt<5.5){vec2 g=gl_FragCoord.xy*.7071/3.2;g=vec2(g.x-g.y,g.x+g.y);float d=length(fract(g)-.5);vec3 p=floor(clamp(mix(vec3(l),c,1.45),0.,1.)*5.+.5)/5.;return mix(p,p*.62,step(d,(1.-l)*.52));}
+        if(filt<6.5){float s=.93+.07*sin(gl_FragCoord.y*1.6);return mix(vec3(l),c,.8)*s*vec3(1.04,.98,1.08)+vec3(.05,.02,.06);}
+        return mix(1.-(1.-c)*(1.-clamp(texture2D(b,u).rgb,0.,1.)*.75),vec3(1.,.94,.98),smoothstep(.3,.85,e)*.7);}
       vec3 aces(vec3 x){return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);}
       void main(){vec2 u=vUv;vec2 c=(u-.5)*vec2(asp,1.);float r=length(c);
         if(warp>0.){float a=warp*2.2*exp(-r*2.5);float s=sin(a),k=cos(a);c=mat2(k,-s,s,k)*c;c*=1.-warp*.35*exp(-r*3.)+.012*warp*sin(r*40.-time*9.);u=c/vec2(asp,1.)+.5;}
@@ -60,8 +68,8 @@ export class Engine {
         col=pow(max(col,0.),vec3(1./2.2));
         col=mix(col,smoothstep(0.,1.,col),.18);
         col+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*43758.5)-.5)/255.;
-        col=mix(col,vec3(1.,.97,.92),flash);col=mix(col,fadeCol,fade);gl_FragColor=vec4(col,1.);}`,
-      { t: { value: null }, b: { value: null }, bloom: { value: 0.55 }, fade: { value: 0 }, flash: { value: 0 }, warp: { value: 0 }, sat: { value: 1 }, time: U.uTime, chroma: { value: 0 }, warm: { value: 0 }, asp: { value: 1 }, fadeCol: { value: new THREE.Color() } });
+        if(filt>.5)col=lens(col,vUv);col=mix(col,vec3(1.,.97,.92),flash);col=mix(col,fadeCol,fade);gl_FragColor=vec4(col,1.);}`,
+      { t: { value: null }, b: { value: null }, bloom: { value: 0.55 }, fade: { value: 0 }, flash: { value: 0 }, warp: { value: 0 }, sat: { value: 1 }, time: U.uTime, chroma: { value: 0 }, warm: { value: 0 }, asp: { value: 1 }, filt: { value: 0 }, fadeCol: { value: new THREE.Color() } });
   }
   setQuality(q) {
     this.q = QUALITY[q]; this.qName = q; this.scale = 1;
@@ -106,7 +114,7 @@ export class Engine {
     for (let i = 0; i < n; i++) { const u = this.mDown.uniforms; u.t.value = src; u.px.value.set(1 / w, 1 / h); u.first.value = i ? 0 : 1; this.pass(this.mDown, this.mip[i][0]); src = this.mip[i][0].texture; w = this.mip[i][0].width; h = this.mip[i][0].height; }
     for (let i = n - 2; i >= 0; i--) { const u = this.mUp.uniforms, lo = this.mip[i + 1][i === n - 2 ? 0 : 1]; u.t.value = lo.texture; u.b.value = this.mip[i][0].texture; u.px.value.set(1 / lo.width, 1 / lo.height); this.pass(this.mUp, this.mip[i][1]); }
     const o = this.mOut.uniforms, f = this.fx; o.t.value = tex; o.b.value = this.mip[0][1].texture;
-    o.fade.value = f.fade; o.flash.value = f.flash; o.warp.value = f.warp; o.sat.value = f.sat; o.chroma.value = f.chroma; o.warm.value = f.warm; o.fadeCol.value.copy(f.fadeCol);
+    o.fade.value = f.fade; o.flash.value = f.flash; o.warp.value = f.warp; o.sat.value = f.sat; o.filt.value = f.filter || 0; o.chroma.value = f.filter === 6 ? 1.1 : f.chroma; o.warm.value = f.warm; o.fadeCol.value.copy(f.fadeCol);
     this.pass(this.mOut, target);
   }
   /** Small JPEG of the current view (used by the photo-bomb quest). */

@@ -34,7 +34,7 @@ export const ACH = {
   lamps: ['Lamplighter', 'Light the five star lamps'], photo: ['Strange Blur', 'Ruin four photographs'], gloom: ['Gloombuster', 'Bounce on ten glooms'], moon: ['Moonstruck', 'Find all twelve medallions'], sure: ['Sure-Footed', 'Cross the Unseen Steps without breaking a tile'], twin: ['Two of a Kind', 'Finish the room of The Other Petey'], back: ['Right Is Wrong', 'Finish the Backwards Boardwalk'],
   shop: ['Valued Customer', 'Buy something from the Vend-O-Tron'], wise: ['I Know Which One', 'Choose the true mirror on the first try'], solid: ['Nearly Home', 'Reach the highest presence level'], home: ['Home', 'Step back into the real festival'],
   hush: ['Volume Control', 'Help the Hush hear the music'], nerves: ['Never Missed a Beat', 'Beat the Hush without fainting once'],
-  feather: ['Featherweight', 'Catch 55 stars in one Sky Drop'], chef: ['Five Stars', 'Serve twelve customers in one shift'],
+  cheese: ['Say Cheese', 'Take a picture in photo mode'], feather: ['Featherweight', 'Catch 55 stars in one Sky Drop'], chef: ['Five Stars', 'Serve twelve customers in one shift'],
   served: ['Served at Last', 'Get that gin and tonic'], somebody: ['Somebody', 'Swap eight wristbands with new friends'], honour: ['Guest of Honour', 'Take the stage for the encore as yourself'],
 };
 /** Presence: how solid Petey has become. Each level brings a perk and changes how the crowd reacts. */

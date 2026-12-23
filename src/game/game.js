@@ -85,7 +85,7 @@ export class Game {
   }
   dialogueKeys() { const i = this.input; if (i.hit('use') || i.hit('jump')) this.ui.adv?.(); for (const c of i.raw) if (/^Digit[1-9]$/.test(c)) this.ui.adv?.(+c[5] - 1); }
   menuKeys() { const i = this.input; if (i.hit('pause') || i.hit('journal') || i.hit('map') || i.hit('bag')) this.ui.close(); i.edge = {}; i.raw.length = 0; }
-  hotkeys() { const i = this.input; if (i.hit('journal')) this.ui.open('quests'); else if (i.hit('map')) this.ui.open('map'); else if (i.hit('bag')) this.ui.open('bag'); else if (i.hit('pause')) this.ui.open('settings'); }
+  hotkeys() { const i = this.input; if (i.hit('journal')) this.ui.open('quests'); else if (i.hit('map')) this.ui.open('map'); else if (i.hit('bag')) this.ui.open('bag'); else if (i.hit('photo')) this.photo.open(); else if (i.hit('pause')) this.ui.open('settings'); }
   /** Finds the closest thing Petey can use, shows its prompt and runs it on request. */
   interact() {
     const p = this.player.pos; let best = null, bd = 1e9, label; for (const o of this.things) { if (o.R !== this.region || (o.w && (o.w === 'real') !== !!this.realNow)) continue; const q = o.pos ? o.pos() : o; if (!q) continue; const d = Math.hypot(q.x - p.x, q.z - p.z); if (d > (o.r || 2.2) || Math.abs((q.y || 0) - p.y) > (o.h || 1.8)) continue; const s = d - (o.pri || 0); if (s >= bd) continue; const l = typeof o.label === 'function' ? o.label() : o.label; if (!l) continue; best = o; bd = s; label = l; }

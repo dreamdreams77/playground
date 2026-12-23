@@ -1,6 +1,6 @@
 import { clamp } from './util.js';
 /** Unified keyboard + mouse, touch and gamepad input. Game code only reads the abstract state here. */
-const KEYS = { KeyW: 'up', ArrowUp: 'up', KeyS: 'down', ArrowDown: 'down', KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right', Space: 'jump', ShiftLeft: 'walk', ShiftRight: 'walk', KeyE: 'use', Enter: 'use', KeyF: 'use', KeyJ: 'journal', Tab: 'journal', KeyM: 'map', Escape: 'pause', KeyP: 'pause', KeyI: 'bag', KeyQ: 'camL', KeyC: 'camR' };
+const KEYS = { KeyW: 'up', ArrowUp: 'up', KeyS: 'down', ArrowDown: 'down', KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right', Space: 'jump', ShiftLeft: 'walk', ShiftRight: 'walk', KeyE: 'use', Enter: 'use', KeyF: 'use', KeyJ: 'journal', Tab: 'journal', KeyM: 'map', Escape: 'pause', KeyP: 'pause', KeyI: 'bag', KeyV: 'photo', KeyQ: 'camL', KeyC: 'camR' };
 
 export class Input {
   constructor(canvas) {

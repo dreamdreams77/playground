@@ -96,12 +96,14 @@ node tests/record.mjs             # record the rival's race runs again, after ch
 
 The bot only uses the controls a player has: stick, jump, use and taps. It needs Playwright with Chromium. Set `GAME_URL` to test a built copy.
 
-## Trailer
+## Trailers
 
-The game films its own trailer: an automated player performs each shot while the camera takes one picture at a time. Words, shots and cuts are in `tools/trailer/shots.mjs`; every cut lands on a beat of the music, which is a short arrangement of "Mirror Mirror" played by the game's own band. You need `ffmpeg` for the last step.
+The game films its own trailers: an automated player performs each shot while the camera takes one picture at a time. Words, shots and cuts are in `tools/trailer/shots.mjs`; every cut lands on a beat of the music, which is a short arrangement of "Mirror Mirror" played by the game's own band. You need `ffmpeg` for the last step.
 
 ```bash
 node tools/trailer/film.mjs /tmp/film gate wave mirrors title cans whack burger sky coaster dash roofs kick glide drums hush yetep concert show end
 node tools/trailer/sound.mjs /tmp/film /tmp/film/sound.wav
 node tools/trailer/edit.mjs /tmp/film /tmp/film/sound.wav media/petey-trailer.mp4
 ```
+
+The Night Lake trailer has its own shots, words and music in `tools/trailer/shots-lake.mjs`. Put `TRAILER=lake` in front of the same three commands, and name its shots (`mirror arrive swan …`, the list called `CUT`) for the first one.

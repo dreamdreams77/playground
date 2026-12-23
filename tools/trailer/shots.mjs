@@ -15,7 +15,7 @@ export const SHOTS = {
   glide: { save: 'backstage', secs: bars(2), start: `() => G.race.on && G.race.go`, skip: 7.3, setup: `async () => { G.state.flags.balloon = 1; }`, play: `() => B.race('glide')` },
   kick: { save: 'backstage', secs: bars(1), start: `() => G.race.on && G.race.go && G.race.t > 9.4`, setup: `async () => { G.state.flags.balloon = 1; }`, play: `() => B.race('roofs')`, cam: `(t) => [[-62.4, 5.6 + t * 0.5, 31.5], [-61.8, 5.4 + t * 1.1, 38]]` },
   drums: { chapter: 'isles', secs: bars(2), start: `() => G.region.id === 'isles' && P.pos.x > 643 && P.pos.z < -47 && P.vel.y > 11` },
-  hush: { chapter: 'hush', secs: bars(2), start: `() => G.hush.on && G.mode === 'play'`, skip: 5.2 },
+  hush: { chapter: 'hush', secs: bars(2), start: `() => G.hush.on && G.mode === 'play'`, skip: 5.2, cam: `(t) => [[2707.2 - t * 0.95, 3 + t * 0.12, -9.8 + t * 0.2], [2700 + (P.pos.x - 2700) * 0.3, 2.1, P.pos.z * 0.3]]` },
   yetep: { chapter: 'yetep', secs: bars(2), start: `() => G.yetep.on && G.mode === 'play'`, skip: 9.8, each: `() => { G.camera.fov = -13; }` },
   show: { chapter: 'concert', secs: bars(2), start: mini(), skip: 12, css: '#mg{display:none!important}', cam: `(t) => [[-13 + t * 2.6, 6.5 + t * 0.5, -40 - t * 1.2], [0, 5.6, -80]]` },
   end: { save: 'concert', secs: bars(3), start: `() => P.glide`, skip: 0.8, setup: `async () => { G.state.flags.balloon = 1; P.place({ x: 19, y: 34, z: 82, r: Math.PI }); }`, play: `async () => { G.camera.snap(0); K.steer(0, -1); for (let i = 0; i < 24; i++) await K.frame(); G.input.press('jump'); for (;;) { K.steer(-0.08, -1); await K.frame(); } }`, cam: `(t) => [[P.pos.x - 1.6, P.pos.y + 1.5, P.pos.z + 6.2], [P.pos.x - 2.4, P.pos.y + 0.7, P.pos.z - 4]]` },

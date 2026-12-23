@@ -4,6 +4,10 @@ A 3D adventure platformer that runs in the browser. Petey loves this festival, b
 
 Everything is made in code: the models, textures, music and sound effects. There are no downloaded assets apart from two fonts.
 
+[![Watch the trailer](media/trailer-poster.jpg)](media/petey-trailer.mp4)
+
+The [one-minute trailer](media/petey-trailer.mp4) is filmed entirely in the game.
+
 ## Play it
 
 ```bash

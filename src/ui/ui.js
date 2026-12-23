@@ -35,7 +35,7 @@ export class UI {
     const lv = G.level(), a = LEVELS[lv], b = LEVELS[lv + 1]; this.$('#pres').style.setProperty('--p', (b ? (s.xp - a.xp) / (b.xp - a.xp) * 100 : 100) + '%'); this.$('#pres em').textContent = lv + 1; this.$('#plv').textContent = a.name;
     const c = G.daily?.chosen(), q = G.quests.tracked(); this.$('#obj').classList.toggle('hide', !q && !c); if (c) this.$('#obj').innerHTML = `<b>Today’s challenge</b>${G.daily.text(c)} <i>${G.daily.progress(c)}</i>`; else if (q) { const st = G.quests.step(q), d = QUESTS[q]; this.$('#obj').innerHTML = `<b>${d.title}</b>${st ? st.text + (st.n > 1 ? ` <i>${G.quests.prog(q, st.id)}/${st.n}</i>` : '') : ''}`; }
   }
-  prompt(t, slam = false) { if (t === this._p && slam === this._sl) return; this._p = t; this._sl = slam; const e = this.$('#prompt'), u = this.$('#tu'); e.classList.toggle('hide', !t); u.classList.toggle('off', !t && !slam); u.classList.toggle('slam', slam); u.textContent = slam ? 'SLAM' : 'USE'; if (t) { e.innerHTML = `<kbd>E</kbd>${t}`; } }
+  prompt(t, slam = false) { if (t === this._p && slam === this._sl) return; this._p = t; this._sl = slam; const e = this.$('#prompt'), u = this.$('#tu'); e.classList.toggle('hide', !t); u.classList.toggle('off', !t && !slam); u.classList.toggle('slam', !!slam); u.textContent = slam === 'HOOP' ? slam : slam ? 'SLAM' : 'USE'; if (t) { e.innerHTML = `<kbd>E</kbd>${t}`; } }
   /** Quest marker: projects a world position, clamped to the screen edge. */
   /** The third touch button says what it would do right now. */
   danceBtn(on) { if (on === this._db) return; this._db = on; this.$('#te').classList.toggle('no', !on); }

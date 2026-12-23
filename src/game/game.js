@@ -95,6 +95,7 @@ export class Game {
   hotkeys() { const i = this.input; if (this.race?.on) { if (i.hit('pause')) this.race.menu(); return; } if (i.hit('journal')) this.ui.open('quests'); else if (i.hit('map')) this.ui.open('map'); else if (i.hit('bag')) this.ui.open('bag'); else if (i.hit('photo')) this.photo.open(); else if (i.hit('pause')) this.ui.open('settings'); }
   /** Finds the closest thing Petey can use, shows its prompt and runs it on request. */
   interact() {
+    if (this.race?.building) { this.near = null; this.ui.prompt(null, 'HOOP'); return; }
     const p = this.player.pos; let best = null, bd = 1e9, label; for (const o of this.race?.on ? [] : this.things) { if (o.R !== this.region || (o.w && (o.w === 'real') !== !!this.realNow)) continue; const q = o.pos ? o.pos() : o; if (!q) continue; const d = Math.hypot(q.x - p.x, q.z - p.z); if (d > (o.r || 2.2) || Math.abs((q.y || 0) - p.y) > (o.h || 1.8)) continue; const s = d - (o.pri || 0); if (s >= bd) continue; const l = typeof o.label === 'function' ? o.label() : o.label; if (!l) continue; best = o; bd = s; label = l; }
     this.near = best; const slam = !best && this.player.canSlam(); this.ui.prompt(best ? label : null, slam); if (slam && this.input.hit('use')) this.player.startSlam(); if (this.input.hit('use') && best) { this.audio.sfx('ui'); Promise.resolve(best.act(best)).catch((e) => { console.error(e); if (this.mode !== 'play') this.setMode('play'); }); }
   }

@@ -38,6 +38,8 @@ npm run preview    # serves the built file
 
 **Good company.** Twelve visitors with a speech bubble need something: a lost teddy found, a dance started, somebody to walk them to the wheel. They remember it, and say so. Stand still and dance (T, or the DANCE button) and the people nearby join in one by one. Everybody has an opinion on what Petey is wearing.
 
+**Build your own race.** Swift also lends out hoops. They go exactly where Petey is, roofs and mid-air included; once he has finished the race himself, it can be sent to a friend as a code, with his ghost in it.
+
 **Star Step and Gone Fishing.** The end of the main stage is a dance floor: pick one of four of the festival's own songs and move the way the arrows point, by key or by swipe. The steps are read from the tune itself. Beyond the midway is a fishing pool with twelve things living in it, an album to fill, and a hat for whoever fills it.
 
 **Rematches.** Shush and Yetep can both be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.

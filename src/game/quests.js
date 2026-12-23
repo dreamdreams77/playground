@@ -1,6 +1,6 @@
 import { QUESTS, ORDER, MANDATORY, WORLD } from './data.js';
 /** Quest state machine: unlock chain, progress, completion and navigation targets. */
-const UNLOCK = { invisible: ['tickets', 'carnival', 'arcade', 'mascot', 'whispers', 'gin', 'glooms', 'swift', 'lake'], mascot: ['backstage'], backstage: ['concert'], tickets: ['maze'], maze: ['yetep', 'home'], arcade: ['legend'], home: ['party'], concert: ['hush'], carnival: ['drop'], gin: ['order'] };
+const UNLOCK = { invisible: ['tickets', 'carnival', 'arcade', 'mascot', 'whispers', 'gin', 'glooms', 'swift', 'lake'], mascot: ['backstage'], backstage: ['concert'], tickets: ['maze'], maze: ['yetep', 'home'], arcade: ['legend'], home: ['party'], concert: ['hush'], carnival: ['drop'], gin: ['order'], photo: ['album'] };
 export class Quests {
   constructor(G) { this.G = G; }
   get s() { return this.G.state.quests; }
@@ -8,7 +8,7 @@ export class Quests {
   prog(id, step) {
     const G = this.G, g = G.state.got, f = G.state.flags; if (this.st(id) === 2) return QUESTS[id].steps.find((x) => x.id === step)?.n || 1;
     if (step === 'clue1' || step === 'clue2' || step === 'clue3' || step === 't3' || step === 't4') return g[step] ? 1 : 0; if (id === 'tickets') return f[step] ? 1 : 0;
-    if (step === 'balloons') return ['bal1', 'bal2', 'bal3'].filter((k) => g[k]).length; if (step === 'shards') return ['shardA', 'shardB', 'shardC'].filter((k) => g[k]).length; if (id === 'starcoins') return G.items.count('star'); if (id === 'records') return G.records?.found() || 0; if (id === 'lake' && step === 'lamps') return Object.keys(f.lanterns || {}).length; if (id === 'small') return G.small?.count() || 0; if (id === 'lamps') return G.lampsLit || 0;
+    if (step === 'balloons') return ['bal1', 'bal2', 'bal3'].filter((k) => g[k]).length; if (step === 'shards') return ['shardA', 'shardB', 'shardC'].filter((k) => g[k]).length; if (id === 'starcoins') return G.items.count('star'); if (id === 'records') return G.records?.found() || 0; if (id === 'lake' && step === 'lamps') return Object.keys(f.lanterns || {}).length; if (id === 'album') return G.snaps?.count() || 0; if (id === 'small') return G.small?.count() || 0; if (id === 'lamps') return G.lampsLit || 0;
     if (id === 'carnival') return Math.min(3, Object.keys(G.state.wins).length); if (id === 'legend') return Object.keys(G.state.recs).length; return this.s[id]?.p?.[step] || 0;
   }
   /** Current step, or null when finished. Quests flagged `all` can be done in any order. */

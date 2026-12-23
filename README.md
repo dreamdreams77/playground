@@ -20,15 +20,20 @@ npm run preview    # serves the built file
 | Jump | Space | JUMP | A |
 | Use, talk | E | USE | X |
 | Quests, map, menu | J, M, Esc | icons at the top | Y, Back, Start |
+| Ground slam | E in the air | USE in the air | X in the air |
 | Photo mode | V | camera icon | |
 
 The game saves by itself. Graphics quality is chosen automatically and can be changed in the menu; adding `?quality=low` (or `medium`, `high`) to the address forces it.
 
 ## What is in the park
 
-- **Main story:** win five golden tickets, help Bop the mascot, get backstage, play the Screaming Nation show, face the Hush, gather three whispers, cross the mirror maze and pick the one true mirror. The true mirror refuses to open until every one of these is finished, and it is a different mirror in each save.
+- **Main story:** win five golden tickets, help Bop the mascot, get backstage, play the Screaming Nation show, face the Hush, gather three whispers, cross the mirror maze, make peace with the boy in the glass and pick the one true mirror. The true mirror refuses to open until every one of these is finished, and it is a different mirror in each save.
 - **Side quests:** the Gin & Tonic Incident, the star lamps, photo-bombing, glooms, hidden medallions and high scores.
-- **Boss:** the Hush, a giant gloom that slams the floor on the beat. Climb the lit amp, press the button and bounce on its head, three times.
+- **Two bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors.
+- **Ground slam:** bursts star crates, flattens spiky glooms, and a jump right after it goes extra high.
+- **Medals:** bronze, silver and gold for all eleven games.
+- **Music:** a tune for every corner of the park, plus ten hidden records and eight earned ones for the jukebox in Petey's bag.
+- **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
 - **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a beam-and-mirror puzzle and a rhythm game on the main stage.

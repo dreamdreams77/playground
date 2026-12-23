@@ -38,6 +38,8 @@ npm run preview    # serves the built file
 
 **Good company.** Twelve visitors with a speech bubble need something: a lost teddy found, a dance started, somebody to walk them to the wheel. They remember it, and say so. Stand still and dance (T, or the DANCE button) and the people nearby join in one by one. Everybody has an opinion on what Petey is wearing.
 
+**Rematches.** Shush and Yetep can both be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.
+
 **Race a friend.** Every finished race can be sent as a short code of letters and digits (a few hundred). Whoever pastes it at Swift's races a see-through Petey who runs exactly that run, in the sender's outfit and under the sender's name. No server is involved: the whole run is inside the code.
 
 **Comfort options**, all off until chosen in the menu: *Gentle* bosses (more warning, and only every second hit costs a heart), *Large* touch buttons, and *Vibration* on phones that support it.

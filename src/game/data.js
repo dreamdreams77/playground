@@ -41,7 +41,7 @@ export const ACH = {
   glass: ['Mirror, Mirror', 'Make a promise to Yetep'], clean: ['Not a Scratch', 'Beat Yetep without fainting once'], smash: ['Heavy Footed', 'Smash ten star crates'], vinyl: ['Crate Digger', 'Find all ten hidden records'], gold: ['Good as Gold', 'Win a gold medal'], midas: ['The Midas Touch', 'Win gold in all eleven games'], chase: ['Fool’s Gold', 'Catch the golden gloom'],
   swift: ['Fast Company', 'Win all four of Swift’s races'], photofinish: ['Photo Finish', 'Beat him when he isn’t going easy'], quick: ['Quicksilver', 'Win gold in all four races'],
   cheese: ['Say Cheese', 'Take a picture in photo mode'], feather: ['Featherweight', 'Catch 55 stars in one Sky Drop'], chef: ['Five Stars', 'Serve twelve customers in one shift'],
-  friend: ['Ghost of a Chance', 'Beat a friend’s ghost in a race'], mob: ['Flash Mob', 'Get eight people dancing at once'], kind: ['Good Company', 'Help all twelve visitors with a speech bubble'], season: ['For All Seasons', 'Wake all ten on a festival night'], daily: ['Same Time Tomorrow', 'Finish a daily challenge'], stamps: ['One of the Regulars', 'Fill a stamp card with daily challenges'],
+  friend: ['Ghost of a Chance', 'Beat a friend’s ghost in a race'], encores: ['Encore', 'Win a boss rematch'], undisputed: ['Undisputed', 'Win both boss rematches'], mob: ['Flash Mob', 'Get eight people dancing at once'], kind: ['Good Company', 'Help all twelve visitors with a speech bubble'], season: ['For All Seasons', 'Wake all ten on a festival night'], daily: ['Same Time Tomorrow', 'Finish a daily challenge'], stamps: ['One of the Regulars', 'Fill a stamp card with daily challenges'],
   served: ['Served at Last', 'Get that gin and tonic'], somebody: ['Somebody', 'Swap eight wristbands with new friends'], honour: ['Guest of Honour', 'Take the stage for the encore as yourself'],
 };
 /** Presence: how solid Petey has become. Each level brings a perk and changes how the crowd reacts. */
@@ -63,12 +63,15 @@ export const OUTFITS = [
   /* prize: not for sale either; the text says how to earn it */
   { slot: 'hat', id: 'antlers', name: 'Reindeer Antlers', desc: 'For guiding a sleigh, or a very small backpack.', prize: 'Give ten cold snowmen a hat on Snow Nights.' }, { slot: 'hat', id: 'pumpkin', name: 'Pumpkin Hat', desc: 'Slightly damp inside.', prize: 'Light ten pumpkins on Pumpkin Nights.' },
   { slot: 'top', id: 'topBlossom', name: 'Blossom Hoodie', desc: 'Smells faintly of April.', prize: 'Wake ten sleepy flowers on Blossom Nights.' }, { slot: 'pack', id: 'packLantern', name: 'Paper Lantern', desc: 'A night light that follows you.', prize: 'Send up ten lanterns on Lantern Nights.' },
+  { slot: 'pack', id: 'amp', name: 'Walking Amp', desc: 'Goes up to twelve.', prize: 'Win the Hush’s rematch. Ask Shush, in the front row.' }, { slot: 'top', id: 'topGlass', name: 'Mirrorball Hoodie', desc: 'Everybody will see themselves in it.', prize: 'Win Yetep’s rematch, as hard as he can.' },
 ];
 /** Bronze, silver and gold for every game. `key` is where the best score is kept, when it is not the id. */
 export const MEDALS = {
   cans: { name: 'Can Smash', at: [14, 16, 18], unit: ' cans' }, whack: { name: 'Whack-a-Gloom', at: [18, 27, 36] }, ducks: { name: 'Duck Gallery', at: [20, 30, 40] }, striker: { name: 'Mighty Bonk', at: [2, 3, 4], unit: ' bells' },
   bricks: { name: 'Brick Nation', at: [1200, 2500, 4000] }, comet: { name: 'Comet Caper', at: [1500, 2600, 4000] }, echo: { name: 'Echo Lights', at: [7, 10, 13], unit: ' rounds' },
   coaster: { name: 'Comet Coaster', at: [25, 45, 60], unit: ' stars' }, drop: { name: 'Sky Drop', at: [30, 42, 55], unit: ' stars' }, cook: { name: 'Cosmic Burger', at: [8, 12, 16], unit: ' served' }, show: { name: 'Mirror Mirror', at: [55, 75, 90], unit: '%' },
+  /* rematches, in hundredths of a second as well */
+  boss_hush: { name: 'The Hush, unplugged', low: true, at: [16000, 10000, 6500] }, boss_yetep: { name: 'Yetep, for real', low: true, at: [16000, 10500, 7000] },
   /* races: hundredths of a second, and less is more */
   race_dash: { name: 'Festival Dash', low: true, at: [5800, 4700, 4000] }, race_roofs: { name: 'Rooftop Run', low: true, at: [4600, 3400, 2600] }, race_isles: { name: 'Cloudtop Dash', low: true, at: [6500, 5000, 4000] }, race_glide: { name: 'Moonlight Glide', low: true, at: [5000, 4100, 3500] },
 };

@@ -96,6 +96,7 @@ body[data-mode=minigame] #toasts,body[data-mode=cutscene] #toasts{opacity:.95}
 body[data-mode=dialogue] #toasts{opacity:0}#toasts{transition:opacity .25s}@media (max-width:560px){#toasts{top:calc(182px + var(--sa-t))}}
 
 .bossbar{position:absolute;left:50%;top:calc(12px + var(--sa-t));transform:translateX(-50%);text-align:center;font:400 22px/1.1 'Lilita One';text-shadow:0 2px 0 #1c0f38,0 0 12px #000;max-width:min(430px,46vw)}.bossbar b{font-weight:400;color:#ff9ad8}.bossbar div{display:flex;gap:7px;justify-content:center;margin:6px 0 5px}.bossbar i{width:56px;height:13px;border-radius:7px;background:linear-gradient(#ff8ad0,#c02a90);box-shadow:0 0 0 3px #1c0f38,0 0 0 5px #ffb93a}.bossbar i.off{background:#1f1048}.bossbar span{display:block;font:700 16px/1.25 'Baloo 2';color:#fff}
+.bossbar em{position:absolute;top:0;left:calc(50% + 100px);font-style:normal;color:#ffe08a;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}.bossbar em:empty{display:none}
 body:not([data-mode=play]) .bossbar{opacity:0}
 @media (max-width:640px){.bossbar{top:calc(66px + var(--sa-t));max-width:62vw}.bossbar i{width:40px;height:10px}.bossbar b{font-size:18px}.bossbar span{font-size:14.5px}}
 body.boss #obj{display:none}

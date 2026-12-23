@@ -25,6 +25,6 @@ for (const id of ids) {
       try { if (S.pet) { G.state.flags.pet = 1; G.state.pet = { hat: S.pet, own: { cap: 1 }, finds: 0 }; G.story.apply(); G.pet.cool = 1e3; } if (S.setup) await E(S.setup)(); if (S.chapter) await B.chapters[S.chapter](); else await E(S.play)(); throw new Error('the scene ended before the cut'); } catch (e) { if (e !== DONE) return { fail: String(e.message), log, k }; } return { log, k };
     }, { S, cut });
     fs.writeFileSync(`${dir}/sfx.json`, JSON.stringify(log.log)); console.log(`${id}: ${n} pictures in ${((Date.now() - T0) / 1000).toFixed(0)} s${log.fail ? ' FAILED ' + log.fail : ''}`);
-  }, { w: W, h: H, quality: scout ? 'low' : 'high', port: 6000 + (process.pid % 900) }).catch((e) => console.log(id, 'ERROR', String(e.message).split('\n')[0]));
+  }, { w: W / (S.big || 1), h: H / (S.big || 1), dpr: S.big || 1, quality: scout ? 'low' : 'high', port: 6000 + (process.pid % 900) }).catch((e) => console.log(id, 'ERROR', String(e.message).split('\n')[0]));
 }
 process.exit(0);

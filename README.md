@@ -1,1 +1,54 @@
-# playground
+# Petey: The Festival Between Worlds
+
+A 3D adventure platformer that runs in the browser. Petey loves this festival, but he has woken up in a copy of it where nobody can see or hear him. Somewhere in the park there is a mirror that leads home, and it only opens for someone who has finished what they came here to do.
+
+Everything is made in code: the models, textures, music and sound effects. There are no downloaded assets apart from two fonts.
+
+## Play it
+
+```bash
+npm install
+npm run dev        # development server
+npm run build      # makes dist/index.html, one self-contained file
+npm run preview    # serves the built file
+```
+
+| | Keyboard and mouse | Touch | Gamepad |
+|---|---|---|---|
+| Move | WASD or arrow keys | left thumb | left stick |
+| Look | drag or move the mouse | drag on the right | right stick |
+| Jump | Space | JUMP | A |
+| Use, talk | E | USE | X |
+| Quests, map, menu | J, M, Esc | icons at the top | Y, Back, Start |
+
+The game saves by itself. Graphics quality is chosen automatically and can be changed in the menu; adding `?quality=low` (or `medium`, `high`) to the address forces it.
+
+## What is in the park
+
+- **Main story:** win five golden tickets, help Bop the mascot, get backstage, play the Screaming Nation show, gather three whispers, cross the mirror maze and pick the one true mirror. The true mirror refuses to open until every one of these is finished, and it is a different mirror in each save.
+- **Side quests:** the Gin & Tonic Incident, the star lamps, photo-bombing, glooms, hidden medallions and high scores.
+- **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a beam-and-mirror puzzle and a rhythm game on the main stage.
+- **Other worlds:** the Cloudtop Isles and three mirror rooms.
+
+## Code map
+
+| Folder | Contents |
+|---|---|
+| `src/core` | renderer, physics, input, audio, saving |
+| `src/art` | materials, sculpted characters, crowds, particles, model builder |
+| `src/world` | the park, rides, stage, isles, mirrors and maze |
+| `src/game` | player, camera, quests, story, enemies, items |
+| `src/games` | the minigames |
+| `src/ui` | interface and styles |
+| `tests` | the playthrough bot and the reachability check |
+
+## Tests
+
+```bash
+npm test                          # a bot plays from New game to the credits
+node tests/run.mjs isles          # one chapter, from the last full run
+node tests/run.mjs isles --alone  # one chapter, from a made-up save
+node tests/reach.mjs park isles   # can every pickup be reached?
+```
+
+The bot only uses the controls a player has: stick, jump, use and taps. It needs Playwright with Chromium. Set `GAME_URL` to test a built copy.

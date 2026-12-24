@@ -29,7 +29,7 @@ export class Mini {
 }
 /** Runs a minigame with retry until the player is finished with it. */
 export async function runMini(G, mini, { win, title, lines, medal, song, score = (q) => q.score }) {
-  if (song) { const o = G.musicOverride; G.musicOverride = song; G.audio.music('stage', null, 0.5); G.music(); mini.song0 = o; } mini.live = false; mini.open(); await mini.setup?.(); let won = false, r; for (;;) {
-    mini.reset?.(); mini.live = true; r = await mini.attempt(); if (r.quit) break; const ok = win(r), mline = medal ? G.medals.note(medal, score(r)) : ''; if (ok) { won = true; G.audio.sfx('cheer'); G.audio.sfx('quest'); } else G.audio.sfx('no'); await G.clock.wait(0.5); const again = await G.ui.modal(`<h2>${title(r, ok)}</h2>${lines(r, ok)}${mline}`, [ok ? { t: 'Done', v: 0, gold: 1, auto: 1 } : { t: 'Try again', v: 1, gold: 1 }, ok ? { t: 'Play again', v: 1 } : { t: 'Leave', v: 0, auto: 1 }]); if (!again) break;
-  } mini.teardown?.(); mini.close(); if (song) { G.musicOverride = mini.song0 ?? null; G._mv = -1; G.music(); } return { ...r, won };
+  if (song) { const o = G.musicOverride; G.musicOverride = song; G.audio.music('stage', null, 0.5); G.music(); mini.song0 = o; } mini.live = false; mini.open(); await mini.setup?.(); let won = false, r, top = null; for (;;) {
+    mini.reset?.(); mini.live = true; r = await mini.attempt(); if (r.quit) break; const ok = win(r); if (!top || (ok && !win(top)) || (ok === win(top) && score(r) > score(top))) top = r; const mline = medal ? G.medals.note(medal, score(r)) : ''; if (ok) { won = true; G.audio.sfx('cheer'); G.audio.sfx('quest'); } else G.audio.sfx('no'); await G.clock.wait(0.5); const again = await G.ui.modal(`<h2>${title(r, ok)}</h2>${lines(r, ok)}${mline}`, [ok ? { t: 'Done', v: 0, gold: 1, auto: 1 } : { t: 'Try again', v: 1, gold: 1 }, ok ? { t: 'Play again', v: 1 } : { t: 'Leave', v: 0, auto: 1 }]); if (!again) break;
+  } mini.teardown?.(); mini.close(); if (song) { G.musicOverride = mini.song0 ?? null; G._mv = -1; G.music(); } return { ...(top || r), won };
 }

@@ -52,7 +52,7 @@ export class Input {
     const pad = navigator.getGamepads?.()[0]; if (!pad) return;
     const b = (i) => pad.buttons[i]?.pressed, map = { 0: 'jump', 1: 'roll', 2: 'use', 3: 'journal', 9: 'pause', 8: 'map', 12: 'dance' };
     this._pb ||= {};
-    for (const i in map) { if (b(i) && !this._pb[i]) this.press(map[i]); if (!b(i) && this._pb[i]) this.release(map[i]); this._pb[i] = b(i); }
+    for (const i of [0, 1, 12, 13, 14, 15]) { if (b(i) && !this._pn?.[i] && this.onPad?.(i)) this._pb[i] = true; (this._pn ||= {})[i] = b(i); } for (const i in map) { if (b(i) && !this._pb[i]) this.press(map[i]); if (!b(i) && this._pb[i]) this.release(map[i]); this._pb[i] = b(i); }
     const dz = (v) => (Math.abs(v) < 0.18 ? 0 : v); const [ax, ay, rx, ry] = pad.axes.map(dz);
     if (ax || ay || this._ps) { this.stick.x = ax; this.stick.y = ay; this._ps = ax || ay; }
     if (rx || ry) { this.lookX += rx * dt * 2.6; this.lookY += ry * dt * 1.8; this.lookIdle = 0; }

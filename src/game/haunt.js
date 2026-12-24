@@ -65,5 +65,5 @@ export function buildHaunt(G) {
   });
   /* ---- where to go ---- */
   const A = (R, x, y, z) => ({ x, y, z, region: R }); G.targets['haunt.ride'] = A('park', MANOR.mouth.x, 0, MANOR.mouth.z); G.targets['haunt.boo'] = () => { if (G.region !== H) return A('park', MANOR.door.x, 0, MANOR.door.z); const l = LETTERS.filter((q) => !got(q)).map((q) => E.letters[q]).sort((a, b) => dist2(a.x, a.z, P.pos.x, P.pos.z) - dist2(b.x, b.z, P.pos.x, P.pos.z))[0]; return l && A('haunt', l.x, l.y + 0.6, l.z); }; G.targets['haunt.give'] = () => (G.region === H ? A('haunt', home.x, 0.8, home.z) : A('park', MANOR.door.x, 0, MANOR.door.z)); G.targets['haunt.again'] = () => (G.region === H ? A('haunt', ox + 4.4, 0, 5.6) : G.targets['haunt.ride']);
-  const wt = G.wayTo; G.wayTo = (r) => (G.region === H ? { x: ox, y: 0, z: 6.9 } : G.region === T ? null : wt(r)); S.apply = () => S.place(); S.place(); S.count = count;
+  const wt = G.wayTo; G.wayTo = (r) => (G.region === H ? { x: ox, y: 0, z: 6.9 } : G.region === T ? null : wt(r)); S.apply = () => { S.place(); if (F().haunt && G.region !== T && !(G.state.ach.spooky && G.state.up.topBones)) { G.state.up.topBones = 1; G.ach('spooky'); } }; S.place(); S.count = count;
 }

@@ -74,7 +74,7 @@ export function buildCompany(G) {
 
   /* ---- dancing ---- */
   let still = 0, join = 0, danced = 0, cool = 5, chat = 0, said = [], groove = 0; const dancing = () => P.emote === 'dance' && G.mode === 'play' && G.region === park && P.body.grounded;
-  S.can = () => G.mode === 'play' && P.ctrl && !P.hidden && P.body.grounded && !G.race?.on && !G.region.fight?.on && !P.emote && still > 0.5; S.dance = () => { if (!G.race?.on && G.mode === 'play' && P.ctrl && P.body.grounded && P.sp < 0.6 && !P.lockEmote) { P.setEmote('dance', 'happy'); danced = 0; join = 0.5; G.audio.sfx('blip', 6); G.bus.emit('dance'); } };
+  S.can = () => G.mode === 'play' && P.ctrl && !P.hidden && P.body.grounded && !G.race?.on && !G.region.fight?.on && !P.emote && still > 0.5 && !(G.near && innerWidth <= 560); S.dance = () => { if (!G.race?.on && G.mode === 'play' && P.ctrl && P.body.grounded && P.sp < 0.6 && !P.lockEmote) { P.setEmote('dance', 'happy'); danced = 0; join = 0.5; G.audio.sfx('blip', 6); G.bus.emit('dance'); } };
   const disband = () => { const n = S.floor.size; for (const p of S.floor) { p.dance = false; mood(p, p.m0); p.hold = false; if (!p.path) react(p, 2, 1.4); } S.floor.clear(); if (n >= 8 && n > S.best) S.best = n; if (n >= 4) ui.toast('Dance party over', `${n} people danced with you.${G.realNow ? '' : ' None of them know why.'}`, 'note', 4000); };
   G.tickers.push((dt) => { if (G.mode !== 'play') return; still = P.sp < 0.3 && P.body.grounded ? still + dt : 0; if (G.input.hit('dance')) S.dance(); ui.danceBtn?.(S.can()); });
 

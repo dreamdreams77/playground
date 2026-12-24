@@ -3,7 +3,7 @@ import { drive } from './drive.mjs';
 let bad = 0; const ok = (n, v, x = '') => { if (!v) bad++; console.log(`${v ? 'ok  ' : 'FAIL'} ${n} ${x}`); };
 await drive(async (p) => {
   const ev = (f, a) => p.evaluate(f, a);
-  ok('all off in a new game', await ev(() => !G.settings.gentle && !G.settings.big && !G.settings.buzz && !document.body.classList.contains('big')));
+  ok('all off in a new game', await ev(() => !G.settings.gentle && !G.settings.big && !G.settings.buzz && !document.body.classList.contains('bigt')));
   const buzz = await ev(() => { const v = []; Object.defineProperty(navigator, 'vibrate', { value: (x) => v.push(x), configurable: true }); G.audio.sfx('hurt'); const a = v.length; G.settings.buzz = true; G.applySettings(); const b = v.length; G.applySettings(); const c = v.length; G.audio.sfx('hurt'); G.audio.sfx('step'); return [a, b, c, v.length]; }); ok('vibration only when turned on', String(buzz) === '0,1,1,2', buzz);
   const hits = (id, gentle) => ev(async ([id, gentle]) => { G.settings.gentle = gentle; G.enter(id); G.region.fight.on = true; G.setMode('play'); const P = G.player; P.hp = P.maxHp = 8; P.graze = false; const o = []; for (let i = 0; i < 4; i++) { P.inv = 0; P.hurt({ x: P.pos.x + 1, z: P.pos.z }); o.push(P.hp); } G.region.fight.on = false; return [o.join(), P.inv, G.region.fight.ease]; }, [id, gentle]);
   for (const id of ['quiet', 'glass']) { const a = await hits(id, false), b = await hits(id, true); ok(`${id}: normal`, a[0] === '7,6,5,4' && a[1] === 1.6 && a[2] === 0, a); ok(`${id}: gentle`, b[0] === '8,7,7,6', b); ok(`${id}: gentle eases the attacks`, b[2] === 2); }

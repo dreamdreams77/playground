@@ -10,7 +10,7 @@ const g = (d) => `<svg viewBox="0 0 32 32" aria-hidden="true">${d}</svg>`, ICON 
   water: g('<rect x="5" y="5" width="22" height="22" rx="3" fill="#2a66d8" stroke="none"/><path d="M9 13q3.500-3 7 0t7 0M9 20q3.500-3 7 0t7 0" stroke="#bfe4ff"/>'), tee: g('<path d="M11 13h10l-3.500 5v8h-3v-8z" fill="#ffe08a"/><circle cx="16" cy="8" r="4" fill="#fff"/>'), cup: g('<ellipse cx="15" cy="25" rx="8" ry="3" fill="#140a20"/><path d="M15 25V5"/><path d="M15 5l11 4-11 5z" fill="#ff4f7a"/>') };
 /** What there is to choose from, in this order. */
 export const TOOLS = [...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 0].map((t) => ({ id: BITS[t].id, name: BITS[t].name, t })), { id: 'tee', name: 'Tee', at: 't' }, { id: 'cup', name: 'Hole', at: 'o' }];
-const PAINT = [GRASS, HEDGE, SAND, WATER], Q = (q) => ({ g: q.g.slice(), t: q.t, o: q.o });
+const PAINT = [GRASS, HEDGE, SAND, WATER], Q = (q) => ({ g: q.g.slice(), t: q.t, o: q.o, by: q.by, s: q.s, b: q.b });
 
 /** The big tray from above, and a shelf of things to put on it. */
 export class Digger extends Mini {
@@ -38,7 +38,7 @@ export class Digger extends Mini {
   /** The first corner on a lawn cuts off the side that has nothing next to it. */
   guess(k) { const i = k % W, j = Math.floor(k / W), T = (a, b) => (a < 0 || b < 0 || a >= W || b >= H ? 0 : type(this.q.g[b * W + a])), u = T(i, j - 1), d = T(i, j + 1), l = T(i - 1, j), r = T(i + 1, j); return !u && !l ? 0 : !u && !r ? 1 : !d && !r ? 2 : !d && !l ? 3 : 0; }
   act(k) {
-    if (this.state !== 'play') return; const A = this.G.audio, q = this.q; if (k === 'undo') { const w = this.past.pop(); if (!w) return A.sfx('no'); Object.assign(q, w); this.on.change?.(); A.sfx('back'); this.fresh(); } else if (k === 'more') { A.sfx('ui'); this.on.more(); } else if (k === 'play') { if (this.c.far(0, 0) === 99) { A.sfx('no'); this.say(this.c.loose.length ? 'That tunnel needs another end.' : 'There is no way to the hole yet.', 1); return; } A.sfx('bell'); this.state = 'over'; this.shut(); this.resolve('play'); }
+    if (this.state !== 'play') return; const A = this.G.audio, q = this.q; if (k === 'undo') { const w = this.past.pop(); if (!w) return A.sfx('no'); Object.assign(q, w); this.on.keep?.(); A.sfx('back'); this.fresh(); } else if (k === 'more') { A.sfx('ui'); this.on.more(); } else if (k === 'play') { if (this.c.far(0, 0) === 99) { A.sfx('no'); this.say(this.c.loose.length ? 'That tunnel needs another end.' : 'There is no way to the hole yet.', 1); return; } A.sfx('bell'); this.state = 'over'; this.shut(); this.resolve('play'); }
   }
   spot(k) { const b = this.E.own.base; return [b.x + ((k % W) - (W - 1) / 2) * C, b.z + (Math.floor(k / W) - (H - 1) / 2) * C]; }
   /** Which square is under the finger? */

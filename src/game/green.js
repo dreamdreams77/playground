@@ -13,18 +13,18 @@ const KEEP = 12, h = (s) => { const t = document.createElement('template'); t.in
 export function buildGreenLife(G, golf) {
   const P = G.player, Q = G.quests, ui = G.ui, A = G.audio, F = () => G.state.flags, st = () => G.state, S = (golf.green = {}), R = G.regions.golf, E = R.refs, mini = golf.mini, dig = (S.dig = new Digger(G));
   let of, cur; const now = () => { if (!cur || of !== st().hole) { cur = mendHole(st().hole); of = st().hole; } return cur; }, save = () => { st().hole = of = { ...cur, g: [...cur.g] }; }, title = (t = now()) => t.n || 'Untitled'; S.now = now;
-  const same = (a, b) => a.t === b.t && a.o === b.o && a.n === b.n && a.g.join() === b.g.join(), first = blank(), plain = (t) => t.g.join() === first.g.join(), list = () => (st().holes = (Array.isArray(st().holes) ? st().holes : []).filter((q) => typeof q === 'string').slice(0, KEEP)); S.list = list;
+  const same = (a, b) => a.t === b.t && a.o === b.o && a.by === b.by && a.g.join() === b.g.join(), first = blank(), plain = (t) => t.g.join() === first.g.join(), list = () => (st().holes = (Array.isArray(st().holes) ? st().holes : []).filter((q) => typeof q === 'string').slice(0, KEEP)); S.list = list;
   /* what was kept remembers whose it is, and the best of whoever made it */ const code = (t) => encodeHole({ ...t, s: t.by ? t.s : t.b || 0 }), hold = () => { const t = now(); if (plain(t)) return false; const L = list(), i = L.findIndex((q) => { const w = decodeHole(q); return !w || same(w, t); }), k = code(t); if (i >= 0) L.splice(i, 1); L.unshift(k); L.length = Math.min(L.length, KEEP); return i < 0; };
   const take = (t) => { cur = mendHole(t); if (!cur.by && cur.s) { cur.b = cur.s; cur.s = 0; } save(); }; S.take = (t) => { take(t); E.own.set(now()); };
   const again = () => { dig.q = now(); dig.past = []; dig.fresh(); }, swap = (t) => { hold(); take(t); again(); };
-  const on = { change: () => { const t = now(); t.by = ''; t.s = 0; delete t.b; save(); }, more: () => S.more() };
+  const on = { change: () => { const t = now(); t.by = ''; t.s = 0; delete t.b; save(); }, keep: () => save(), more: () => S.more() };
   const div = (t) => ui.say('divot', t, { name: 'Divot' });
 
   /** Dig, putt, dig some more. */
   S.open = async (go) => {
     if (G.mode !== 'play') return; await G.fade(1, 0.25); const was = G.musicOverride; G.enter('golf'); G.musicOverride = 'golf'; G.music(); E.own.set(now()); dig.past = [];
-    if (!F().dug) { F().dug = 1; G.setMode('cutscene'); const b = E.own.base; E.host.g.visible = false; G.camera.to([b.x + 8, 13, b.z + 17], [b.x, 0, b.z], 0); await G.fade(0, 0.3); await div('This is the tenth chimney. I never decided what to put round it.'); await div('You do it! Anything you leave empty fills up with water. I don’t know why. It’s always been like that.'); await G.fade(1, 0.2); }
-    let first1 = 1; for (;;) { const s = go ? null : dig.session(now(), on); if (first1) { first1 = 0; await G.fade(0, 0.25); } const act = go || (await s); go = 0; if (act !== 'play') break; await S.run(); }
+    if (!F().dug) { F().dug = 1; G.setMode('cutscene'); const b = E.own.base; E.host.g.visible = false; S.held = [b.x, 0, b.z + 14]; P.hidden = true; G.camera.to([b.x + 8, 13, b.z + 17], [b.x, 0, b.z], 0); await G.fade(0, 0.3); await div('This is the tenth chimney. I never decided what to put round it.'); await div('You do it! Anything you leave empty fills up with water. I don’t know why. It’s always been like that.'); await G.fade(1, 0.2); }
+    let first1 = 1; for (;;) { const s = go ? null : dig.session(now(), on); S.held = null; if (first1) { first1 = 0; await G.fade(0, 0.25); } const act = go || (await s); go = 0; if (act !== 'play') break; await S.run(); }
     G.setMode('cutscene'); await G.fade(1, 0.25); if (dig.el && dig.live) { dig.live = false; dig.close(); } G.setMode('cutscene'); G.musicOverride = was; G.camera.shot = null; hold(); G.enter('park', { ...R.back }); G.camera.release(0); P.setEmote(null); golf.refresh(); G.save(); await G.fade(0, 0.25); G.setMode('play'); Q.checkAll();
   };
   /** One go at whatever is in the tray. */

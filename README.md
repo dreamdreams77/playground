@@ -153,6 +153,7 @@ node tests/reach.mjs park isles   # can every pickup be reached?
 node tests/solid.mjs              # is everything that looks solid also solid? (--bake park isles maze fills gaps)
 node tests/comfort.mjs           # comfort options, and outfits kept in saves old and new
 node tests/codes.mjs             # race codes: exact both ways, damaged ones refused
+node tests/crowd.mjs             # nobody can bump Petey out of the festival
 node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
 node tests/mirror.mjs            # two adventures side by side: changing between them loses nothing
 node tests/lang.mjs              # does every text exist in every language?

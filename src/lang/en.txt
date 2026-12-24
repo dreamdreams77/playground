@@ -4117,3 +4117,447 @@ served
 points
 again
 seconds
+Opal
+Something is standing there!
+BLINK
+The Glassworks
+A hundred years of dust
+It’s just… rocks. And weeds. And a sign with no words on it.
+That is because you are looking at it with YOUR eyes.
+That’s how looking works, Vesper.
+Hold mine up. And blink.
+Vesper’s spare eye
+Tap BLINK to see a hundred years ago. Tap it again to come back.
+Press R to see a hundred years ago. Press it again to come back.
+There. One more screw. How do you feel?
+Tick. I feel… brass.
+That’s very good! That’s what you’re made of!
+Vesper! You’re so SHINY! Hello! Miss? Hello?
+Now, I’ve given you two good eyes. So that whatever happens, somebody is always looking.
+She can’t see me. …No, of course she can’t. I won’t be born for ninety years.
+People walk straight past me, you see. I don’t mind! I make the mirrors. It’s the mirrors they come to look at.
+…It would be nice if one of them said good evening, though.
+Good evening.
+Oh! …Good evening, Vesper.
+So that’s who made you.
+Good evening! …Good evening! …No. They’re in a hurry. It’s the opening tomorrow.
+She says it to every single person who goes by.
+Everybody looks IN the mirrors. Nobody looks at who’s holding them up.
+I know that sandwich. That’s an “eating it on your own” sandwich.
+Never mind. Chin up, Opal. Tomorrow.
+Opal. Her name’s Opal.
+A candle, and a mirror. As long as I look at it… there. It stays.
+And if I look away…
+It’s gone! The candle’s still there, and the mirror’s EMPTY!
+…and back it comes. That’s all a mirror is. It only keeps what somebody is looking at.
+It only keeps what somebody’s looking at.
+I wonder where the things go, when nobody is. It can’t be nowhere. I might just put my head round the door.
+Oh no. Oh, don’t. Miss Opal! DON’T put your head round the door!
+“Back… tomorrow.” There. In case anybody comes.
+Oh, they’ve lit the wheel! Look at that. Everybody’s looking at that.
+Good evening, everybody. I’ll only be a minute.
+Somebody LOOK at her! Anybody! Turn ROUND!
+A thousand people. And every one of them was looking up.
+Tock. She told me tomorrow. So I have only ever looked at tomorrow. It did not occur to me to look BEHIND us.
+Then she isn’t gone. She’s where the candle went. She’s been in there for a hundred years, waiting for somebody to LOOK.
+Look for her now
+BLINK back, and watch the mirrors.
+Blink back, and watch the mirrors.
+Take the star seed
+One star seed
+It says: takes about a hundred years. Do not rush it.
+Plant the star seed
+Look at the flower bed
+Look at the empty flower bed
+Lovely soil. Nothing in it. She keeps the seeds on that potting table.
+It’s no good planting it NOW. I haven’t got a hundred years.
+If only somebody had planted something here. A hundred years ago, say.
+Planted
+Now give it a little time. Quite a lot, in fact.
+Say good evening
+Good evening, Opal!
+Was that the wind? Good evening, wind.
+Funny. It feels as if somebody’s here.
+Good evening, whoever you are.
+Go back to the festival
+She is shy
+She saw you coming, and she ran. If only she couldn’t see you coming.
+A hundred years ago, nobody could see you at all. Walk up to her mirror THEN.
+OH!
+Hello! It’s all right! I’m Petey!
+You… you were looking at me.
+I still am!
+Oh dear. Oh dear, oh dear.
+It’s you again.
+It’s me again. You’re very good at this.
+I’ve had practice. People don’t usually look twice.
+I spent a whole night with nobody looking at me ONCE. I know what to look for.
+You came all the way up here.
+There’s a very nice view of you.
+…Nobody’s ever said that. They say it about the wheel.
+Come down to the big one. The first one. I won’t look away. I promise.
+Found her ({0} of 3)
+She has moved. She is a little less shy already.
+Up on the gallery. It takes both evenings to get there.
+The first mirror
+She is waiting. Go and look.
+Look at her
+Glass swallow ({0} of 5)
+She made five. They only sing while somebody is looking.
+Half a bridge
+A thin ring of light means: something stood here once. Blink, and stand on it.
+A gate
+It says “Back tomorrow”. Well then. Go and stand here tomorrow.
+A shelf, high up
+Nothing here is tall enough to climb. Not yet.
+Both evenings at once
+Jump first. Blink in the air. The gold rings are then, the violet rings are now.
+The lift
+It only runs a hundred years ago. When you blink, it stops exactly where it is.
+Nobody here
+Not now, anyway.
+Is it tomorrow yet?
+It’s… quite a lot of tomorrows.
+I only meant to be a minute. I just wanted to see where things go.
+But the glass won’t let you out unless somebody’s looking for you. And nobody was.
+That’s what happened to ME. I looked in a mirror by the gate, at midnight, and I fell right through it.
+At midnight. When the fireworks went off?
+Yes! And everybody was looking UP.
+But you were looking in the mirror. It should have kept you. What were you looking AT?
+…My cap.
+I was looking at my CAP. It was on wonky.
+So for one second, in the whole world, nobody was looking at me. Not even me.
+And it had nothing to show. So it let you in. …Oh, that’s MY mirror. I made it. I am so, so sorry.
+Is that why they couldn’t see me? All night long?
+They could have. Any of them. They only had to look.
+But then that’s EASY! That’s the easiest thing in the world!
+What is?
+Stand still. Don’t be shy. I’m going to look at you.
+Good evening, Opal.
+…Good evening.
+You looked.
+You waved back!
+I did! I did, didn’t I?
+…I left somebody waiting. I told her I’d be back tomorrow.
+I know. She’s kept an eye out for you.
+Come on. I’ll take you home.
+Tick. Tock. Come closer, stranger. I see a tall dark tomorrow in your…
+Tick.
+Hello, Vesper. I’m back.
+You said tomorrow.
+I know. I’m so sorry. Am I very late?
+I have told a great many fortunes. Every one of them began with the word “tomorrow”. It was the last word you gave me, and I did not want to lose it.
+Oh, Vesper.
+I have been wrong about it thirty-six thousand, five hundred and twenty-four times.
+Today I was right.
+You look wonderful. You’ve kept your polish.
+You look exactly the same. I kept an eye out.
+That reminds me. Here’s your eye back.
+Keep it. I have a better view from here.
+What will you do now, with nothing to wait for?
+I thought I might try today. I have heard very good things.
+Your fortune, Opal. TODAY, somebody is pleased to see you.
+Two somebodies.
+Good evening, everybody!
+Good evening, love! Nice apron!
+…She’s going to be fine.
+Something new to wear
+She works beside Vesper’s stall now. Say good evening.
+Tick. There is a question you have never asked me, little shadow.
+…How do you knit with no hands?
+The OTHER question.
+Why couldn’t anybody see me?
+Tock. I do not know.
+You know EVERYTHING! You know what happens tomorrow!
+I only do tomorrow. Nobody ever wound me for yesterday. But I was THERE. These eyes saw it all. They have simply never mentioned it.
+Here. Borrow the spare one. Do not drop it. Do not lick it.
+Did your EYE just come out?!
+The person who made me also made the mirrors. One evening she put on her coat and said: “Back tomorrow, Vesper.” So I have kept an eye on tomorrow ever since.
+How long ago was that?
+A hundred years.
+She is a little late.
+Ask Vesper the other question
+Bring Opal to the stall
+Look through Vesper’s eye
+I say good evening to forty people a day now. Thirty-eight of them say it back!
+I’ve made a new mirror. It’s got a little bell on it, in case it’s ever lonely.
+There’s a boy in one of my mirrors who’s got your face. We had a lovely talk. He’s very good at listening.
+She told me my fortune again. Lunch. She was right!
+I looked at my own face this morning. Not the glass. The face. It’s rather nice.
+The old man with the ladder says there’s a mirror on the pier now. I didn’t make that one. I’m thrilled.
+Say good evening to Opal
+Good evening, Petey!
+Good evening!
+Back to the Glassworks
+Oh, would you look for my swallows? I made five. You’ve found {0}.
+GLASSWORKS
+THIS WAY UP
+BACK\nTOMORROW
+Merry-Go-Round
+Windmill Weather
+Two Dark Doors
+The Little Comet
+Say Aah
+Half Past Something
+Mind the Gap
+Honest Glass
+Stage Dive
+Straight
+Climb
+Drop
+Big drop
+Hump
+Loop
+Corkscrew
+Jump
+Rocket
+Spiral left
+Spiral right
+Tunnel
+Comet
+Ocean
+Forest
+Night
+That is all the track there is.
+Too slow for a loop here. Try a big drop first, or a rocket.
+Too slow to jump from here. It needs a drop or a rocket first.
+Too slow for a corkscrew here. It needs a drop or a rocket first.
+That goes over the edge of the paper.
+That is as high as the paper goes.
+That would go through the floor.
+There is already some track there.
+That is a roller coaster. Take it to the drawing board by the Comet Coaster.
+Off the Drawing Board
+Win all five golden tickets.
+A roller coaster of your own, one piece at a time, and a mole who has never been on one.
+The drawing board is right in front of you.
+Nine Small Worlds
+Mend the Mirror Palace.
+Nine silly holes, and the gopher at the bottom of every one of them.
+Divot’s hill is right in front of you.
+Back Tomorrow
+Be seen at the real festival.
+Two evenings, a hundred years apart, and somebody who only meant to be a minute.
+Opal works beside Vesper’s stall.
+Get round the crazy golf in # strokes or fewer
+Build and ride a coaster worth # screams
+There is a mole beside the Comet Coaster. She builds roller coasters, she has never seen one, and she has a clean sheet of paper.
+Forty-two roller coasters, two hard hats, and one very loud mole.
+Win all five golden tickets. Then look beside the Comet Coaster.
+Talk to the mole beside the Comet Coaster
+Build a roller coaster and ride it to the end
+Ride one with a scream score of 45
+Take Winnie for a ride
+There is a hill with nine chimneys behind the popcorn stall. People have been hitting golf balls into them for years. Somebody has been catching them.
+Nine holes, one front door, and a kettle that had been waiting for a guest.
+Mend the Mirror Palace. Then look behind the popcorn stall.
+Find out who lives under the nine chimneys
+Finish all nine holes
+Knock on Divot’s front door
+Madame Vesper always knows more than she says. For once, she would like somebody to ask.
+It was tomorrow after all. It only took a hundred years, and somebody to look.
+Be the guest of honour at the real festival. Then talk to Madame Vesper.
+Ask Madame Vesper why nobody could see you
+Find out who made the mirrors
+Follow her to the workshop
+Find her in the mirrors
+Look at her, and take her home
+Ride a roller coaster you built yourself
+Health and Safety
+Build a ride with a scream score of 85
+Two Hats
+Take somebody on the ride they were too short for
+Guest Rider
+Ride a friend’s roller coaster
+Plop!
+Score a hole in one
+Under Par
+Finish a round of nine under par
+Somebody at the Door
+Knock where nobody has knocked before
+Blink
+See a hundred years ago
+Five Swallows
+Find every glass bird in both evenings
+It’s Tomorrow
+Look at somebody nobody has looked at
+Hard Hat
+One more, and you are tall enough.
+Take Winnie for a ride on a roller coaster of your own.
+Golf Bag
+Four clubs, one umbrella and a spare sandwich.
+Finish nine holes, and then knock.
+Glassmaker’s Goggles
+For looking at things properly.
+Bring somebody back tomorrow.
+Petey’s Own Ride
+Plop. Oh! Thank you.
+This one’s wet. Was it cloudy?
+BOO! Sorry. I’ve been waiting to do that.
+It’s dizzy. Give it a minute.
+This one smells of fish.
+Right on time. Or half past.
+You missed the 10:40. Well done.
+Is there only one of you? The other one never plops.
+That’s nine. …Everybody goes home after nine.
+Kettle’s on!
+Come round after!
+Lovely plop, that one.
+I heard that roll. Very tidy.
+Mind the geraniums!
+I’ve saved you a biscuit.
+That’s going on the shelf.
+Divot
+{0}. Par {1}.
+Par is {0}. That makes {1}.
+Carry on at hole {0}
+All nine holes
+Just one hole
+Nine silly holes, and Divot at the bottom of every one.
+Best: {0}, par {1}
+Par {0}
+Plop! There goes another one. Hello, little friend. That’s eight thousand and twelve.
+Are you… talking to a golf ball?
+I don’t get many visitors. I get a lot of THESE.
+Because it’s a golf course! Nine holes, look. Chimneys. Sorry. Nine CHIMNEYS.
+Golf? No, no. This is my house. Divot. How do you do. Nobody ever knocks, that’s all. They just… plop.
+And you catch every single one?
+Well, somebody went to all that trouble. It would be rude not to.
+What if I plopped a few? On purpose. To say hello.
+On PURPOSE? Oh, I’d better put a clean jumper on. There’s a garden round each chimney. Mind the windmill.
+…That’s the DOOR. That’s somebody at the door. Which bit do I say? Hang on. Hang ON.
+…Hello?
+Hello, Divot. I was just passing.
+You KNOCKED. You did nine, and then you didn’t go home.
+I kept them all, you know. Washed them, and put them on shelves, with the date. I thought they were from somebody who was too shy to come in.
+I don’t think they knew anybody was here. They were looking at the flag.
+Nobody looked down the hole?
+I did. I know what it’s like down there.
+…Well. The kettle’s been on since eighteen ninety-six. I should think it’s ready.
+Take my old bag. And next time, do both. Plop first. Then knock.
+Eight thousand, one hundred and four. I’ve started a new shelf.
+Somebody knocked this morning! It was a woodpecker. We had a lovely chat.
+The windmill squeaks at night. I like it. It’s company.
+That big fish has never once given a ball back dry.
+One of those mirrors is honest. It’s the one that doesn’t show you anything. Funny, that.
+Talk to the gopher
+Talk to Divot
+Ready when you are! I’ve got my catching gloves on.
+Look at the chimneys
+Play crazy golf
+Nine chimneys on one very small hill. Whoever lives here must be freezing.
+Who made the mirrors? And why could nobody see you? She has been waiting for you to ask.
+Blink in the middle of a jump. Gold rings are then, violet rings are now.
+Build a roller coaster
+There is a drawing board beside the Comet, and a mole who will build whatever you put on it.
+Six pieces make a ride. Climb first, then drop, then loop.
+Play nine holes
+Somebody lives under the nine chimneys behind the popcorn stall.
+Pull back and let go. The dots show where the ball starts, not where it ends up.
+That is a tune. Take it to the board on the main stage.
+Legendary!
+Hats lost!
+Proper screaming!
+A small wheee
+A nice sit-down
+Winnie
+Beat {0}: {1}%
+Scream score: a drop of {0} m, {1} km/h, {2} m of track.
+{0} of {1} stars{2}
+Exactly as many as {0}.
+{0} caught {1}%.
+Your ride
+Back to the board
+Its name
+Paint
+Camera in loops
+Go round
+Stay upright
+Start again
+Scream score {0}
+Rides you have kept
+I built “{0}” in Petey: The Festival Between Worlds. Go to the drawing board by the Comet Coaster, press “More”, then “Use a code”, and paste this:\n{1}
+Send your ride
+There is no ride in there. It starts with {0}.
+Somebody has sent you a ride? Paste the whole message here.
+A friend’s ride code
+Build it
+Forty-one roller coasters I’ve built. FORTY-ONE. Is that one any good?
+The Comet? You built the Comet? It’s brilliant! …Wait. Who are you talking to?
+Whoever’s breathing there. I’m a mole, love. Everybody looks like nobody to me.
+That’s the best thing anyone’s said to me all night.
+Winnie Bolt. I draw them, I build them, and then I stand at the bottom and listen to the screaming. That’s how I know if they work.
+You’ve never SEEN one?
+Never seen one. Never been on one, either. Rules are rules.
+But I’ve got a clean sheet of paper, and I’m all out of ideas. Fancy a go? You put the pieces down, and I’ll do the hammering.
+I get to design a ROLLER COASTER?
+Make it a loud one.
+I heard that one from here! They were screaming in the food village! They weren’t even ON it!
+So come on it. With me. Right now.
+Can’t. “You must be this tall.” I wrote that sign myself, and I’m one hard hat too short.
+Have you got another hard hat?
+…I’ve got forty-one.
+Two hats. Rules are rules.
+Oh my. Oh my, oh my. Hold my paw.
+Well? Did you see it?
+Not a thing! It was all a blur!
+Oh. I’m sorry.
+Don’t you dare be sorry. It’s a blur for EVERYBODY, isn’t it? That’s what it IS!
+All these years I thought I was missing something. And I had the best seat in the house: I’ve heard every single one of them laugh.
+That was you, just now. You laughed louder than anybody.
+…So I did. Here. Take a hat. Then you’ve got one too, for next time.
+Winnie Bolt
+She rides in the back from now on. Build something louder.
+I heard you coming. You’ve got very cheerful shoes.
+Drop first, loop after. A loop wants a run-up, same as anybody.
+Rockets are cheating. I use them all the time.
+My sister builds tunnels. Same job, really. Fewer complaints.
+The cushion was the hardest bit. It took nine geese. They were all volunteers.
+Talk to the mole
+Talk to Winnie
+The board’s all yours, love. Six pieces and it’s a ride.
+Now make me one that scores forty-five. I want to hear it from HERE.
+Look at the drawing board
+An empty sheet of blue paper, and the longest ruler I’ve ever seen. Whoever works here has gone for tea.
+Hole in one!
+Two under. Show-off!
+One under!
+Par!
+One over
+That will do
+Got there!
+level par
+{0} under par
+{0} over par
+Pull back with the mouse and let go. Or turn with the arrow keys, hold Space and let go.
+Pull back anywhere on the screen, then let go.
+From above
+Hole {0} of 9
+Strokes {0}
+From behind
+Gulp.
+Over the top!
+Ptooey!
+That one was lying!
+Honest!
+Splash! One more stroke.
+Over the edge! One more stroke.
+Left and right change lanes. Jump over red barriers.
+Tap left or right to change lanes, tap the middle to jump.
+Stars {0} of {1}
+{0} km/h
+Air time!
+Ride it
+Look around
+More
+{0} of {1}
+{0} more {1} and you can ride it.
+Tap a piece to put it down. It always goes on the end.
+Closer
+NINE HOLES
+LEFT
+ALSO LEFT
+LET GO
+ENCORE
+YOU MUST BE\nTHIS TALL
+START

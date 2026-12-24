@@ -10,10 +10,10 @@ const PAY = 6, ALL = 20, CARD = 7, FULL = 50;
  */
 const POOL = [
   { id: 'cans', of: [14, 17, 1], text: 'Knock down # cans in one go of Can Smash' }, { id: 'whack', of: [20, 28, 2], text: 'Score # at Whack-a-Gloom' }, { id: 'ducks', of: [22, 32, 2], text: 'Score # in the Duck Gallery' }, { id: 'striker', of: [2, 3, 1], text: 'Ring the bell # times in one go of Mighty Bonk' },
-  { id: 'bricks', of: [1300, 2400, 100], text: 'Score # at Brick Nation' }, { id: 'comet', of: [1500, 2500, 100], text: 'Score # at Comet Caper' }, { id: 'echo', of: [7, 9, 1], text: 'Reach round # in Echo Lights' }, { id: 'fish', of: [14, 22, 2], text: 'Score # at Gone Fishing' },
+  { id: 'bricks', of: [1300, 2400, 100], text: 'Score # at Brick Nation' }, { id: 'comet', of: [1500, 2500, 100], text: 'Score # at Comet Caper' }, { id: 'echo', of: [7, 9, 1], text: 'Reach round # in Echo Lights' }, { id: 'fish', of: [14, 22, 2], text: 'Score # at Gone Fishing' }, { id: 'golf', of: [24, 34, 2], low: 1, text: 'Get round the crazy golf in # strokes or fewer' },
 ].map((q) => ({ ...q, slot: 0 })).concat([
   { id: 'coaster', of: [28, 44, 4], text: 'Catch # stars on the Comet Coaster' }, { id: 'drop', of: [30, 40, 2], text: 'Catch # stars in one Sky Drop' }, { id: 'cook', of: [8, 11, 1], text: 'Serve # customers at Cosmic Burger' }, { id: 'show', of: [60, 75, 5], text: 'Score #% playing Mirror Mirror' },
-  { id: 'dance', of: [60, 80, 5], text: 'Score # at Star Step' }, { id: 'haunt', of: [70, 110, 10], text: 'Score # on the Ghost Train' },
+  { id: 'dance', of: [60, 80, 5], text: 'Score # at Star Step' }, { id: 'haunt', of: [70, 110, 10], text: 'Score # on the Ghost Train' }, { id: 'ride', of: [50, 75, 5], text: 'Build and ride a coaster worth # screams' },
   { id: 'race_dash', of: [4700, 5600, 100], text: 'Finish Festival Dash in # seconds or less' }, { id: 'race_roofs', of: [3500, 4400, 100], text: 'Finish Rooftop Run in # seconds or less' }, { id: 'race_isles', of: [5000, 6200, 100], text: 'Finish Cloudtop Dash in # seconds or less' }, { id: 'race_glide', of: [4200, 4900, 100], text: 'Finish Moonlight Glide in # seconds or less' },
 ].map((q) => ({ ...q, slot: 1 })), [
   { id: 'stomp', of: [4, 8, 1], text: 'Bounce on # glooms' }, { id: 'coins', of: [15, 30, 5], text: 'Collect # coins' }, { id: 'walljump', of: [5, 10, 1], text: 'Kick off a wall # times' }, { id: 'dive', of: [8, 14, 2], text: 'Dive # times' }, { id: 'pound', of: [6, 12, 2], text: 'Slam the ground # times' },
@@ -24,11 +24,11 @@ const BY = Object.fromEntries(POOL.map((q) => [q.id, q]));
 export function buildDaily(G) {
   const Q = G.quests, T = G.targets, F = () => G.state.flags, S = (G.daily = { now: () => new Date(), pool: POOL, mark: null, due: [] });
   const can = {
-    coaster: () => true, cook: () => true, drop: () => G.state.got.t3 || F().drop, show: () => F().rocked, race_dash: () => F().balloon, race_roofs: () => F().balloon, race_isles: () => F().balloon && Q.st('mascot') === 2, race_glide: () => F().balloon && G.state.ach.sky, glide: () => F().balloon, walljump: () => F().moves || F().kicked, dive: () => F().moves, stomp: () => Q.st('glooms') || F().done,
+    coaster: () => true, cook: () => true, golf: () => F().divot, ride: () => F().winMet, drop: () => G.state.got.t3 || F().drop, show: () => F().rocked, race_dash: () => F().balloon, race_roofs: () => F().balloon, race_isles: () => F().balloon && Q.st('mascot') === 2, race_glide: () => F().balloon && G.state.ach.sky, glide: () => F().balloon, walljump: () => F().moves || F().kicked, dive: () => F().moves, stomp: () => Q.st('glooms') || F().done,
   };
   const at = (o) => ({ x: o.x, y: 0, z: o.z, region: 'park' }), thing = (id) => { const o = G.things.find((q) => q.game === id); return o && at(o); }, get = (k) => (typeof T[k] === 'function' ? T[k]() : T[k]);
   /** Where a task is done, for the marker. The things to count can be done anywhere. */
-  const where = (id) => (BY[id].slot === 2 ? null : id.startsWith('race_') ? get('swift') : id === 'coaster' ? get('daredevil') : id === 'cook' ? get('order.serve') : id === 'drop' ? get('drop.fly') : id === 'show' ? get('concert') : id === 'haunt' ? get('haunt.ride') : thing(id));
+  const where = (id) => (BY[id].slot === 2 ? null : id.startsWith('race_') ? get('swift') : id === 'coaster' ? get('daredevil') : id === 'cook' ? get('order.serve') : id === 'drop' ? get('drop.fly') : id === 'show' ? get('concert') : id === 'haunt' ? get('haunt.ride') : id === 'golf' ? get('golf.nine') : id === 'ride' ? get('track.build') : thing(id));
   const dayOf = (d) => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), hash = (n, s) => { let h = 2166136261 ^ n; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h ^ (h >>> 13); };
   /** The pool is dealt like a pack of cards: everything comes up once before anything comes up again, and never twice running. After the day's own task come the others, for anyone who cannot do it yet. */
   const deal = (round, slot) => { const r = rng(hash(round, 'slot' + slot)), L = POOL.filter((q) => q.slot === slot); for (let i = L.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [L[i], L[j]] = [L[j], L[i]]; } return L; };
@@ -49,7 +49,7 @@ export function buildDaily(G) {
     } G.ui.hud(); G.save();
   };
   /** A result from one of the games. Returns a line for the result screen, or nothing. */
-  S.score = (id, v) => { const t = S.today()?.t.find((q) => q.id === id); if (!t || t.d) return ''; const low = id.startsWith('race_'), ok = low ? v <= t.n : v >= t.n; if (ok) give(t); else t.p = low ? 0 : Math.max(t.p, v); return `<span class="dl">${I.sun}${ok ? `Daily task done, +${PAY} coins` : `Daily: ${S.text(t)}`}</span>`; };
+  S.score = (id, v) => { const t = S.today()?.t.find((q) => q.id === id); if (!t || t.d) return ''; const low = !!BY[id].low || id.startsWith('race_'), ok = low ? v <= t.n : v >= t.n; if (ok) give(t); else t.p = low ? 0 : Math.max(t.p, v); return `<span class="dl">${I.sun}${ok ? `Daily task done, +${PAY} coins` : `Daily: ${S.text(t)}`}</span>`; };
   S.count = (id, n = 1) => { const t = S.today()?.t.find((q) => q.id === id); if (!t || t.d) return; const a = Math.floor(t.p); t.p += n; if (t.p >= t.n - 1e-6) give(t); else if (Math.floor(t.p) !== a && S.mark === id) G.ui.hud(); };
   for (const e of ['stomp', 'walljump', 'dive', 'pound', 'photo']) G.bus.on(e, () => S.count(e)); { const f = G.addCoins.bind(G); G.addCoins = (n) => { f(n); if (n > 0 && !S.paying) S.count('coins', n); }; }
 

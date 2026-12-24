@@ -4117,3 +4117,447 @@ clients
 points
 encore
 secondes
+Opal
+Il y a quelque chose, là !
+CLIN !
+La Verrerie
+Cent ans de poussière
+C’est juste… des cailloux. Et des mauvaises herbes. Et une pancarte sans rien dessus.
+C’est parce que tu regardes avec TES yeux.
+C’est comme ça qu’on regarde, Vesper.
+Lève le mien. Et cligne.
+L’œil de rechange de Vesper
+Touche CLIN ! pour voir cent ans en arrière. Encore une fois pour revenir.
+Appuie sur R pour voir cent ans en arrière. Encore une fois pour revenir.
+Voilà. Encore une vis. Comment te sens-tu ?
+Tic. Je me sens… en laiton.
+C’est très bien ! C’est ce dont tu es faite !
+Vesper ! Comme tu BRILLES ! Bonjour ! Madame ? Bonjour ?
+Je t’ai donné deux bons yeux. Comme ça, quoi qu’il arrive, il y a toujours quelqu’un qui regarde.
+Elle ne me voit pas. …Non, évidemment. Je ne serai pas né avant quatre-vingt-dix ans.
+Les gens passent devant moi sans s’arrêter, tu sais. Ça ne fait rien ! Je fabrique les miroirs. C’est les miroirs qu’ils viennent regarder.
+…Ce serait gentil, quand même, si l’un d’eux disait bonsoir.
+Bonsoir.
+Oh ! …Bonsoir, Vesper.
+Alors c’est elle qui t’a faite.
+Bonsoir ! …Bonsoir ! …Non. Ils sont pressés. C’est l’ouverture demain.
+Elle le dit à chaque personne qui passe.
+Tout le monde regarde DANS les miroirs. Personne ne regarde qui les tient.
+Je connais ce sandwich. C’est un sandwich « mangé tout seul ».
+Tant pis. Courage, Opal. Demain.
+Opal. Elle s’appelle Opal.
+Une bougie, et un miroir. Tant que je la regarde… voilà. Elle reste.
+Et si je détourne les yeux…
+Elle a disparu ! La bougie est toujours là, et le miroir est VIDE !
+…et la revoilà. Un miroir, ce n’est que ça. Il ne garde que ce que quelqu’un regarde.
+Il ne garde que ce que quelqu’un regarde…
+Je me demande où vont les choses quand personne ne regarde. Ça ne peut pas être nulle part. Je pourrais juste passer la tête par la porte.
+Oh non. Oh, surtout pas. Madame Opal ! Ne passez PAS la tête par la porte !
+« De retour… demain. » Voilà. Au cas où quelqu’un viendrait.
+Oh, ils ont allumé la roue ! Regardez-moi ça. Tout le monde regarde ça.
+Bonsoir, tout le monde. J’en ai pour une minute.
+REGARDEZ-la, quelqu’un ! N’importe qui ! RETOURNEZ-vous !
+Mille personnes. Et toutes regardaient en l’air.
+Tac. Elle m’avait dit demain. Alors je n’ai jamais regardé que demain. L’idée ne m’est pas venue de regarder DERRIÈRE nous.
+Alors elle n’a pas disparu. Elle est là où est partie la bougie. Ça fait cent ans qu’elle est là-dedans, à attendre que quelqu’un REGARDE.
+Cherche-la maintenant
+Reviens avec CLIN ! et surveille les miroirs.
+Cligne pour revenir, et surveille les miroirs.
+Prendre la graine d’étoile
+Une graine d’étoile
+C’est écrit : pousse en cent ans environ. Ne pas la presser.
+Planter la graine d’étoile
+Regarder le parterre
+Regarder le parterre vide
+Belle terre. Rien dedans. Elle garde les graines sur la table de rempotage.
+Ça ne sert à rien de la planter MAINTENANT. Je n’ai pas cent ans devant moi.
+Si seulement quelqu’un avait planté quelque chose ici. Il y a cent ans, par exemple.
+Plantée
+Maintenant, laisse-lui un peu de temps. Beaucoup, même.
+Dire bonsoir
+Bonsoir, Opal !
+C’était le vent ? Bonsoir, le vent.
+C’est drôle. On dirait qu’il y a quelqu’un.
+Bonsoir, qui que tu sois.
+Retourner au festival
+Elle est timide
+Elle t’a vu venir, et elle s’est sauvée. Si seulement elle ne pouvait pas te voir venir.
+Il y a cent ans, personne ne pouvait te voir. Approche-toi de son miroir À CE MOMENT-LÀ.
+OH !
+Bonjour ! N’aie pas peur ! Je suis Petey !
+Tu… tu me regardais.
+Je te regarde encore !
+Oh là là. Oh là là, là là.
+Encore toi.
+Encore moi. Tu es très forte à ce jeu.
+J’ai de l’entraînement. D’habitude, les gens ne regardent pas deux fois.
+Moi, j’ai passé toute une nuit sans qu’on me regarde UNE seule fois. Je sais quoi chercher.
+Tu es monté jusqu’ici.
+On a une très belle vue sur toi.
+…On ne m’a jamais dit ça. On le dit de la roue.
+Descends jusqu’au grand. Le premier. Je ne détournerai pas les yeux. Promis.
+Trouvée ({0} sur 3)
+Elle a bougé. Elle est déjà un peu moins timide.
+Là-haut, sur la galerie. Il faut les deux soirées pour y monter.
+Le premier miroir
+Elle attend. Va la regarder.
+La regarder
+Hirondelle de verre ({0} sur 5)
+Elle en a fait cinq. Elles ne chantent que si quelqu’un les regarde.
+Un demi-pont
+Un fin cercle de lumière veut dire : il y avait quelque chose ici. Cligne, et monte dessus.
+Un portail
+C’est écrit « De retour demain ». Très bien. Reviens ici demain, alors.
+Une corniche, tout là-haut
+Rien ici n’est assez haut pour grimper. Pas encore.
+Les deux soirées à la fois
+Saute d’abord. Cligne en l’air. Les cercles dorés, c’est avant. Les violets, c’est maintenant.
+L’ascenseur
+Il ne marche qu’il y a cent ans. Quand tu clignes, il s’arrête exactement là où il est.
+Personne ici
+Pas maintenant, en tout cas.
+On est demain ?
+On est… un sacré paquet de demains.
+Je n’en avais que pour une minute. Je voulais juste voir où vont les choses.
+Mais le verre ne te laisse sortir que si quelqu’un te cherche. Et personne ne me cherchait.
+C’est ce qui m’est arrivé, À MOI. J’ai regardé dans un miroir près de l’entrée, à minuit, et je suis passé à travers.
+À minuit. Au moment du feu d’artifice ?
+Oui ! Et tout le monde regardait EN L’AIR.
+Mais toi, tu regardais dans le miroir. Il aurait dû te garder. Qu’est-ce que tu regardais, AU JUSTE ?
+…Ma casquette.
+Je regardais ma CASQUETTE. Elle était de travers.
+Alors pendant une seconde, dans le monde entier, personne ne me regardait. Même pas moi.
+Et il n’avait rien à montrer. Alors il t’a laissé entrer. …Oh, c’est MON miroir. C’est moi qui l’ai fait. Je suis vraiment, vraiment désolée.
+C’est pour ça qu’ils ne pouvaient pas me voir ? Toute la nuit ?
+Ils auraient pu. N’importe lequel. Il suffisait de regarder.
+Mais alors c’est FACILE ! C’est la chose la plus facile du monde !
+Quoi donc ?
+Ne bouge pas. Ne sois pas timide. Je vais te regarder.
+Bonsoir, Opal.
+…Bonsoir.
+Tu as regardé.
+Tu m’as fait signe !
+Oui ! C’est vrai, hein ?
+…J’ai laissé quelqu’un m’attendre. Je lui avais dit que je serais de retour demain.
+Je sais. Elle gardait un œil ouvert pour toi.
+Viens. Je te ramène à la maison.
+Tic. Tac. Approche, étranger. Je vois un grand demain ténébreux dans ton…
+Tic.
+Bonjour, Vesper. Je suis de retour.
+Tu avais dit demain.
+Je sais. Je suis désolée. Je suis très en retard ?
+J’ai dit l’avenir à beaucoup de gens. Chaque fois, ça commençait par le mot « demain ». C’est le dernier mot que tu m’as donné, et je ne voulais pas le perdre.
+Oh, Vesper.
+Je me suis trompée trente-six mille cinq cent vingt-quatre fois.
+Aujourd’hui, j’avais raison.
+Tu es magnifique. Tu brilles toujours autant.
+Tu n’as pas changé du tout. J’ai gardé un œil ouvert.
+À propos. Je te rends ton œil.
+Garde-le. J’ai une meilleure vue d’ici.
+Que vas-tu faire, maintenant que tu n’as plus rien à attendre ?
+Je pensais essayer aujourd’hui. On m’en a dit beaucoup de bien.
+Ton avenir, Opal. AUJOURD’HUI, quelqu’un est content de te voir.
+Deux quelqu’uns.
+Bonsoir, tout le monde !
+Bonsoir, ma belle ! Joli tablier !
+…Tout ira bien pour elle.
+Une nouvelle tenue
+Elle travaille à côté du stand de Vesper, maintenant. Dis-lui bonsoir.
+Tic. Il y a une question que tu ne m’as jamais posée, petite ombre.
+…Comment tu tricotes sans mains ?
+L’AUTRE question.
+Pourquoi est-ce que personne ne me voyait ?
+Tac. Je ne sais pas.
+Tu sais TOUT ! Tu sais ce qui se passe demain !
+Je ne fais que demain. On ne m’a jamais remontée pour hier. Mais j’étais LÀ. Ces yeux ont tout vu. Ils n’en ont simplement jamais parlé.
+Tiens. Je te prête celui de rechange. Ne le fais pas tomber. Ne le lèche pas.
+Ton ŒIL vient de sortir, là ?!
+La personne qui m’a faite a aussi fait les miroirs. Un soir, elle a mis son manteau et elle a dit : « De retour demain, Vesper. » Depuis, je garde un œil sur demain.
+C’était il y a combien de temps ?
+Cent ans.
+Elle est un peu en retard.
+Poser l’autre question à Vesper
+Amener Opal au stand
+Regarder avec l’œil de Vesper
+Maintenant, je dis bonsoir à quarante personnes par jour. Trente-huit me répondent !
+J’ai fait un nouveau miroir. Avec une petite clochette, au cas où il se sentirait seul.
+Il y a un garçon dans un de mes miroirs qui a ta tête. On a eu une belle conversation. Il écoute très bien.
+Elle m’a encore dit l’avenir. Déjeuner. Elle avait raison !
+J’ai regardé mon visage, ce matin. Pas le verre. Le visage. Il est plutôt sympathique.
+Le vieux monsieur à l’échelle dit qu’il y a un miroir sur la jetée, maintenant. Ce n’est pas moi qui l’ai fait. Je suis ravie.
+Dire bonsoir à Opal
+Bonsoir, Petey !
+Bonsoir !
+Retour à la Verrerie
+Oh, tu veux bien chercher mes hirondelles ? J’en ai fait cinq. Tu en as trouvé {0}.
+VERRERIE
+HAUT
+RETOUR\nDEMAIN
+Tournez manège
+Un temps de moulin
+Deux portes noires
+La petite Comète
+Dites « Aah »
+Et demie, environ
+Attention à la marche
+Verre honnête
+Plongeon de scène
+Tout droit
+Montée
+Descente
+Grande descente
+Bosse
+Looping
+Vrille
+Saut
+Fusée
+Spirale à gauche
+Spirale à droite
+Tunnel
+Comète
+Océan
+Forêt
+Nuit
+Il n’y a plus de rails.
+Trop lent pour un looping ici. Essaie d’abord une grande descente ou une fusée.
+Trop lent pour sauter d’ici. Il faut d’abord une descente ou une fusée.
+Trop lent pour une vrille ici. Il faut d’abord une descente ou une fusée.
+Ça dépasse du papier.
+Le papier ne monte pas plus haut.
+Ça passerait à travers le sol.
+Il y a déjà des rails ici.
+Ça, ce sont des montagnes russes. Porte-les à la planche à dessin, près de la Comète.
+Sorti de la planche à dessin
+Gagne les cinq tickets d’or.
+Tes propres montagnes russes, morceau par morceau, et une taupe qui n’est jamais montée dessus.
+La planche à dessin est juste devant toi.
+Neuf petits mondes
+Répare le palais des Miroirs.
+Neuf trous farfelus, et la marmotte au fond de chacun.
+La colline de Divot est juste devant toi.
+De retour demain
+Fais-toi voir au vrai festival.
+Deux soirées à cent ans d’écart, et quelqu’un qui n’en avait que pour une minute.
+Opal travaille à côté du stand de Vesper.
+Finis le mini-golf en # coups ou moins
+Construis et essaie un manège à # cris
+Il y a une taupe à côté de la Comète. Elle construit des montagnes russes, elle n’en a jamais vu, et elle a une feuille blanche.
+Quarante-deux montagnes russes, deux casques de chantier et une taupe très bruyante.
+Gagne les cinq tickets d’or. Puis regarde à côté de la Comète.
+Parler à la taupe à côté de la Comète
+Construire des montagnes russes et aller jusqu’au bout
+En essayer qui valent 45 cris
+Emmener Winnie faire un tour
+Il y a une colline à neuf cheminées derrière le stand de pop-corn. Depuis des années, les gens y envoient des balles de golf. Et quelqu’un les attrape.
+Neuf trous, une porte d’entrée, et une bouilloire qui attendait un invité.
+Répare le palais des Miroirs. Puis regarde derrière le stand de pop-corn.
+Découvrir qui habite sous les neuf cheminées
+Finir les neuf trous
+Frapper à la porte de Divot
+Madame Vesper en sait toujours plus qu’elle n’en dit. Pour une fois, elle aimerait qu’on lui pose la question.
+C’était bien demain, finalement. Il a juste fallu cent ans, et quelqu’un pour regarder.
+Sois l’invité d’honneur du vrai festival. Puis parle à Madame Vesper.
+Demander à Madame Vesper pourquoi personne ne te voyait
+Découvrir qui a fait les miroirs
+La suivre jusqu’à l’atelier
+La trouver dans les miroirs
+La regarder, et la ramener chez elle
+Essaie des montagnes russes construites par toi
+Hygiène et sécurité
+Construis un manège qui vaut 85 cris
+Deux casques
+Emmène quelqu’un sur le manège pour lequel il était trop petit
+Passager invité
+Essaie les montagnes russes d’un ami
+Plop !
+Réussis un trou en un
+Sous le par
+Finis les neuf trous sous le par
+Quelqu’un à la porte
+Frappe là où personne n’a jamais frappé
+Clin d’œil
+Vois cent ans en arrière
+Cinq hirondelles
+Trouve tous les oiseaux de verre des deux soirées
+On est demain
+Regarde quelqu’un que personne n’a regardé
+Casque de chantier
+Un de plus, et tu es assez grand.
+Emmène Winnie sur tes propres montagnes russes.
+Sac de golf
+Quatre clubs, un parapluie et un sandwich de secours.
+Finis neuf trous, et puis frappe à la porte.
+Lunettes de verrière
+Pour bien regarder les choses.
+Ramène quelqu’un demain.
+Le manège de Petey
+Plop. Oh ! Merci.
+Elle est mouillée. C’était nuageux ?
+BOUH ! Pardon. J’attendais de pouvoir le faire.
+Elle a le tournis. Laisse-lui une minute.
+Celle-ci sent le poisson.
+Pile à l’heure. Ou à la demie.
+Tu as évité celui de 10 h 40. Bravo.
+Tu es tout seul ? L’autre ne fait jamais plop.
+Et de neuf. …Après neuf, tout le monde rentre chez soi.
+La bouilloire chauffe !
+Passe me voir après !
+Joli plop, celui-là.
+Je l’ai entendue rouler. Très propre.
+Attention aux géraniums !
+Je t’ai gardé un biscuit.
+Celle-là, elle va sur l’étagère.
+Divot
+{0}. Par {1}.
+Le par est de {0}. Ça fait {1}.
+Reprendre au trou {0}
+Les neuf trous
+Un seul trou
+Neuf trous farfelus, et Divot au fond de chacun.
+Record : {0}, par {1}
+Par {0}
+Plop ! Encore une. Bonjour, petite amie. Ça fait huit mille douze.
+Tu… parles à une balle de golf ?
+Je n’ai pas beaucoup de visites. J’ai beaucoup de ÇA.
+Parce que c’est un parcours de golf ! Neuf trous, regarde. Cheminées. Pardon. Neuf CHEMINÉES.
+Du golf ? Non, non. C’est ma maison. Divot. Enchanté. Personne ne frappe jamais, c’est tout. Ça fait juste… plop.
+Et tu les attrapes toutes ?
+Eh bien, quelqu’un s’est donné tout ce mal. Ce serait malpoli de ne pas le faire.
+Et si je t’en envoyais quelques-unes ? Exprès. Pour dire bonjour.
+EXPRÈS ? Oh, je ferais mieux de mettre un pull propre. Il y a un jardin autour de chaque cheminée. Attention au moulin.
+…C’est la PORTE. Il y a quelqu’un à la porte. Qu’est-ce qu’on dit, déjà ? Attends. ATTENDS.
+…Bonjour ?
+Bonjour, Divot. Je passais par là.
+Tu as FRAPPÉ. Tu en as fait neuf, et tu n’es pas rentré chez toi.
+Je les ai toutes gardées, tu sais. Lavées, et rangées sur des étagères, avec la date. Je croyais qu’elles venaient de quelqu’un de trop timide pour entrer.
+Je crois qu’ils ne savaient pas qu’il y avait quelqu’un. Ils regardaient le drapeau.
+Personne n’a regardé dans le trou ?
+Moi, si. Je sais ce que ça fait, là en bas.
+…Bon. La bouilloire chauffe depuis mille huit cent quatre-vingt-seize. Ça doit être prêt.
+Prends mon vieux sac. Et la prochaine fois, fais les deux. D’abord plop. Ensuite, toc toc.
+Huit mille cent quatre. J’ai commencé une nouvelle étagère.
+Quelqu’un a frappé, ce matin ! C’était un pivert. On a bien bavardé.
+Le moulin grince, la nuit. J’aime bien. Ça tient compagnie.
+Ce gros poisson n’a jamais rendu une seule balle sèche.
+Un de ces miroirs est honnête. C’est celui qui ne montre rien. C’est drôle, ça.
+Parler à la marmotte
+Parler à Divot
+Quand tu veux ! J’ai mis mes gants pour attraper.
+Regarder les cheminées
+Jouer au mini-golf
+Neuf cheminées sur une toute petite colline. Celui qui habite là doit être gelé.
+Qui a fait les miroirs ? Et pourquoi personne ne te voyait ? Elle attend que tu lui demandes.
+Cligne en plein saut. Les cercles dorés, c’est avant. Les violets, c’est maintenant.
+Construire des montagnes russes
+Il y a une planche à dessin à côté de la Comète, et une taupe qui construit tout ce qu’on y dessine.
+Six morceaux font un manège. D’abord monter, puis descendre, puis un looping.
+Jouer neuf trous
+Quelqu’un habite sous les neuf cheminées, derrière le stand de pop-corn.
+Tire en arrière et lâche. Les points montrent où part la balle, pas où elle arrive.
+Ça, c’est un air. Porte-le au tableau de la grande scène.
+Légendaire !
+Chapeaux perdus !
+De vrais cris !
+Un petit youhou
+Une pause assise
+Winnie
+Bats {0} : {1} %
+Score de cris : une chute de {0} m, {1} km/h, {2} m de rails.
+{0} étoiles sur {1}{2}
+Exactement autant que {0}.
+{0} en a attrapé {1} %.
+Ton manège
+Retour à la planche
+Son nom
+Peinture
+Caméra en looping
+Tourner
+Rester droite
+Recommencer
+{0} cris
+Tes manèges gardés
+J’ai construit « {0} » dans Petey: The Festival Between Worlds. Va à la planche à dessin près de la Comète, touche « Plus », puis « Utiliser un code », et colle ceci :\n{1}
+Envoyer ton manège
+Il n’y a pas de manège là-dedans. Ça commence par {0}.
+On t’a envoyé un manège ? Colle tout le message ici.
+Le code du manège d’un ami
+Construire
+Quarante et une montagnes russes que j’ai construites. QUARANTE ET UNE. Elles sont bien, celles-là ?
+La Comète ? C’est toi qui l’as construite ? Elle est géniale ! …Attends. À qui tu parles ?
+À celui qui respire, là. Je suis une taupe, mon chou. Pour moi, tout le monde ressemble à personne.
+C’est la chose la plus gentille qu’on m’ait dite de toute la nuit.
+Winnie Bolt. Je les dessine, je les construis, et puis je me mets en bas et j’écoute les cris. C’est comme ça que je sais si elles marchent.
+Tu n’en as jamais VU ?
+Jamais vu. Jamais monté dessus non plus. Le règlement, c’est le règlement.
+Mais j’ai une feuille blanche, et plus une seule idée. Ça te dit ? Tu poses les morceaux, et moi je tape du marteau.
+Je peux dessiner des MONTAGNES RUSSES ?
+Fais-les bien bruyantes.
+Je les ai entendus d’ici ! Ça criait jusqu’au village gourmand ! Et ils n’étaient même pas DESSUS !
+Alors monte. Avec moi. Tout de suite.
+Peux pas. « Taille minimum. » C’est moi qui ai écrit la pancarte, et il me manque un casque.
+Tu as un autre casque ?
+…J’en ai quarante et un.
+Deux casques. Le règlement, c’est le règlement.
+Oh là là. Oh là là là là. Tiens-moi la patte.
+Alors ? Tu as vu ?
+Rien du tout ! Tout était flou !
+Oh. Je suis désolé.
+Ne t’avise pas d’être désolé. C’est flou pour TOUT LE MONDE, non ? C’est justement ÇA !
+Toutes ces années, j’ai cru que je ratais quelque chose. Et j’avais la meilleure place : je les ai tous entendus rire, un par un.
+Là, c’était toi. Tu as ri plus fort que tout le monde.
+…C’est vrai. Tiens. Prends un casque. Comme ça, tu en as un aussi, pour la prochaine fois.
+Winnie Bolt
+Maintenant, elle monte à l’arrière. Construis quelque chose de plus bruyant.
+Je t’ai entendu venir. Tu as des chaussures très joyeuses.
+D’abord la descente, ensuite le looping. Un looping a besoin d’élan, comme tout le monde.
+Les fusées, c’est de la triche. J’en mets tout le temps.
+Ma sœur construit des tunnels. C’est le même métier. Moins de réclamations.
+Le coussin, c’était le plus dur. Il a fallu neuf oies. Toutes volontaires.
+Parler à la taupe
+Parler à Winnie
+La planche est à toi, mon chou. Six morceaux, et c’est un manège.
+Maintenant, fais-m’en à quarante-cinq cris. Je veux les entendre D’ICI.
+Regarder la planche à dessin
+Une feuille bleue toute vide, et la plus longue règle que j’aie jamais vue. Celui qui travaille ici est parti goûter.
+Trou en un !
+Deux sous le par. Frimeur !
+Un sous le par !
+Par !
+Un au-dessus
+Ça ira
+Enfin !
+pile le par
+{0} sous le par
+{0} au-dessus du par
+Tire en arrière avec la souris et lâche. Ou tourne avec les flèches, maintiens Espace et lâche.
+Tire en arrière n’importe où sur l’écran, puis lâche.
+Vue d’en haut
+Trou {0} sur 9
+Coups : {0}
+De derrière
+Gloups.
+Par-dessus !
+Ptou !
+Celui-là mentait !
+Honnête !
+Plouf ! Un coup de plus.
+Par-dessus bord ! Un coup de plus.
+Gauche et droite pour changer de voie. Saute les barrières rouges.
+Touche à gauche ou à droite pour changer de voie, au milieu pour sauter.
+Étoiles {0} sur {1}
+{0} km/h
+En plein vol !
+En voiture !
+Regarder
+Plus
+{0} sur {1}
+Encore {0} {1} et tu peux l’essayer.
+Touche un morceau pour le poser. Il se met toujours au bout.
+Plus près
+NEUF TROUS
+GAUCHE
+GAUCHE AUSSI
+LÂCHE
+BIS
+TAILLE\nMINIMUM
+DÉPART

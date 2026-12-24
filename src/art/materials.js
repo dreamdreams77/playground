@@ -13,6 +13,7 @@ export const U = {
   uDC: { value: [0, 1, 2, 3].map(() => new THREE.Color(0, 0, 0)) },
   uRim: { value: new THREE.Color(0x8a6bff) },
   uWind: { value: 1 },
+  uGlow: { value: 1 }, // 1: bulbs are lit; 0: only coloured glass
   /* whatever the season lets fall: amount, how patchy (0 even .. 1 flecks), colours, and a top-down map of roofs so it stays dry underneath */
   uSn: { value: new THREE.Vector4(0, 0, 0, 0) }, uSnA: { value: new THREE.Color(1, 1, 1) }, uSnB: { value: new THREE.Color(1, 1, 1) }, uLeaf: { value: new THREE.Vector4(1, 1, 1, 0) }, uSky: { value: null }, uSkB: { value: new THREE.Vector4(0, 0, 1, 1) },
 };
@@ -79,13 +80,13 @@ const std = (o, f) => festivalize(new THREE.MeshStandardMaterial({ vertexColors:
 function glowMat() {
   const m = new THREE.ShaderMaterial({
     uniforms: { ...U, fogColor: { value: new THREE.Color() }, fogDensity: { value: 0 } }, vertexColors: true, fog: true,
-    vertexShader: `attribute float aPhase;varying vec3 vC;varying float vF;uniform float uTime;
+    vertexShader: `attribute float aPhase;varying vec3 vC;varying float vF;uniform float uTime,uGlow;
       void main(){vec4 p=vec4(position,1.);
       #ifdef USE_INSTANCING
       p=instanceMatrix*p;
       #endif
       float b=aPhase<0.?1.:(.5+.75*smoothstep(-.2,.9,sin(uTime*5.-aPhase*6.2831)));
-      vC=color*b;
+      vC=mix(min(color,vec3(1.))*.8,color*b,uGlow);
       #ifdef USE_INSTANCING_COLOR
       vC*=instanceColor;
       #endif

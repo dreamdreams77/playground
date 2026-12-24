@@ -62,7 +62,13 @@ npm run preview    # serves the built file
 
 **One Last Night.** When both festivals and the lake are at peace, Wick sends a slightly damp note. Invite everybody Petey met, in both worlds, to the bandstand on the Night Lake, light five rockets, and squeeze into one last picture. A bell on the pier brings them all back.
 
-**Rematches.** Shush, Yetep and the Glub can all be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.
+**Under the Festival.** A trapdoor behind the main stage leads down to the clockwork that turns every ride. Four tiny engineers need three mainsprings wound, and at the top of the works sits Curfew, who thinks midnight is midnight.
+
+**The Midnight Parade.** Once Curfew has learned to snooze, six floats roll round the square. Jump from one to the next and wake up everybody's part of the music: keep Wick's lanterns lit, copy Mumble's drums, chase Smidge along a giant piano and catch Bop's stars. Nobody gets hurt; whoever falls off is passed back by the crowd.
+
+**The Morning After.** Sit down on the bench by the gate, just for a minute, and wake up in the park at sunrise. No crowds, no glooms, no clock. The more litter Petey tidies and the more lost things he gives back, the higher the sun climbs and the fuller the music gets, until Gus has breakfast ready for everybody.
+
+**Rematches.** Shush, Yetep, the Glub and Curfew can all be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.
 
 **Race a friend.** Every finished race can be sent as a short code of letters and digits (a few hundred). Whoever pastes it at Swift's races a see-through Petey who runs exactly that run, in the sender's outfit and under the sender's name. No server is involved: the whole run is inside the code.
 
@@ -76,16 +82,16 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 
 - **Main story:** win five golden tickets, help Bop the mascot, get backstage, play the Screaming Nation show, face the Hush, gather three whispers, cross the mirror maze, make peace with the boy in the glass and pick the one true mirror. The true mirror refuses to open until every one of these is finished, and it is a different mirror in each save.
 - **Side quests:** the Gin & Tonic Incident, the star lamps, photo-bombing, glooms, hidden medallions and high scores.
-- **Three bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors. Out on the lake is the Glub, an enormous fish who eats lanterns because he is afraid of the dark.
+- **Four bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors. Out on the lake is the Glub, an enormous fish who eats lanterns because he is afraid of the dark, and under the main stage is Curfew, an alarm clock who wants the festival to stop on time.
 - **Ground slam:** bursts star crates, flattens spiky glooms, and a jump right after it goes extra high.
 - **Medals:** bronze, silver and gold for all fourteen games and four races.
 - **Races:** Swift the snail times four courses near the main plaza: a dash round the park, a run over the rooftops, the Cloudtop Isles, and a glide from the Sky Perch. The boy from the mirror runs them too and gets faster each time he loses. Swift also hands over the balloon.
-- **Music:** a tune for every corner of the park, plus ten hidden records and thirteen earned ones for the jukebox in Petey's bag.
+- **Music:** a tune for every corner of the park, plus ten hidden records and seventeen earned ones for the jukebox in Petey's bag.
 - **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
 - **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a ghost train, a beam-and-mirror puzzle and a rhythm game on the main stage.
-- **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor and three mirror rooms.
+- **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor, the back of the mirror, the clockwork under the stage, the Midnight Parade, three very small rooms and three mirror rooms.
 
 ## Code map
 

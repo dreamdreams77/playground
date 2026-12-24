@@ -52,7 +52,7 @@ export function waterMat({ fall = false, color = 0x49b6ff, color2 = 0xc8f4ff, op
 /** Volumetric-looking light cones for stage and search lights. */
 export function beamMesh(color, len = 18, r = 1.6, i = 0.5) {
   const g = new THREE.CylinderGeometry(0.12, r, len, 20, 1, true); g.translate(0, -len / 2, 0); const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, uniforms: { c: { value: new THREE.Color(color) }, i: { value: i } }, vertexShader: 'varying float y;varying vec3 n,v;void main(){y=uv.y;n=normalize(normalMatrix*normal);vec4 p=modelViewMatrix*vec4(position,1.);v=normalize(-p.xyz);gl_Position=projectionMatrix*p;}', fragmentShader: 'varying float y;varying vec3 n,v;uniform vec3 c;uniform float i;void main(){float f=pow(abs(dot(normalize(n),normalize(v))),2.2);float a=f*pow(y,1.7)*i;gl_FragColor=vec4(c*a,a);}' });
-  const o = new THREE.Mesh(g, m); o.renderOrder = 4; return o;
+  const o = new THREE.Mesh(g, m); o.renderOrder = 4; o.userData.beam = true; return o;
 }
 export function glowSprite(color, size, i = 1) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowDot(), color: new THREE.Color(color).multiplyScalar(i), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true })); s.scale.setScalar(size); s.renderOrder = 5; return s; }
 /** Swirling portal surface; `open` 0..1 drives the reveal. */

@@ -1,7 +1,7 @@
 import { serve, open, root } from './shot.mjs';
 /** Boots the game headless with manual stepping. Page helpers: sim(seconds), hold(action,on), tapKey(action). */
 export async function drive(fn, { w = 960, h = 540, touch = false, dpr = 1, port = 5200 + (process.pid % 300), quality = 'medium', begin = true, url } = {}) {
-  const srv = url ? null : await serve(port); const { b, p } = await open((url || `http://localhost:${port}/?quality=${quality}`), { w, h, touch, dpr });
+  const srv = url ? null : await serve(port); const { b, p } = await open((url || `http://localhost:${port}/?quality=${quality}`) + (process.env.SPEAK ? `&lang=${process.env.SPEAK}` : ''), { w, h, touch, dpr });
   try {
     const up = p.waitForFunction('window.G', null, { timeout: 60000 }); up.catch(() => 0); let over = false; up.then(() => (over = true), () => (over = true)); while (!over) { if (p.errors.some((e) => /Error:/.test(e))) throw new Error('the game did not start: ' + p.errors[0].slice(0, 300)); await new Promise((r) => setTimeout(r, 200)); } await up;
     if (process.env.MIRROR) { await p.waitForFunction('document.getElementById("title")', null, { timeout: 60000 }); await p.evaluate(() => { localStorage.setItem('petey-festival-save-v1', JSON.stringify({ state: { ...G.state, mirror: 1 }, pos: { region: 'park', x: 0, y: 0, z: 93, r: Math.PI } })); G.noSave = true; }); await p.reload(); await p.waitForFunction('window.G?.mirror', null, { timeout: 60000 }); } /* the backwards festival */

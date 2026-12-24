@@ -9,7 +9,7 @@ export function buildMove(G) {
   const ui = G.ui, S = (G.move = {}), now = () => (G.started ? { state: G.state, pos: (G.save(), Save.load()?.pos) || { region: 'park' } } : Save.load());
   S.has = () => G.started || !!Object.keys(G.state.quests).length; S.back = () => Save.before();
   /** What is inside, in words. */
-  const about = (s) => { const q = Object.values(s.quests || {}).filter((x) => x?.st === 2).length, m = Math.round((s.stats?.time || 0) / 60), n = (k, w) => `${k} ${w}${k === 1 ? '' : 's'}`; return `${n(q, 'finished quest')}, ${n(Object.keys(s.ach || {}).length, 'award')}, ${n(Math.max(0, Math.round(+s.coins || 0)), 'coin')}, ${m < 60 ? n(m, 'minute') : `${Math.floor(m / 60)} h ${m % 60} min`} played`; };
+  const about = (s) => { const q = Object.values(s.quests || {}).filter((x) => x?.st === 2).length, m = Math.round((s.stats?.time || 0) / 60), n = (k, one, more) => `${k} ${k === 1 ? one : more}`; return `${n(q, 'finished quest', 'finished quests')}, ${n(Object.keys(s.ach || {}).length, /*t*/ 'award', /*t*/ 'awards')}, ${n(Math.max(0, Math.round(+s.coins || 0)), /*t*/ 'coin', /*t*/ 'coins')}, ${m < 60 ? n(m, /*t*/ 'minute', /*t*/ 'minutes') : `${Math.floor(m / 60)} h ${m % 60} min`} played`; };
   /** Anything a code could contain that this game does not know is left out. */
   S.check = (d) => {
     const s = { ...d.state }, only = (o, ok) => Object.fromEntries(Object.entries(o && typeof o === 'object' && !Array.isArray(o) ? o : {}).filter(([k, v]) => ok(k, v))); if (s.v !== 1) return null;

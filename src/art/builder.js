@@ -1,3 +1,4 @@
+import { english } from '../lang/index.js';
 import * as THREE from 'three';
 import { TAU, rng } from '../core/util.js';
 import { M } from './materials.js';
@@ -45,12 +46,12 @@ export class SignAtlas {
   }
   text(txt, { px = 64, fg = '#fff4c8', bg = '#5b1f9e', edge = '#ffc94a', glow = '#ff9a2e', w, font = 'Lilita One', neon = false, sub } = {}) {
     px = Math.round(px * 0.68); const k = [txt, fg, bg, edge, w, neon].join('|'), g = this.g; g.font = `${px}px "${font}"`;
-    const lines = txt.split('\n'), tw = Math.max(...lines.map((l) => g.measureText(l).width));
-    const W = Math.min(900, Math.ceil(w || tw + px * 0.9)), H = Math.ceil(px * (1.05 * lines.length + 0.45));
+    const lines = txt.split('\n'), tw = Math.max(...lines.map((l) => g.measureText(l).width)), src = english(txt), room = src === txt ? 900 : 1.18 * Math.max(...src.split('\n').map((l) => g.measureText(l).width)) + px * 0.9;
+    const W = Math.ceil(Math.min(900, w || Math.min(room, tw + px * 0.9))), H = Math.ceil(px * (1.05 * lines.length + 0.45));
     const uv = this.paint(k, W, H, (c) => {
       if (bg) { c.fillStyle = bg; c.beginPath(); c.roundRect(3, 3, W - 6, H - 6, px * 0.28); c.fill(); const gr = c.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, 'rgba(255,255,255,.22)'); gr.addColorStop(0.5, 'rgba(255,255,255,0)'); gr.addColorStop(1, 'rgba(0,0,0,.3)'); c.fillStyle = gr; c.fill(); if (edge) { c.strokeStyle = edge; c.lineWidth = px * 0.08; c.stroke(); } }
       c.font = `${px}px "${font}"`; c.textAlign = 'center'; c.textBaseline = 'middle'; const sc = Math.min(1, (W - px * 0.4) / tw);
-      lines.forEach((l, i) => { c.save(); c.translate(W / 2, H / 2 + (i - (lines.length - 1) / 2) * px * 1.05 + px * 0.04); c.scale(sc, 1);
+      lines.forEach((l, i) => { c.save(); c.translate(W / 2, H / 2 + (i - (lines.length - 1) / 2) * px * 1.05 + px * 0.04); c.scale(sc, Math.min(1, sc * 1.3));
         c.shadowColor = glow; c.shadowBlur = px * (neon ? 0.4 : 0.22); c.lineJoin = 'round';
         if (neon) { c.strokeStyle = glow; c.lineWidth = px * 0.12; c.strokeText(l, 0, 0); c.strokeText(l, 0, 0); }
         else { c.strokeStyle = 'rgba(40,8,60,.85)'; c.lineWidth = px * 0.14; c.strokeText(l, 0, 0); }

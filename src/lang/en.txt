@@ -1,0 +1,4119 @@
+Turn it round
+Back
+Gentle
+Boo Manor
+The right way round
+Today’s challenge
+Comet Coaster
+ROLL
+Backstage
+Star Plaza
+Festival Gate
+The Festival
+Close
+Use a save code
+{0} coins
+A photo of Petey at the festival
+Photo mode
+Hidden Path
+Backstage pass
+Access: absolutely everywhere.
+Carnival Midway
+Between Worlds
+Golden tickets
+Coins
+Quest journal
+Map
+Menu
+JUMP
+USE
+DANCE
+SLAM
+Skip
+Quests
+Bag
+Awards
+Keep exploring.
+The way home: {0} of {1}. Tap an active quest to track it.
+Side quests: {0} of {1}
+{0} more to find
+Tap for a hint about each.
+Arcade
+Food Village
+Ferris Wheel
+Main Stage
+Arena
+Mirror Palace
+Rippling Mirror
+Moonwell Fountain
+Petey is somewhere between the worlds
+Red arrow: Petey. Gold: main quests. Blue: side quests.
+Dress Petey in anything you own, or try on something new.
+Outfits
+Spend them at the Vend-O-Tron.
+Golden tickets {0}/5
+Five open the Mirror Maze.
+Moon medallions {0}/12
+Hidden all over the festival.
+Not found yet.
+Silver shards {0}/3
+Pieces of the final door.
+Hydration
+Moonwell water. One extra heart.
+Thirsty.
+Fishing album: {0} of {1}
+Biggest: {0} kg
+A glowing shadow.
+Not caught yet.
+There is a fishing pool on the far side of the midway.
+Whispers about the true mirror
+The Crown
+The Reflection
+The Song
+Unheard
+Somewhere very high up.
+Somewhere above the clouds.
+Somewhere very loud.
+Your own photos: {0} of 12. The oldest picture makes room for the newest.
+Open this photo
+Photobombs
+A festival photo with a strange blur in it
+A strange blur
+Medals: {0} of {1} games, {2} gold
+Awards: {0} of {1} earned
+Sound and picture
+Music
+Sound effects
+Camera speed
+Camera up and down
+Normal
+Inverted
+Graphics
+Auto
+Low
+Medium
+High
+Festival nights
+The park
+The park follows the real calendar: blossom in spring, lanterns in summer, pumpkins in October and snow in December. Or pick a favourite and keep it.
+Comfort
+Bosses
+Gentle bosses give more warning, and only every second hit costs a heart.
+Touch buttons
+Large
+Vibration
+Off
+On
+Controls
+Slide your left thumb to move. Drag anywhere on the right to look around. Jump and use have their own buttons. In the air, the use button becomes a ground slam, and a jump right after a slam goes extra high. ROLL rolls on the ground and dives in the air. Jump at a wall, then jump again to kick off it. With Swift’s balloon, hold JUMP in the air to float. The icons at the top open photo mode, your quests, the map and this menu.
+Move with WASD or the arrow keys. Space jumps, E interacts, Shift walks slowly. Press E in the air for a ground slam, and jump right after it to go extra high. R rolls on the ground and dives in the air. Jump at a wall, then jump again to kick off it. With Swift’s balloon, hold Space in the air to float. Drag or move the mouse to look around, and scroll to zoom. J opens quests, M opens the map, V opens photo mode. Gamepads work too.
+This adventure
+Save now
+I am stuck
+Quit to title
+Game saved
+Saving is unavailable here
+Petey will be right here.
+Progress lasts until this page closes.
+Make a save code
+Undo the save code
+Your adventure on another device
+A save code is your whole adventure as a piece of text. Make one here, send it to yourself, and use it wherever you want to play next.
+You are in the backwards festival. Your first adventure is safe.
+The backwards festival is waiting where you left it.
+Play the whole night again in a mirror. This adventure is kept.
+The backwards festival
+Play it like an app
+An icon on your home screen, the whole screen for the game, and no internet needed.
+For an icon on your home screen and play without internet: {0}
+Install
+Petey is moving in
+Look for the red cap on your home screen.
+It has no eyes, so it cannot fail to see you. It is the best thing that has happened all night.
+Hats, hoodies and backpacks.
+Look inside
+Owned
+Hats
+Hoodies
+Backpacks
+Tap something to try it on
+Drag Petey to turn him round.
+{0}A present for {1} finished daily challenges. You have {2}.
+{0} more coin{1} needed
+Buy for {0} coins
+Red cap
+Red hoodie
+Black backpack
+Wearing
+Yours
+Daily present
+A prize
+Play
+Waking up Petey
+Winding the carousel
+Inflating the Cloudtop Isles
+Polishing the mirrors
+Hiding the shards
+Asking the Hush to wait
+Shrinking a pantry
+Dusting the ghosts
+Oiling the clockwork
+Laying the rails
+Looking under the bed
+Tuning the guitars
+Oiling the coaster
+Taking portraits
+Find a way home. Eventually.
+Settings
+Best with sound. Keyboard and mouse, touch or gamepad.
+Continue
+New game
+Backwards festival
+Start again?
+This replaces the saved adventure.
+Keep my save
+Did that booth just play ITSELF?
+And it WON?!
+Nicely won, little shadow. They felt that. The true mirror only opens for somebody this world has noticed.
+There is a lost mascot to find, and a very loud song to play. No hurry. Well. Some hurry.
+One golden ticket. Four to go. And listen for three whispers: they describe the one honest mirror.
+Your journal will remember what I said. You will not.
+Twelve in a row
+Quick feet. Five coins for that.
+Play it with the band
+Behind the Glass
+Nobody Home
+Access All Areas
+Scream It Back
+The Hush
+Petey’s Band
+The Boy in the Glass
+The Guest of Honour
+The Night Lake
+The Midnight Parade
+Small Hours
+The Night Train
+One Last Night
+The Morning After
+Reserved for Nobody
+The Festival Album
+The Long Count
+Something is very wrong. Nobody at the festival seems to notice Petey.
+Petey slipped through a mirror. Here he is only a shadow between worlds.
+Say hello to festival visitors
+Follow the voice to Madame Vesper’s tent
+Five Golden Tickets
+The Mirror Maze only opens for five golden tickets. They can be won, climbed for and chased down.
+All five tickets found. The palace doors know Petey now.
+Someone in the plaza can explain.
+Midway: become Carnival Champion
+Arcade: beat a machine’s record
+Ferris wheel: hop off at the Sky Perch
+Plaza: climb onto the carousel’s crown
+Comet Coaster: catch 25 stars in one ride
+Carnival Champion
+The booths run themselves in this world. Win any three of the four games.
+Champion of a carnival that cannot see its champion.
+Win different midway games
+Insert Coin
+Machines do not need to see you to lose to you. Beat the record on any cabinet in the arcade.
+A new name glows at the top of the table.
+Beat the record on a glowing cabinet
+The Lost Mascot
+Bop, the festival mascot, vanished through a mirror on the hidden path west of the arena.
+Bop is home, hopping, and extremely grateful.
+Find the mirror on the hidden path
+Cross the Cloudtop Isles and find Bop
+Collect Bop’s star balloons
+Bring the balloons back to Bop
+Bop’s backstage pass opens the gate beside the main stage. Something back there is humming.
+Petey found the haunted guitar.
+You will need a pass.
+Use the pass at the backstage gate
+Turn the mirrors to guide the light into the vault
+Take the guitar from the vault
+Screaming Nation has lost its lead guitar. An invisible guitarist could be exactly what they need.
+The loudest thing ever heard in either world.
+The band is missing something.
+Take the stage and play the last song
+The song was loud enough to wake something up: the silence between the worlds. A rift has opened behind the stage.
+It was never angry. It just could not hear the music.
+Something is listening for a loud enough song.
+Step into the rift behind the stage
+Knock the headphones off the Hush
+Somebody is standing in the Hall of Eight with Petey’s face, Petey’s hat, and no intention of letting him go home.
+He only exists when Petey looks in. So Petey promised to look.
+Somebody in the maze keeps copying Petey.
+Talk to the boy in the Hall of Eight
+Make Yetep break the six mirrors
+Three Whispers
+Many mirrors pretend to lead home. Three whispers describe the only one that does.
+A crown, a reflection and a song. Petey knows what to look for.
+The whisper up at the Sky Perch
+The whisper on the highest Cloudtop Isle
+The whisper inside the loudest song
+The Mirror Maze
+A palace of trick mirrors. Three of them hide silver shards, and the shards open the Hall of Eight.
+The Hall of Eight stands open.
+It needs five golden tickets.
+Open the Mirror Palace behind the stage
+Find silver shards inside the green, pink and blue mirrors
+Open the Hall of Eight
+The Way Home
+Eight mirrors, one true door. Use the three whispers.
+Home.
+It waits at the very end of the maze.
+Step through the true mirror
+Behind a mirror that ripples there is a lake with nobody on it, and the whole real festival shining up out of the water.
+Four lanterns, one enormous fish, and one very small Gloom.
+One of the mirrors in the park is dripping.
+Step through the rippling mirror west of the fishing pool
+Talk to the lamplighter on the pier
+Take the swan and light the island lanterns
+Find out what is under the old bandstand
+The Gin & Tonic Incident
+Petey is thirty-four, has ID, and would like one drink. The bartender would like a visible customer.
+It was only water. It was the best water of his life.
+Petey could really use a drink.
+Try to order at The Thirsty Moon
+Find the fountain behind the hidden path
+The Lamplighter
+Five star lamps line the hidden path. Lit together, they open the garden gate. They do not stay lit for long.
+The Moonwell Garden is open.
+Something is dark on the hidden path.
+Light all five star lamps before the first goes out
+Photobomb
+Cameras cannot see Petey. That will not stop him from ruining four perfectly good photos.
+Four photos, one strange blur.
+Look for people posing.
+Photobomb the posing visitors
+Daredevil
+The Comet Coaster has a scoreboard. It is asking for it.
+Hands up, hat on, record smashed.
+Ride the coaster once.
+Catch 45 stars in a single coaster ride
+Arcade Legend
+One record is luck. Three is a legend.
+P-T-Y tops all three tables.
+Beat one arcade record first.
+Beat the record on all three cabinets
+Moon Medallions
+Twelve blue medallions are hidden across every world.
+All twelve. The moon would like a word.
+Look for a blue glow.
+Find moon medallions
+Gloombuster
+Glooms are static from between the worlds. They are the only things here that can see Petey. A good jump fixes that. The spiky ones need a ground slam.
+Quiet, at last.
+Something is grumbling in the shadows.
+Squash glooms
+There is one tent on the closed campsite, and the lights are on. Somebody has to live in it.
+Three keepsakes, one nap, and a door that zips shut. It is not home, but it is a start.
+You will need somewhere to put your prizes.
+Unzip the tent just inside the festival gate
+Put your prizes on the shelves
+Have a nap
+Crate Digger
+Somebody has left records all over both worlds. Every one plays on the jukebox in Petey’s bag.
+Ten records, one very heavy backpack.
+Smash a star crate and see.
+Find hidden records
+Sky Drop
+Someone left a crate of star balloons on the Sky Perch. It is a very long way down, and Petey has had a very strange day.
+The best view of the festival, and a soft landing.
+Win a few games on the midway first.
+Catch 30 stars on the way down from the Sky Perch
+Order Up
+The cook at Cosmic Burger has vanished, and the line is getting hungry. Nobody would notice an invisible one.
+Eight happy customers, and not one of them saw the cook.
+Something is burning in the food village.
+Serve eight customers at Cosmic Burger
+Slow and Steady
+Swift is a snail, a race official, and in no hurry at all. The boy who steps out of Swift’s mirror is another matter.
+Four races won, and a trail of stars to prove it.
+Somebody on the avenue to the stage is holding a stopwatch.
+Talk to Swift on the avenue to the stage
+Finish a race
+Beat the boy from the mirror in different races
+Good Company
+People at a festival lose things, get lost, and forget to dance. Petey can fix all three, seen or unseen.
+Twelve small kindnesses, and twelve people who remember every one.
+Look for a speech bubble over somebody’s head.
+Help the visitors with a speech bubble
+The lanterns are lit, the bandstand is empty, and Petey knows everybody. It would be rude not to.
+Everyone, in one place, in one picture.
+When both festivals and the lake are at peace, somebody will write.
+Talk to Wick on the Night Lake
+Invite everybody
+Light the rockets on the bandstand
+Take the picture
+Twelve visitors want a particular picture, and only one camera at the festival can see everything.
+Twelve pictures, twelve pockets, and one very smart hat.
+Some visitors would love a picture of something.
+Take the pictures visitors ask for
+Lost for a Word
+There is a haunted house on the way to the Ferris wheel. Everybody in it is terribly shy, and one of them has lost something.
+Mumble has their BOO back. The whole park knows.
+The big purple mouth on the way to the Ferris wheel is a ride.
+Ride the Ghost Train at Boo Manor to the end
+Find the letters of Mumble’s BOO in the manor
+Take the letters to Mumble
+Ride the Ghost Train with Mumble
+One More Song
+Something is ticking behind the main stage, a long way down. It has been five to twelve for a very long time.
+The festival has a snooze button now. Nine more minutes, as often as anybody likes.
+After the big concert, look at the ground behind the main stage.
+Climb down the trapdoor behind the stage
+Wind the three mainsprings
+Take the lift up and talk to Curfew
+Nine more minutes, six floats and a whole street of people with their hands up. Somebody has to go first.
+It was midnight, and everybody cheered. Then there was one more song.
+Once the clock under the stage has learned to snooze, talk to Thimble by the trapdoor.
+Find a drummer, and somebody who is good with lanterns
+Wake up the floats
+Step up to the star on the last float
+Everybody has gone home. The park is very quiet, the sun is not quite up, and somebody has to deal with all this popcorn.
+The litter is gone, everything lost has been given back, and there were enough pancakes.
+After the Midnight Parade, sit down on the bench by the festival gate. Just for a minute.
+Tidy up the park
+Give back what people left behind
+Have breakfast in the food village
+There is a railway platform behind the food village, and a sign that says the next train is late. It does not say how late.
+Three green signals, one new whistle-blower, and home before morning.
+Bring Bop home first. Then listen for a train.
+Ring the bell on the platform east of the food village
+Turn the signals green along the line
+Catch the magpie at the front of the train
+Petey is asleep in the tent. His hat has gone for a walk, and only one person is awake to notice.
+One hat, one bed for a baby, and nobody the wiser.
+Move into the tent, with Smidge. Then have a nap.
+Nap in the tent, then follow the dusty prints as Smidge
+Bring Flick three sugar lumps
+Find three soft things for Mote’s bed
+Bring the hat home before Petey wakes up
+Screaming Nation can play anything. Nobody has given them anything to play for years.
+Written by nobody, hummed by everybody.
+Make friends with the Hush. Then look at the board of lights on the main stage.
+Write a tune on the board on the main stage
+Go and listen to the carousel
+Petey promised to look in every mirror. Yetep would like to show what it looks like from the other side.
+He walked out of a mirror, and somebody gave him a wristband.
+First, get home. Then look in the small silver mirror by the gate.
+Wave to Yetep in the silver mirror by the gate
+Look out of Yetep’s windows
+Reach the last window
+Small Doors
+There are three doors in the park that are as tall as Petey’s knee. Somebody he knows is exactly the right size.
+A crumb, a bell and a token, and one enormous little hero.
+Some of the doors here are very small.
+Send Smidge through the tiny doors
+Petey is back in the real festival, it is still golden hour, and every single person here can see him.
+Everybody at the festival knows the name on the wristbands.
+First, get home.
+Order a gin & tonic from Gus. Again.
+Swap friendship wristbands
+Take a proper photo with Dot and Mo at Star Snaps
+Meet Dot and Mo at the stage for the encore
+Is This Thing On?
+Be ignored by three people in a row
+Unserved
+Fail to order a drink three times
+Hydration Hero
+Drink from the Moonwell fountain
+Top of the World
+Stand on the Sky Perch
+The Quick Way Down
+Fall more than 25 metres and land it
+Crown Jewel
+Stand on the carousel’s crown
+Clean Sweep
+Win all four midway games
+New High Score
+Beat an arcade record
+Hold all three arcade records
+Hands Up
+Catch 45 stars on the Comet Coaster
+Hop Along Home
+Reunite Bop with the balloons
+Ghost in the Band
+Finish the concert
+Encore!
+Score 90% or better in the concert
+Lamplighter
+Light the five star lamps
+Strange Blur
+Ruin four photographs
+Squash ten glooms
+Moonstruck
+Find all twelve medallions
+Sure-Footed
+Cross the Unseen Steps without breaking a tile
+Two of a Kind
+Finish the room of The Other Petey
+Right Is Wrong
+Finish the Backwards Boardwalk
+Valued Customer
+Buy something from the Vend-O-Tron
+I Know Which One
+Choose the true mirror on the first try
+Nearly Home
+Reach the highest presence level
+Home
+Step back into the real festival
+Volume Control
+Help the Hush hear the music
+Never Missed a Beat
+Beat the Hush without fainting once
+Mirror, Mirror
+Make a promise to Yetep
+Not a Scratch
+Beat Yetep without fainting once
+Heavy Footed
+Smash ten star crates
+Find all ten hidden records
+Good as Gold
+Win a gold medal
+The Midas Touch
+Win gold in all fourteen games
+Fool’s Gold
+Catch the golden gloom
+The Other Half
+Walk out of a mirror as somebody else
+Everybody Looks the Same Way
+Lead the Midnight Parade
+Last One Out
+Stay for breakfast
+Leave No Trace
+Pick up every piece of litter on the morning after
+Nine More Minutes
+Teach an alarm clock about one more song
+Clockwork
+Beat Curfew without fainting or letting him strike
+Fast Company
+Win all four of Swift’s races
+Photo Finish
+Beat him when he isn’t going easy
+Quicksilver
+Win gold in all four races
+Say Cheese
+Take a picture in photo mode
+Featherweight
+Catch 55 stars in one Sky Drop
+Five Stars
+Serve twelve customers in one shift
+Ghost of a Chance
+Beat a friend’s ghost in a race
+The Whole Album
+Catch all twelve things in the fishing pool
+Star Power
+Dance 90% or better at Star Step
+Course Designer
+Build a race and be the first to finish it
+Encore
+Win a boss rematch
+Undisputed
+Win all four boss rematches
+Same Time Next Year
+Give everybody one last night
+Picture Perfect
+Fill the Festival Album
+Boo!
+Help a shy ghost find their voice
+Mouse-Sized Hero
+Send Smidge through all three tiny doors
+No Bigger Than a Smidge
+Get somebody small out of somebody big
+High and Dry
+Beat the Glub without fainting once
+Star Pupil
+Teach Smidge all five tricks
+Again! Again!
+Play ten rounds of fetch with Smidge
+Good Nose
+Follow Smidge to five finds
+Mad Hatter
+Collect every tiny hat
+Flash Mob
+Get eight people dancing at once
+Help all twelve visitors with a speech bubble
+For All Seasons
+Wake all ten on a festival night
+Same Time Tomorrow
+Finish a daily challenge
+Seen It All
+Do everything on the festival programme
+One of the Regulars
+Fill a stamp card with daily challenges
+Nobody Lives Here
+Move into the tent by the gate
+A Full Shelf
+Put something in every spot in the tent
+Open House
+Have five friends drop in at the tent
+All Aboard
+Get the Night Train home before morning
+Express Service
+Win gold on the roofs of the Night Train
+The Night Shift
+Get Petey’s hat back before he wakes up
+Lost and Found
+Find four things Petey lost a long time ago
+Earworm
+Get four thousand people to hum your tune
+Cover Version
+Play a friend’s tune with the band
+Win all four big fights in a row
+No Holding Back
+Finish the Long Count, for real
+Go home from the Backwards Festival
+Served at Last
+Get that gin and tonic
+Somebody
+Swap eight wristbands with new friends
+Guest of Honour
+Take the stage for the encore as yourself
+Unseen
+A Chill in the Air
+One more heart
+Flicker
+Petey runs faster
+Half-There
+Coins drift towards Petey
+Almost Solid
+People can almost see him
+Spring Laces
+Jump again in mid-air.
+Turbo Soles
+Run noticeably faster.
+Coin Magnet
+Pulls coins from further away.
+Candy Heart
+One more heart.
+Caramel Heart
+And another.
+Midnight Cap
+Same star, new mood.
+Clover Cap
+Feels lucky.
+Champion Cap
+Very hard to miss, in theory.
+Cosy Beanie
+For cold spots, and for being one.
+Party Hat
+It is somebody’s birthday somewhere.
+Front Row Headphones
+Louder than the Hush.
+Ringmaster Hat
+Ladies and gentlemen, nobody at all!
+Bop Ears
+Approved by Bop.
+Carousel Crown
+Worth more than the whole carousel.
+Ocean Hoodie
+Matches the jeans a bit too well.
+Mint Hoodie
+Fresh.
+Gloom Hoodie
+Blend in with the locals.
+Bumblebee Hoodie
+Stripes make you faster. Not really.
+Varsity Jacket
+Team Petey. Membership: one.
+Sunset Hoodie
+The whole sky, in cotton.
+Headliner Hoodie
+Made to be looked at.
+Sky Backpack
+Holds exactly as much as the old one.
+Bubblegum Backpack
+Still contains one sandwich.
+Guitar Case
+Everyone will think you’re with the band.
+Turtle Shell
+Slow and steady. Well, steady.
+Firefly Wings
+For show. Bring a balloon.
+Rocket Pack
+Out of fuel since 1974.
+Daisy Crown
+Picked fresh every morning.
+Stargazer Hoodie
+Best worn outside, after dark.
+Little Cloud
+It followed him home. Chance of drizzle.
+Reindeer Antlers
+For guiding a sleigh, or a very small backpack.
+Give ten cold snowmen a hat on Snow Nights.
+Pumpkin Hat
+Slightly damp inside.
+Light ten pumpkins on Pumpkin Nights.
+Blossom Hoodie
+Smells faintly of April.
+Wake ten sleepy flowers on Blossom Nights.
+Paper Lantern
+A night light that follows you.
+Send up ten lanterns on Lantern Nights.
+Walking Amp
+Goes up to twelve.
+Win the Hush’s rematch. Ask Shush, in the front row.
+Mirrorball Hoodie
+Everybody will see themselves in it.
+Win Yetep’s rematch, as hard as he can.
+Last Night Hoodie
+Still smells faintly of rockets.
+Give everybody one last night on the lake.
+Artist’s Beret
+Worn slightly to one side, on purpose.
+Fill the Festival Album with twelve pictures.
+Lucky Fishing Hat
+Smells of victory. And of fish.
+Catch all twelve things in the fishing pool.
+Glub Lamp
+Never be afraid of the dark again.
+Win the Glub’s rematch, out on the Night Lake.
+Bare Bones Hoodie
+Everything where it should be. Mostly.
+Ride the Ghost Train with a friend from Boo Manor.
+Back-to-Front Cap
+Teal, and the wrong way round. It suits you both.
+See the festival from behind the glass, with Yetep.
+Wind-Up Key
+Good for about sixteen hours. Then it’s bedtime.
+Help the crew under the main stage.
+Alarm Bells
+Never late again. Never quiet again, either.
+Win Curfew’s rematch, on the dot.
+Drum Major’s Hat
+Very tall. Very shiny. Walk like you mean it.
+Lead the Midnight Parade.
+Champion’s Headband
+Sweat proof. Never tested by a snail.
+Finish the Long Count. Ask Swift, on the plaza.
+Champion’s Hoodie
+Gold, with four bells on it. One for each of them.
+Finish the Long Count, for real.
+Hoodie, Backwards
+The star goes on the front. No, the other front.
+Find the way home in the Backwards Festival.
+A nightcap. For wearing in the daytime, on purpose.
+Stay in the park until the morning after.
+Conductor’s Cap
+It’s a railway. Hats matter.
+Get the Night Train home before morning.
+Tiny Red Cap
+To match.
+Tiny Bow
+For formal eeping.
+Tiny Party Hat
+Every day is somebody’s birthday.
+Tiny Sailor Hat
+Second in command of a swan.
+Tiny Chef Hat
+Has tasted everything.
+Tiny Propeller
+Not strong enough. Yet.
+Tiny Top Hat
+A gentlegloom.
+Tiny Wizard Hat
+Eep-racadabra.
+Tiny Crown
+King of the shoelaces.
+Tiny Star
+It just follows him around now.
+Send Smidge through all three tiny doors.
+Not a hat. She likes the view.
+Bring Petey’s hat home from the Dust Palace.
+Sardine Tin
+Empty. The sardines got away twice.
+Left Welly
+Somewhere there is a very wet right foot.
+Puddle Perch
+Common, cheerful, slightly muddy.
+Popcorn Fish
+Lives on what people drop. Salted.
+Candyfloss Puffer
+Do not lick it.
+Ticket Trout
+Admits one.
+Neon Tetra
+Escaped from the arcade.
+Disco Ray
+It only comes up for the chorus.
+Lantern Angler
+It was fishing too.
+Moon Koi
+Always faces the moon, even in a bucket.
+Mirror Carp
+Golden Sturgeon
+Older than the festival. Wears the crown well.
+Can Smash
+Whack-a-Gloom
+Duck Gallery
+Mighty Bonk
+Brick Nation
+Comet Caper
+Echo Lights
+Cosmic Burger
+Mirror Mirror
+The Hush, unplugged
+Yetep, for real
+The Glub, wide awake
+Curfew, on the dot
+The Long Count, for real
+The Roof Run
+Ghost Train
+Gone Fishing
+Star Step
+Festival Dash
+Rooftop Run
+Cloudtop Dash
+Moonlight Glide
+Calliope Strut
+The Steam Whistles
+In a star crate off the Star Plaza.
+Popcorn Polka
+Gretel Oom and the Pahs
+At the far end of the midway.
+Behind the arcade, in a crate.
+Extra Pickles
+A crate at the edge of the food village.
+Waltz for a Big Wheel
+Anna Clockwise
+A crate in the shadow of the Ferris wheel.
+Moonwell
+The Moss
+Somewhere quiet, with a fountain.
+Cable Spaghetti
+Gaffer and the Loose Ends
+A crate behind the stage.
+Continue? 9… 8…
+A crate under the coaster’s far curve.
+Cloudtop
+Bop and the Balloons
+Above the first Cloudtop Isle, too high for a normal jump. Slam first, then jump.
+Which One Is Me?
+The Other Seven
+In a crate near the maze entrance.
+Mirror Mirror (Scream It Back)
+Play it once. Loudly.
+The Lateral Gs
+Win on the Comet Coaster.
+Terminal Velocity
+Win a Sky Drop.
+Order Up!
+Greasy Joplin
+Win a shift at Cosmic Burger.
+Shhh
+Something big wants quiet.
+purtS epoillaC
+seltsihW maetS ehT
+The first record, seen from the other side.
+Four Lanterns
+Wick and the Water
+Light up the Night Lake.
+Big Mouth Shuffle
+The Glub
+It lives under a bandstand.
+Something Under the Bedsheet
+Mumble and the Floorboards
+Give a shy ghost their word back.
+Look at Me
+Swap places with the boy in the glass.
+Five to Twelve
+Somebody is keeping time under the stage.
+On the Dot
+Curfew and the Bells
+He is upstairs, and he is never late.
+Everybody
+It takes four friends, six floats and a very tall hat.
+Nobody Here Yet
+Some Birds
+It only plays when everybody has gone home.
+Home Before the Milk
+Ottoline and the Sleepers
+Ring a bell on a platform.
+One, Two, Three, Fff
+Nod
+Count some sheep.
+The One About the Gutter
+Tuesday’s Rain
+Untidy some pipes.
+Tango for One Shoe
+Left and Right
+Find the other half of something.
+Petey’s Tune
+Petey and Screaming Nation
+Write it yourself, on the main stage.
+Eep, on Tiptoe
+Have a nap in the tent, and leave Smidge in charge.
+Waltz of the Unswept
+Queen Fluff’s Court
+Dance at the Dust Palace.
+Swift and the Stopwatches
+Beat the boy from the mirror in a race.
+Golden Hour
+Dot, Mo and a Borrowed Guitar
+Get home.
+Did you book the campsite?
+I love this song!
+Where did we park?
+I am NOT going on that coaster.
+Four tacos. No regrets.
+Is it cold, or is it just me?
+Meet at the carousel, yeah?
+My phone has zero bars.
+Brr. Did you feel that?
+Someone walked over my grave.
+Why is it always chilly right here?
+Who said that?
+I just got goosebumps.
+Weird draught in a field.
+Did you see something red?
+I need more sleep.
+Was that a hat? A flying hat?
+My cola is staring at me.
+There was a blur. I swear!
+They say a ghost won the Can Smash.
+A haunted hoodie. Honestly.
+Oi, somebody bumped me!
+I could swear I heard a hello.
+The arcade has a ghost. It’s GOOD.
+That guitar played ITSELF!
+The ghost kid. I saw the cap!
+Hello? Is somebody there?
+My photo has a boy in it. Sort of.
+It waved at me!
+Hey! Red cap! …Oh. Gone.
+I can nearly see him!
+Good luck, little ghost.
+He looks like he’s going home.
+Somebody give that ghost a drink!
+Hi! Excuse me, do you know what time the —
+Ugh, my ears are ringing.
+Hello! Helloooo!
+Did you hear a mosquito?
+Nice hat! I also have a hat!
+So anyway, I told her: that’s not a llama.
+Excuse me, I think I’m a bit lost.
+Smells like popcorn over here. And… laundry?
+Blink twice if you can hear me.
+My contact lenses are SO dry.
+I can juggle. Look! No? Nobody?
+Is it bedtime? It feels like bedtime.
+I’m going to stand here until you notice me.
+Let’s move. There’s a draught.
+Hey, Petey! Love the hat!
+Is that the kid from the big screen?
+You were missing for TEN minutes!
+Oh! After you. Sorry!
+That’s him! That’s the red cap!
+Best night ever, right?
+My photo has no blur in it. I sort of miss the blur.
+High five! …Nice.
+Somebody said there was a ghost. As if.
+Did you see the band look at him?
+Drink some water, everyone!
+It’s warm again. Lovely.
+Hi! Do you know what time the encore is?
+Hello! Sunset, I think. Love your backpack, by the way.
+Hello! HELLOOOO! I like this game!
+We have HATS! Hat friends!
+Excuse me, I was a bit lost.
+You don’t look lost to me. You look like you live here.
+*blink* *blink* Did I do it right?
+I can juggle. Look!
+Whoa! …You dropped two. Still: whoa!
+I noticed you from all the way over there. It’s the grin.
+Have we met? I have the strangest feeling that I owe you a hello.
+Funny. I walked past here earlier and thought somebody waved. Was that you?
+I’m so sorry, were you talking to me before? I could have sworn it was a mosquito.
+You! I dreamed about that hat. While I was awake. Standing right here.
+On your way
+Show me the way
+Win something
+The booths west of the carousel run themselves tonight. Any three wins will do.
+Can Smash and the Duck Gallery are the friendliest two.
+Move in
+There is a tent on the closed campsite, reserved for nobody. That is you, for now.
+Everything you win and everybody you help leaves you something to put on a shelf.
+Try to order a drink
+Petey is thirty-four and has ID. What could go wrong?
+The Thirsty Moon is in the food village.
+Beat a machine
+Three cabinets at the back of the Neon Arcade keep score. One of them needs a new name at the top.
+Echo Lights only asks for a good memory.
+Climb the carousel
+There is a golden ticket on its crown, and the best view of the plaza.
+Start on the red platforms beside the popcorn stall.
+Meet a snail with a stopwatch
+Swift knows four moves that make the whole festival easier to get around, and has a present for you.
+He is on a red box just off the plaza, on the way to the stage.
+Ride the Ferris wheel
+Step off at the very top. There is a platform up there that nobody talks about.
+Something up there whispers. Listen to it.
+Ride the Ghost Train
+Boo Manor is full of ghosts, and every one of them is shyer than you are.
+Point the lamp at them. They can’t bear it.
+Run a burger stall
+The cook at Cosmic Burger has vanished and the line is getting hungry.
+Stack each order from the bottom up.
+Ride the Comet
+Lean from side to side, catch the stars, keep your hat on.
+Twenty-five stars in one ride earns a ticket.
+Cameras cannot see Petey. They can see something, though.
+Stand behind the people who are posing.
+Find the lost mascot
+Bop went through a mirror and came out in the clouds. It is all jumping from here.
+If you fall, you land back on the last island.
+Sneak backstage
+Bop’s pass opens the gate beside the main stage. Something in there is humming.
+Turn the mirrors until the light goes where you want it.
+Play the last song
+Screaming Nation has lost a guitarist. You have found a guitar.
+Walk straight on. Nobody will stop you.
+See what you woke up
+That song was loud enough to reach something. It is behind the stage, and it is listening.
+Jump when the ring gets to you. The settings have gentle bosses.
+Write a song
+There is a board of lights on the main stage, and a band that will play whatever is on it.
+Any note goes with any other. If you’re stuck, press “Surprise me”.
+Look under the festival
+There is a trapdoor behind the main stage, and it is ticking. It has been five to twelve for a very long time.
+Three mainsprings, in any order. Somebody down there needs winding up first.
+March in the Midnight Parade
+Nine more minutes is exactly long enough for a parade. Everybody you have met has a float in it.
+Nobody gets hurt. If you fall off a float, the crowd passes you back.
+Stay until the morning after
+The park at sunrise: no crowds, no glooms, no hurry. Just you, a rubbish bag and a few people who left things behind.
+The more you tidy, the higher the sun gets. Your morning waits for you if you leave.
+Have a nap, and leave Smidge in charge
+Your tent has a bed in it. What happens while you’re asleep is somebody else’s story.
+You play as Smidge here. He can squish, sniff and carry.
+Catch the Night Train
+There is a platform behind the food village and a train that is running very late. Three small stops, three red signals.
+You can get off after any stop. It waits for you.
+Be good company
+Twelve people have a speech bubble over their heads and a small problem.
+Do a few now and a few later. They can wait.
+Light the hidden path
+Five star lamps go out as fast as you light them. Behind them is a garden.
+Roll between them, and take the shortest way round.
+Jump off the Ferris wheel
+Somebody left star balloons on the Sky Perch. It is a very long way down.
+Follow the line of stars, and aim for the rings.
+Hear three whispers
+They describe the one honest mirror. You will want all three before the end.
+High up, above the clouds, and inside a song.
+Enter the Mirror Palace
+Three trick rooms, three silver shards, and a hall with eight ways out.
+It needs all five golden tickets.
+Talk to the boy in the glass
+He has your face and your hat, and he has been waiting.
+Let him run at the mirrors, not at you.
+Go home
+Eight mirrors. You know which one.
+Your whispers are in the bag, in case you need them.
+Be seen
+It is golden hour in the real festival, and Petey is the guest of honour.
+Start with that gin and tonic.
+See the other side
+There is a small silver mirror by the gate, and somebody in it who has never been asked how his night was.
+He can walk into one mirror and out of another.
+Row out on the Night Lake
+One of the park’s mirrors is dripping. Behind it are four lanterns, a swan and something large.
+It is west of the fishing pool.
+Twelve visitors want a picture of something in particular, and yours is the only camera that sees everything.
+Look for a camera in a speech bubble. The viewfinder ticks things off as you line them up.
+Open a very small door
+There are three of them, about as tall as your knee. You know somebody who would fit.
+You need Smidge for this. The Night Lake is where people meet him.
+One last night
+Wick has five rockets and an empty bandstand. You have friends in two worlds and a lake.
+Six invitations. Some of them can only be handed over on the real side of the mirror.
+A quick one
+Take your time
+A big adventure
+Your own way, then
+The programme is at the top of your quests if you want it back.
+Festival programme
+{0} of {1} seen
+That is everything on the bill, and you were there for all of it.
+Something else
+Tonight, and only tonight
+One good thing at a time. It lives at the top of your quests, and it will not mind if you ignore it.
+I’ll wander
+Next: {0}
+Not now
+A hat, a mirror, and a whole festival that looks straight through you.
+The Carnival Midway
+Say hello to somebody first.
+Four booths that play themselves.
+All four booths are around you.
+The Neon Arcade
+Three machines, and a name at the top of each.
+The Cloudtop Isles
+A very long way up, after a very pink rabbit.
+Bring Bop home. He knows a way in.
+Mirrors, a locked vault, and something in it, humming.
+Find the guitar backstage.
+One song, five frets, nobody on lead.
+Play the last song.
+It is very big, very quiet, and it can’t get its headphones off.
+Make friends with the Hush.
+One board of lights, four musicians, and a tune that won’t go away.
+The board is right behind you.
+The Mirror Palace
+Finish the concert, and find five golden tickets.
+Three trick rooms, three shards, eight ways out.
+Open the Hall of Eight, in the Mirror Palace.
+He has your face and your hat, and he is rubbish at stopping.
+Find the one honest mirror.
+Golden hour, in the festival where everybody can see you.
+Four lanterns, a swan, and something large that likes the light.
+A house full of ghosts, all of them shyer than you.
+Under the Festival
+Three mainsprings and one very punctual clock.
+Get home, and give everybody nine more minutes.
+Six floats, a thousand hands, and you at the front.
+Move into the tent, with Smidge.
+Petey is asleep. His hat isn’t. One small shadow goes after it.
+Bring Bop home.
+Three small stops, ten long roofs and somebody with a whistle.
+Ottoline is on the platform.
+Go home, and wave to Yetep on the way.
+The same night, from the other side of every mirror.
+Light the lake, go home, and make friends with the Hush and Yetep.
+Five rockets, one bandstand, everybody you know.
+Ring the bell by the jetty.
+March in the Midnight Parade.
+Everybody has gone home. Somebody has to put the chairs away.
+Between the chapters
+Win at the midway. You will need somewhere to put the prizes.
+One tent on a closed campsite, with the lights on.
+Swift’s Races
+Four races, one snail, no hurry.
+Twelve people who would like a picture of something in particular.
+Make friends with the Hush, Yetep, the Glub and Curfew.
+All four of them, one after another, on one clock.
+Finish the race first.
+Finish the fight first.
+Finish this chapter first.
+Finish building first.
+Bring the swan ashore first.
+It would love to go again. How should it be?
+He would love to go again. How should it be?
+For fun
+For real
+Once more, from the top
+The Chapter Book
+{0} of {1} chapters finished.{2}
+Finished ones can be played again.
+Play again
+{0} of {1} finished. Best times, and another go.
++{0} coins
+New quest
+New side quest
+{0}: {1} of {2}
+Quest complete
++{0} presence
+Say hello
+Gus the bartender
+Order a gin & tonic
+Try the palace door
+{0} of 3
+The Arena
+Talk to Madame Vesper
+Midnight at the best festival of the year.
+Petey went back to that funny old mirror. This time, it waved first.
+Petey only stopped to fix his cap in a funny old mirror.
+Ow. Okay. Cap: on. Legs: two. Mirror: … gone?
+Whatever. Festival! Hi, everyone! Did I miss anything?
+Welcome to the festival! …Quiet night.
+…She looked straight through me.
+Somewhere between worlds
+Moving around
+Left thumb moves Petey. Drag the right side to look.
+WASD to move, mouse to look, Space to jump.
+Walk up to someone and tap USE.
+Walk up to someone and press E.
+Petey: {0}
+Did the air just say hello? Lovely manners, for air.
+There’s that voice again! Hello, ghost!
+Festival visitor: {0}
+They can’t see me. They can’t hear me. I’m… not really here.
+Little shadow… I can hear your sneakers squeak. Follow the sparks. Come to the purple tent.
+Somebody can HEAR me!
+Tick. Tock. Go and say hello to people first, little shadow. You will not believe me until you do.
+You again. No: you, before. It is the same night, little shadow, read from the other end. We shall both have to act surprised.
+There you are. Or rather: there you almost are.
+You can see me?!
+I have gears for eyes. Gears do not care what is real. You fell through a mirror, Petey. This is the festival’s reflection, and you are a shadow in it.
+My friends are on the other side. How do I get back?
+Behind the main stage stands the Mirror Palace. Many of its mirrors will swear they lead home. One of them is telling the truth. Its doors want five golden tickets.
+Tonight, those are won. So go and win something, little shadow. Be noticed.
+Win something. I can do that. I have a very good hat.
+It is a large festival for a small shadow. Take this. I printed it tomorrow.
+The gears turn. What do you want to know?
+You are nearly solid, little shadow. The true mirror will listen now.
+What next?
+The whispers
+Goodbye
+Go home, Petey.
+None heard yet. One is very high, one is above the clouds, and one is hiding inside a song.
+The midway is west of the carousel.
+Follow the neon, east of the carousel.
+Ride a gondola to the top of the wheel and step off onto the platform.
+The red platforms beside the popcorn stall go up.
+The station is south-east, past the food village.
+The booths are west of the carousel.
+The three machines at the back are the ones that count.
+West of the arena, past the Ferris wheel, a path hides in the hedges.
+The gate is to the right of the main stage.
+It is on the way to the Mirror Palace.
+Walk straight on. Nobody will stop you. Nobody can.
+It is behind the main stage, through backstage.
+It shares the view with a golden ticket.
+One gin and tonic, please! I’m thirty-four. I have ID and everything.
+Slow night. Not a soul at the bar.
+I am a soul. I am SO a soul.
+ONE. GIN. AND. TONIC.
+Huh. Bar’s got an echo now. Better make one for the echo.
+Yes! Finally! Come to Petey —
+It went right THROUGH my hand!
+…The echo’s a messy drinker.
+Please. I’m so thirsty I can hear my own tongue.
+Who keeps breathing on my glasses? Brr. If you’re a ghost, mate, the ghosts drink free at the Moonwell. Old fountain behind the hedges, past the star lamps.
+A water fountain. I came to a festival, and I’m getting water.
+No gin for ghosts. House rules.
+Chat with Gus
+Cold patch at the bar again. Evening, ghost.
+Nothing for me, thanks. I’m on the water.
+Drink from the Moonwell
+Still excellent. Full hearts, too.
+It’s glowing. Water probably shouldn’t glow.
+On the other hand: thirsty.
+WOW. That is… that is just water. That is the best water of my LIFE.
+Do not tell Gus.
+Moonwell water
+One more heart. Come back any time to refill.
+Light the star lamp
+Moonwell Garden
+The gate is open
+The Cosmic Corn selfie
+A midway group photo
+A taco portrait
+The arena arch shot
+Photobomb!
+Cute! What’s that blur?
+Retake. There’s a smudge again.
+Why is there a hat in this?
+Ooh, spooky filter!
+Use the Vend-O-Tron
+Search the Lost & Found
+One glove. One tuba. Somebody’s sense of direction. Ooh, coins!
+Nobody has handed me in yet.
+Touch the strange mirror
+Step through the mirror
+It’s warm. And it smells of candyfloss. I should ask someone about this first.
+Cloudtop Isles
+Mind the gaps
+Return to the festival
+Talk to Bop
+Go on, hero! I’ll hop back when my ears stop shaking.
+Ohhh no. Oh no oh no. Is somebody there? I can hear footsteps but I can’t — WAIT. A hat! I can see a HAT!
+You can see me!
+I’m a mascot. We are only half real as well. I chased my balloons through a mirror, and now I’m too scared to hop down. A mascot without balloons is just a rabbit with a job!
+That’s {0} of 3! The others are still up here somewhere. Look for the glow.
+Three star balloons! One went up by the drums, one is on the broken tower, and one is past the swinging lift. Please?
+Three balloons. Hop to it. …Sorry.
+MY BALLOONS! Oh, you wonderful, wonderful hat!
+Take my backstage pass. It opens everything. Even the snacks. There’s something locked up back there that plays by itself at night.
+Thanks, Bop. Can you get home?
+With balloons? I can do ANYTHING. See you at the carousel, Hat!
+I heard you! EVERYBODY heard you! Whoever they think you are!
+Hat! You made it! The backstage gate is to the right of the stage. Tell the snacks I miss them.
+Show the backstage pass
+Try the gate
+“No pass, no entry.” Being invisible does not help with gates. I checked with my face.
+Crew only. And you.
+Enter the Mirror Maze
+Trust nobody. Especially you.
+Five ticket slots, and I’ve got {0}. The door hums as if it’s waiting.
+Welcome, nobody
+The carousel never stops
+Four games, no attendants
+Neon Arcade
+High scores await
+Food & Drink Village
+Smells real enough
+The Big Wheel
+Best view in either world
+Hands inside the cart
+Screaming Nation, live
+Crew only
+It has been expecting you
+The Hidden Path
+The hedges are whispering
+The star lamps faded
+Light all five before the first goes out.
+Golden ticket
+Sky Perch
+Moon medallion
+{0} of 12
+Star balloon
+All three! Bop will be thrilled.
+A whisper
+Whisper heard
+Your bag remembers it.
+Open your browser’s menu and choose “Add to Home screen” or “Install app”.
+Tap your browser’s Share button, then “Add to Home Screen”.
+SCREAMING NATION
+MIGHTY BONK
+CAN SMASH
+COSMIC BURGER
+THE THIRSTY MOON
+TICKETS
+CAMPSITE\nCLOSED
+MADAME VESPER
+COSMIC CORN
+LOST & FOUND
+STAR SNAPS
+< RIDES
+FOOD >
+< MIDWAY
+ARCADE >
+STAGE ^
+MIDWAY
+WHACK-A-GLOOM
+DUCK GALLERY
+PRIZES
+DONUT MOON
+HATS!
+ARCADE
+BRICK NATION
+COMET CAPER
+ECHO LIGHTS
+GLOW STICKS
+NOODLE COMET
+EAT & DRINK
+GIN & TONIC\nICE COLD!
+TACO NEBULA
+MOON PIES
+POPSTAR
+SAUSAGE ORBIT
+FRIED STARS
+BIG WHEEL
+SKY PERCH
+COMET COASTER
+MERCH
+EAR PLUGS
+BACKSTAGE
+CREW ONLY\nNO PASS, NO ENTRY
+THE MIRROR MAZE
+NO GIN & TONIC?\nTRY THE WATER FOUNTAIN!
+Sunny
+Moonlit
+Spooky
+Funky
+Guitar
+Organ
+Bells
+Robot
+Choir
+Plinky
+Rocking
+Marching
+Bouncy
+Sleepy
+Slow
+Middling
+Fast
+Not on this page
+This browser does not let the game keep anything here, so there is no room for a second adventure.
+There is not enough room here for a second adventure. Nothing has changed.
+The right way round?
+Your first adventure is exactly where you left it.
+There is no first adventure on this device yet, so it starts at the gates.
+This one waits here, backwards, until you come back.
+The backwards festival is where you left it. Everything here waits for you.
+The Backwards Festival
+The whole night again, from the other side of the mirror. Left is right, the coins and medallions have moved, and the big four are not holding back.
+Outfits, awards, best times and everything in your tent come with you.
+This adventure is kept safe
+, and you can change between the two whenever you like.
+Go back
+Step through
+The Festival, the Right Way Round
+Go home first.
+Your first adventure, exactly where you left it.
+The whole night again, with left on the right.
+Hey. Other me. You’ve seen the whole night from your side.
+Want to try it from mine? Everything’s the wrong way round. It’s in your chapter book.
+Told you. Everything here is where you left it. I just put it on the other side.
+I moved the coins, too. And the moons. I had a lot of time.
+You throw left-handed now. It suits you.
+He said “tah”. He always says “tah” to me.
+I play that song too, you know. Every night. Starting with the last note.
+That big quiet thing heard you. It’s in a mood. I may have told it you were coming back.
+It really wasn’t holding back. You do know you could have just stayed home?
+Five past twelve, backwards. He hated that.
+That’s five tickets. The palace is behind the stage. Still. I couldn’t lift it.
+Nearly at my place. When you see me, act surprised. I’ve been practising my big speech.
+Good speech, wasn’t it? I cried a bit. Backwards. They go up.
+The Glub says hello. The Glub says it upside down as well.
+My way round this time. Left is right. Mind the trees.
+I’ll be about. Somebody has to laugh at you.
+Yetep left it on the other side of the mirror. It is in your bag now.
+You did it twice. Nobody does it twice. Come and wave.
+Untitled
+Name of the tune
+Name your tune
+By {0}
+{0}, step {1}
+Undo
+Surprise me
+Clear
+Stop
+Listen
+Part {0}
+Send it
+Use a code
+{0} more {1} and it is a tune.
+Tap to put a note down. Tap it again to rub it out.
+Mood
+Sound
+Beat
+Speed
+The whole festival plays it
+Yes
+No
+Songbook
+Keep this one
+Remove
+Tunes you keep and tunes from friends end up here.
+I wrote “{0}” for the band in Petey: The Festival Between Worlds. Go to the tune board on the main stage, pick “Use a code” and paste this:\n{1}
+Send your tune
+Your name
+The message to send
+Copy message
+Copied! Paste it into a message to a friend.
+Press and hold the text above to copy it.
+Paste a code into the box first.
+Part of that code is missing or changed. Ask for it to be sent again.
+That is a race. Swift the snail would love it.
+There is no tune in there. It starts with {0}.
+Somebody has sent you a tune? Paste the whole message here.
+Paste a code here
+A friend’s tune code
+Put it on the board
+The band has read the board. Four people, one tune, twice round.
+Festival
+Screaming
+Not yet
+They want it again!
+They are humming it!
+Nearly a tune
+{0} points, longest streak {1}
+We don’t know that song. How did we KNOW that song?
+It was on the board, Crash.
+And who wrote it?
+Nobody did. He’s very good.
+♪ Da da daaa, da-da… how did it go? Da DA daaa! ♪
+Four Thousand People
+Oh no. It’s catchy.
+Listen… even the carousel’s got it.
+Write a tune
+Look at the board
+A board full of little lights. Somebody could write a song on that. Somebody with a free evening.
+Petey! You’re in the band, so here’s the band’s problem. We’ve got one song.
+That’s the four hundredth time we’ve played that song. Tonight. I need another song.
+There’s the tune board. You put lights on it and we play them.
+Nobody ever writes anything on it, though.
+Nobody? That’s my cue.
+♪ Da da daaa… ♪
+It’s been in my head ALL night.
+♪ La la, la-la LAAA ♪
+Who wrote this? It’s good!
+♪ Hm hm hmmm ♪
+They’re playing it again!
+That’s it. That’s MY tune! With pipes on!
+♪ …la-la LAAA! Again! Go round again! ♪
+A Small Person on a Horse
+Nobody here can see me, and everybody here is humming me.
+It’s everywhere now
+The parade has picked it up too. Change the tune on the board whenever you like, or send it to a friend.
+This one is by the gate. It’s the first place you ever looked at me.
+I’d been practising my wave all day. You looked at the hat.
+Half a second. That was my whole morning.
+You won, here. Nobody clapped. They couldn’t see you.
+I clapped. Through the glass it sounds like nothing at all.
+I won too, on this side. Same score. It’s always the same score.
+You asked for one drink. All night long. He looked straight through you.
+And I thought: oh. So that’s what it looks like from the front.
+I ordered you one over here. Left-handed. I expect it’s still on the bar.
+The big one. All those people, and you with that guitar.
+There’s a mirror on the front of the drum. This big. I played every note in it.
+Best three minutes of my night. Then you looked away, and it went dark until the encore.
+And that’s the hall. Eight mirrors, and you were looking for the one that goes home.
+I was in all of them. I could have pointed.
+I didn’t. I’m not proud of it. If you went home, who’d be looking?
+LEAVE
+CALL
+SWAP
+the round button
+ssalG eht dniheB
+The Hall of Eight
+So. This is my side.
+It’s the same festival. It’s just that somebody switched off the people.
+Every mirror you walked past tonight, I had to get there first. Do you have any idea how fast you walk?
+Good thing I know the short cut. Into one mirror, out of the next.
+You are Yetep now
+Walk into a mirror, and walk out of its twin.
+Here’s a trick nobody ever sees. I spent all night being somebody’s reflection.
+So I learned how to leave one of my own.
+Leave a reflection
+Press {0} to leave one behind. Press it again to change places with it.
+Three sparks
+They are too far out to jump back from. Leave a reflection first.
+Two of you, one door
+Good manners
+He makes it look easy. Both of him.
+He held the door for himself. Your reflection comes along.
+Spark {0} of 3
+It stays, now that you are back.
+Somebody’s looking. Oh, that’s much better.
+Stay where they’re looking, and there’s always something under your feet.
+That one’s already lit. I haven’t even got there yet.
+THERE you are! I’ve been waving for ten minutes. My arm’s gone funny.
+…You waved first.
+I said I would.
+Nobody’s ever been there already. It’s always me who has to be there already.
+So. Are you coming out, or what?
+I can’t. I’m a reflection. We stay on this side. It’s sort of the whole job.
+How many mirrors did you walk through to get here?
+…Six. And a puddle.
+Then what’s one more?
+If this doesn’t work, I was never here.
+If it does, you’re buying the popcorn.
+It’s LOUD.
+This is it being quiet.
+They’ve got FRONTS. I’ve only ever seen everybody the wrong way round!
+Oh, look! Twins! Which one of you is the real one?
+Festival visitor
+Me!
+!eM
+Well, you’ve both got lovely hats. Here, one wristband each. Everybody gets one.
+…She looked at me. Not at the hat. At ME.
+Told you. How long can you stay?
+Until I miss the quiet, I suppose.
+Teacups first!
+Yetep had a spare. It is in your bag now.
+Talk to Yetep
+I’ve been on the teacups eleven times. Both directions.
+How was it?
+The same. It’s wonderful.
+Somebody asked me what time it was. ME.
+What did you say?
+I read it backwards. They missed their train.
+I bought popcorn. I paid for it and everything.
+And did you eat it?
+I’m not sure how. It’s very loud from the inside.
+Do you want to know a secret? You’ve got a nice face. I’ve had a lot of time to look at it.
+You’ve got the same one.
+I KNOW.
+Hello, me. What’s it like in there? Really?
+Quiet. Shiny. Everybody writes backwards. …Do you want to see it?
+Can I?
+Not you. You only ever get to look. But you could look as me.
+Want to swap for a bit?
+Not right now
+Let’s swap
+Visit Yetep’s side
+Wave to Yetep
+Swap back
+Look out of the window
+Step out into the festival
+Stand where the race should start
+{0} {1}, at least {2} needed
+{0} hoops{1}
+, that is all of them
+Place hoop
+Start here
+Try it
+Leave the builder
+Carry on where you left off.
+Hoops go exactly where Petey is, also in the middle of a jump.
+That is too far north. There are locked gates up there.
+The start has to be on the ground.
+That is the start. Now run on and place the first hoop.
+That was the last hoop. Try it!
+A bit further from the start.
+A bit further from the last hoop.
+Enough for a race. Add more, or try it.
+Building a race
+Leaving keeps everything where it is. Swift will remember. It is what he is good at.
+Keep building
+Leave
+At least {0} hoops.
+Name your race
+Name
+Petey’s Race
+Now prove that it can be done. Reach the last hoop and it is yours to send.
+Petey’s Race {0}
+Build a race
+Tap one to race your own ghost.
+Put hoops anywhere in the festival: on roofs, in mid-air, round the carousel. Run it once yourself, then send it to a friend.
+{0} races is all the chalk there is. Remove one to build another.
+{0} hoops so far
+Tap to carry on building
+Throw away the unfinished race
+Unfinished race
+{0} hoops
+Your best {0}
+Send
+Remove {0}
+New race
+It cannot be brought back.
+Keep it
+Remove it
+Throw this race away?
+Remove {0}?
+That one has faded.
+A little blue cap just went by. On its own.
+Blue cap today! Suits you.
+There goes a lucky green hat. Lucky who?
+Is that cap as lucky as it looks?
+Something gold! At head height!
+Make way, champion coming through!
+Even the draught is wearing a beanie.
+That beanie looks SO warm.
+Whose party hat is floating?
+Is it your birthday? Happy birthday anyway!
+I can hear a tiny band. Moving.
+What are you listening to?
+Did that hat just call me “darling”?
+Oh, very artistic. Do my portrait!
+A top hat bowed at me. Just the hat.
+Good evening, ringmaster!
+Rabbit ears! No rabbit!
+Bop! …Oh. You’re not Bop. Nice ears!
+The carousel’s crown is walking about.
+Your Majesty!
+It smells of daisies all of a sudden.
+Did you make that crown yourself? Gorgeous!
+Was that a reindeer? A very short one?
+Reindeer! Where’s your sleigh parked?
+That pumpkin just looked at me.
+There’s a pumpkin on your head. Leave it, it’s perfect.
+Is it bedtime? It can’t be bedtime. I’ve only just got here.
+That’s the cosiest hat I’ve ever seen.
+Do we march? I feel like we should be marching.
+That hat is taller than my little brother.
+There’s a key turning. In the air. Clockwise.
+Does somebody have to wind you up? Every day?
+Is that an alarm? Is it me? Am I late?
+Lovely bells! …Please don’t.
+There’s a cap there. It’s on backwards. There’s nobody under it.
+Your hat’s on back to front! …It suits you.
+A SKELETON! …A skeleton with a very round hood.
+Ha! You nearly got me. Is it glow-in-the-dark?
+Fireworks. On nobody. At chest height.
+Is that from the lake party? I was THERE!
+A bit of sea just walked past.
+Love that blue. Very ocean.
+Fresh! Something smells minty.
+Mint! Now I want ice cream.
+Eek, a purple one! …It’s gone.
+For a second I thought you were a gloom!
+BEE! Big BEE!
+Bzzz! Best stripes at the festival.
+Somebody’s jacket is out for a jog.
+Go, Team Petey!
+There’s a second sunset. Down there.
+You’re wearing the sky! Look, it matches!
+So shiny. What IS that?
+Are you with the band? You look like the band.
+Stars! At knee height!
+I just found the Big Dipper on your sleeve.
+Petals? In this corner?
+You look like springtime.
+A backpack with nobody in it.
+Where did you get that backpack?
+Pink bag, no owner. Should we tell someone?
+That backpack looks chewable.
+A guitar case, walking itself to the stage.
+Are you playing tonight? You’re playing tonight!
+Fastest turtle I’ve ever half-seen.
+Hello, turtle! No rush.
+The biggest firefly in the world!
+Your wings are glowing!
+There’s a little lamp going past.
+Your hat’s got a light on it! Clever.
+Three, two, one… huh. Nothing.
+Does it really fly? Please say yes.
+That is a very low cloud.
+You’ve got a cloud following you. It’s lovely.
+Something in here smells of fish.
+Catch anything? You look like you caught something.
+That amp is following the music about.
+Turn it up! Turn it UP!
+I just saw my own face go past.
+Hang on, let me fix my hair in your sleeve.
+A lantern’s got loose again.
+Ooh, stay near us, we can’t see the menu.
+There are petals in my lemonade.
+It’s raining pink!
+I’m never sweeping this up.
+Did you make a wish yet?
+Mine went over the big wheel!
+It’s still light? It’s midnight!
+That pumpkin is grinning at me.
+Pumpkin spice EVERYTHING.
+Was that a bat?
+It’s SNOWING!
+Snowball fight behind the tacos. Pass it on.
+My cocoa has a snowflake in it.
+Listen. Even the snow has good timing.
+Why are my feet doing this?
+I don’t even like dancing!
+Something’s got into the floor!
+I can’t stop! I don’t want to stop!
+Is everybody feeling this?
+Wooo! Go, Petey!
+Teach me that one!
+Dance party! DANCE PARTY!
+This is my song!
+Everybody in!
+Teddy’s human
+Teddy? TEDDY! I only put him down for a second, over by the trees. Oh, he hates being on his own.
+I’ve lost my teddy. I put him down by the trees behind the gate. He hates being on his own!
+…Teddy! You were right here at my feet! You walked back all by yourself, you brave little bear.
+TEDDY! Oh, thank you. He says thank you too. He’s shy.
+Teddy keeps waving at nobody. Funny.
+Teddy saved you a seat!
+The one who squints
+Has anyone seen my glasses? I had them on the grass, down the path. I can’t see a thing. Not even the things that are there.
+Hello, blurry red person! I dropped my glasses on the grass down that way. Could you be my eyes?
+Oh! They were in my hand. Have they been in my hand all night? And why are they warm?
+Oh! You have a FACE! What a nice face.
+Clean, too. Somebody polished these.
+There’s that nice face again!
+Somebody important
+No phone. No PHONE. It must have slid out by the trees, near the plaza. All my llama photos are on it!
+My phone slid out somewhere by the trees near the plaza. It has nine hundred llama photos on it. Nine. Hundred.
+It’s back in my pocket. It’s BACK in my POCKET! …Why is there a new photo of a red hat on it?
+You found it! Look, this is Brenda. And this is Brenda from the side.
+Still can’t explain that hat photo.
+I took a new llama photo. For you!
+One cold foot
+left shoe
+One shoe. ONE. The swing went up, my foot went up, and my left shoe just kept going. That way, past the bushes.
+You haven’t seen a left shoe, have you? It flew off that way. Honestly, great distance.
+My shoe! It… hopped back. By itself. Nobody is ever going to believe me.
+My shoe! You’re a hero. A foot hero.
+I tie these with double knots now.
+Both shoes on! Look! Both!
+Front row fan
+concert ticket
+Not the ticket. Anything but the ticket! The wind took it off towards the trees and now I’ll miss the whole band.
+The wind took my concert ticket! It went towards the trees over there. I’ve waited all YEAR.
+The wind… brought it back? Thank you, wind! Best wind ever!
+YES! Front row! I’m going to scream so loud for you!
+Thank you, wind!
+FRONT ROW! WOOO! That’s the one who found my ticket!
+Ready for rain
+I left my umbrella leaning on something. A tree? Between here and the carousel. If it rains now, I’m a sponge.
+I left my umbrella by a tree, somewhere between here and the carousel. I just KNOW it’s going to rain.
+There it is! Has it been behind me this whole time? Well. Now it can’t rain.
+My hero! Now it definitely won’t rain. That’s how umbrellas work.
+Not one drop all night. Told you.
+See? Not a drop! That’s all you, that is.
+Tapping one foot
+Everybody just stands here. A carousel, a band, and nobody dancing. I’d dance. I just don’t want to be first.
+I’d love to dance, but I don’t want to be the first one. Would you… be the first one?
+I’m dancing! I don’t know who started it, but I’m DANCING!
+Best dance I’ve ever had, and I was only second!
+Something about this spot makes my feet happy.
+Dance partner! Any time!
+Bored on the midway
+If something fun doesn’t happen right here in the next minute, I’m going home.
+Show me a dance move. Any move. I’ve been in the queue for an hour and I’m turning to stone.
+Okay! That was fun! I have no idea what it was, but it was FUN!
+Ha! Okay, I’m staying. I’m staying till they turn the lights off.
+I’m staying till the lights go off.
+Still not stone! Thanks to you!
+Shy at the back
+The band’s so far away. It doesn’t feel like a concert back here. It feels like a car park.
+It’s a bit quiet back here, isn’t it? The dancing is all up at the front.
+There’s a front row at the BACK! We made our own!
+We made our own front row! Back row! Whatever it is!
+Back row forever.
+Back row forever, Petey!
+First time here
+the carousel
+First time here, and I can’t find the carousel. If somebody would just whistle, I’d follow it. I’d follow anything.
+It’s my first time here! Which way is the carousel? Would you walk me? I get lost in lifts.
+It’s HERE! I just followed a whistle, and it’s here! What a place!
+It’s even bigger than on the poster! Thank you for walking me.
+That whistle again! Hello, whistle!
+My guide! I haven’t been lost for almost an hour!
+Wheel watcher
+the big wheel
+I said I’d meet my sister by the big wheel. You can see it from everywhere. How do you walk to something you can see from everywhere?
+I’m meeting my sister by the big wheel. I can SEE it. I just can’t seem to ARRIVE at it. Help?
+Arrived! I heard somebody whistling, and I simply arrived!
+Arrived! She’s late, of course. But I ARRIVED.
+She got lost. Can you believe it?
+My sister got lost. Runs in the family. Thank you again!
+Brave, probably
+the coaster
+I am going on that coaster. I am. I’m walking there now. …Legs? Legs, we talked about this.
+I’m going on the coaster. I am! I only need somebody to walk there with me so I can’t turn round.
+I’m at the coaster. I walked behind a whistle and now I’m at the COASTER. No going back.
+Right. We’re here. No going back. Thank you. I hate this. THANK you.
+I rode it! TWICE! I kept my eyes shut!
+I rode it! TWICE! You were right! You never said anything, but you were right!
+You’re welcome. Whoever you think I am.
+bring back their
+dance near them
+lead them to
+Follow me!
+A whistle? I can do a whistle. Fweee-ooo!
+Dance near them. {0}
+Stand still and tap DANCE.
+Stand still and press T.
+Find the {0} and bring it back.
+Walk to {0}. They will follow.
+Give back the {0}
+Wait for me!
+Hello? Whistle? Slower, please!
+Dance party over
+{0} people danced with you.{1}
+None of them know why.
+Found the {0}
+Somebody will be very happy to have it back.
+WOAH! Again!
+EARTHQUAKE!
+A star crate!
+Knock down # cans in one go of Can Smash
+Score # at Whack-a-Gloom
+Score # in the Duck Gallery
+Ring the bell # times in one go of Mighty Bonk
+Score # at Brick Nation
+Score # at Comet Caper
+Reach round # in Echo Lights
+Score # at Gone Fishing
+Catch # stars on the Comet Coaster
+Catch # stars in one Sky Drop
+Serve # customers at Cosmic Burger
+Score #% playing Mirror Mirror
+Score # at Star Step
+Score # on the Ghost Train
+Finish Festival Dash in # seconds or less
+Finish Rooftop Run in # seconds or less
+Finish Cloudtop Dash in # seconds or less
+Finish Moonlight Glide in # seconds or less
+Bounce on # glooms
+Collect # coins
+Kick off a wall # times
+Dive # times
+Slam the ground # times
+Float under the balloon for # seconds
+Run # metres
+Take # pictures in photo mode
+A daily challenge
+Three small tasks, new every day. They are at the top of your quests.
+Daily task done, +{0} coins
+Daily: {0}
+Daily task done
+{0}. +{1} coins
+Challenge complete
+A full stamp card
+Stamp {0} of {1}
+A present: {0}
+Put it on from your Bag, under Outfits.
+Best today: {0}
+{0}New in {1}
+Finish all three for a stamp. {0}
+Done!
+{0} min
+Done
+Next present: {0}, in {1} stamp{2}.
+A full card pays {0} coins.
+Too prickly to stomp
+Caught it!
+Twenty coins, and it looked almost proud of you.
+A golden gloom!
+It is made of money and it knows it. Catch it before it gets away!
+Shooting stars!
+They land where the circles are. Two coins each.
+Somebody let go!
+Ten balloons, drifting off. Jump up and pop them.
+It got away
+It will be back. Greed always is.
+The sky is out of stars
+You caught {0}.
+There will be more.
+Every single one!
+Ten coins extra for a clean sweep.
+Up, up and away
+You popped {0} of ten.
+They look happy up there.
+Blossom Nights
+Petals everywhere
+sleepy flower
+sleepy flowers
+It opened. It had been waiting for somebody.
+Lantern Nights
+The longest evenings of the year
+paper lantern
+paper lanterns
+Up it goes. Make a wish.
+Pumpkin Nights
+Mind the bats
+dark pumpkin
+dark pumpkins
+It grinned. It has been wanting to all night.
+Snow Nights
+The whole festival is wearing white
+cold snowman
+cold snowmen
+One warm hat, one very happy snowman.
+Calendar
+Plain
+Blossom
+Lanterns
+Pumpkins
+Snow
+{0} to go
+{0} There are nine more {1} around the festival.
+All ten awake
++20 coins
+See you next year
+Every one of them remembers you.
+{0}. Ten {1} would love some company.
+Happy New Year!
+Look up.
+Turbo Soles and Spring Laces
+your own ghost
+A friend
+You, earlier
+There is no race code in there. It starts with PETEY1.
+You already have that one.
+That race is from a newer game.
+{0}: {1} in {2}. Tap to race!
+{0} in {1} in Petey: The Festival Between Worlds. Can you beat my ghost? Talk to Swift the snail, pick "Race a friend" and paste this:\n{2}
+I ran {0}, a home-made race,
+I ran {0}
+Send this run
+{0} in {1}. {2} ghost comes along in the clothes you wore.
+The whole race goes with it, and your
+Your
+Race it myself
+Beaten by {0} s
+Still {0} s ahead of you
+Wearing {0}
+Not raced yet
+this ghost
+Race a friend
+A friend’s race code
+Add
+Send your best run
+Ghosts to race
+Tap for the code
+Finish any of Swift’s races and your run is kept here, ready to send.
+{0} ghost is gone.
+That
+That ghost has faded. Add the code again.
+Presence grows
+Award:
+Not enough coins
+{0} costs {1}. Coins respawn in nobody’s pockets, so go and find some.
+“The true mirror wears a {0} for a crown.”
+STAR
+MOON
+“The true mirror SHOWS you your reflection.”
+“The true mirror does NOT show your reflection. You are not really here.”
+“The true mirror SINGS. Stand close and listen.”
+“The true mirror is SILENT. The singing ones are lying.”
+Deep breath
+Nothing is lost. Petey dusts himself off.
+DIVE
+HOOP
+Jump, then tap SLAM in the air to come down hard.
+Jump, then press E in the air to come down hard.
+Leave the red circles, and watch for his fin
+Watch where the fin goes
+Breathing in! Feed him a lantern
+He has had enough
+He can spit now
+He is really awake now
+One more!
+Step out of the lane before he jumps
+Not Petey! He wants a lantern
+Pick up a lantern, then walk towards his mouth
+Belly up! Jump on him, or SLAM
+Belly up! Jump on him, or slam
+He got away. Again!
+Keep hold of it until he breathes in
+He swallowed it!
+A bandstand. In the middle of a lake. With nobody on it. That’s normal.
+…Is that a fish? That’s a LOT of fish.
+LIGHT.
+Those lanterns were you? You ate the lights out of a whole lake?
+LIGHT. MINE. MORE.
+…eep?
+Somebody inside
+There’s somebody IN there! Right. You want light? Come and get it.
+The rematch
+The clock is running. Fainting costs nothing but time.
+He swallows anything bright
+Pick up a paper lantern. When he breathes in, walk towards his mouth.
+THAT WAS ALL MY JUMPING. I AM A FISH OF LIMITED JUMPING.
+GOOD GAME. LANTERN WAS DELICIOUS.
+Same time tomorrow?
+ow.
+Why do you even want them all? What does a fish need lanterns for?
+it is dark down there.
+…You’re scared of the dark?
+you would be too. it is VERY dark down there.
+You’ve got a lamp growing out of your HEAD.
+oh.
+oh, that is much better.
+hic.
+A Gloom! A tiny one. It’s… it’s got my shoelace.
+Eep.
+Tiny Gloom
+that one was not food. that one just walked in. it likes lights too.
+Hello, you. You’re about a smidge tall. Smidge. That’s you.
+EEP!
+keep the lanterns on? please?
+Every night. Promise.
+Smidge comes along
+He sniffs out hidden things. Turn to him to pat him; his hats are in your bag.
+Talk to the Glub
+i can see my tail. i have a TAIL.
+it is bright down there now. there is furniture.
+the small one is dressed nicely today.
+Want a rematch?
+Good night, Glub
+YES. HOW MUCH JUMPING?
+Just for fun
+All of the jumping
+Step back between the worlds
+Go home to the real festival
+The Real Festival
+The Festival Between Worlds
+Everybody can see you
+Nobody can see you again
+Everything is still here
+The mirror by the gate leads back between the worlds, any time.
+All good. You’ve said it now.
+Chat with {0}
+Talk to {0}
+the steward
+Welcome to the festival! Oh, look at that hat. I’d have remembered that hat.
+Steward
+I waved at you for about five minutes earlier.
+Then I owe you a proper welcome. WELCOME! And a wristband. Everybody gets one, and you should have had yours first.
+Good evening, Petey! There. I learned it.
+…Insert one coin. Your fortune awaits.
+Vesper? It’s me. Little shadow? Hat?
+…Tick.
+Tock. You cast a very fine shadow now, little shadow. Do not tell the staff that I talk.
+Same gears in both worlds! I KNEW it.
+I have knitted you a bracelet. Do not ask with what.
+Your fortune: more dancing. That will be one coin. I am joking. I am a machine that jokes.
+HAT! You came through! I told everyone! Nobody believes a mascot, but I TOLD them!
+Are you two people at once now?
+Mascots are always two people at once. High paw! And here: rabbit-sized wristband. It’ll fit. Probably.
+Hop back any time! I’m right here! I’m also right there!
+Hang on. Red cap. Star. Same daft grin. It was YOU on my guitar.
+It was more of a team effort. Mostly the guitar.
+You’re in the band. That’s not a question. Here, crew wristband. Come back for the encore.
+Your mates are down at the front. Get them, then get up here.
+Encore’s at sunset. Don’t go falling into any mirrors.
+the corn couple
+You’re the BLUR!
+We took nine selfies tonight and there’s a red smudge in every one. It was you! You’re the smudge!
+You ruined those photos so beautifully. Swap you a wristband.
+We framed the blur, you know.
+the midway crew
+Wait, wait, wait. Who won all the prizes?
+The Can Smash machine printed “P-T-Y” and nobody knew who that was. Are you P-T-Y?
+P-T-Y is a LEGEND here. Take a wristband. Take two. No, one. We only have one.
+Hands up, everyone, P-T-Y is watching!
+the taco photographer
+Don’t move. That is my favourite face.
+I came here for a taco portrait, and all evening I felt I was missing the subject. It’s you. You’re the subject.
+One wristband, in taco colours. It smells like a taco too. Sorry.
+Chin up. Hat down. Perfect. Every time.
+the arch poser
+Oh, I know you. You’re in my best picture.
+There’s a hat floating behind me in it. Everyone says I edited it. I did NOT edit it.
+If anybody asks, you were real the whole time. Shake on it. With wristbands.
+Still real? Good.
+I prefer “special effect”.
+Best prize I won all night was you noticing.
+Nobody has ever called me the subject before.
+I was. I really was.
+Another round
+One water, please, with a fancy umbrella.
+Surprise me, Gus.
+The usual!
+Coming right up, Petey.
+Evening! What can I get you?
+One. Gin. And. Tonic.
+Got any ID?
+He asked me for ID! HE ASKED ME FOR ID! YES! Here! Thirty-four! Look at my terrible photo!
+Happy with that. One gin and tonic, ice, lime. Coming up.
+Last time it went straight through my hand.
+…I’m holding it. I’m HOLDING it.
+It tastes like a Christmas tree had a really good idea.
+On the house. A funny thing happened tonight: I kept hearing an echo order one of these. I hope it got its drink in the end.
+I think it did, Gus.
+And a water next, yeah?
+Obviously a water next.
+We checked behind every mirror on site. Mo talked to two of them.
+One of them talked back. I’m not ready to discuss it.
+You keep touching things. Tables. Railings. My face.
+You owe me a taco for the worry. A big one.
+You’re glowing a bit. Is that normal? It suits you.
+Start the encore
+Talk to Dot and Mo
+Take the photo
+We’ll keep your spot at the front. Go and say hi to everybody first!
+And get that drink before you explode.
+You’ve got {0} of 8 wristbands. People keep asking about you.
+Best friends in either world.
+I missed you two so much.
+Again! Let’s do all of it again!
+Star Snaps! Come on, the light is perfect.
+He’ll blink. He always blinks.
+I have been in four photos tonight, and I was a smudge in all of them. I am NOT blinking.
+He didn’t blink. I blinked.
+Look at it! Look at ME! I’m IN it!
+This one goes on the fridge. We’ll wait for you by the stage, all right?
+A real photo
+It is in your bag, with no blur at all.
+This is it. Encore. Ready?
+I was born ready. I was invisible ready.
+WHERE IS HE? Where’s my guitarist? Red cap! Get up here!
+Festival! You’ve been asking all night who played that solo. Say hello to PETEY!
+PE-TEY! PE-TEY! PE-TEY!
+They’re… they’re saying my name.
+HELLO, FESTIVAL! CAN YOU SEE ME?
+YES!!!
+You just got carried across a field by four hundred people.
+I felt every single hand. It was the best thing that has ever happened to me.
+Same time next year?
+Same time next year. And NOBODY touches any mirrors.
+“Mirror Palace. Closed for polishing.” Good. Take your time, lads. Take years.
+Look at the mirror
+Just me in there. Hello, me!
+The ghosts want your autograph
+Boo yourself!
+You kept your hat
+{0} of 22 ghosts startled.
+They have never been so frightened. They would like to do it again.
+Follow the little lights, and keep the lamp on the ghosts.
+{0} points win a medal. Hold the lamp on a ghost for a moment before you reach it.
+Oh! There’s someone behind the… Hello?
+…don’t look. I’m not finished.
+Not finished what?
+Being scary. I hold the monster up. I’m Mumble.
+I’m supposed to jump out at the end and say… it. You know. The word.
+Boo?
+Eep! …Yes. That. You’re very good at it.
+I had one. A big one! I put it down somewhere in the house, and now when I try…
+…b…
+That’s all that comes out. The rest of the letters must still be lying around.
+Nobody can hear me either, most of the time. Let’s find yours.
+Really? Then I’ll leave the front door open. The LEFT-hand door. No. The green one.
+Everybody’s here. This is your moment.
+They’re all LOOKING.
+That’s the good part. Take it from me.
+BOO!
+said Mumble
+Did you HEAR that? That was ME!
+I think they heard it at the main stage.
+I’m going to do it again tomorrow. And at breakfast.
+It was in the lost property. It is in your bag now.
+Ride the Ghost Train{0}
+Enter Boo Manor
+Knock on the door
+Wipe your feet
+Nobody is in. Several of them.
+“We’re not in!” says somebody behind the door. Somebody else giggles.
+“Try the train,” whispers the letterbox. “We’re much braver on the train.”
+That’s what they all say to me.
+Even the haunted house is ignoring me.
+Go outside
+Talk to Mumble
+Give Mumble the letters
+I said it to the clock this morning. It started going again.
+It’s going backwards.
+The toaster says I’m a natural.
+The painting of a toaster?
+I booed a pigeon. It booed back. We’re friends now.
+That’s how it starts.
+Do you want one? For free? …Boo.
+Lovely. Right in the heart.
+I’ve got it right here. I’m saving it for the train. Will you sit in front?
+Wouldn’t miss it.
+It had three letters. One B, and two of the round ones.
+The B went up to the top shelf in the library. The books like to read it.
+One O is at the end of the family portraits. They’re… strict. Don’t let them see you move.
+And the other rolled up onto the organ. You’ll need a lot of air.
+Top shelf, strict family, lots of air. Got it.
+Only one more! …I’m nervous. Is it normal to be nervous?
+You found one! I can almost feel it.
+They’re still out there. I can hear them being quiet.
+The B is in the library, on the top shelf.
+There’s an O past the portraits. Stand still while their eyes are open.
+There’s an O on top of the organ. Jump on the bellows, and then run.
+You found ALL of it.
+…boo.
+It works!
+It’s a bit small. It’s been on a shelf.
+It only needs an audience. Come on the train with me. You sit in the back, and when it’s time, you let them have it.
+With… everybody there?
+All right. But you do the steering.
+Ahem!
+We SAW that!
+Stand up straight!
+No fidgeting!
+In MY day we stood still!
+Stand still while their eyes are open. The round rugs are safe.
+Back to the rug.
+The letter B
+The letter O
+That spells it! Take them to Mumble.
+Under the Floorboards
+Cosmic Burger, Closed
+The Dust Palace
+The Long Way Down
+Mind the splinters
+The robot is still on duty
+Please do not sweep
+Home is the soft bit
+Queen Fluff
+What a nose
+While the smell lasts, the pink clouds hold him up. Sniff again whenever you like.
+the sugar lump
+the cotton ball
+the feather
+the bobble
+DROP
+SQUISH
+Pick up {0}
+Got it!
+He can jump with it, but he cannot squish.
+Tap DROP to put it down.
+Press R to put it down.
+Sniff
+Take it home for Petey
+One yellow button
+It came off his favourite coat when he was six.
+A very good marble
+He swapped a sandwich for it once. Then he lost it. Then he was hungry.
+Half a train ticket
+From the night he first came to the festival.
+A star badge
+It says “I was here”. On the back.
+{0} ({1} of 4)
+A very low gap
+Tap SQUISH and he goes as flat as a pancake. Then walk under it.
+Press R and he goes as flat as a pancake. Then walk under it.
+Follow your nose
+Tap USE to sniff.
+Press E to sniff.
+Some smells are thick enough to stand on.
+Marbles
+They roll right over somebody who is flat.
+Who’s there? If it’s the robot, I’m a teaspoon.
+Oh! A shadow. Lovely. I used to make those. I’m Flick. I’m the light in the sign outside. The good one. The O.
+Eep?
+Went out. Pop. It’s been a long season. A firefly runs on sugar, you see, and they lock it all away at night.
+Eep eep. Eep.
+A red hat? With a star? Oh, THAT went by. Four of them were carrying it. They had very long ears, and they were giggling. Straight up that vent.
+I’d open it for you, but I couldn’t light a birthday candle. Three lumps of sugar, though…
+Three sugar lumps
+One rolled under the fridge. One is on the table. One is on a shelf that somebody doesn’t want you to climb.
+I can smell it from here. I mean the sugar. You smell of mints.
+Pop them on the saucer. I’ll do the rest.
+Mind the robot. It isn’t cruel. It’s just very, very tidy.
+Give Flick the sugar
+Talk to the little light
+Talk to Flick
+Oh, that’s the stuff.
+I can feel my O coming back!
+Three! That’s breakfast, lunch and… oh. Oh, here it comes —
+HA! Look at that! You could read a MENU by me!
+Off you go, then. And tell the ones with the ears: that is somebody’s HAT.
+The vent is open
+Something in there is giggling.
+Pop!
+It shot out from under the fridge. Now you can carry it.
+CLEAN.
+DUST DETECTED.
+NO SHADOWS ON THE TILES.
+TIDY. TIDY. TIDY.
+Halt! Who squeaks before Queen Fluff the Unswept?
+Eep!
+A visitor! We never have visitors. We have a vacuum cleaner, on Thursdays.
+Eep! Eep eep EEP!
+The great red basket? With the star? Yes. We found it on a tent pole. It was only being a hat.
+Look closer. Shh. That is Mote. Three hours old. There is nothing soft in this palace that isn’t somebody’s cousin.
+…Eep.
+You see how it is. I can’t very well tip a baby on the floor. But if there were another bed. A better one…
+A bed for Mote
+Three soft things: up the cotton reels, over the draught, and in the cupboard with the low door.
+{0} so far. I can tell a good bed by how quiet people are near it.
+The one at the front keeps asking for a drink of water. There’s always one.
+We are not dirt. We are what’s left of every party you’ve ever had.
+Talk to the queen
+Bow to the queen
+Put it in the bed
+Ooh. Bouncy.
+I’d sleep in that. I’d sleep in that NOW.
+Everybody hush. EVERYBODY. You too, Gerald.
+…EEP?!
+First word. Well! That’s going in the book. If we had a book. If we had hands.
+Take your friend his hat. It’s very big, and he must be very small, to need so much of it.
+Eep. Eep eep.
+Is that so? Then he should have two.
+It is a long way down to where people sleep. But you have a hat, and it is all air in there. Bunnies! UP!
+Warm air rises. Look for the candles.
+…mmh. Four thousand people. Hello. Hello. Hello…
+Best sleep of my LIFE. I dreamed I had a very small voice, and I flew.
+…Why is my hat full of dust?
+And why are YOU full of dust? Have you been under the bed?
+Eep eep eep. EEP. Eep. Eep eep.
+A palace? All right. You can tell me the rest over breakfast.
+…Did that dust just say goodbye?
+Hat as a parachute
+Jump off, then hold JUMP to float. Steer for the bed.
+Jump off, then hold SPACE to float. Steer for the bed.
+Nine minutes, Smidge. You’re in charge.
+Nine minutes later. Then another nine.
+…Eep?
+Petey is asleep. His hat is not on his head.
+There are small, dusty footprints on the pillow. They go down, and under the floor.
+You are Smidge
+Petey must never know. Follow the dusty prints.
+Leave it for tonight? Smidge will remember where he got to.
+Carry on
+Back to the tent
+Petey’s Tent
+Everybody’s asleep
+Go back to bed
+Blue rings roll back in. Jump those too
+It’s swinging its own cable! Jump it
+Everything at once. Keep to the beat
+Last one! Two cables!
+Climb the glowing amp and jump on the button
+Again! The steps are moving now
+Last one! The steps blink with the beat
+SCREAM IT BACK!
+It’s dizzy! Bounce on its head!
+Three more!
+Two more!
+The headphones are loose!
+…Hello? Wow. I can’t even hear my own sneakers in here.
+Careful, little shadow. That is the Hush. It has not heard a single sound since those headphones got stuck, and your song woke it up.
+It’s ENORMOUS! Those are the biggest headphones I’ve ever seen!
+Knock them loose. Three of those old amps still work. Climb up and press one, and it will play loud enough to rattle even that.
+Loud. I can do loud.
+The Quiet
+Not for long
+Four hits this time, and the clock is running. Fainting costs nothing but time.
+On the beat
+It slams the floor in time with the music. Tap JUMP as the ring reaches you.
+It slams the floor in time with the music. Jump as the ring reaches you.
+Slip back out
+Shush
+You were REALLY loud! I am so proud of you.
+Oh. You’re… tiny. You were tiny in there the whole time.
+You couldn’t get them off. You couldn’t hear any of it. Not the band, not the carousel, nothing.
+Hang on. Listen to this.
+I know! It’s GOOD, isn’t it? Come on. I know where the front row is.
+A new fan
+Shush has moved into the front row.
+Step into the Quiet
+Say hi to Shush
+♪♪♪ (it points at the stage) ♪!
+Good song?
+See you later
+It says yes. I think it says yes. It’s hard to tell with music notes.
+For fun, though. No hard feelings. You put the big headphones back on.
+As loud as you can!
+It remembers the lights
+Step into the rippling mirror
+Back to the festival
+The festival
+Dry land
+Talk to Wick
+Mind the edge, lad. She’s deeper than she looks.
+You can see me?
+Lamplighter. Forty years. Seeing what other people don’t is most of the job. Wick’s the name.
+Mr Wick, there’s a whole festival in your lake. Upside down.
+That’s the real one. The water still shows it. Shows it a bit less every night, mind, since the lanterns went out.
+Went out how?
+Something in the middle took the light. Swallowed it, if you ask me. Big fellow. Big mouth.
+Four islands, four lanterns. Light them all and you’ll see him right enough. Take the swan. She pedals herself if you’re polite.
+A swan. Four lanterns. A big mouth. Got it.
+Look at that. All four, and brighter than new. The big fellow comes up at night just to look.
+She remembers everything, this lake. She’ll remember you.
+That little Gloom of yours has been at my bootlaces.
+That’s all four! And there he is, by the old bandstand. Go on. I’ll… watch the pier.
+West, behind the lily pads. They don’t like being stood on, so don’t stand.
+East, up the tall mast. Mind your knees.
+Far west. That one’s caged. Three bells round it; give each a nudge with the swan.
+Far east. Glooms have made a nest of it. They’ll not hand it over for the asking.
+The swan
+Slide your left thumb to pedal. Tap USE by an island to step ashore.
+Pedal with WASD or the arrow keys. Press E by an island to step ashore.
+Too dark
+Nothing to be seen out there until all four lanterns are lit.
+Take the swan
+Climb onto the bandstand
+Step ashore
+The bells
+{0} of 3 rung
+The cage is open
+Three bells, one click.
+The nest is empty
+The lantern is all yours.
+The nest
+{0} of {1} chased off
+Light the lantern
+Something just moved. By the bandstand. Something very big.
+A note, slightly damp
+“Lights are back on. Bandstand’s empty. Seems a waste. Come and see me. — Wick”
+Dot and Mo
+Ask about the note
+You got it, then. Sorry about the damp.
+Forty years I’ve lit these lamps. Best night this lake ever had, and there’s nobody on that bandstand but a fish.
+It does need a party.
+I’ve five rockets under the bunk. I was saving them for something. I think it was this.
+I know people. I know SO many people. Leave it with me!
+Bring the lot. And, lad? One of them’s closer than you’d think. Try the water’s edge.
+Six invitations
+Swift, Shush, the band, Bop, Dot and Mo… and somebody in the water at the end of this pier.
+Invite {0}
+{0} said yes
+{0} of 6 invited
+Everybody said yes
+They are on their way to the Night Lake. So is a fortune teller nobody told.
+Swift! Party, tonight, on the lake. Can you make it?
+The Night Lake. From here. That is four hundred metres.
+Is that… a problem?
+It is a WARM-UP. Start the clock.
+Shush! There’s going to be music, out on the lake. Loud music.
+VERY loud music.
+One more gig. Middle of a lake. The audience includes a fish.
+How big’s the fish?
+Bigger than your van.
+We’re in. Fuzz, pack the good amps. Crash, pack… whatever’s left.
+Bop! Do you want to come to a party?
+YES! Wait. Will there be a high paw?
+There will be every kind of paw.
+I am ALREADY THERE!
+Do you two want to see where I’ve been all night?
+Is it through a mirror?
+It’s through a mirror.
+I KNEW it was through a mirror.
+Hold hands. All three of us. Nobody lets go this time.
+There’s someone waving in the water. He’s got my hat on.
+You waved first. You always wave first.
+We’re having a party. Up here. You could come up here!
+I can’t come out of a mirror, Petey.
+It isn’t a mirror. It’s a lake.
+…Huh.
+This is the best stage we’ve ever played. It BOBS.
+Sing something! Anything! I’ve run out of words that rhyme with “mirror”.
+HAT! I have done forty high paws and I’m only HALF WAY!
+I like the fish! The fish likes ME!
+So this is what you were doing while we checked the toilets for you.
+It’s beautiful, Petey. You should have said.
+I’ve just been introduced to you. Another you. He’s very polite.
+A lake with a festival in it. Fine. Why not.
+There’s WIND up here. Nobody told me about wind.
+I counted the stars. Then I counted them backwards. Same number!
+Listen to that. Forty years of frogs, and now this.
+I’d dance, but one of us should watch the lamps.
+Four hundred metres. One hour, nine minutes. A personal best.
+I came by swan for the last bit. Tell NOBODY.
+♪ ♫ ♪ (it is holding on to an amplifier like a teddy bear)
+Nobody invited me. I came yesterday, to be sure of a good spot.
+You are wondering how a cabinet crosses a lake. Keep wondering, little shadow. It suits you.
+Light the rocket
+Oooooh!
+AAAAH!
+That one looked like YOU!
+That was the last rocket
+Everybody is in one place. There is a camera in the middle of the bandstand.
+Everybody in the picture!
+Squeeze in! Closer! Bop, your ears are in the way of a wizard.
+I am not a wizard. Take the picture.
+Do I smile the normal way round?
+Smile whichever way you like.
+He blinked.
+I did NOT blink!
+That’s the one. That’s going up on the pier.
+You came here a shadow, little shadow. Nobody saw you. Nobody waved.
+And I waved at everybody anyway.
+Yes. That is the whole trick. I have sold it in this cabinet for a hundred years, and nobody ever does it.
+Best night of my life. Both of them.
+Oi! Are we standing about or are we PLAYING? ONE, TWO —
+Wick found it under the bunk, with the rockets. The bell on the pier calls everybody back, any night you like.
+Another one for the album
+Nobody blinked. Somebody’s ears did.
+On the bandstand
+Your festival, in numbers
+And you
+who waved at everybody.
+Everybody, on the bandstand
+who only do weddings, and lakes
+forty-one high paws
+who did not let go
+pu yaw thgir eht
+on backing ♪
+still warming up
+rockets, lamps, one good idea
+uninvited, early
+as the sea view
+as himself, which was plenty
+{0} minutes
+{0} hours
+at the best two festivals in the world
+adventures finished
+strangers looked after
+pictures given away
+tiny hats, out of {0}
+falls, all of them on purpose
+From the Festival Album
+Ring for one more night
+They heard it
+Lights on the bandstand, and somebody is already tuning up.
+One. I looked at the stopwatch for the whole of it. It has a very nice face.
+Two. He says you started early. He says it backwards, so I may have misheard.
+Three. Shake the water off. One more, and he is the loud one.
+Curfew
+Four. That is all of them. I will tell the other snails.
+{0} of 4. Next: {1}
+All four in {0}
+The finish line
+{0}A prize: {1}. It is in your bag, under Outfits.
+Once more
+Your best: {0}
+Not finished yet
+The Hush, Yetep, the Glub and Curfew, one after another, on one clock. It stops while you catch your breath, and fainting costs nothing but time.
+The long count
+Clock stopped. Swift will start it again whenever you like.
+A normal mirror. In here, that’s suspicious.
+Finally. The height I deserve.
+Those tacos had consequences.
+I look how that coaster felt.
+Everything is upside down except my hat.
+My head! It’s all head!
+Look in the mirror
+Read the mirror writing
+It’s written backwards… “All three whispers must be true.” So the right mirror has to match every single one.
+Look closer
+That’s the real festival. That’s Dot! And Mo! They’re looking for me!
+DOT! MO! I’m in here!
+…They can’t hear me. It’s only a window. Hold on, you two. I’m coming.
+It says “HOME” in very big friendly letters. What could go wrong?
+And I’m back at the start. The mirror is LAUGHING at me.
+This one smells like my own kitchen. That has to be it!
+It was not my kitchen. It was the front door. Again.
+The Unseen Steps
+Watch the big mirror, not your feet
+The Other Petey
+He goes where you go, but his room is different
+The Backwards Boardwalk
+Every direction is reflected
+Enter {0}
+Go back to the maze
+Silver shard
+Take them to the great door
+Moving as two
+Something on the other side can hold him back.
+Try the great door
+Three shard-shaped holes. I have {0}. The swirling mirrors must be hiding {1}.
+zero shards and a lot of enthusiasm
+one shard
+two shards
+the last one
+One of them is honest
+It opened into a broom cupboard. A very dark, very purple broom cupboard.
+I was a teapot for a second. Nobody needs to know about that.
+Bonk. That was just glass. Extremely glass.
+Everyone in there had my face. EVERYONE. No thank you.
+It took me to last Tuesday. I did not enjoy last Tuesday.
+Step through this mirror
+Solid. It won’t open for somebody this world hasn’t noticed yet.
+You are not finished here, little shadow. Still waiting: {0}.
+Your bag remembers the whispers, even if you do not. Crown. Reflection. Song.
+A crown, a reflection and a song. It’s this one. I’m sure.
+Tick. Tock. Look at you, little shadow. You are hardly a shadow at all.
+Bye, Hat! I’ll be on the other side. Mascots always are!
+Oi, ghost! Whoever you are: best gig of our lives.
+Wave first. You promised.
+Thank you, everybody. For a world that couldn’t see me, you were really good company.
+Okay. Deep breath. Hat on. Home.
+Warm. It’s warm. And it smells of breakfast.
+There he is! Mate, where have you BEEN?
+You can see me? You can SEE ME!
+You went to fix your hat in a mirror. You were gone ten minutes! We looked everywhere.
+Ten minutes. Right. I won a carnival, saved a rabbit, and played lead guitar.
+He’s dehydrated. Get this man a drink.
+Hello there! What can I get you, sir?
+He called me sir. He LOOKED at me and called me SIR.
+Gin and tonic? You’ve been going on about it all day.
+You know what? A big glass of water, please.
+Good choice. Best water in either world, ours.
+…Either?
+This last one’s for the ghost in the red cap. You know who you are.
+That’s me.
+The End
+Petey made it home. It is still golden hour, nobody wants to leave, and for once everybody can see him.
+of {0} quests,
+of 12 medallions,
+of {0} awards
+Join the party
+Title screen
+Petey: The Festival Between Worlds
+Starring
+“Mirror Mirror (Scream It Back)”
+Performed live in two worlds at once.
+The adventure in numbers
+{0} minutes in the wrong world
+{0} jumps
+{0} coins pocketed
+{0} falls, all of them on purpose
+{0} wrong mirrors
+{0} arcade records
+1 gin and tonic, spilled
+0 gin and tonics, drunk
+Presence
+Stay hydrated.
+as himself, eventually
+who saw it all coming
+as a rabbit with a job
+who served an echo
+who never stopped looking
+as itself, very loudly
+guitar, until it went missing
+A ghost
+lead guitar
+Recovered photographs
+Nobody could ever explain the blur.
+Petey photobombing festival visitors
+Bronze
+Silver
+Gold
+{0} medal{1}
+, +{0} coins
+{0} at {1}
+New personal best!
+Not played yet
+Top of the table
+A very pink rosette
+“BEST MASCOT.” It’s in crayon. Somebody gave this to themselves.
+A box of matches
+Still warm. One left in it.
+A very small bow
+Slightly see-through. This is somebody’s best one.
+A guitar pick
+It has teeth marks. Rock and roll.
+A frying pan
+With an egg in it. A plastic one. Must be from the claw machine.
+Morning, Hat! Have you seen a rosette? Pink! Shiny! VERY well deserved!
+I was showing it to everybody on the midway!
+Just putting the lamps out, lad. All two hundred and six. I’d be quicker if I could find my matches.
+You need matches to put lamps out?
+No, but I like to know where they are. I had them on the carousel.
+Oh! Don’t look, I’m not ready. I’ve lost my other bow. The one for mornings.
+It flew off in front of the stage. During the very loud bit.
+Shh. Not so loud, mate. Or do. I can’t hear anything.
+Lost my lucky pick. Had it at the food village, between burger four and burger five.
+Morning! I’m making breakfast for everybody. Eggs, pancakes, the lot. All I need is a pan.
+Where’s your pan?
+I put it down next to the claw machines. It’s possible that somebody won it.
+Not one ticket stub left
+You could eat your breakfast off this park.
+Into the bag
+Just walk over it. The more you tidy, the higher the sun gets.
+That looks like a park again
+Now for the people who left things behind.
+And something smells of pancakes.
+Tidying up
+{0} pieces
+Is this yours? It says best mascot.
+MY ROSETTE! I gave it to me after the parade! Nobody else was awake!
+It was the right decision.
+You know, when you found me I was sitting on a cloud, thinking the park had forgotten me.
+I don’t think that any more. You can have that one for free.
+Matches. One left.
+Ah! That’s the one I’m saving.
+For what?
+Tonight. First lamp of the evening. There’s always one, you see. That’s the good thing about putting them out.
+You light it, if you’re about. I’ll hold the ladder.
+One bow. For mornings.
+My bow! I’ve never had a morning to wear it in.
+The sun goes right through me, look. I always go in before this bit. I thought it would hurt.
+Does it?
+It tickles. …boo.
+Aah.
+That was a very kind “aah”. Thank you.
+Guitar pick. Bitten.
+LUCKY! …ow. Lucky. Hello, Lucky.
+This is my favourite bit, you know. Not the noise. The bit after, when your ears ring and nobody wants to go first.
+I always thought the good part was being on stage.
+Nah. That’s just how you get to this part. Keep your number in the band, ghost.
+One frying pan. The egg is plastic.
+My PAN! Who won it?
+Nobody. I think the claw dropped it.
+It always does. Right! Pancakes for… how many of us are there?
+Everybody.
+Best number there is.
+See you at breakfast! I’m having ALL the pancakes!
+Hundred and ninety-one to go. Save me an egg, lad.
+I’ll float over in a minute. I’m being warm.
+Breakfast? Is there coffee? Is there a bucket of coffee?
+Nearly ready! Shout when everybody’s here.
+Give it back to {0}
+{0}. Yours?
+Not mine. That’s {0}’s, isn’t it?
+Breakfast
+You can smell it from here. Gus has put a table out in the food village.
+Go and eat. I’ll come too. I want to see what a breakfast is like the right way round.
+Good morning, Petey.
+You’re out here! In the real park!
+The glass is thin while the sun comes up. Everybody can be on the same side for one breakfast.
+And after breakfast?
+After breakfast it’s a mirror again. So let’s not be late.
+IT IS BREAKFAST O’CLOCK. I HAVE ALWAYS WANTED TO SAY THAT.
+I AM WHISPERING. THE CREW ARE ASLEEP.
+NOBODY IS LATE FOR ANYTHING. IT IS A STRANGE FEELING. I LIKE IT.
+I COUNTED THE BIRDS. THEY DO NOT KEEP TIME AT ALL.
+Tick. The shutters are down, little shadow.
+Can you tell me what happens next?
+I only do tomorrow. And it is already here.
+Talk to Swift
+Fast asleep. It’s the only thing he does slowly.
+GOOD MORNING. IT IS TIME TO GET UP.
+Nine more minutes…
+YOU SAID THAT NINE MINUTES AGO. AND NINE MINUTES BEFORE THAT. I SAID YES BOTH TIMES.
+…You’re really good at this now.
+Where is everybody?
+HOME. THEY SANG ALL THE WAY TO THE CAR PARK. A FEW ARE STILL LOOKING FOR THINGS THEY LEFT BEHIND.
+They left a lot of popcorn behind.
+THE SUN COMES UP. THEN THERE IS BREAKFAST. I DO NOT MAKE THE RULES. I AM ONLY THE CLOCK.
+All right. I’ll get a bag.
+Nobody here yet
+Eggs, pancakes, orange juice! Sit anywhere! There are no chairs!
+I’ve not had breakfast with people since… well. A good long while.
+It goes straight through me. But it’s WARM.
+Coffee. Coffee, coffee. Hello, everyone. Coffee.
+I’ve had nine! I’ve had TEN!
+Mip!
+Petey, who ARE all these people?
+Is that a ghost? Is that a CLOCK?
+They’re the ones who couldn’t see me.
+We got better at it.
+THE SUN IS UP. IT IS OFFICIALLY TOMORROW.
+It’s getting thicker. I can feel it in my ears.
+Will you be all right in there?
+I’ve got half a festival, a ghost, a rabbit and a very polite clock. And you know where the mirror is.
+It’s always tomorrow somewhere. You go first this time.
+Petey! Are you COMING?
+Yes! Wait for me!
+And they all went home, and slept until it was time to come back.
+{0} of {1} pieces of litter. Five things returned. One breakfast.
+{0}{1} min at the festival, {2} awards, and nobody left out.
+Thank you for playing.
+{0}A present: {1}. It is in your bag, under Outfits.
+The lamps are coming on
+Sit down to breakfast
+It was so quiet this morning. I could go back to it.
+I could sit down for a minute. We all know how that ends.
+My feet have been to about eleven different worlds tonight. I’m going to sit down. Just for one minute.
+Just one minute
+Right where you left it
+Sit down for a minute
+Go back to last night
+Your morning will wait for you
+{0}, {1}, {2}, {3} played
+finished quest
+{0} h {1} min
+That did not fit
+This browser has no room for both adventures. Nothing has changed.
+Very little room
+This browser has no space to keep the old adventure as well. If you go on, it is gone for good.
+Leave it
+Go on
+This browser would not keep the save. Nothing has changed.
+My Petey: The Festival Between Worlds save. In the game, open Settings, choose "Use a save code" and paste this whole message:\n{0}
+Take Petey with you
+{0}. Your photos stay on this device.{1}
+Your save code
+On the other device: Settings, then “Use a save code”.
+The other festival has a code of its own.
+Copy the code
+Copied! Paste it into a message to yourself.
+Paste the message or the code from the other device.
+Paste a save code here
+Part of that code is missing or changed. Copy it again, all of it.
+That is a race code. Swift the snail knows what to do with it.
+There is no save code in there. It starts with {0}.
+This browser does not let the game keep anything here, so the save would be gone again when you close it.
+Is this the one?
+{0} is kept, and you can change between them from Settings.
+It is a first adventure. Your backwards festival
+It is a backwards festival. Your own adventure
+It takes the place of the adventure on this device: {0}. You can change back from Settings.
+Yes, use it
+Change back?
+This brings back the adventure from before the save code: {0}. The one you have now is kept in its place.
+Change back
+Lanterns, lad!
+Wick: “Keep all five lit!”
+Hop from post to post. Each lantern only burns for a few seconds.
+Listen!
+Mumble: “Boom boom boo!”
+Watch the drums light up, then jump on them in the same order.
+Smidge: “Mip! Mip mip!”
+He hops from key to key. Step on every key he lands on, before he changes his mind.
+BOUNCE!
+Bop: “They’re too HIGH for me!”
+Six stars, three trampolines. You can steer in the air.
+The last float is yours
+Walk up to the big star.
+Caught!
+The crowd passes you back to the float. You can’t get hurt here.
+One float awake
+Two floats awake
+Three floats awake
+The whole band is playing!
+Listen: the song just got bigger. On to the next one.
+The last float is keeping a place for somebody.
+YES! Now a longer one!
+Nearly! Listen again…
+Ooh. Close! Once more…
+Now you!
+IT IS TWELVE O’CLOCK.
+…NOBODY IS GROANING.
+Forty years I’ve lit this place, and I never once stayed for the end. Shame on me.
+I was LOUD! And nobody ran away! They ran TOWARDS me!
+Mip.
+So this is how it sounds from your side. It’s the right way round.
+I spent the whole night trying to get somebody to look at me.
+This is better. Everybody’s looking the same way.
+Well. That’s midnight, then, love. I suppose we’d best get the lights.
+ONE MORE SONG! ONE MORE SONG! ONE MORE SONG!
+I HAVE BEEN PRACTISING THIS.
+ONE. MORE. SONG.
+March again
+Step up to the star
+Leave the parade
+We can’t have a parade yet! The last float is for YOU, and nobody up there can see you.
+I’m working on it.
+Work faster! La la laaa!
+La la laaa!
+Nine minutes, and we’re having a PARADE! But we’re short of a band.
+We need a drummer. A brave one. Is there anybody at the haunted manor who likes going BOO?
+And somebody who’s good with lanterns, and a very small pianist. Have you tried the lake?
+Again? AGAIN! They never went home, you know.
+Everybody back on the floats?
+Let’s march!
+They’re all here! The lamplighter, the ghost, the big fluffy one AND the little one! Six floats! SIX!
+So why isn’t it moving?
+Oh, it’s moving. It’s just quiet. They’ve all gone shy. Somebody has to go first.
+I have never been shy in my life. I was invisible. It’s different.
+Nine minutes till midnight! Ready?
+Give me a minute
+Nine minutes to twelve
+Wake up the band
+Hop from float to float, all the way to the front. If you fall, the crowd will catch you.
+Join the Midnight Parade
+Talk to Thimble
+Spin!
+Roll over!
+Play dead!
+Sing!
+Backflip!
+Did that shadow just… bow?
+I saw NOTHING.
+There’s something in that candyfloss.
+My sneakers saw it too.
+Bravo! Again!
+Did you SEE that?
+I would like nine of those, please.
+Give that… thing a prize!
+A left mitten
+Somebody’s sandwich
+A very small trophy
+A ticket stub from 1987
+One jigsaw piece
+A spoon. A nice one
+A photograph of a goose
+Half a kazoo
+Smidge has learned something
+Pat him and ask for a trick: “{0}”
+Smidge smells something
+Follow him. He won’t run too far ahead.
+Smidge dug something up
+Three coins, slightly chewed.
+Fetch
+Face the way you want, then tap USE to throw. Walk away when you have had enough. He never will.
+Face the way you want, then press E to throw. Walk away when you have had enough. He never will.
+That is not the ball. He brought the ball as well, and two coins.
+Pat Smidge
+Eep eep.
+Eeeeep?
+…eep. Eep!
+Find something!
+Do a trick!
+Play fetch
+Try on a hat
+Good Smidge
+Smidge has a scent
+{0} {1} still hidden in this place.
+thing is
+things are
+Nothing left here
+Smidge has sniffed every corner of this place.
+Eep? (He looks like he could learn something new, if you were nicer to him.)
+Eep! (He knows them all.)
+Throw the ball
+Smidge: {0} of {1} tiny hats
+No hat
+Just the ears.
+Wearing it
+Tap to wear
+Relax
+Wave
+Peace
+Hero
+Star jump
+Cheer
+Dance
+Point
+Think
+Shrug
+Air guitar
+Sing
+Sip
+Sit down
+Float
+Grin
+Smile
+Smirk
+Ooh
+Gasp
+Yell
+Sad
+Grumpy
+Deadpan
+Natural
+Golden
+Midnight
+Candy
+Noir
+Comic
+Tape
+Dream
+None
+Instant
+Stars
+Film
+Poster
+Gallery
+Petey was here
+with special guest PETEY
+ACCESS ALL AREAS
+Saved!
+One moment, then try again.
+This app can’t save files. Try a screenshot instead.
+To share it, press and hold the picture or take a screenshot.
+Save photo
+Take another
+Delete
+No room for the camera
+Smidge can hardly carry himself.
+Land first, then strike a pose.
+Leave photo mode
+Turn
+Center
+Full
+Pose
+Face
+Filter
+Frame
+Left
+Right
+Square
+This camera is on your side of the glass, so it can see Petey just fine.
+A race
+Once round the festival, flat out
+Roll whenever you can. Jumping out of a roll keeps the speed.
+Over the midway, stall by stall
+Dive across the wide gaps. Between the billboards, jump from wall to wall.
+From the first island to the highest
+The platforms keep time. Leave the ground when they do.
+Off the Sky Perch and over everything
+Hold jump to float. Warm air lifts the balloon, and a dive is faster than waiting.
+Race menu
+Hoop 0/{0}
+GO!
+A home-made race
+Every hoop is somewhere Petey has been.
+Against {0}
+Keep going
+Restart
+Give up
+It can be done, and you were the first. Send it to somebody and see if they can.
+It can be done, but it is too long to send. Anything under three minutes fits.
+The same time, to the hundredth of a second. Swift is checking his watch.
+{0} seconds ahead of {1}. Send your run back and see what happens.
+{0} was {1} seconds quicker.
+He says he was going easy on you. He won’t next time.
+That was as fast as he goes. That was as fast as anybody goes.
+{0} finished in {1}.
+A dead heat!
+You beat {0}!
+So close!
+{0} got there first
+You beat him!
+He got there first
+Including {0} seconds for missed hoops.
+Try again
+Race again
+Back to Swift
+Send it back
+Send to a friend
+Hoop {0}/{1}
++3 s, missed
+Stop right there. You were doing six metres a second. Six point three on the flat.
+I am a snail. I have been looking at this spot since Tuesday. Of course I can see you. Swift. Race official.
+A snail. Called Swift.
+I hold every record at this festival. Somebody has to hold them. Hold this, too.
+One balloon. Regulation red. Jump, press jump again in the air, and keep hold of it. It likes warm air.
+So who am I racing?
+Him. Steps out of my mirror whenever somebody is watching. I am always watching. No eyelids.
+Told you I’d race you again.
+Him. Steps out of that mirror whenever somebody is watching. I am always watching. No eyelids.
+He’s got… my hat? Sort of?
+He has never told me his name. Perhaps nobody has asked him nicely.
+Swift’s balloon
+Jump, then press and hold JUMP in the air to float.
+Jump, then hold Space in the air to float.
+Roll and dive
+ROLL on the ground, DIVE in the air.
+Press R to roll, or to dive in the air.
+Wall jump
+Jump at a wall, then jump again to kick off it.
+Find Bop on the Cloudtop Isles first
+Only from the festival between worlds
+Climb to the Sky Perch first
+Your best {0}.
+Send your run as a code, or race one you were sent
+Put the hoops wherever you like
+All four big fights, one after another, on one clock
+Make friends with {0} first
+one more big one
+more big ones
+Swift’s races
+Four races, four wins. I will tell the other snails. It may take a while.
+You again. Already. I had only just finished blinking. That was a joke. I cannot blink.
+He is getting faster. So are you. I am staying the same. It is called consistency.
+Ready when you are. I was born ready. It took a year.
+On your marks. Take your time. I always do.
+For real, then. I have told them. The Glub cheered. It took him a while to come up.
+Four of them. One clock. I will be here. I am always here. Go.
+All four. In one evening. I have never seen anything finish anything in one evening.
+Do I get a trophy?
+You get my trail. Mine is slime. I have had yours done in stars.
+Best of nine?
+See you in the glass.
+Comet trail
+Petey leaves stars behind him when he runs.
+Nod-on-the-Hill
+Upper Drizzle
+Lost Property
+Please count quietly
+Outlook: wet
+Please stop asking
+…Nothing. “Next train: late.” Well, at least they’re honest.
+That came from UP.
+All aboard the Night Train! All one of you.
+You can SEE me?
+I’m an owl, dear. Things that are hard to see in the dark are more or less my whole job. Ottoline. Conductor.
+Petey. Where does it go?
+Three stops and back, before morning. That’s the timetable. Only it hasn’t left on time since…
+…Ottoline?
+I’m AWAKE. I’m a morning owl, dear. It’s a condition.
+The trouble is the signals. Every one of them is red, at every stop, and I can’t go past a red signal. I can barely go past a sofa.
+So somebody needs to get out and turn them green.
+Somebody with a hat. It’s a railway. Hats matter.
+I have SUCH a hat.
+It waits at this platform whenever you want it. Talk to Ottoline to board.
+Ring the platform bell
+I had a nap at Nod’s last night. A whole one. I’m practically a new owl.
+Nick rings the bell now. And blows the whistle. And announces the stops. I may have overdone it.
+We were on time yesterday. Nobody knew what to do. We just stood there, being on time.
+Take the Night Train
+Board the Night Train
+Three greens! There’s nothing left but the ride home, dear. Do hold on.
+First stop, Nod-on-the-Hill. Ever so quiet. I daren’t get out.
+Next stop, Upper Drizzle. Do you have an umbrella? It won’t help.
+Last stop, Lost Property. If you’ve ever lost anything, don’t mention it.
+All aboard
+Run the roofs
+Talk to Nick
+Everybody on the train waves now. EVERYBODY. I had to learn to wave with both wings.
+I returned eleven spoons yesterday. I didn’t even miss them. I miss two of them.
+Is that a STAR on your hat? No. No, I’m a professional now.
+Best seat on the train. I don’t come up here often. One tends to nod off, and then one tends to land in a field.
+We’re FLYING. The train is flying!
+It’s running late, dear. That’s different. From outside it looks the same.
+Ottoline? Who’s that, on the last carriage?
+Hm? Nobody there, dear. There never is.
+…Funny. That’s usually me.
+End of the line, next. Everything anybody ever lost, all in one place. Umbrellas. Keys. My youth.
+I lost my friends in a crowd, about ten minutes in. And then I lost everybody else.
+And yet here you are with a ticket and a hat. I’d call that mislaid, dear, not lost.
+…Mislaid. I like that.
+Green signal!
+Back to the train. Ottoline is nearly awake.
+That was the last one. Back to the train!
+Board the train
+Talk to Ottoline
+The train is waiting.
+Stay a while
+Three greens. I’ve never seen three greens. Home, dear?
+A green one! I’d forgotten they came in green. All aboard?
+On to the next stop
+Home, please
+Shh. If I listen to this place for too long, I’m gone. It’s the lever by the signal, but it’s Nod who says when.
+The signal runs on water, dear. There’s a frog who’d know. There’s always a frog.
+The signal’s stiff. It wants two hands. Do ask the mitten.
+Or have you had enough for tonight?
+I’ll stay
+Night Train Platform
+Mind the doors
+One… two… is that a hat? Do hats count?
+I don’t think so. Hello! What are you counting?
+Sheep. You count them, and you fall asleep. That’s how it works. Only they won’t stand still, you see. So I never get to the end.
+How long have you been at it?
+What year is it?
+…I’ll get the sheep.
+Come up behind them and they’ll trot along in front. All but Number Five. Number Five has ideas of her own.
+Five sheep
+Walk up behind a sheep and it trots away from you. Get all five into the fold.
+{0} in the fold. Don’t tell me the number! …Too late.
+The purple one is Number Five. She doesn’t run away from people. She runs away from the idea.
+I haven’t slept in forty years. I’ve become very good at jigsaws.
+Talk to the shepherd
+They’re standing still. Oh my. They’re all standing still! Right. Quick. One…
+…two…
+…three…
+…fff…
+…He only got to three and a half.
+I know. Five. I’d have counted you.
+Shh
+Nod is asleep. Pull the lever beside the signal. Quietly.
+Pull the lever
+Look at the lever
+It’s got a tag on it. “ONLY WHEN THE SHEPHERD SLEEPS.” The clank would wake the whole hill.
+(Good night, everybody.)
+{0} in the fold
+One
+Two
+Three
+Four
+He is starting to blink.
+Definitely a yawn.
+He is holding on to the stick now.
+One more. He can hardly look.
+Talk to the stationmaster
+Hear that? That’s Tuesday’s rain. It’s a bit flat, but it means well.
+People have started opening their windows. On PURPOSE.
+Name? Reason for visit? Shoe size? …Oh, never mind. Nobody ever stays.
+Why not?
+They say it’s wet. It IS wet. But it used to be wet with MUSIC. The rain ran down the gutters and into the organ, and the whole town hummed.
+What happened?
+Somebody tidied the pipes. They look lovely now. Very straight. They don’t go anywhere.
+Then let’s untidy them.
+The rain organ
+Stand on a tile and turn it. Lead the water from the tank to the organ.
+Blue means it’s wet. Wet is GOOD. I’ll have that on a sign.
+Follow it from the tank. Where the blue stops, that’s your problem tile.
+Two of the tiles are just decorative, between you and me. In the far corners.
+Turn the pipe
+That’s IT! That’s the one about the gutter! I haven’t heard that since I was a tadpole!
+It’s still raining, though.
+Of course it’s still raining. It’s the DRUMMER.
+I spent all night thinking there was something wrong with the weather.
+There’s nothing wrong with weather. It just wants somebody to play with.
+Talk to the mittens
+Talk to the mitten
+We’re taking turns now. Mondays, I’m the right one.
+And on Tuesdays we’re both the left one. It’s chaos.
+Don’t suppose you’ve seen a mitten? Red, star on the front, thinks she knows everything?
+Like you, but the other way round?
+She is NOT the other way round. I’m the other way round. That’s what we fell out over.
+You fell out over which one of you is left?
+And now I am. Left. All on my own. She’s climbed into one of the suitcases, and she won’t say which.
+It does say “lost property”.
+Nine suitcases
+Open two at a time. If the things inside match, both stay open.
+Everything here has a pair. Even the teapots. I checked.
+She sulks in the dark. She’ll be in the last one you open. She always is.
+We were knitted by somebody’s gran. She’d be so cross with us.
+“Nobody in here!”
+“This is a suitcase. Suitcases can’t talk.”
+“Go AWAY.”
+A pair!
+Two pairs
+Three pairs
+Four pairs
+Somebody will be so pleased.
+You have a gift.
+One to go.
+There is only one suitcase left. It is trying very hard to look empty.
+Open the suitcase
+Fine. FINE. You found me. I was about to come out anyway.
+There’s a mitten down there who says you’re right.
+…She said that?
+She said she’s left.
+She said she’s LEFT?
+She’s very sorry about it. I think you both are.
+You can be the left one. If you like. I don’t mind.
+I don’t want to be the left one. I want to be the OTHER one.
+…Me too.
+Now. There’s a signal over there that needs a pair of hands.
+We’re a pair!
+We ARE a pair!
+Carriage {0} of {1}
+Oh! You’re following! Nobody ever follows!
+Mind the parcels!
+Fizzy! Don’t drop anything in!
+The pipes are warm. Then they’re not. Then they’re VERY warm.
+Those are only glass. Don’t stand about!
+Watch the arm! It’s never liked me.
+Something smells nice!
+Nearly the front! There’s nowhere after the front!
+Along the roofs!
+The wind helps: tap JUMP twice for the high ones. When washing comes, tap ROLL to go under it.
+The wind helps: jump twice for the high ones. When washing comes towards you, roll under it.
+Three greens in one night. We’ll be home before the milk. All I have to do is blow the whistle, and she’ll slow right down.
+And if you don’t blow the whistle?
+Then she goes round again, dear. She only listens to the whistle. That’s why I keep it right here on this…
+Ha! Shiny!
+My WHISTLE!
+You’ll have to catch me! You will, won’t you? You’ll definitely come?
+We’ve no brakes without it, dear. And I don’t do roofs. I do sofas.
+I do roofs.
+Caught you
+The train has a hook for people who fall off. It is used more than you would think.
+(Somebody’s trousers.)
+(A sock. Damp.)
+(Mmf.)
+Washing! Roll!
+Got you. That’s the front of the train. There’s no more train.
+You CAME! All the way! Over the parcels and everything!
+You stole a whistle.
+I did, didn’t I? I stole it last night, too. Nobody noticed. I gave it back.
+…Why?
+I sit on the fence at Nod’s, and the train goes by, and I wave. Every night. Two years. Do you know how many people wave back at a magpie?
+None?
+They count their spoons.
+I shouted “hello” at four thousand people tonight. I know that one.
+What’s your name?
+Nick. It’s short for Nicholas. It’s NOT a joke.
+Nick, I’m on a train with no brakes. I need somebody who can blow that whistle at every single stop, loudly, on time, all night long. And everybody on the platform will look up.
+…Everybody?
+It’s a WHISTLE.
+You’re quick! Again? Can we go again?
+I’d have waited for you. I always wait.
+I went slowly on purpose. On two of them.
+Three stops, and home before morning. We’re ON TIME. I’d forgotten what it feels like. It’s mostly paperwork.
+I did four toots. There were only three stops. I did one for me.
+You’re hired, dear. I’ve been wanting a nap since 1974.
+And everybody at Nod’s?
+Asleep. I did a quiet one there. I still waved.
+There’s a spare hat. It’s a railway. Hats matter.
+The roof run
+You did it in {0}. Take the train again to beat that.
+Whoa, whoa, whoa
+Express service
+The hook caught you {0}.
+{0} times
+Ten carriages, and you never touched the hook.
+Again
+Now in your bag, under Outfits.
+Record: {0}
+{0} of {1}. Play it from the jukebox in your bag.
+Jukebox: {0} of {1} records{2}
+. Tap one to play it anywhere in the park.
+Back to the festival’s own music
+Missing record
+The Golden Crumb
+Is that… a crumb? A GOLD crumb?
+You went all that way for a crumb. I have never been more proud.
+He is just going back in for a snack.
+The Smallest Bell
+A bell! It’s so small. Does it even —
+It does. It really does.
+He hums the tune for the rest of the evening.
+The Lucky Token
+You’ve been inside the MACHINE?
+So THAT’S why Brick Nation has been making that noise.
+High score. Probably.
+You are Smidge now
+He is very light: tap JUMP again in the air to jump twice.
+He is very light: press jump again in the air to jump twice.
+Send Smidge in{0}
+Look at the tiny door
+A door. For… whom? A very organised mouse?
+I can get one arm in. Well. One hand.
+I need somebody a LOT smaller than me.
+It’s a door. It’s about as tall as my knee.
+You want to go in there? On your own?
+All right. I’ll be right here. Bring me something.
+In you go, Smidge
+Back outside
+Smidge found it in {0}. Come back and beat that.
+New best: {0}
+{0}. Best: {1}
+Smidge has seen a door
+It is about his size. Nothing else about it makes sense.
+The one with vertigo
+The whole big wheel
+All of it. Even the scary bit.
+I’d love a picture of the big wheel. ALL of it, right up to the top. But I can’t look up. I go wobbly.
+Could you take one of the big wheel for me? The WHOLE thing, right to the top. I go wobbly if I look up.
+It’s so tall! And I’m on the ground! Perfect!
+Look at that! I feel sick! Thank you!
+A people person
+Petey and five strangers
+Nobody here has met. Lovely turnout.
+You know what nobody ever takes? A picture of just… people. Five of them, any five. With somebody waving at the front.
+I collect pictures of strangers. Is that odd? Five people in one shot, and you waving at the front!
+Five strangers and a wave. That’s going on the fridge.
+Five! And you! I’ll never know any of their names. Wonderful.
+Snail enthusiast
+Heroes, both of them
+One of these is the fastest thing at the festival.
+They say there’s a SNAIL here with a STOPWATCH. I’d give anything for a picture. Looking heroic. Next to somebody heroic.
+Have you met the snail? With the stopwatch? Get one with him, please! And stand like a hero, he’d like that.
+He’s magnificent. Look at his little watch.
+Two heroes! I’m having this printed on a cushion.
+Suspicious of fortune tellers
+A mystery with Madame Vesper
+She knew this would be taken. She wore the good earrings.
+That fortune teller. I don’t trust her. If I had a picture of her with somebody THINKING next to her, I could study it.
+Get me a picture with Madame Vesper, would you? And look like you’re thinking. She hates that.
+She’s looking right at me. How is she looking right at me?
+Aha! …No, I’ve got nothing. Good picture, though.
+Air guitarist
+The fifth member
+On air guitar: Petey.
+The stage, the lights… and somebody out front on AIR GUITAR. That’s the picture. That’s the album cover.
+Do me an album cover: the stage behind you, and you on AIR guitar. Real guitars are cheating.
+You can HEAR it. You can’t, but you can.
+That is the best air anyone has ever played.
+Mild-mannered ghost hunter
+Not impressed by a gloom
+Proof. Of something. Behind somebody else.
+I hunt ghosts. Small purple ones. My one wish is a picture of somebody standing next to one looking completely unimpressed.
+I hunt ghosts, small purple ones. You won’t find any on THIS side. But a picture with one, looking bored? That’s the dream.
+PURPLE! I KNEW it! And look at that face!
+It’s real! And you’re so BORED! This is my life’s work!
+Too short for the ride
+The Comet, with screaming
+He is not on the coaster. He is just like this.
+I’m too short to ride the Comet. By ONE centimetre. If I had a picture of the track with somebody gasping, I could pretend.
+I’m one centimetre too short for the Comet! Take a picture with the track behind you, and gasp. I’ll tell everyone it’s me.
+That’s me, that is. That’s what I look like, probably.
+WOAH! I can feel the wind! Best ride ever!
+Likes small things
+An instant portrait of Smidge
+Actual size.
+I keep seeing something tiny and purple with a HAT. I’d love an instant photo of it, with the white border and everything.
+Is that your little friend? With the HAT? Oh, please, an instant photo of him. With the white border!
+The EARS. The HAT. I need to sit down.
+He’s looking at the camera! He’s a natural!
+Head in the clouds
+A star jump above the clouds
+He came down again. Eventually.
+I dreamed about islands in the clouds, with somebody doing a star jump on one. I wish I had a picture of that dream.
+Is it true there are islands ABOVE the clouds? Do me a star jump up there. For the picture. Please be careful.
+That’s it. That’s the dream. Who’s been in my head?
+You were THERE! It’s REAL! I’m going back to bed!
+Architecture student
+A poster of the palace
+Coming soon: a building.
+That mirror palace behind the stage. It ought to be on a poster. With a big frame and everybody’s names at the bottom.
+You can get round the back, can’t you? Make me a POSTER of the Mirror Palace. It’s for school.
+Look at those towers! Top marks!
+My teacher will never believe this. Or my homework.
+Romantic, on a break
+Peace at the Moonwell
+Three moons went in. One fountain came out.
+There’s supposed to be a secret garden with a moonlit fountain in it. I’d settle for a picture. Something peaceful.
+Somebody said there’s a fountain in a hidden garden. Is it peaceful? Take one that looks peaceful!
+Oh, that’s lovely. I can almost hear it.
+Peace AND quiet. I’ve found my wallpaper.
+Bird person
+Two rare birds
+The one on the left has pedals.
+I’ve seen every bird but one: the white swan of the Night Lake. A picture would do. Next to somebody looking smug about it.
+Every bird in the book but one! The white swan on the Night Lake. Get a picture, and look smug. I would.
+The white swan! …Are those pedals?
+There it is! That completes the set! Why has it got SEATS?
+Waving
+Hero pose
+Thinking pose
+Peace sign
+Deadpan face
+Gasping face
+Instant frame
+Poster frame
+The wheel, up to the top
+Five visitors
+The stage
+A gloom
+The track
+Clouds all round
+The palace
+The fountain
+({0} so far)
+{0}: get closer
+For the album: {0}
+{0} will find it in a pocket. +6 coins
+A present from twelve strangers. There is a gold frame for your photos, too.
+One picture, coming up!
+I have a camera. I have so much time.
+In the picture: {0}. Photo mode is the camera at the top.
+The Festival Album: {0} of {1} pictures
+The picture is on the device you took it with
+The pin points at this one
+Tap to point the pin here
+An empty page
+Look for somebody with a camera over their head.
+Nobody has thought of this one yet.
+Everybody on the bandstand
+Everybody, in one place, in one picture.
+You dream about tin cans. They are winning.
+You dream about a bar where everybody knows your name. They just can’t see your face.
+You dream in four colours. One of them beeps.
+You dream the carousel is wearing you as a hat.
+You dream a snail overtakes you. He waves. It takes a while.
+You dream of a platform at the very top, and somebody whispering on it.
+You dream a ghost is having a dream about you.
+You dream of a burger so tall it needs a red light on top.
+You dream you are on the Comet. You wake up with your hands in the air.
+You dream of a rabbit on a cloud, holding nothing at all.
+You dream of a tune. When you wake up it’s gone. It’s written on your hand.
+You dream of a guitar, humming to itself behind a locked door.
+You dream of four people on a stage, looking at the space where a fifth would go.
+You dream of nothing. It is a very big nothing, and it is wearing headphones.
+You dream of ticking. You wake up. The ticking doesn’t stop. It’s coming from under the stage.
+You dream everybody you know is standing in a line, waiting for you to go first.
+You dream the sun comes up. It seems nice.
+You dream of a dark lake with a whole festival shining up out of it.
+You dream of three voices, telling you which one is honest.
+You dream of a palace with your face on every wall.
+You dream about yourself. He looks lonely.
+You dream of a door. You already know which one.
+You dream of the same night from the other side.
+You dream of a bandstand on a lake, and an empty chair with your name on it.
+You dream about pancakes.
+You dream you’re in a tent, dreaming.
+You dream you’ve lost your hat. You check. It’s on.
+You dream all the lights come on at once.
+You don’t dream at all. It’s lovely.
+Swap the photographs
+Look at the photographs
+There’s a blur in that one. That’s me. That’s my good side.
+I should take more of these. Everybody looks so surprised.
+That was a good night. It still is.
+An empty string and a lot of pegs. I should take some pictures. It’s the camera button, up at the top.
+Look at {0}
+Put something here
+It’s good there
+Swap it for something
+!yetneT ruoy ekil I
+Redecorate
+Petey’s tent
+Keepsakes
+Tent
+{0} of {1} keepsakes. Pick one for this spot.
+Leave it empty
+A bit of space is nice too.
+It is here now
+It is somewhere else. They will swap.
+In your bag
+Cloth
+Rug
+Lights
+In the tent
+Yours. Tap to use
+I’m so tired I could sleep standing up. In fact, I think I was.
+That bed is looking at me.
+Only for a minute
+Sleep, and let Smidge carry on
+Sleep, and leave Smidge in charge
+Nine more minutes.
+Just resting my eyes. And my legs. And the hat.
+Wake me if anything explodes.
+Just for a minute. It’s been a very long night.
+Best nine minutes of my life.
+Right. Where were we?
+I feel like a new Petey. Same hat.
+Did I snore? …Smidge is pretending I didn’t.
+Put a record on
+The Campsite
+Closed. Except for you.
+Step outside
+Nobody booked it
+Go into your tent
+Unzip the tent
+Look at the tent
+“Campsite closed.” And yet: one tent, lights on, nobody home. I know the feeling.
+Hello? Is this anybody’s?
+…There’s a label. “RESERVED FOR NOBODY.”
+That’s ME!
+Somewhere of your own
+Walk up to a shelf to put something on it. The more you do out there, the more you have to keep.
+You will want somewhere to put all those prizes. There is a tent just inside the gate that nobody booked.
+You will want somewhere to put all those prizes, little shadow. There is a tent just inside the gate, reserved for nobody. I believe that is you.
+HAT! You have a HOUSE! It has a POINT on it!
+Wipe your paws.
+I don’t have a house. I have a cupboard with my name on. It’s a very good cupboard.
+Come round whenever you like, Bop.
+I’m going to tell everybody it has a point on it!
+Evening. Somebody said there was a lad living in the closed campsite.
+Is that a problem?
+It is if he hasn’t eaten. Here. It’s soup. Don’t ask what sort, I’m a bartender.
+Bowl back by Tuesday.
+I did knock. My hand went through.
+You can come in through the wall. I don’t mind.
+I did. I’m being polite about it now.
+It’s cosy. If I ever retire from haunting, I want to haunt somewhere like this.
+Boo. That means goodnight.
+Don’t get up. I’m only here about your lights.
+What’s wrong with them?
+Not a thing. I just like to look at some I didn’t have to light myself.
+Leave one on, lad. Somebody’s always walking home.
+I set off to visit you just after you moved in.
+That was hours ago.
+It was a lovely walk. I thought about the finish the entire way, and then I got here, and it had a rug.
+I’ll see myself out. Don’t wait up.
+MIND THE GAP
+tick… tick… tick…
+(somebody yawns, a long way down)
+tick… … …tick?
+Everybody is awake
+Five to twelve, as usual
+Climb down the trapdoor
+Climb back up
+There’s a whole clock down here. The festival is sitting on top of a CLOCK.
+Hello? Are you asleep? …You’ve got a key in your back. Did you know you’ve got a key in your back?
+—and THAT is why you never, ever oil a trombone. …How long was I out?
+I don’t know. What time do you think it is?
+Five to twelve.
+And before you nodded off?
+Five to twelve. It’s been five to twelve for as long as I can remember. Hard work, that. Costs us an arm and a leg.
+Hang on. You can see me?
+Course I can see you. We’re the night shift, love. We keep every light in the place burning, and nobody’s ever seen US either.
+…Oh.
+It’s Curfew, you see. Big fella, upstairs. Alarm clock. He wants midnight, on the dot, lights out, everybody home. So every minute he winds on, we wind him back.
+Only now we’ve gone and run down, all four of us. And so have the three mainsprings. If nobody winds them, he’ll strike.
+I can turn a key. I just did it. I was brilliant.
+One down the belts, one over the big wheel, one past the pendulum. Give the lift some power, and somebody can go up and have a word with him.
+Somebody.
+You’ve got the hat for it.
+Three mainsprings
+Belts to the left, wheel to the right, pendulum straight on. Any order you like.
+I shut my eyes for ONE second. Did it go off? Did he strike? Is it tomorrow?
+It’s five to twelve.
+Oh, thank goodness. I’m Bobbin. I worry about the belts. Somebody has to.
+I was NOT asleep. I was listening to the wheel with my eyes closed. For… quality.
+You were snoring.
+Spindle. Best ears under the festival. That wasn’t snoring, that was a B flat.
+…la la LAAA. Oh! An audience!
+Were you singing in your sleep?
+I sing to the pendulum, so it doesn’t get lonely. I’m Thimble. It likes waltzes.
+There’s power for a basket now. It’ll take you straight back to the middle.
+One basket, going down! Mind the big wheel.
+Two more? Then all three baskets run. They sound lovely together.
+The lift has power
+It goes up from the middle of the great wheel.
+Wind the mainspring
+Best shift we’ve had in years. Nothing’s fallen off.
+Have you seen the lights from up there? Are they nice? We never get to look.
+I had a tea break. My first. I didn’t know what to do with my hands.
+The belts are fine. The belts are fine! I’ve checked them nine times.
+If a press comes down on you, it’s nothing personal.
+Hear that? That wheel’s turning in E major. It was in E minor all week.
+I can hear your hat, you know. It’s a loud hat.
+The pendulum says hello. It says it both ways.
+La la laaa. That one’s for you. It’s about a hat.
+That’s {0}! I can feel it in my toes. Keep going, love.
+Belts to the left, wheel to the right, pendulum straight on. And don’t look down. It’s only more clock.
+All three! The lift’s in the middle of the great wheel. Be nice to him. He’s only ever had the one job.
+Visit Curfew
+Take the lift up
+The lift needs power ({0} of 3 springs)
+Nothing. Not even a hum. It needs all three springs.
+It hummed! Only a little one.
+One more spring and it’ll go. I can feel it.
+Step on the lit number. Jump over his hand
+Two at a time now, and he rings his bells
+Last one! Both hands at once
+He changes his mind now. Watch the way they turn
+BONG!
+That was midnight. The crew drag him back, but only just.
+He’s wound right back! Turn the key behind him
+{0} more!
+Listen… he’s stopped ticking
+Turn the key
+Ride the lift down
+{0} more number{1}
+Excuse me. Hello. Big fan of your… numbers.
+IT IS FIVE TO TWELVE.
+It’s been five to twelve all night.
+IT SHOULD BE MIDNIGHT. IT SHOULD HAVE BEEN MIDNIGHT HOURS AGO. LIGHTS OUT. MUSIC OFF. EVERYBODY HOME. ON TIME.
+But they’re having such a nice time.
+NICE TIME IS NOT A TIME. I HAVE LOOKED. IT IS NOT ON ME ANYWHERE.
+I STRIKE TWELVE IN FIVE MINUTES. STAND CLEAR OF THE HANDS.
+…The hands?
+The Clock Face
+On the dot
+Five to twelve
+Four turns of the key this time, against the clock. Against two clocks.
+Wind him back
+Every lit number you step on takes him back a minute. Don’t let him reach twelve.
+I GAVE THAT ONE HUNDRED AND TWENTY MINUTES TO THE HOUR.
+THAT WAS EXHILARATING. PLEASE PRESS MY BUTTON.
+That’s not how hours work. I loved it.
+Nine more minutes, coming up!
+IT IS NINE MINUTES TO TWELVE. I AM LATE. I HAVE NEVER BEEN LATE.
+Is that so bad?
+I HAVE ONE JOB. I SAY “IT IS TIME”. AND EVERY NIGHT EVERYBODY GROANS AND THROWS A PILLOW AT ME.
+Every night?
+NOBODY HAS EVER BEEN PLEASED TO SEE ME. NOT ONCE. I THOUGHT IF I WAS EXACTLY ON TIME…
+I shouted at people all night and nobody even groaned. I’d have loved a pillow.
+Curfew. Has nobody ever told you about one more song?
+ONE MORE… WHAT?
+It’s when it’s time to stop, and everybody knows it’s time to stop. So you have one more. And it’s always the best one.
+AND THE TIME?
+The time waits. It likes the song too.
+We’ve been listening at the lift. We made you something, love. Bobbin had the parts.
+It’s perfectly safe. I tested it! I tested it ELEVEN TIMES.
+THERE IS SOMETHING ON MY HEAD.
+It’s a snooze button. You press it, and everybody gets nine more minutes.
+AND AFTER THAT?
+You press it again.
+…WOULD SOMEBODY LIKE TO PRESS IT?
+ALL of us would like to press it.
+THEY CHEERED. IT WAS TIME, AND THEY CHEERED.
+Nine minutes. You know what fits into nine minutes?
+A PARADE!
+Steady on. One thing at a time.
+The crew had a spare. It is in your bag now.
+Talk to Curfew
+HELLO. IT IS NINE MINUTES TO TWELVE. IT IS LOVELY.
+SOMEBODY WAVED AT ME TODAY. I WAS SO HAPPY I RANG.
+I HAVE LOOKED AGAIN. NICE TIME IS BETWEEN ELEVEN AND TWELVE. IT WAS THERE ALL ALONG.
+SHALL WE DO SOMETHING?
+Press the button
+NINE MORE MINUTES!
+HOW PUNCTUAL SHOULD I BE?
+GOODBYE. I WILL BE HERE. I AM VERY RELIABLE.
+Stand on a star, then get out of his way
+Only the solid one can break a mirror
+He runs twice now. Slam the splinters away
+The mirrors shoot back now. Leave the red lines
+Jump the ring when he gets up
+He runs three times. Keep moving
+One down! Five to go
+Now there are three of him
+Halfway!
+He’s getting faster
+That was the last one
+That one is already broken. Try another star
+Stand on a glowing star before he runs
+Step sideways once the line turns red
+Oh good. Another mirror. Looking sharp, Petey.
+…I’ve stopped waving. Why am I still waving?
+Sorry. Habit. Hello. I’m Yetep. I’m you, the other way round.
+You were in the room with the plates! You kept walking into walls!
+You kept walking me into walls.
+…That’s fair. Well, it was nice to meet me. I’ve got a mirror to catch.
+And then what? You step through, and nobody looks in from this side ever again. If nobody looks in, there isn’t a me.
+So no. You’re not going home. You’re staying in here, where I can see you.
+Can we maybe talk about this in a room with a fl—
+Upside-down festival. Shiny floor. Six mirrors. Okay. This is fine.
+Everywhere you go, I go. That’s the rule. Except when I run. When I run, I’m rubbish at stopping.
+He’s going to run straight at me. And there’s a mirror behind me. Oh, he is going to be SO cross.
+The Other Side
+!hctameR
+edis rehtO ehT
+The clock is running, and he has been practising. Fainting costs nothing but time.
+He mirrors you
+Stand on a star in front of a mirror. When the line turns red, step aside or jump over him.
+Face Yetep
+Talk to… Petey?
+You waved first. You’re getting good at that.
+Hello, me.
+Your hat’s crooked. So is mine.
+How is it in there?
+Race you again?
+Show me your side
+See you in the mirror
+Shiny. Roomy. Everybody writes backwards, but you get used to it.
+Quiet, till you brush your teeth. Then it’s a party.
+I have been practising my stopping. A bit.
+How do you want it?
+As hard as you can
+Finally. No holding back. !kcul dooG
+Step back out
+That was everything. That was ALL of it. How do you keep DOING that?
+Fine. FINE. My stopping still needs work.
+Best of five?
+That was the last one. Go on, then. Go home. It goes dark now.
+What’s it like? The dark?
+It isn’t like anything. You look away, and I stop.
+Yetep. I look in mirrors about forty times a day. It’s the hat.
+You look at the HAT.
+…Okay. Then here’s the deal. From now on I look at you. Every mirror, every time. And I’ll wave first.
+You’ll feel silly.
+I spent all night shouting at people who couldn’t see me. I’m well past silly.
+…?esimorP
+Sorry. Promise?
+Go home, Petey. Somebody has to be on this side to wave back.
+Eight mirrors. One way home.
+Move with the pointer or arrow keys. Beat 1,200.
+Drag to move the paddle. Beat 1,200.
+Move with the pointer or arrows. The ship fires by itself. Beat 1,500.
+Drag to fly. The ship fires by itself. Beat 1,500.
+Watch, then repeat with arrows, 1 to 4 or clicks. Beat round 7.
+Watch the pads, then tap them in the same order. Beat round 7.
+Watch
+Your turn
+Rounds {0}
+Play {0}{1}
+New record!
+Game over
+Round
+The machine writes P-T-Y at the top of the table.
+The record is {0}. The machine looks smug.
+Arcade Record
+FOLLOW SPOT
+DO NOT FEED\nTHE GUITAR
+Turn the mirror
+Take the guitar
+Nice guitar. Good guitar. Come to —
+It DODGED. The guitar dodged me!
+Listen. Nobody can see me, and nobody will play you. Want to go and be incredibly loud together?
+Best. Ghost. EVER.
+The haunted guitar
+It hums along to everything.
+Aim, then click or press Space to throw. Knock down 14 of 18 cans.
+Tap where you want to throw. Knock down 14 of 18 cans.
+Cans {0}/18
+Round {0}/3
+Balls {0}
+{0}! Smash!
+Clean sweep!
+Round {0}
+Bonk the glooms (gold ones count three). Spare the pink plushies. Score 18.
+Tap the glooms (gold ones count three). Spare the pink plushies. Score 18.
+Sorry! −2
+Score {0}/18
+Click or press Space to pop ducks. Gold scores three, storm ducks cost two. Score 20.
+Tap the ducks. Gold scores three, storm ducks cost two. Score 20.
+Score {0}/20
+Stop the needle in the gold. Five swings: ring the bell at least twice.
+Tap to stop the needle in the gold. Five swings: ring the bell at least twice.
+SNEEZE
+BREEZE
+WHO?
+NOT BAD
+MIGHTY
+Bells {0}/2
+Swings {0}
+DING!
+You win!
+The booth prints a prize for nobody in particular.
+The booth is running out of prizes.
+You need {0}{1} to win.
+Midway games
+{0} of 3 won
+Left and right change lanes. Jump over red barriers. Catch 25 stars.
+Tap left or right to change lanes, tap the middle to jump. Catch 25 stars.
+Stars {0}
+Record 45
+{0} in a row!
+Ride the Comet Coaster
+Daredevil!
+What a ride!
+Hold on tighter
+The scoreboard gives up and prints your hat.
+Forty-five stars would beat the all-time record.
+A golden ticket pops out of the scoreboard.
+You need 25 stars.
+Hit the notes with D F J K or the arrow keys as they cross the line.
+Tap the four pads as the notes cross the line.
+Perfect!
+Good
+SCREAMING!
+On fire!
+Miss
+{0} combo
+Listen to the band
+Play the song again
+Join Screaming Nation
+That’s all we’ve got, everybody! We can’t play the last song. The lead guitar has walked off again.
+I locked it in the vault backstage. It BIT me.
+A guitar that nobody can control, and a guitarist nobody can see. Interesting.
+Wait. The guitar. It’s… floating onto the stage.
+Nope. No. I am a drummer, I did not sign up for this.
+Shh. Look at it. It wants to play.
+Hello, festival. I’m Petey. You can’t hear me. But you’re going to hear THIS.
+Screaming Nation! Last song! “MIRROR MIRROR!” One, two, SCREAM IT BACK!
+How loud are you feeling? Hit at least 55% to finish the show.
+LEGENDARY!
+What a show!
+The amps blew out
+That was the best solo I have ever not played.
+If there’s a ghost on this stage: thank you, ghost. Listen. The feedback… can you hear it? It’s whispering something.
+Easy
+Lively
+Quick
+Wild
+Swipe the way the arrow points as it reaches the ring. Tap for a star.
+Press the arrow key as it reaches the ring. Space for a star.
+Other way!
+STAR POWER!
+What a mover!
+{0} in a row
+Play Star Step
+The floor is yours. Which song? The quick ones are worth more.
+Two left feet
+{0}% of {1}{2}. Longest run {3}.{4}
+, times {0} for speed
+Listen for the beat and move right on it.
+Click the water near a shadow. When the float goes under, click. Then hold to reel, and let go when the line turns red.
+Tap the water near a shadow. When the float goes under, tap. Then hold to reel, and let go when the line turns red.
+{0} caught
+Too slow!
+A big one!
+Got something!
+Too soon!
+Let go!
+Reel!
+Snap!
+{0}, {1} kg  +{2}
+New in the album!
+GONE FISHING
+Play Gone Fishing
+What a haul!
+A good night’s fishing
+They got away
+{0} caught.{1}{2}{3}
+The pick of them: {0}, {1} kg.
+New in your album: {0}.
+{0} points would be a good night. Wait until the float goes right under.
+The whole album
+All twelve caught
+Oh!
+Eek!
+So bright!
+Not ready!
+Hello…
+My hair!
+Occupied!
+DO you mind?
+Privacy!
+Boo-hoo-hoo!
+Gotcha!
+Ha! Boo!
+It’s fine. It’s all cardboard.
+AH! …It’s a coat stand.
+Who’s throwing PLATES?
+Quietly now. It’s a library.
+Sorry! Sorry. So sorry.
+What does “mind the drop” m—
+That one is NOT cardboard.
+Wait. Is that sticky tape?
+Steer with A and D. Shine the lamp at the ghosts, and dodge everything else.
+Drag left and right to steer. Shine the lamp at the ghosts, and dodge everything else.
+Drag to steer. When BOO! lights up, tap it and Mumble does the rest.
+A and D steer. When BOO! lights up, press Space and Mumble does the rest.
+Points {0}
+Ghosts {0}
+{0} in a row! +5
+Rrrip! +6
+Splash!
+Crash!
+Squeak!
+Bonk!
+Right door! +2
+It was paper!
+Flap!
+Patty
+Cheese
+Lettuce
+Tomato
+Star sauce
+Stack from the bottom up, then close the bun. Keys 1 to 5 add, 6 serves.
+Stack from the bottom up, then tap the bun to serve.
+Serve
+Served {0}
+Empty bun!
+Nobody ordered that
+Fast!
+Yum!
+Too slow
+Cook at Cosmic Burger{0}
+A paper hat, an empty grill and a sign that says BACK IN 5 MINUTES. It is dated last year.
+Nobody’s cooking, and that line is getting angry. They can’t see me… but I bet they’d see a burger.
+Five stars!
+Order up!
+Burnt out
+{0} served
+The tip jar is full. So are the customers.
+Everybody agrees: best invisible cook in the village.
+Serve {0} before the time runs out. Watch the order from the bottom up.
+{0} would earn five stars.
+Leave the game
+Leave the game?
+Keep playing
+A and D steer. Hold Space to drop faster. Land on the bullseye.
+Press and drag: sideways steers, down drops faster. Land on the bullseye.
+Bullseye! +10
+Nice landing! +{0}
+Missed the target
+That is not the ground
+Featherweight!
+What a view!
+Back to earth
+A pigeon has asked for lessons.
+{0} would make it a flight to remember.
+Catch {0} to win. Pink rings are worth three and lift you up, and a bullseye is worth ten.
+Sky Drop{0}
+Hanging the lanterns
+This game needs WebGL 2, which this browser or device has switched off.
+The carnival failed to open. Reload the page to try again.
+NO JUMPING
+TOYS
+DONUTS
+SWIFT’S RACES
+GHOST TRAIN
+BOO MANOR
+GO AWAY\n(PLEASE)
+HERE LIES\nA JOKE.\nBAD TIMING.
+I TOLD YOU\nI WAS SHY
+VACANCY
+GREAT-AUNT PETUNIA
+SIR LOIN
+THE DUCHESS
+A TOASTER
+UNCLE GLOOM
+NOBODY (SELF-PORTRAIT)
+LIBRARY
+THE FAMILY
+ORGAN ROOM
+OUT (ALREADY?)
+TO THE\nTRAIN
+PLEASE DO NOT MOVE\nWHILE WE ARE LOOKING
+JUMP ON THE BELLOWS.\nHARDER IS BETTER.
+THIS WAY
+ALSO THIS WAY\n(HONEST)
+KEEP YOUR HANDS,\nFEET AND HAT INSIDE
+MIND THE DROP
+R.I.P.\n(CARDBOARD)
+SPARE EYES
+FAKE FOG
+BATS (RUBBER)
+MISC. BOO
+THE END
+KEEP OUT\nLOVE, THE FLOOR
+HOW TO BE SEEN
+RAISINS
+CLOSED\nGO TO BED
+DO NOT CLIMB
+THE DUST PALACE\nPLEASE DO NOT SWEEP
+BEST WOOL
+CLOUDTOP ISLES
+Plush Gloom
+Win any game on the midway.
+My first prize. It’s the only Gloom that never tried to bite me.
+One Good Can
+Win Can Smash.
+Every can on that shelf went down except this one. I respect it.
+The Golden Duck
+Win the Duck Gallery.
+It quacked once. In the night. I’m choosing to be fine with that.
+Mighty Mallet
+Ring the bell on Mighty Bonk.
+They let me keep the mallet. I think they were frightened of it.
+Tiny Cabinet
+Beat a record in the arcade.
+It still says P-T-Y. I check most evenings.
+Pocket Ferris Wheel
+Stand on the Sky Perch.
+From the top you could see everybody I knew. None of them could see me. It’s nicer small.
+Comet Cart No. 7
+Catch a golden ticket on the Comet.
+Hands up, hat on. The hat stayed on. The hat always stays on.
+The Glass
+Finish the Gin & Tonic Incident.
+It was only water. Best drink of my life. I washed it up and everything.
+Star Lamp
+Light the hidden path.
+This one doesn’t go out. I asked it nicely.
+Bop’s Spare Balloons
+Find the lost mascot.
+A mascot without balloons is just a rabbit with a job. A tent without balloons is just a tent.
+Employee of the Night
+Run Cosmic Burger.
+Employee of the Night. I was the only employee of the night.
+Swift’s Cup
+Win all of Swift’s races.
+“For arriving,” it says. That’s all it says. I think about that a lot.
+Lucky
+Play the last song with Screaming Nation.
+It used to play by itself at night. Now it waits for me.
+Big Headphones
+Shush doesn’t need them any more. Sometimes I put them on just to hear nothing.
+A Bit of Palace
+Find the three silver shards.
+If you hold it up, it shows a room that isn’t there. Nice wallpaper.
+Yetep’s Window
+Make friends with the boy in the glass.
+So he can look in whenever he likes. I promised I’d look back.
+Lake Lantern
+Light the Night Lake.
+Wick said to keep one. “A lake’s only dark if everyone goes home at once.”
+The One That Stayed
+Score 24 at Gone Fishing.
+It isn’t stuffed. It’s just very good at staying still.
+A Jar of BOO
+Give Mumble their word back.
+Mumble filled it for me. Open at your own risk.
+Teach Curfew to snooze.
+Curfew’s old snooze button. It still works. It works on me, anyway.
+The Third Drum
+Boom, two, three, four. If you hit it, six floats turn round somewhere.
+Last Bag of Popcorn
+Stay for the morning after.
+I found it on the path at sunrise. Still warm. I couldn’t eat it.
+The Smallest Bed
+Find out where the hat went.
+It was next to my pillow when I woke up. Cotton, a feather, a bobble. Whoever sleeps in that sleeps WELL.
+A Golden Record
+Write a song for Screaming Nation.
+One copy sold. I bought it. I’d buy it again.
+A Spare Whistle
+Get the Night Train home.
+Nick gave me the second-best one. If you blow it, somewhere up there, somebody waves.
+Jar of Moons
+Find all twelve moon medallions.
+Twelve moons in a jam jar. The real one hasn’t complained yet.
+Twelve Thank-You Cards
+Be good company to twelve people.
+One of them just says “for the bear”. That’s my favourite.
+Finish the boss marathon.
+Four bells, one round. My legs still remember every ring of it.
+A Sign, Backwards
+Finish the backwards festival.
+It says LAVITSEF. It took me a whole night to learn to read it.
+THE NIGHT LAKE
+WAY OUT
+ALL THREE\nWHISPERS\nMUST BE TRUE
+SOME STEPS\nARE ONLY TRUE\nIN THE GLASS
+MOVE AS ONE.  STAND AS TWO.
+LEFT IS RIGHT
+RIGHT IS WRONG
+MIDNIGHT PARADE
+KEEP THEM LIT
+BOOM BOOM BOO
+TINY GRAND
+BOP TILL YOU POP
+NIGHT TRAIN
+NEXT TRAIN: LATE\nTRAIN AFTER THAT: LATER
+PLEASE COUNT QUIETLY
+NOD-ON-THE-HILL
+THE RAIN ORGAN
+UPPER DRIZZLE\nOUTLOOK: WET
+LOST PROPERTY\nPLEASE STOP ASKING
+MOONBERRY FIZZ
+DINING CAR
+PLEASE DO NOT\nEAT THE FLOOR
+WIND GENTLY
+INSERT SMIDGE
+The Larder
+Everything is within reach. Eventually.
+The Music Box
+Do not wind it while he is in there
+Inside the Machine
+Game not over
+SCREAM
+THE MAIN STAGE
+Midnight stripes
+Popcorn stripes
+Mint tea
+Last of the sun
+Half past four
+All of them
+Star rug
+Target practice
+Patchwork
+Full moon
+Festival bulbs
+Every colour
+Paper lanterns
+Pocket galaxy
+NIGHT SHIFT
+note
+notes
+hoop
+hoops
+teddy
+glasses
+phone
+umbrella
+them
+vocals
+bass
+drums
+once
+one
+two
+finished quests
+award
+awards
+coin
+coins
+minute
+minutes
+Language
+Changing the language starts the page again. Your adventure is saved first.
+cans
+bells
+rounds
+stars
+served
+points
+again
+seconds

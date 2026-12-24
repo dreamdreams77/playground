@@ -23,7 +23,7 @@ import { buildBand } from './band.js';
 import { buildConcert } from '../games/concert.js';
 import { buildDance } from '../games/dance.js';
 import { buildFishing } from '../games/fishing.js';
-import { LOGO } from '../ui/ui.js';
+import { LOGO, langs, onLang } from '../ui/ui.js';
 import { I } from '../ui/icons.js';
 import { Medals } from './medals.js';
 import { buildRecords } from './records.js';
@@ -87,9 +87,9 @@ function title(G) {
   const show = () => {
     G.setMode('title'); G.ui.show(false); G.player.hidden = false; G.region.id !== 'park' && G.enter('park'); G.player.place({ x: 2.4, y: 0, z: 66.5, r: 0.35 }); G.park.refs.crowd.clearing(2.2, 68.4, 3.4); G.player.setEmote('wave', 'happy'); G.player.lockEmote = true; G.player.inv = 0;
     const portrait = innerWidth < innerHeight; G.camera.to((t) => (portrait ? [2.0 + Math.sin(t * 0.12) * 0.4, 1.9, 71.6] : [1.1 + Math.sin(t * 0.12) * 0.7, 1.75 + Math.sin(t * 0.09) * 0.15, 71.6]), () => (portrait ? [2.35, 1.0, 62] : [0.5, 2.0, 60]), 0);
-    const cont = !!Object.keys(G.state.quests).length, el = document.createElement('div'); el.id = 'title'; el.innerHTML = `<div><div class="logo">${LOGO}</div><br><div class="tag">Find a way home. Eventually.</div></div><div class="menu">${cont ? '<button class="btn gold" data-a="go">Continue</button><button class="btn" data-a="new">New game</button>' : '<button class="btn gold" data-a="new">Play</button>'}${G.backwards.other() ? `<button class="btn" data-a="swap">${G.mirror ? 'The right way round' : 'Backwards festival'}</button>` : ''}<button class="btn" data-a="set">Settings</button></div><div class="foot">Best with sound. Keyboard and mouse, touch or gamepad.</div>`; G.ui.el.append(el);
+    const cont = !!Object.keys(G.state.quests).length, el = document.createElement('div'); el.id = 'title'; el.innerHTML = `<div><div class="logo">${LOGO}</div><br><div class="tag">Find a way home. Eventually.</div></div><div class="menu">${cont ? '<button class="btn gold" data-a="go">Continue</button><button class="btn" data-a="new">New game</button>' : '<button class="btn gold" data-a="new">Play</button>'}${G.backwards.other() ? `<button class="btn" data-a="swap">${G.mirror ? 'The right way round' : 'Backwards festival'}</button>` : ''}<button class="btn" data-a="set">Settings</button></div><div class="foot">${langs()}<div>Best with sound. Keyboard and mouse, touch or gamepad.</div></div>`; G.ui.el.append(el);
     const act = async (a) => { G.audio.init(); G.audio.sfx('ui'); G.audio.music('main', G.realNow ? 'golden' : 'festival', 1, 0.8); if (a === 'swap') { G.backwards.ask(); return; } if (a === 'set') { el.style.display = 'none'; G.ui.tab = 'settings'; G.setMode('menu'); G.ui.panel(); G.ui.pn.querySelector('.tabs')?.remove(); G.ui.onClose = () => { el.style.display = ''; G.setMode('title'); }; return; } if (a === 'new' && cont) { const ok = await G.ui.modal('<h2>Start again?</h2><p>This replaces the saved adventure.</p>', [{ t: 'Keep my save', v: 0 }, { t: 'New game', v: 1, gold: 1 }]); if (!ok) return; } el.remove(); G.begin(a === 'go'); };
-    el.querySelectorAll('button').forEach((b) => (b.onclick = () => act(b.dataset.a)));
+    onLang(el); el.querySelectorAll('button[data-a]').forEach((b) => (b.onclick = () => act(b.dataset.a)));
   };
   G.begin = async (cont) => {
     G.park.refs.crowd.clearing();

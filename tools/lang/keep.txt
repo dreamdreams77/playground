@@ -1,0 +1,92 @@
+sign atlas full
+Lilita One
+YXZ
+bb{0},{1},{2},{3}
+star{0}
+c1.000,{0},false
+no material
+Petey
+Bop
+(display-mode: {0})
+manifest.webmanifest
+X..xX...
+..xx..xx
+x..xx..x
+x.xxx.xx
+X..xX..x
+X..xX.x.
+..X.XxXX
+x.xxx.x.
+xx.xx.x.
+x.x.xxx.
+Yetep
+OK
+Crash
+Low-End Lou
+Riot
+Fuzz
+ch_{0}
+cr_{0}
+order.serve
+drop.fly
+^Play
+Mote
+8-Bit Barbara
+Trio Condimento
+Screaming Nation
+DJ Updraft
+Smidge
+(pointer: coarse)
+bossbar glub hide
+Dot
+Mo
+Madame Vesper
+Mumble
+Flick
+hours.{0}
+bossbar hide
+Wick
+Swift
+PETEY!
+Gus
+Vesper
+Tuppence
+Thimble
+petey-{0}.jpg
+bad code
+Yetep!
+XYZ
+Bobbin
+Spindle
+bossbar glass hide
+DFJK
+btn gold
+ord hide
+width:{0}%;background:{1}
+<path d="
+" fill="#ffffffcc"/>
+" fill="#ffc83d"/>
+" fill="#fff"/>
+tab_{0}
+Vend-O-Tron 3000
+FESTIVAL
+VEND-O-TRON
+SN
+Ottoline
+Nick
+Plink
+FUZZ
+SCREAMING
+NATION
+SMIDGE
+RIGHT
+LEFT
+East
+West
+{0}-hand
+DROITE
+GAUCHE
+Est
+Ovest
+DESTRA
+SINISTRA

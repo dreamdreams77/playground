@@ -6,7 +6,7 @@
  *   node tests/run.mjs isles --alone   one chapter from a synthetic save, no checkpoint needed
  * Set SUB=2 to run the game at 120 steps a second, as on a fast screen.
  * Set GENTLE=1 to fight the bosses with the gentle setting.
- * Set MIRROR=1 to play the backwards festival.
+ * Set MIRROR=1 to play the backwards festival, and SPEAK=fr or SPEAK=it to play in French or Italian.
  * Set GAME_URL to test a built copy, for example the one served by `npm run preview`.
  */
 import { drive } from './drive.mjs'; import fs from 'fs';

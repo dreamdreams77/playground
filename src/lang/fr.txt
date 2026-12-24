@@ -1,0 +1,4119 @@
+Le retourner
+Retour
+Doux
+Manoir Bouh
+À l’endroit
+Défi du jour
+La Comète
+ROULE
+Coulisses
+Place de l’Étoile
+Entrée du festival
+Le festival
+Fermer
+Utiliser un code de sauvegarde
+{0} pièces
+Une photo de Petey au festival
+Mode photo
+Sentier caché
+Pass coulisses
+Accès : absolument partout.
+Allée foraine
+entre les mondes
+Tickets d’or
+Pièces
+Journal de quêtes
+Carte
+Menu
+SAUTE
+AGIR
+DANSE
+BOUM
+Passer
+Quêtes
+Sac
+Trophées
+Continue d’explorer.
+Le chemin du retour : {0} sur {1}. Touche une quête en cours pour la suivre.
+Quêtes annexes : {0} sur {1}
+Encore {0} à trouver
+Touche pour avoir un indice sur chacune.
+Salle d’arcade
+Village gourmand
+Grande roue
+Grande scène
+Arène
+Palais des Miroirs
+Miroir ondoyant
+Puits de lune
+Petey est quelque part entre les mondes
+Flèche rouge : Petey. Or : quêtes principales. Bleu : quêtes annexes.
+Habille Petey avec ce que tu possèdes, ou essaie quelque chose de nouveau.
+Tenues
+À dépenser au Vend-O-Tron.
+Tickets d’or {0}/5
+Il en faut cinq pour ouvrir le labyrinthe.
+Médaillons de lune {0}/12
+Cachés dans tout le festival.
+Pas encore trouvé.
+Éclats d’argent {0}/3
+Des morceaux de la dernière porte.
+Hydratation
+Eau du Puits de lune. Un cœur de plus.
+Soif.
+Album de pêche : {0} sur {1}
+Record : {0} kg
+Une ombre lumineuse.
+Pas encore attrapé.
+Il y a un bassin de pêche tout au bout de l’allée foraine.
+Murmures sur le vrai miroir
+La Couronne
+Le Reflet
+La Chanson
+Pas encore entendu
+Quelque part, très haut.
+Quelque part au-dessus des nuages.
+Quelque part où ça fait beaucoup de bruit.
+Tes photos : {0} sur 12. La plus ancienne laisse sa place à la plus récente.
+Ouvrir cette photo
+Photos gâchées
+Une photo du festival avec un drôle de flou dedans
+Un drôle de flou
+Médailles : {0} jeux sur {1}, dont {2} en or
+Trophées : {0} sur {1} obtenus
+Son et image
+Musique
+Effets sonores
+Vitesse de la caméra
+Caméra haut et bas
+Normal
+Inversée
+Graphismes
+Auto
+Bas
+Moyen
+Haut
+Nuits de festival
+Le parc
+Le parc suit le vrai calendrier : des fleurs au printemps, des lanternes en été, des citrouilles en octobre et de la neige en décembre. Ou choisis ton décor préféré et garde-le.
+Confort
+Boss
+Les boss doux préviennent plus longtemps, et seul un coup sur deux coûte un cœur.
+Boutons tactiles
+Grands
+Vibrations
+Non
+Oui
+Commandes
+Glisse le pouce gauche pour bouger. Glisse n’importe où à droite pour regarder autour de toi. Sauter et agir ont leurs boutons. En l’air, le bouton AGIR devient une charge au sol, et un saut juste après monte encore plus haut. ROULE fait une roulade au sol et un plongeon en l’air. Saute contre un mur, puis saute encore pour rebondir. Avec le ballon de Swift, garde SAUTE appuyé en l’air pour flotter. Les icônes du haut ouvrent le mode photo, tes quêtes, la carte et ce menu.
+Déplace-toi avec WASD (ZQSD sur un clavier français) ou les flèches. Espace pour sauter, E pour agir, Maj pour marcher lentement. Appuie sur E en l’air pour charger au sol, et saute juste après pour monter encore plus haut. R fait une roulade au sol et un plongeon en l’air. Saute contre un mur, puis saute encore pour rebondir. Avec le ballon de Swift, garde Espace appuyé en l’air pour flotter. Bouge la souris pour regarder autour de toi, et la molette pour zoomer. J ouvre les quêtes, M la carte, V le mode photo. Les manettes marchent aussi.
+Cette aventure
+Sauvegarder
+Je suis coincé
+Retour au titre
+Partie sauvegardée
+Impossible de sauvegarder ici
+Petey t’attendra exactement ici.
+La progression dure jusqu’à ce que tu fermes cette page.
+Créer un code de sauvegarde
+Annuler le code de sauvegarde
+Ton aventure sur un autre appareil
+Un code de sauvegarde, c’est toute ton aventure sous forme de texte. Crée-le ici, envoie-le-toi, et utilise-le là où tu veux continuer.
+Tu es dans le festival à l’envers. Ta première aventure est à l’abri.
+Le festival à l’envers t’attend là où tu l’as laissé.
+Revis toute la nuit dans un miroir. Cette aventure est conservée.
+Le festival à l’envers
+Y jouer comme une appli
+Une icône sur ton écran d’accueil, tout l’écran pour le jeu, et pas besoin d’internet.
+Pour une icône sur ton écran d’accueil et jouer sans internet : {0}
+Installer
+Petey emménage
+Cherche la casquette rouge sur ton écran d’accueil.
+Il n’a pas d’yeux, donc il ne peut pas ne pas te voir. C’est ce qui t’est arrivé de mieux de la soirée.
+Casquettes, sweats et sacs à dos.
+Regarder dedans
+À toi
+Chapeaux
+Sweats
+Sacs à dos
+Touche un article pour l’essayer
+Fais glisser Petey pour le tourner.
+{0}Un cadeau pour {1} défis du jour terminés. Tu en as {2}.
+Il manque {0} pièce{1}
+Acheter pour {0} pièces
+Casquette rouge
+Sweat rouge
+Sac à dos noir
+Porté
+À toi
+Cadeau quotidien
+Un lot à gagner
+Jouer
+On réveille Petey
+On remonte le carrousel
+On gonfle les îles des Nuages
+On astique les miroirs
+On cache les éclats
+On demande au Chut de patienter
+On rétrécit un garde-manger
+On époussette les fantômes
+On huile l’horloge
+On pose les rails
+On regarde sous le lit
+On accorde les guitares
+On huile les montagnes russes
+On prend les portraits
+Rentre chez toi. Un jour ou l’autre.
+Réglages
+Encore mieux avec le son. Clavier et souris, tactile ou manette.
+Continuer
+Nouvelle partie
+Festival à l’envers
+Recommencer ?
+Ça remplacera l’aventure sauvegardée.
+Garder ma partie
+Ce stand vient de jouer TOUT SEUL ?
+Et il a GAGNÉ ?!
+Bien gagné, petite ombre. Ils l’ont senti. Le vrai miroir ne s’ouvre que pour quelqu’un que ce monde a remarqué.
+Il y a une mascotte perdue à retrouver, et une chanson très bruyante à jouer. Rien ne presse. Enfin. Un peu, quand même.
+Un ticket d’or. Encore quatre. Et guette trois murmures : ils décrivent le seul miroir honnête.
+Ton journal se souviendra de ce que j’ai dit. Toi, non.
+Douze d’affilée
+Pieds agiles. Cinq pièces pour la peine.
+Jouer avec le groupe
+Derrière la glace
+Il n’y a personne
+Accès à toutes les zones
+Crie-le-moi
+Le Chut
+Le groupe de Petey
+Le garçon dans la glace
+L’invité d’honneur
+Le lac de Nuit
+La parade de minuit
+Au petit matin
+Le train de nuit
+Une dernière nuit
+Le lendemain matin
+Réservé à personne
+L’album du festival
+Le long décompte
+Quelque chose ne va pas du tout. Au festival, personne ne semble remarquer Petey.
+Petey est passé à travers un miroir. Ici, il n’est qu’une ombre entre deux mondes.
+Dis bonjour aux visiteurs du festival
+Suis la voix jusqu’à la tente de Madame Vesper
+Cinq tickets d’or
+Le labyrinthe des miroirs ne s’ouvre que contre cinq tickets d’or. On peut les gagner, grimper les chercher ou leur courir après.
+Les cinq tickets sont là. Les portes du palais connaissent Petey, maintenant.
+Quelqu’un sur la place peut t’expliquer.
+Allée foraine : deviens champion de la fête
+Arcade : bats le record d’une machine
+Grande roue : descends au Perchoir du ciel
+Place : grimpe sur la couronne du carrousel
+Montagnes russes : attrape 25 étoiles en un tour
+Champion de la fête
+Dans ce monde, les stands tournent tout seuls. Gagne à trois des quatre jeux.
+Champion d’une fête qui ne peut pas voir son champion.
+Gagne à différents jeux de l’allée
+Insérer une pièce
+Une machine n’a pas besoin de te voir pour perdre contre toi. Bats le record d’une borne de la salle d’arcade.
+Un nouveau nom brille en haut du tableau.
+Bats le record d’une borne lumineuse
+La mascotte perdue
+Bop, la mascotte du festival, a disparu dans un miroir du sentier caché, à l’ouest de l’arène.
+Bop est rentré, il bondit, et il est extrêmement reconnaissant.
+Trouve le miroir sur le sentier caché
+Traverse les îles des Nuages et trouve Bop
+Ramasse les ballons étoiles de Bop
+Rapporte les ballons à Bop
+Le pass de Bop ouvre le portail à côté de la grande scène. Quelque chose bourdonne là-derrière.
+Petey a trouvé la guitare hantée.
+Il te faudra un pass.
+Utilise le pass au portail des coulisses
+Tourne les miroirs pour guider la lumière jusqu’au coffre
+Prends la guitare dans le coffre
+Screaming Nation a perdu sa guitare solo. Un guitariste invisible, c’est peut-être exactement ce qu’il leur faut.
+Le plus grand vacarme jamais entendu dans les deux mondes.
+Il manque quelque chose au groupe.
+Monte sur scène et joue la dernière chanson
+La chanson était assez forte pour réveiller quelque chose : le silence entre les mondes. Une faille s’est ouverte derrière la scène.
+Il n’a jamais été en colère. Il n’entendait pas la musique, voilà tout.
+Quelque chose attend une chanson assez forte.
+Entre dans la faille derrière la scène
+Fais tomber le casque du Chut
+Quelqu’un se tient dans la salle des Huit avec la tête de Petey, la casquette de Petey, et aucune intention de le laisser rentrer.
+Il n’existe que quand Petey regarde. Alors Petey a promis de regarder.
+Quelqu’un dans le labyrinthe n’arrête pas d’imiter Petey.
+Parle au garçon de la salle des Huit
+Pousse Yetep à briser les six miroirs
+Trois murmures
+Beaucoup de miroirs font semblant de mener à la maison. Trois murmures décrivent le seul qui le fait vraiment.
+Une couronne, un reflet et une chanson. Petey sait quoi chercher.
+Le murmure en haut du Perchoir du ciel
+Le murmure sur la plus haute île des Nuages
+Le murmure dans la chanson la plus bruyante
+Le labyrinthe des miroirs
+Un palais de miroirs trompeurs. Trois d’entre eux cachent des éclats d’argent, et les éclats ouvrent la salle des Huit.
+La salle des Huit est ouverte.
+Il faut cinq tickets d’or.
+Ouvre le palais des Miroirs derrière la scène
+Trouve les éclats d’argent dans les miroirs vert, rose et bleu
+Ouvre la salle des Huit
+Le chemin de la maison
+Huit miroirs, une seule vraie porte. Sers-toi des trois murmures.
+La maison.
+Il attend tout au bout du labyrinthe.
+Traverse le vrai miroir
+Derrière un miroir qui ondule, il y a un lac sans personne dessus, et tout le vrai festival qui brille sous l’eau.
+Quatre lanternes, un énorme poisson, et une toute petite Grisaille.
+L’un des miroirs du parc goutte.
+Traverse le miroir ondoyant à l’ouest du bassin de pêche
+Parle à l’allumeur de lanternes sur le ponton
+Prends le cygne et allume les lanternes des îles
+Découvre ce qui se cache sous le vieux kiosque
+L’affaire du gin tonic
+Petey a trente-quatre ans, une carte d’identité, et il voudrait boire un verre. Le barman voudrait un client visible.
+Ce n’était que de l’eau. La meilleure eau de sa vie.
+Petey boirait bien quelque chose.
+Essaie de commander à La Lune assoiffée
+Trouve la fontaine derrière le sentier caché
+L’allumeur de lampes
+Cinq lampes étoiles bordent le sentier caché. Allumées ensemble, elles ouvrent le portail du jardin. Elles ne restent pas allumées longtemps.
+Le jardin du Puits de lune est ouvert.
+Il y a quelque chose d’éteint sur le sentier caché.
+Allume les cinq lampes étoiles avant que la première s’éteigne
+Incruste
+Les appareils photo ne voient pas Petey. Ça ne l’empêchera pas de gâcher quatre photos parfaitement réussies.
+Quatre photos, un drôle de flou.
+Cherche des gens qui posent.
+Incruste-toi derrière les visiteurs qui posent
+Casse-cou
+La Comète a un tableau des scores. Elle l’a bien cherché.
+Mains en l’air, casquette en place, record pulvérisé.
+Fais un tour de montagnes russes.
+Attrape 45 étoiles en un seul tour
+Légende de l’arcade
+Un record, c’est de la chance. Trois, c’est une légende.
+P-T-Y domine les trois tableaux.
+Bats d’abord un record à l’arcade.
+Bats le record des trois bornes
+Médaillons de lune
+Douze médaillons bleus sont cachés dans tous les mondes.
+Tous les douze. La lune voudrait te dire un mot.
+Cherche une lueur bleue.
+Trouve les médaillons de lune
+Chasseur de Grisailles
+Les Grisailles sont des parasites venus d’entre les mondes. Elles seules, ici, peuvent voir Petey. Un bon saut règle le problème. Pour celles qui piquent, il faut une charge au sol.
+Le calme, enfin.
+Quelque chose ronchonne dans l’ombre.
+Écrase des Grisailles
+Il y a une seule tente dans le camping fermé, et la lumière est allumée. Il faut bien que quelqu’un y habite.
+Trois souvenirs, une sieste, et une porte à fermeture éclair. Ce n’est pas la maison, mais c’est un début.
+Il te faudra un endroit où mettre tes lots.
+Ouvre la tente juste après l’entrée du festival
+Pose tes lots sur les étagères
+Fais une sieste
+Chineur de vinyles
+Quelqu’un a laissé traîner des disques dans les deux mondes. Ils passent tous sur le juke-box dans le sac de Petey.
+Dix disques, un sac à dos très lourd.
+Casse une caisse étoile, tu verras.
+Trouve les disques cachés
+Chute libre
+Quelqu’un a laissé une caisse de ballons étoiles sur le Perchoir du ciel. C’est très, très haut, et Petey a eu une journée très bizarre.
+La plus belle vue du festival, et un atterrissage en douceur.
+Gagne d’abord quelques jeux dans l’allée foraine.
+Attrape 30 étoiles en tombant du Perchoir du ciel
+Ça marche !
+Le cuisinier du Cosmic Burger a disparu, et la file commence à avoir faim. Personne ne remarquerait un cuisinier invisible.
+Huit clients heureux, et pas un n’a vu le cuisinier.
+Quelque chose brûle au village gourmand.
+Sers huit clients au Cosmic Burger
+Rien ne sert de courir
+Swift est un escargot, un officiel de course, et n’est pas pressé du tout. Le garçon qui sort du miroir de Swift, c’est une autre histoire.
+Quatre courses gagnées, et une traînée d’étoiles pour le prouver.
+Quelqu’un tient un chronomètre sur l’avenue de la scène.
+Parle à Swift sur l’avenue de la scène
+Termine une course
+Bats le garçon du miroir dans différentes courses
+De bonne compagnie
+Dans un festival, les gens perdent des affaires, se perdent eux-mêmes et oublient de danser. Petey peut arranger ça, qu’on le voie ou non.
+Douze petites gentillesses, et douze personnes qui s’en souviennent.
+Cherche une bulle au-dessus de la tête de quelqu’un.
+Aide les visiteurs qui ont une bulle
+Les lanternes sont allumées, le kiosque est vide, et Petey connaît tout le monde. Ce serait impoli de ne rien faire.
+Tout le monde, au même endroit, sur la même photo.
+Quand les deux festivals et le lac seront en paix, quelqu’un écrira.
+Parle à Wick au lac de Nuit
+Invite tout le monde
+Allume les fusées sur le kiosque
+Prends la photo
+Douze visiteurs veulent une photo bien précise, et un seul appareil du festival peut tout voir.
+Douze photos, douze poches, et un chapeau très chic.
+Des visiteurs adoreraient avoir une photo de quelque chose.
+Prends les photos que demandent les visiteurs
+À court de mots
+Il y a une maison hantée sur le chemin de la grande roue. Tout le monde y est affreusement timide, et l’un d’eux a perdu quelque chose.
+Mumble a retrouvé son BOUH. Tout le parc est au courant.
+La grosse bouche violette sur le chemin de la grande roue, c’est un manège.
+Prends le train fantôme du Manoir Bouh jusqu’au bout
+Trouve les lettres du BOUH de Mumble dans le manoir
+Apporte les lettres à Mumble
+Prends le train fantôme avec Mumble
+Encore une chanson
+Quelque chose fait tic-tac derrière la grande scène, tout en bas. Il est minuit moins cinq depuis très longtemps.
+Le festival a une touche « répéter », maintenant. Neuf minutes de plus, aussi souvent qu’on veut.
+Après le grand concert, regarde par terre derrière la grande scène.
+Descends par la trappe derrière la scène
+Remonte les trois grands ressorts
+Prends l’ascenseur et parle à Couvre-Feu
+Neuf minutes de plus, six chars et toute une rue de gens les mains en l’air. Il faut bien que quelqu’un commence.
+Il était minuit, et tout le monde a applaudi. Puis il y a eu encore une chanson.
+Quand l’horloge sous la scène saura se rendormir, parle à Thimble près de la trappe.
+Trouve un batteur, et quelqu’un de doué avec les lanternes
+Réveille les chars
+Monte sur l’étoile du dernier char
+Tout le monde est rentré. Le parc est très calme, le soleil n’est pas tout à fait levé, et quelqu’un doit s’occuper de tout ce popcorn.
+Les déchets ont disparu, tout ce qui était perdu a été rendu, et il y a eu assez de crêpes.
+Après la parade de minuit, assieds-toi sur le banc près de l’entrée. Juste une minute.
+Range le parc
+Rends ce que les gens ont oublié
+Prends le petit déjeuner au village gourmand
+Il y a un quai de gare derrière le village gourmand, et un panneau qui dit que le prochain train est en retard. Il ne dit pas de combien.
+Trois feux verts, un nouveau maître du sifflet, et à la maison avant le matin.
+Ramène d’abord Bop. Puis guette le bruit d’un train.
+Sonne la cloche sur le quai à l’est du village gourmand
+Fais passer les feux au vert le long de la ligne
+Attrape la pie à l’avant du train
+Petey dort dans la tente. Sa casquette est partie se promener, et une seule personne est réveillée pour s’en apercevoir.
+Une casquette, un lit pour un bébé, et ni vu ni connu.
+Emménage dans la tente avec Smidge. Puis fais une sieste.
+Fais une sieste dans la tente, puis suis les traces de poussière avec Smidge
+Apporte trois morceaux de sucre à Flick
+Trouve trois choses douillettes pour le lit de Mote
+Rapporte la casquette avant que Petey se réveille
+Screaming Nation sait tout jouer. Ça fait des années que personne ne leur a rien donné à jouer.
+Écrit par personne, fredonné par tout le monde.
+Deviens ami avec le Chut. Puis regarde le tableau lumineux sur la grande scène.
+Écris un air sur le tableau de la grande scène
+Va écouter le carrousel
+Petey a promis de regarder dans chaque miroir. Yetep aimerait lui montrer à quoi ça ressemble de l’autre côté.
+Il est sorti d’un miroir, et quelqu’un lui a donné un bracelet.
+D’abord, rentre à la maison. Puis regarde dans le petit miroir argenté près de l’entrée.
+Fais signe à Yetep dans le miroir argenté près de l’entrée
+Regarde par les fenêtres de Yetep
+Atteins la dernière fenêtre
+Petites portes
+Il y a dans le parc trois portes qui arrivent au genou de Petey. Quelqu’un qu’il connaît a exactement la bonne taille.
+Une miette, un grelot et un jeton, et un immense petit héros.
+Certaines portes, ici, sont toutes petites.
+Envoie Smidge par les toutes petites portes
+Petey est de retour dans le vrai festival, c’est encore l’heure dorée, et absolument tout le monde peut le voir.
+Tout le monde au festival connaît le nom écrit sur les bracelets.
+D’abord, rentre à la maison.
+Commande un gin tonic à Gus. Encore une fois.
+Échange des bracelets d’amitié
+Prends une vraie photo avec Dot et Mo à Star Snaps
+Rejoins Dot et Mo devant la scène pour le rappel
+Il marche, ce truc ?
+Se faire ignorer par trois personnes de suite
+Pas servi
+Rater trois fois sa commande au bar
+Héros de l’hydratation
+Boire à la fontaine du Puits de lune
+Sur le toit du monde
+Se tenir sur le Perchoir du ciel
+Le raccourci vers le bas
+Tomber de plus de 25 mètres et bien atterrir
+Joyau de la couronne
+Se tenir sur la couronne du carrousel
+Grand chelem
+Gagner aux quatre jeux de l’allée foraine
+Nouveau record
+Battre un record à l’arcade
+Détenir les trois records de l’arcade
+Mains en l’air
+Attraper 45 étoiles sur la Comète
+Retour en bonds
+Rendre ses ballons à Bop
+Un fantôme dans le groupe
+Finir le concert
+Une autre !
+Faire 90 % ou mieux au concert
+Allumeur de lampes
+Allumer les cinq lampes étoiles
+Drôle de flou
+Gâcher quatre photos
+Écraser dix Grisailles
+Dans la lune
+Trouver les douze médaillons
+Le pied sûr
+Traverser les Marches invisibles sans briser une dalle
+Les deux font la paire
+Finir la salle de l’Autre Petey
+La droite est à gauche
+Finir la Promenade à l’envers
+Client privilégié
+Acheter quelque chose au Vend-O-Tron
+Je sais lequel
+Choisir le vrai miroir du premier coup
+Presque arrivé
+Atteindre le plus haut niveau de présence
+La maison
+Retourner dans le vrai festival
+Réglage du volume
+Aider le Chut à entendre la musique
+Toujours en rythme
+Battre le Chut sans s’évanouir
+Miroir, miroir
+Faire une promesse à Yetep
+Pas une égratignure
+Battre Yetep sans s’évanouir
+Le pied lourd
+Casser dix caisses étoiles
+Trouver les dix disques cachés
+Bon comme de l’or
+Gagner une médaille d’or
+La touche de Midas
+Gagner l’or aux quatorze jeux
+L’or des fous
+Attraper la Grisaille dorée
+L’autre moitié
+Sortir d’un miroir dans la peau d’un autre
+Tout le monde regarde du même côté
+Mener la parade de minuit
+Dernier parti
+Rester pour le petit déjeuner
+Ni vu ni connu
+Ramasser tous les déchets le lendemain matin
+Neuf minutes de plus
+Apprendre à un réveil ce qu’est « encore une chanson »
+Réglé comme une horloge
+Battre Couvre-Feu sans s’évanouir ni le laisser sonner
+En rapide compagnie
+Gagner les quatre courses de Swift
+Photo-finish
+Le battre quand il ne retient pas ses coups
+Vif-argent
+Gagner l’or aux quatre courses
+Dites ouistiti
+Prendre une photo en mode photo
+Poids plume
+Attraper 55 étoiles en une chute libre
+Cinq étoiles
+Servir douze clients en un service
+Plus vite que son ombre
+Battre le fantôme d’un ami à la course
+L’album complet
+Attraper les douze choses du bassin de pêche
+Force étoile
+Danser à 90 % ou mieux à Pas d’étoile
+Traceur de circuits
+Construire une course et être le premier à la finir
+Bis
+Gagner une revanche contre un boss
+Incontesté
+Gagner les quatre revanches
+Même heure l’an prochain
+Offrir à tous une dernière nuit
+Photogénique
+Remplir l’album du festival
+Bouh !
+Aider un fantôme timide à trouver sa voix
+Héros format souris
+Envoyer Smidge par les trois toutes petites portes
+Pas plus gros qu’un Smidge
+Faire sortir quelqu’un de petit de quelqu’un de gros
+Au sec
+Battre le Gloub sans s’évanouir
+Élève modèle
+Apprendre les cinq tours à Smidge
+Encore ! Encore !
+Jouer dix fois à la balle avec Smidge
+Bon nez
+Suivre Smidge jusqu’à cinq trouvailles
+Chapelier fou
+Collectionner tous les mini-chapeaux
+Flash mob
+Faire danser huit personnes en même temps
+Aider les douze visiteurs qui ont une bulle
+En toute saison
+En réveiller dix pendant une nuit de festival
+Même heure demain
+Finir un défi du jour
+J’ai tout vu
+Faire tout le programme du festival
+Un habitué
+Remplir une carte de tampons avec les défis du jour
+Personne n’habite ici
+Emménager dans la tente près de l’entrée
+Étagère pleine
+Mettre quelque chose à chaque place dans la tente
+Porte ouverte
+Recevoir la visite de cinq amis dans la tente
+En voiture !
+Ramener le train de nuit avant le matin
+Service express
+Gagner l’or sur les toits du train de nuit
+L’équipe de nuit
+Récupérer la casquette de Petey avant son réveil
+Objets trouvés
+Trouver quatre choses que Petey a perdues il y a longtemps
+Un air dans la tête
+Faire fredonner ton air à quatre mille personnes
+Reprise
+Jouer l’air d’un ami avec le groupe
+Gagner les quatre grands combats d’affilée
+Sans retenue
+Finir le long décompte, pour de vrai
+Rentrer du festival à l’envers
+Enfin servi
+Obtenir ce fameux gin tonic
+Quelqu’un
+Échanger huit bracelets avec de nouveaux amis
+Invité d’honneur
+Monter sur scène pour le rappel, en personne
+Invisible
+Un frisson dans l’air
+Un cœur de plus
+Scintillement
+Petey court plus vite
+À moitié là
+Les pièces glissent vers Petey
+Presque solide
+On peut presque le voir
+Lacets ressorts
+Saute une deuxième fois en l’air.
+Semelles turbo
+Cours nettement plus vite.
+Aimant à pièces
+Attire les pièces de plus loin.
+Cœur en sucre
+Un cœur de plus.
+Cœur en caramel
+Et encore un.
+Casquette de minuit
+Même étoile, autre humeur.
+Casquette trèfle
+Elle porte chance.
+Casquette de champion
+Très difficile à rater, en théorie.
+Bonnet douillet
+Pour les courants d’air, et pour en être un.
+Chapeau de fête
+C’est l’anniversaire de quelqu’un quelque part.
+Casque du premier rang
+Plus fort que le Chut.
+Chapeau de Monsieur Loyal
+Mesdames et messieurs, absolument personne !
+Oreilles de Bop
+Approuvé par Bop.
+Couronne du carrousel
+Vaut plus que tout le carrousel.
+Sweat océan
+Va un peu trop bien avec le jean.
+Sweat menthe
+Tout frais.
+Sweat Grisaille
+Pour se fondre dans le décor.
+Sweat bourdon
+Les rayures font courir plus vite. Non, pas vraiment.
+Blouson universitaire
+Équipe Petey. Membres : un.
+Sweat coucher de soleil
+Tout le ciel, en coton.
+Sweat tête d’affiche
+Fait pour être regardé.
+Sac à dos ciel
+Contient exactement autant que l’ancien.
+Sac à dos chewing-gum
+Contient toujours un sandwich.
+Étui à guitare
+Tout le monde croira que tu es avec le groupe.
+Carapace de tortue
+Lentement mais sûrement. Enfin, lentement.
+Ailes de luciole
+Pour faire joli. Prends un ballon.
+Sac fusée
+En panne sèche depuis 1974.
+Couronne de pâquerettes
+Cueillie chaque matin.
+Sweat nuit étoilée
+À porter dehors, une fois la nuit tombée.
+Petit nuage
+Il l’a suivi jusqu’à la maison. Risque de bruine.
+Bois de renne
+Pour guider un traîneau, ou un tout petit sac à dos.
+Donne un bonnet à dix bonshommes frigorifiés pendant les nuits de neige.
+Chapeau citrouille
+Un peu humide à l’intérieur.
+Allume dix citrouilles pendant les nuits des citrouilles.
+Sweat en fleurs
+Sent vaguement le mois d’avril.
+Réveille dix fleurs endormies pendant les nuits en fleurs.
+Lanterne en papier
+Une veilleuse qui te suit partout.
+Fais s’envoler dix lanternes pendant les nuits des lanternes.
+Ampli portatif
+Monte jusqu’à douze.
+Gagne la revanche du Chut. Demande à Shush, au premier rang.
+Sweat boule à facettes
+Tout le monde s’y reconnaîtra.
+Gagne la revanche de Yetep, quand il se donne à fond.
+Sweat de la dernière nuit
+Sent encore un peu la fusée.
+Offre à tout le monde une dernière nuit sur le lac.
+Béret d’artiste
+Porté un peu de travers, exprès.
+Remplis l’album du festival avec douze photos.
+Bob de pêche porte-bonheur
+Sent la victoire. Et le poisson.
+Attrape les douze choses du bassin de pêche.
+Lampe du Gloub
+N’aie plus jamais peur du noir.
+Gagne la revanche du Gloub, sur le lac de Nuit.
+Sweat squelette
+Tout est à sa place. À peu près.
+Prends le train fantôme avec un ami du Manoir Bouh.
+Casquette à l’envers
+Bleu-vert, et devant derrière. Ça vous va bien à tous les deux.
+Découvre le festival de derrière la glace, avec Yetep.
+Clé de remontoir
+Bonne pour seize heures environ. Après, au lit.
+Aide l’équipe sous la grande scène.
+Cloches de réveil
+Plus jamais en retard. Plus jamais discret non plus.
+Gagne la revanche de Couvre-Feu, à l’heure pile.
+Chapeau de tambour-major
+Très haut. Très brillant. Marche comme si tu y croyais.
+Mène la parade de minuit.
+Bandeau de champion
+Résiste à la sueur. Jamais testé par un escargot.
+Finis le long décompte. Demande à Swift, sur la place.
+Sweat de champion
+Doré, avec quatre cloches. Une pour chacun d’eux.
+Finis le long décompte, pour de vrai.
+Sweat à l’envers
+L’étoile se met devant. Non, l’autre devant.
+Trouve le chemin de la maison dans le festival à l’envers.
+Un bonnet de nuit. À porter en plein jour, exprès.
+Reste dans le parc jusqu’au lendemain matin.
+Casquette de chef de train
+C’est le chemin de fer. Les casquettes, ça compte.
+Ramène le train de nuit avant le matin.
+Mini-casquette rouge
+Pour être assortis.
+Mini-nœud papillon
+Pour les couinements officiels.
+Mini-chapeau de fête
+Chaque jour est l’anniversaire de quelqu’un.
+Mini-béret de marin
+Second à bord d’un cygne.
+Mini-toque de chef
+A goûté à tout.
+Mini-hélice
+Pas assez puissante. Pour l’instant.
+Mini-haut-de-forme
+Un vrai gentlegrisaille.
+Mini-chapeau de magicien
+Iipracadabra.
+Mini-couronne
+Roi des lacets.
+Mini-étoile
+Elle le suit partout, maintenant.
+Envoie Smidge par les trois toutes petites portes.
+Pas un chapeau. Elle aime bien la vue.
+Rapporte la casquette de Petey du palais de Poussière.
+Boîte de sardines
+Vide. Les sardines se sont échappées deux fois.
+Botte gauche
+Quelque part, il y a un pied droit très mouillé.
+Perche des flaques
+Commune, joyeuse, un peu boueuse.
+Poisson pop-corn
+Se nourrit de ce que les gens laissent tomber. Salé.
+Poisson-ballon barbe à papa
+Ne pas lécher.
+Truite-ticket
+Valable pour une personne.
+Tétra néon
+Échappé de la salle d’arcade.
+Raie disco
+Elle ne remonte que pour le refrain.
+Baudroie lanterne
+Elle pêchait aussi.
+Carpe koï lunaire
+Regarde toujours vers la lune, même dans un seau.
+Carpe miroir
+Esturgeon doré
+Plus vieux que le festival. Porte bien la couronne.
+Chamboule-tout
+Tape-Grisaille
+Stand des canards
+Le Grand Bonk
+Casse-briques
+Comète Express
+Lumières en écho
+Cosmic Burger
+Miroir, miroir
+Le Chut, débranché
+Yetep, pour de vrai
+Le Gloub, bien réveillé
+Couvre-Feu, à l’heure pile
+Le long décompte, pour de vrai
+La course sur les toits
+Train fantôme
+Partie de pêche
+Pas d’étoile
+Sprint du festival
+Course des toits
+Sprint des nuages
+Vol au clair de lune
+Le pas du calliope
+Les Sifflets à Vapeur
+Dans une caisse étoile près de la place de l’Étoile.
+Polka pop-corn
+Gretel Oum et les Pahs
+Tout au bout de l’allée foraine.
+Derrière la salle d’arcade, dans une caisse.
+Supplément cornichons
+Une caisse au bord du village gourmand.
+Valse pour une grande roue
+Anne Horaire
+Une caisse à l’ombre de la grande roue.
+Puits de lune
+La Mousse
+Dans un endroit calme, avec une fontaine.
+Spaghettis de câbles
+Régis Scène et les Faux Contacts
+Une caisse derrière la scène.
+Continuer ? 9… 8…
+Une caisse sous la grande courbe des montagnes russes.
+Au sommet des nuages
+Bop et les Ballons
+Au-dessus de la première île des Nuages, trop haut pour un saut normal. Charge au sol, puis saute.
+Lequel est moi ?
+Les Sept Autres
+Dans une caisse près de l’entrée du labyrinthe.
+Miroir, miroir (Crie-le-moi)
+Joue-la une fois. Très fort.
+Les G Latéraux
+Gagne sur la Comète.
+Vitesse maximale
+Gagne une chute libre.
+Chaud devant !
+Scott Graillon
+Gagne un service au Cosmic Burger.
+Chuuut
+Quelque chose de gros veut du silence.
+epoillac ud sap eL
+ruepaV à stelffiS seL
+Le premier disque, vu de l’autre côté.
+Quatre lanternes
+Wick et les Clapotis
+Illumine le lac de Nuit.
+Le swing de la grande bouche
+Le Gloub
+Il vit sous un kiosque.
+Quelque chose sous le drap
+Mumble et les Planches qui grincent
+Rends son mot à un fantôme timide.
+Regarde-moi
+Prends la place du garçon dans la glace.
+Minuit moins cinq
+Quelqu’un bat la mesure sous la scène.
+À l’heure pile
+Couvre-Feu et les Cloches
+Il est à l’étage, et il n’est jamais en retard.
+Tout le monde
+Il faut quatre amis, six chars et un très haut chapeau.
+Personne pour l’instant
+Des oiseaux
+Ne passe que quand tout le monde est rentré.
+Rentrés avant le laitier
+Ottoline et les Traverses
+Sonne une cloche sur un quai.
+Un, deux, trois, fff
+Nod
+Compte des moutons.
+La chanson de la gouttière
+La Pluie du Mardi
+Dérange quelques tuyaux.
+Tango pour une chaussure
+Gauche et Droite
+Trouve l’autre moitié de quelque chose.
+L’air de Petey
+Petey et Screaming Nation
+Écris-le toi-même, sur la grande scène.
+Iip, sur la pointe des pieds
+Fais une sieste dans la tente et laisse Smidge aux commandes.
+La valse des mal balayés
+La cour de la reine Mouton
+Danse au palais de Poussière.
+Swift et les Chronomètres
+Bats le garçon du miroir à la course.
+L’heure dorée
+Dot, Mo et une guitare empruntée
+Rentre à la maison.
+Tu as réservé le camping ?
+J’adore cette chanson !
+On est garés où, déjà ?
+Je ne monterai PAS sur ces montagnes russes.
+Quatre tacos. Aucun regret.
+Il fait froid, ou c’est moi ?
+On se retrouve au carrousel, OK ?
+Mon téléphone n’a aucune barre.
+Brrr. Tu as senti ça ?
+Quelqu’un vient de marcher sur ma tombe.
+Pourquoi il fait toujours frisquet pile ici ?
+Qui a dit ça ?
+J’ai la chair de poule, d’un coup.
+Bizarre, un courant d’air en plein champ.
+Tu as vu un truc rouge ?
+Il faut que je dorme plus.
+C’était une casquette ? Une casquette volante ?
+Mon soda me regarde.
+Il y avait un flou. Je te jure !
+Il paraît qu’un fantôme a gagné au chamboule-tout.
+Un sweat hanté. Non mais franchement.
+Hé, on m’a bousculé !
+J’aurais juré entendre un bonjour.
+La salle d’arcade a un fantôme. Il est FORT.
+Cette guitare a joué TOUTE SEULE !
+Le petit fantôme. J’ai vu la casquette !
+Allô ? Il y a quelqu’un ?
+Il y a un garçon sur ma photo. Enfin, à peu près.
+Ça m’a fait coucou !
+Hé ! Casquette rouge ! … Oh. Disparu.
+Je le vois presque !
+Bonne chance, petit fantôme.
+On dirait qu’il rentre chez lui.
+Que quelqu’un serve à boire à ce fantôme !
+Salut ! Excuse-moi, tu sais quelle heure il —
+Pfff, j’ai les oreilles qui sifflent.
+Bonjour ! Bonjouuur !
+Tu as entendu un moustique ?
+Belle casquette ! Moi aussi j’ai un chapeau !
+Bref, je lui ai dit : ça, ce n’est pas un lama.
+Excusez-moi, je crois que je suis un peu perdu.
+Ça sent le pop-corn, par ici. Et… la lessive ?
+Cligne deux fois si tu m’entends.
+Mes lentilles sont SÈCHES, mais sèches.
+Je sais jongler. Regarde ! Non ? Personne ?
+C’est l’heure du dodo ? On dirait bien.
+Je vais rester planté là jusqu’à ce que tu me remarques.
+On bouge. Il y a un courant d’air.
+Hé, Petey ! J’adore la casquette !
+C’est pas le petit de l’écran géant ?
+Tu as disparu pendant DIX minutes !
+Oh ! Après toi. Pardon !
+C’est lui ! C’est la casquette rouge !
+Meilleure soirée du monde, non ?
+Il n’y a pas de flou sur ma photo. Il me manque un peu, le flou.
+Tope là ! … Joli.
+Quelqu’un a dit qu’il y avait un fantôme. N’importe quoi.
+Tu as vu comment le groupe l’a regardé ?
+Buvez de l’eau, tout le monde !
+Il fait bon à nouveau. Super.
+Salut ! Tu sais à quelle heure est le rappel ?
+Salut ! Au coucher du soleil, je crois. J’adore ton sac à dos, au fait.
+Bonjour ! BONJOUUUR ! J’aime bien ce jeu !
+On a des CHAPEAUX ! Amis de chapeau !
+Excuse-moi, j’étais un peu perdu.
+Tu n’as pas l’air perdu. Tu as l’air d’habiter ici.
+*cligne* *cligne* J’ai bien fait ?
+Je sais jongler. Regarde !
+Waouh ! … Tu en as lâché deux. Quand même : waouh !
+Je t’ai repéré de là-bas, tout au fond. C’est le sourire.
+On se connaît ? J’ai la drôle d’impression de te devoir un bonjour.
+C’est drôle. Je suis passé ici tout à l’heure et j’ai cru que quelqu’un me faisait signe. C’était toi ?
+Oh, pardon, tu me parlais tout à l’heure ? J’aurais juré que c’était un moustique.
+Toi ! J’ai rêvé de cette casquette. Éveillé. Debout, juste ici.
+En route
+Montre-moi le chemin
+Gagne quelque chose
+Les stands à l’ouest du carrousel tournent tout seuls ce soir. Trois victoires suffiront, n’importe lesquelles.
+Le chamboule-tout et le stand des canards sont les deux plus gentils.
+Emménage
+Il y a une tente dans le camping fermé, réservée à personne. Personne, c’est toi, pour l’instant.
+Chaque victoire et chaque personne que tu aides te laisse quelque chose à poser sur une étagère.
+Essaie de commander à boire
+Petey a trente-quatre ans et une carte d’identité. Qu’est-ce qui pourrait mal tourner ?
+La Lune assoiffée est au village gourmand.
+Bats une machine
+Trois bornes au fond de l’Arcade Néon comptent les points. L’une d’elles a besoin d’un nouveau nom tout en haut.
+Lumières en écho ne demande qu’une bonne mémoire.
+Grimpe sur le carrousel
+Il y a un ticket d’or sur sa couronne, et la plus belle vue de la place.
+Pars des plateformes rouges à côté du stand de pop-corn.
+Rencontre un escargot avec un chronomètre
+Swift connaît quatre mouvements qui facilitent la vie dans tout le festival, et il a un cadeau pour toi.
+Il est sur une caisse rouge à la sortie de la place, sur le chemin de la scène.
+Prends la grande roue
+Descends tout en haut. Il y a une plateforme là-haut dont personne ne parle.
+Quelque chose murmure, là-haut. Écoute.
+Prends le train fantôme
+Le Manoir Bouh est plein de fantômes, et tous sont plus timides que toi.
+Braque la lampe sur eux. Ils ne supportent pas ça.
+Tiens un stand de burgers
+Le cuisinier du Cosmic Burger a disparu et la file commence à avoir faim.
+Empile chaque commande de bas en haut.
+Prends la Comète
+Penche-toi d’un côté et de l’autre, attrape les étoiles, garde ta casquette.
+Vingt-cinq étoiles en un tour rapportent un ticket.
+Les appareils photo ne voient pas Petey. Mais ils voient quand même quelque chose.
+Mets-toi derrière les gens qui posent.
+Trouve la mascotte perdue
+Bop a traversé un miroir et s’est retrouvé dans les nuages. À partir d’ici, il faut sauter.
+Si tu tombes, tu reviens sur la dernière île.
+Glisse-toi en coulisses
+Le pass de Bop ouvre le portail à côté de la grande scène. Quelque chose bourdonne là-dedans.
+Tourne les miroirs jusqu’à ce que la lumière aille où tu veux.
+Joue la dernière chanson
+Screaming Nation a perdu un guitariste. Toi, tu as trouvé une guitare.
+Monte directement. Personne ne t’arrêtera.
+Va voir ce que tu as réveillé
+Cette chanson était assez forte pour atteindre quelque chose. C’est derrière la scène, et ça écoute.
+Saute quand l’anneau arrive sur toi. Il y a des boss doux dans les réglages.
+Écris une chanson
+Il y a un tableau lumineux sur la grande scène, et un groupe qui jouera tout ce qui est dessus.
+Toutes les notes vont ensemble. Si tu bloques, appuie sur « Surprends-moi ».
+Regarde sous le festival
+Il y a une trappe derrière la grande scène, et elle fait tic-tac. Il est minuit moins cinq depuis très longtemps.
+Trois grands ressorts, dans l’ordre que tu veux. Quelqu’un en bas a besoin d’être remonté d’abord.
+Défile dans la parade de minuit
+Neuf minutes de plus, c’est pile assez long pour une parade. Tous ceux que tu as rencontrés y ont un char.
+Personne ne se fait mal. Si tu tombes d’un char, la foule te repasse vers le haut.
+Reste jusqu’au lendemain matin
+Le parc au lever du soleil : pas de foule, pas de Grisailles, pas de hâte. Juste toi, un sac-poubelle et quelques personnes qui ont oublié des affaires.
+Plus tu ranges, plus le soleil monte. Ton matin t’attend si tu t’en vas.
+Fais une sieste et laisse Smidge aux commandes
+Il y a un lit dans ta tente. Ce qui se passe pendant que tu dors, c’est l’histoire de quelqu’un d’autre.
+Ici, tu joues Smidge. Il sait s’aplatir, renifler et porter des choses.
+Attrape le train de nuit
+Il y a un quai derrière le village gourmand et un train très en retard. Trois petits arrêts, trois feux rouges.
+Tu peux descendre après chaque arrêt. Il t’attend.
+Sois de bonne compagnie
+Douze personnes ont une bulle au-dessus de la tête et un petit problème.
+Fais-en quelques-uns maintenant et d’autres plus tard. Ils peuvent attendre.
+Éclaire le sentier caché
+Cinq lampes étoiles s’éteignent aussi vite que tu les allumes. Derrière, il y a un jardin.
+Roule de l’une à l’autre, et prends le chemin le plus court.
+Saute de la grande roue
+Quelqu’un a laissé des ballons étoiles sur le Perchoir du ciel. C’est très, très haut.
+Suis la file d’étoiles et vise les anneaux.
+Écoute trois murmures
+Ils décrivent le seul miroir honnête. Tu voudras les trois avant la fin.
+Tout en haut, au-dessus des nuages, et dans une chanson.
+Entre dans le palais des Miroirs
+Trois salles piégées, trois éclats d’argent, et une salle avec huit sorties.
+Il faut les cinq tickets d’or.
+Parle au garçon dans la glace
+Il a ta tête et ta casquette, et il t’attendait.
+Laisse-le foncer dans les miroirs, pas sur toi.
+Rentre à la maison
+Huit miroirs. Tu sais lequel.
+Tes murmures sont dans le sac, au cas où.
+Laisse-toi voir
+C’est l’heure dorée dans le vrai festival, et Petey est l’invité d’honneur.
+Commence par ce gin tonic.
+Découvre l’autre côté
+Il y a un petit miroir argenté près de l’entrée, et dedans, quelqu’un à qui on n’a jamais demandé si sa soirée se passait bien.
+Il peut entrer dans un miroir et sortir par un autre.
+Va sur le lac de Nuit
+L’un des miroirs du parc goutte. Derrière, il y a quatre lanternes, un cygne et quelque chose de gros.
+Il est à l’ouest du bassin de pêche.
+Douze visiteurs veulent une photo de quelque chose de précis, et ton appareil est le seul qui voit tout.
+Cherche un appareil photo dans une bulle. Le viseur coche les éléments à mesure que tu les cadres.
+Ouvre une toute petite porte
+Il y en a trois, à hauteur de genou. Tu connais quelqu’un qui passerait.
+Il te faut Smidge pour ça. C’est au lac de Nuit qu’on le rencontre.
+Une dernière nuit
+Wick a cinq fusées et un kiosque vide. Toi, tu as des amis dans deux mondes et un lac.
+Six invitations. Certaines ne peuvent être remises que du vrai côté du miroir.
+Un truc rapide
+Prends ton temps
+Une grande aventure
+À ta façon, alors
+Le programme est en haut de tes quêtes si tu veux le retrouver.
+Programme du festival
+{0} sur {1} vus
+C’était toute l’affiche, et tu n’as rien raté.
+Autre chose
+Ce soir, et ce soir seulement
+Une bonne chose à la fois. C’est en haut de tes quêtes, et ça ne se vexera pas si tu l’ignores.
+Je me balade
+Ensuite : {0}
+Pas maintenant
+Une casquette, un miroir, et tout un festival qui regarde à travers toi.
+L’allée foraine
+Dis d’abord bonjour à quelqu’un.
+Quatre stands qui jouent tout seuls.
+Les quatre stands sont autour de toi.
+L’Arcade Néon
+Trois machines, et un nom en haut de chacune.
+Les îles des Nuages
+Très, très haut, à la poursuite d’un lapin très, très rose.
+Ramène Bop. Il connaît un moyen d’entrer.
+Des miroirs, un coffre fermé, et dedans, quelque chose qui bourdonne.
+Trouve la guitare en coulisses.
+Une chanson, cinq cases, personne à la guitare solo.
+Joue la dernière chanson.
+C’est très gros, très silencieux, et ça n’arrive pas à enlever son casque.
+Deviens ami avec le Chut.
+Un tableau lumineux, quatre musiciens, et un air qui ne veut plus s’en aller.
+Le tableau est juste derrière toi.
+Le palais des Miroirs
+Finis le concert et trouve cinq tickets d’or.
+Trois salles piégées, trois éclats, huit sorties.
+Ouvre la salle des Huit, dans le palais des Miroirs.
+Il a ta tête et ta casquette, et il ne sait absolument pas freiner.
+Trouve le seul miroir honnête.
+L’heure dorée, dans le festival où tout le monde te voit.
+Quatre lanternes, un cygne, et quelque chose de gros qui aime la lumière.
+Une maison pleine de fantômes, tous plus timides que toi.
+Sous le festival
+Trois grands ressorts et une horloge très ponctuelle.
+Rentre à la maison, et offre neuf minutes de plus à tout le monde.
+Six chars, mille mains, et toi devant.
+Emménage dans la tente avec Smidge.
+Petey dort. Sa casquette, non. Une petite ombre part à sa poursuite.
+Ramène Bop.
+Trois petits arrêts, dix longs toits et quelqu’un avec un sifflet.
+Ottoline est sur le quai.
+Rentre à la maison, et fais signe à Yetep en passant.
+La même nuit, de l’autre côté de chaque miroir.
+Illumine le lac, rentre à la maison, et deviens ami avec le Chut et Yetep.
+Cinq fusées, un kiosque, tous les gens que tu connais.
+Sonne la cloche près du ponton.
+Défile dans la parade de minuit.
+Tout le monde est rentré. Il faut bien que quelqu’un range les chaises.
+Entre les chapitres
+Gagne à l’allée foraine. Il te faudra un endroit où ranger tes lots.
+Une tente dans un camping fermé, avec la lumière allumée.
+Les courses de Swift
+Quatre courses, un escargot, rien ne presse.
+Douze personnes qui aimeraient une photo de quelque chose de précis.
+Deviens ami avec le Chut, Yetep, le Gloub et Couvre-Feu.
+Tous les quatre, l’un après l’autre, sur le même chrono.
+Termine d’abord la course.
+Termine d’abord le combat.
+Termine d’abord ce chapitre.
+Termine d’abord la construction.
+Ramène d’abord le cygne à terre.
+Il adorerait recommencer. Ça sera comment ?
+Il adorerait recommencer. Ça sera comment ?
+Pour rire
+Pour de vrai
+On la refait depuis le début
+Le livre des chapitres
+{0} chapitres terminés sur {1}.{2}
+Tu peux rejouer les chapitres terminés.
+Rejouer
+{0} terminés sur {1}. Les meilleurs temps, et une autre tentative.
++{0} pièces
+Nouvelle quête
+Nouvelle quête annexe
+{0} : {1} sur {2}
+Quête terminée
++{0} présence
+Dire bonjour
+Gus le barman
+Commander un gin tonic
+Essayer la porte du palais
+{0} sur 3
+L’Arène
+Parler à Madame Vesper
+Minuit au meilleur festival de l’année.
+Petey est retourné voir ce drôle de vieux miroir. Cette fois, c’est le miroir qui a fait signe en premier.
+Petey s’est juste arrêté pour ajuster sa casquette dans un drôle de vieux miroir.
+Aïe. OK. Casquette : là. Jambes : deux. Miroir : … disparu ?
+Bref. Festival ! Salut, tout le monde ! J’ai raté quelque chose ?
+Bienvenue au festival ! … C’est calme, ce soir.
+… Elle a regardé à travers moi.
+Quelque part entre les mondes
+Se déplacer
+Le pouce gauche fait bouger Petey. Glisse à droite pour regarder.
+WASD ou les flèches pour bouger, la souris pour regarder, Espace pour sauter.
+Approche-toi de quelqu’un et touche AGIR.
+Approche-toi de quelqu’un et appuie sur E.
+Petey : {0}
+L’air vient de me dire bonjour ? Très poli, pour de l’air.
+Encore cette voix ! Bonjour, le fantôme !
+Visiteur du festival : {0}
+Ils ne me voient pas. Ils ne m’entendent pas. Je ne suis… pas vraiment là.
+Petite ombre… J’entends couiner tes baskets. Suis les étincelles. Viens à la tente violette.
+Quelqu’un M’ENTEND !
+Tic. Tac. Va d’abord dire bonjour aux gens, petite ombre. Tu ne me croiras pas avant.
+Encore toi. Non : toi, avant. C’est la même nuit, petite ombre, lue par l’autre bout. Il va falloir faire semblant d’être surpris, tous les deux.
+Te voilà. Ou plutôt : te voilà presque.
+Vous me voyez ?!
+J’ai des engrenages à la place des yeux. Les engrenages se fichent de ce qui est réel. Tu es tombé dans un miroir, Petey. Ceci est le reflet du festival, et tu y es une ombre.
+Mes amis sont de l’autre côté. Comment je rentre ?
+Derrière la grande scène se dresse le palais des Miroirs. Beaucoup de ses miroirs jureront qu’ils mènent à la maison. L’un d’eux dit la vérité. Ses portes réclament cinq tickets d’or.
+Ce soir, ils se gagnent. Alors va gagner quelque chose, petite ombre. Fais-toi remarquer.
+Gagner quelque chose. Ça, je sais faire. J’ai une très bonne casquette.
+C’est un grand festival pour une petite ombre. Prends ceci. Je l’ai imprimé demain.
+Les engrenages tournent. Que veux-tu savoir ?
+Tu es presque solide, petite ombre. Le vrai miroir t’écoutera, maintenant.
+Et maintenant ?
+Les murmures
+Au revoir
+Rentre à la maison, Petey.
+Aucun encore. L’un est très haut, l’autre est au-dessus des nuages, et le dernier se cache dans une chanson.
+L’allée foraine est à l’ouest du carrousel.
+Suis les néons, à l’est du carrousel.
+Prends une nacelle jusqu’en haut de la roue et descends sur la plateforme.
+Les plateformes rouges à côté du stand de pop-corn montent.
+La gare est au sud-est, après le village gourmand.
+Les stands sont à l’ouest du carrousel.
+Ce sont les trois machines du fond qui comptent.
+À l’ouest de l’arène, après la grande roue, un sentier se cache dans les haies.
+Le portail est à droite de la grande scène.
+C’est sur le chemin du palais des Miroirs.
+Monte directement. Personne ne t’arrêtera. Personne ne peut.
+Il est derrière la grande scène, en passant par les coulisses.
+Il partage la vue avec un ticket d’or.
+Un gin tonic, s’il vous plaît ! J’ai trente-quatre ans. J’ai ma carte d’identité et tout.
+C’est calme, ce soir. Pas une âme au bar.
+Je suis une âme. Je suis TELLEMENT une âme.
+UN. GIN. TONIC.
+Tiens. Il y a de l’écho au bar, maintenant. Je vais lui en servir un, à l’écho.
+Oui ! Enfin ! Viens voir Petey —
+Il est passé À TRAVERS ma main !
+… Il boit salement, l’écho.
+Pitié. J’ai tellement soif que j’entends ma propre langue.
+Qui n’arrête pas de souffler sur mes verres ? Brrr. Si t’es un fantôme, mon vieux, les fantômes boivent gratis au Puits de lune. Une vieille fontaine derrière les haies, après les lampes étoiles.
+Une fontaine. Je suis venu à un festival, et j’ai droit à de l’eau.
+Pas de gin pour les fantômes. Règlement maison.
+Bavarder avec Gus
+Encore un coin froid au bar. Bonsoir, le fantôme.
+Rien pour moi, merci. Je suis à l’eau.
+Boire au Puits de lune
+Toujours excellente. Et les cœurs sont pleins.
+Elle brille. L’eau ne devrait sans doute pas briller.
+D’un autre côté : soif.
+WAOUH. C’est… c’est juste de l’eau. C’est la meilleure eau de ma VIE.
+Ne le dites pas à Gus.
+Eau du Puits de lune
+Un cœur de plus. Reviens quand tu veux pour refaire le plein.
+Allumer la lampe étoile
+Jardin du Puits de lune
+Le portail est ouvert
+Le selfie du Cosmic Corn
+Une photo de groupe à l’allée foraine
+Un portrait au taco
+La photo sous l’arche de l’arène
+Incruste !
+Trop mignon ! C’est quoi, ce flou ?
+On la refait. Il y a encore une tache.
+Pourquoi il y a une casquette là-dedans ?
+Ouh, un filtre fantôme !
+Utiliser le Vend-O-Tron
+Fouiller les objets trouvés
+Un gant. Un tuba. Le sens de l’orientation de quelqu’un. Ouh, des pièces !
+Personne ne m’a encore rapporté.
+Toucher l’étrange miroir
+Traverser le miroir
+C’est chaud. Et ça sent la barbe à papa. Je devrais d’abord en parler à quelqu’un.
+Îles des Nuages
+Attention aux trous
+Retourner au festival
+Parler à Bop
+Vas-y, héros ! Je rentrerai en bondissant quand mes oreilles arrêteront de trembler.
+Ohhh non. Oh non oh non. Il y a quelqu’un ? J’entends des pas mais je ne — ATTENDS. Une casquette ! Je vois une CASQUETTE !
+Tu me vois !
+Je suis une mascotte. Nous aussi, on n’est réels qu’à moitié. J’ai couru après mes ballons à travers un miroir, et maintenant j’ai trop peur pour redescendre. Une mascotte sans ballons, c’est juste un lapin avec un métier !
+Et {0} sur 3 ! Les autres sont encore par ici. Cherche la lueur.
+Trois ballons étoiles ! Un est monté près des tambours, un est sur la tour cassée, et un est après l’ascenseur qui se balance. S’il te plaît ?
+Trois ballons. D’un bond ! … Pardon.
+MES BALLONS ! Oh, merveilleuse, merveilleuse casquette !
+Prends mon pass coulisses. Il ouvre tout. Même les snacks. Là-derrière, il y a quelque chose d’enfermé qui joue tout seul la nuit.
+Merci, Bop. Tu peux rentrer ?
+Avec des ballons ? Je peux TOUT faire. On se voit au carrousel, Casquette !
+Je t’ai entendu ! TOUT LE MONDE t’a entendu ! Même s’ils ne savent pas qui tu es !
+Casquette ! Tu as réussi ! Le portail des coulisses est à droite de la scène. Dis aux snacks qu’ils me manquent.
+Montrer le pass coulisses
+Essayer le portail
+« Sans pass, on ne passe pas. » Être invisible n’aide pas avec les portails. J’ai vérifié avec ma figure.
+Réservé à l’équipe. Et à toi.
+Entrer dans le labyrinthe des miroirs
+Ne fais confiance à personne. Surtout pas à toi.
+Cinq fentes à tickets, et j’en ai {0}. La porte bourdonne comme si elle attendait.
+Bienvenue, personne
+Le carrousel ne s’arrête jamais
+Quatre jeux, aucun forain
+Arcade Néon
+Des records à battre
+Village gourmand
+L’odeur, au moins, est vraie
+La grande roue
+La plus belle vue des deux mondes
+Gardez les mains dans le wagon
+Screaming Nation, en concert
+Réservé à l’équipe
+Il t’attendait
+Le sentier caché
+Les haies murmurent
+Les lampes étoiles se sont éteintes
+Allume les cinq avant que la première s’éteigne.
+Ticket d’or
+Perchoir du ciel
+Médaillon de lune
+{0} sur 12
+Ballon étoile
+Les trois ! Bop va être ravi.
+Un murmure
+Murmure entendu
+Ton sac s’en souvient.
+Ouvre le menu de ton navigateur et choisis « Ajouter à l’écran d’accueil » ou « Installer l’application ».
+Touche le bouton Partager de ton navigateur, puis « Sur l’écran d’accueil ».
+SCREAMING NATION
+LE GRAND BONK
+CHAMBOULE-TOUT
+COSMIC BURGER
+LA LUNE ASSOIFFÉE
+BILLETS
+CAMPING\nFERMÉ
+MADAME VESPER
+COSMIC CORN
+OBJETS TROUVÉS
+STAR SNAPS
+< MANÈGES
+MIAM >
+< FOIRE
+ARCADE >
+SCÈNE ^
+FOIRE
+TAPE-GRISAILLE
+LES CANARDS
+LOTS
+DONUT MOON
+CHAPEAUX !
+ARCADE
+CASSE-BRIQUES
+COMÈTE EXPRESS
+LUMIÈRES EN ÉCHO
+BÂTONS LUMINEUX
+NOUILLES COMÈTE
+MANGER ET BOIRE
+GIN TONIC\nBIEN FRAIS !
+TACO NÉBULEUSE
+TARTES DE LUNE
+SUCETTES
+SAUCISSE EN ORBITE
+ÉTOILES FRITES
+GRANDE ROUE
+PERCHOIR DU CIEL
+LA COMÈTE
+SOUVENIRS
+BOUCHONS D’OREILLES
+COULISSES
+ÉQUIPE SEULEMENT\nSANS PASS, ON NE PASSE PAS
+LE LABYRINTHE DES MIROIRS
+PAS DE GIN TONIC ?\nESSAYEZ LA FONTAINE !
+Soleil
+Clair de lune
+Frisson
+Funky
+Guitare
+Orgue
+Cloches
+Robot
+Chœur
+Pizzicato
+Rock
+Marche
+Rebond
+Dodo
+Lent
+Moyen
+Rapide
+Pas sur cette page
+Ce navigateur ne laisse rien garder au jeu, il n’y a donc pas de place pour une deuxième aventure.
+Il n’y a pas assez de place ici pour une deuxième aventure. Rien n’a changé.
+À l’endroit ?
+Ta première aventure est exactement là où tu l’as laissée.
+Il n’y a pas encore de première aventure sur cet appareil, elle commence donc à l’entrée.
+Celle-ci attend ici, à l’envers, jusqu’à ton retour.
+Le festival à l’envers est là où tu l’as laissé. Tout, ici, t’attend.
+Le festival à l’envers
+Toute la nuit une deuxième fois, vue de l’autre côté du miroir. La gauche est à droite, les pièces et les médaillons ont bougé, et les quatre grands ne se retiennent plus.
+Tes tenues, tes trophées, tes meilleurs temps et tout ce qu’il y a dans ta tente te suivent.
+Cette aventure est conservée
+, et tu peux passer de l’une à l’autre quand tu veux.
+Revenir
+Traverser
+Le festival, à l’endroit
+Rentre d’abord à la maison.
+Ta première aventure, exactement là où tu l’as laissée.
+Toute la nuit une deuxième fois, avec la gauche à droite.
+Hé. L’autre moi. Tu as vu toute la nuit de ton côté.
+Tu veux l’essayer du mien ? Tout est dans le mauvais sens. C’est dans ton livre des chapitres.
+Je te l’avais dit. Tout est là où tu l’as laissé. Je l’ai juste mis de l’autre côté.
+J’ai déplacé les pièces, aussi. Et les lunes. J’avais beaucoup de temps.
+Tu lances de la main gauche, maintenant. Ça te va bien.
+Il a dit « ettoda ». Il me dit toujours « ettoda ».
+Moi aussi je la joue, cette chanson, tu sais. Tous les soirs. En commençant par la dernière note.
+Le grand silencieux t’a entendu. Il est de mauvais poil. J’ai peut-être dit que tu revenais.
+Il ne se retenait vraiment pas. Tu sais que tu aurais pu rester chez toi ?
+Minuit cinq, à l’envers. Il a détesté.
+Et voilà cinq tickets. Le palais est derrière la scène. Toujours. Je n’ai pas réussi à le soulever.
+Tu es presque chez moi. Quand tu me verras, fais semblant d’être surpris. J’ai répété mon grand discours.
+Beau discours, non ? J’ai un peu pleuré. À l’envers. Ça remonte.
+Le Gloub te dit bonjour. Le Gloub le dit aussi la tête en bas.
+Dans mon sens, cette fois. La gauche est à droite. Attention aux arbres.
+Je serai dans le coin. Il faut bien que quelqu’un se moque de toi.
+Yetep l’a laissé de l’autre côté du miroir. Il est dans ton sac maintenant.
+Tu l’as fait deux fois. Personne ne le fait deux fois. Viens me faire coucou.
+Sans titre
+Nom de l’air
+Donne un nom à ton air
+Par {0}
+{0}, temps {1}
+Annuler
+Surprends-moi
+Effacer
+Stop
+Écouter
+Partie {0}
+L’envoyer
+Utiliser un code
+Encore {0} {1} et c’est un air.
+Touche pour poser une note. Touche encore pour l’effacer.
+Humeur
+Son
+Rythme
+Vitesse
+Tout le festival le joue
+Oui
+Non
+Recueil
+Garder celui-ci
+Supprimer
+Les airs que tu gardes et ceux de tes amis arrivent ici.
+J’ai écrit « {0} » pour le groupe dans Petey: The Festival Between Worlds. Va au tableau lumineux de la grande scène, choisis « Utiliser un code » et colle ceci :\n{1}
+Envoie ton air
+Ton nom
+Le message à envoyer
+Copier le message
+Copié ! Colle-le dans un message pour un ami.
+Appuie longuement sur le texte ci-dessus pour le copier.
+Colle d’abord un code dans la case.
+Une partie de ce code manque ou a changé. Demande qu’on te le renvoie.
+Ça, c’est une course. Swift l’escargot adorerait.
+Il n’y a pas d’air là-dedans. Ça commence par {0}.
+Quelqu’un t’a envoyé un air ? Colle tout le message ici.
+Colle un code ici
+Le code de l’air d’un ami
+Le mettre au tableau
+Le groupe a lu le tableau. Quatre personnes, un air, deux tours.
+Festival
+Hurlant
+Pas encore
+Ils en redemandent !
+Ils le fredonnent !
+Presque un air
+{0} points, meilleure série {1}
+On ne connaît pas cette chanson. Comment on CONNAISSAIT cette chanson ?
+Elle était au tableau, Crash.
+Et qui l’a écrite ?
+Personne. Il est très doué.
+♪ Da da daaa, da-da… ça faisait comment ? Da DA daaa ! ♪
+Quatre mille personnes
+Oh non. Ça reste en tête.
+Écoute… même le carrousel l’a attrapé.
+Écrire un air
+Regarder le tableau
+Un tableau plein de petites lumières. Quelqu’un pourrait écrire une chanson là-dessus. Quelqu’un qui a sa soirée de libre.
+Petey ! Tu es dans le groupe, alors voilà le problème du groupe. On a une seule chanson.
+C’est la quatre centième fois qu’on joue cette chanson. Ce soir. Il me faut une autre chanson.
+Voilà le tableau. Tu mets des lumières dessus, et nous on les joue.
+Mais personne n’écrit jamais rien dessus.
+Personne ? C’est moi, ça.
+♪ Da da daaa… ♪
+Je l’ai dans la tête depuis le DÉBUT de la soirée.
+♪ La la, la-la LAAA ♪
+Qui a écrit ça ? C’est bien !
+♪ Hm hm hmmm ♪
+Ils la rejouent !
+C’est ça. C’est MON air ! Avec des tuyaux !
+♪ … la-la LAAA ! Encore ! Encore un tour ! ♪
+Une petite personne à cheval
+Personne ici ne peut me voir, et tout le monde ici me fredonne.
+Il est partout, maintenant
+La parade l’a repris aussi. Change l’air au tableau quand tu veux, ou envoie-le à un ami.
+Celle-ci est près de l’entrée. C’est le premier endroit où tu m’as regardé.
+J’avais répété mon coucou toute la journée. Tu as regardé la casquette.
+Une demi-seconde. C’était toute ma matinée.
+Ici, tu as gagné. Personne n’a applaudi. Ils ne te voyaient pas.
+Moi, j’ai applaudi. À travers la glace, ça ne fait aucun bruit.
+J’ai gagné aussi, de ce côté. Même score. C’est toujours le même score.
+Tu as demandé un verre. Toute la soirée. Il regardait à travers toi.
+Et j’ai pensé : oh. Alors c’est à ça que ça ressemble, vu de face.
+Je t’en ai commandé un ici. De la main gauche. Il doit encore être sur le bar.
+Le gros morceau. Tous ces gens, et toi avec cette guitare.
+Il y a un miroir sur le devant du tambour. Grand comme ça. J’ai joué chaque note dedans.
+Les trois meilleures minutes de ma nuit. Puis tu as détourné les yeux, et il a fait noir jusqu’au rappel.
+Et ça, c’est la salle. Huit miroirs, et tu cherchais celui qui rentre à la maison.
+J’étais dans tous. J’aurais pu te le montrer.
+Je ne l’ai pas fait. Je n’en suis pas fier. Si tu rentrais, qui allait regarder ?
+LAISSER
+VENIR
+CHANGE
+le bouton rond
+ecalg al erèirreD
+La salle des Huit
+Voilà. C’est mon côté.
+C’est le même festival. On a juste éteint les gens.
+Chaque miroir devant lequel tu es passé ce soir, il fallait que j’y sois avant toi. Tu as une idée de la vitesse à laquelle tu marches ?
+Heureusement que je connais le raccourci. On entre dans un miroir, on sort par le suivant.
+Tu es Yetep, maintenant
+Entre dans un miroir et ressors par son jumeau.
+Voilà un tour que personne ne voit jamais. J’ai passé toute la nuit à être le reflet de quelqu’un.
+Alors j’ai appris à en laisser un à moi.
+Laisse un reflet
+Appuie sur {0} pour en laisser un derrière toi. Appuie encore pour échanger ta place avec lui.
+Trois étincelles
+Elles sont trop loin pour revenir d’un saut. Laisse d’abord un reflet.
+Deux toi, une porte
+Les bonnes manières
+Avec lui, ça a l’air facile. Avec les deux lui.
+Il s’est tenu la porte à lui-même. Ton reflet te rejoint.
+Étincelle {0} sur 3
+Elle reste, maintenant que tu es revenu.
+Quelqu’un regarde. Oh, c’est beaucoup mieux.
+Reste là où ils regardent, et il y aura toujours quelque chose sous tes pieds.
+Celle-là est déjà allumée. Je n’y suis même pas encore.
+TE voilà ! Je fais coucou depuis dix minutes. J’ai le bras tout bizarre.
+… Tu as fait coucou en premier.
+Je l’avais dit.
+Personne n’est jamais arrivé avant moi. C’est toujours moi qui dois arriver avant.
+Bon. Tu sors, ou quoi ?
+Je ne peux pas. Je suis un reflet. On reste de ce côté. C’est un peu tout le métier.
+Tu as traversé combien de miroirs pour arriver ici ?
+… Six. Et une flaque.
+Alors un de plus, qu’est-ce que ça change ?
+Si ça ne marche pas, je n’ai jamais été là.
+Si ça marche, c’est toi qui paies le pop-corn.
+C’est FORT.
+Là, c’est quand c’est calme.
+Ils ont des DEVANTS. Moi, je n’ai jamais vu les gens que dans le mauvais sens !
+Oh, regardez ! Des jumeaux ! Lequel de vous deux est le vrai ?
+Visiteuse du festival
+Moi !
+! ioM
+Eh bien, vous avez tous les deux de très belles casquettes. Tenez, un bracelet chacun. Tout le monde en a un.
+… Elle m’a regardé. Pas la casquette. MOI.
+Je te l’avais dit. Tu peux rester combien de temps ?
+Jusqu’à ce que le silence me manque, je suppose.
+D’abord les tasses !
+Yetep en avait une de rechange. Elle est dans ton sac maintenant.
+Parler à Yetep
+J’ai fait onze fois les tasses. Dans les deux sens.
+C’était comment ?
+Pareil. C’est merveilleux.
+Quelqu’un m’a demandé l’heure. À MOI.
+Tu as dit quoi ?
+Je l’ai lue à l’envers. Ils ont raté leur train.
+J’ai acheté du pop-corn. Je l’ai payé et tout.
+Et tu l’as mangé ?
+Je ne sais pas trop comment. C’est très bruyant, de l’intérieur.
+Tu veux savoir un secret ? Tu as une bonne tête. J’ai eu tout le temps de la regarder.
+Tu as la même.
+JE SAIS.
+Bonjour, moi. C’est comment, là-dedans ? En vrai ?
+Calme. Brillant. Tout le monde écrit à l’envers. … Tu veux voir ?
+Je peux ?
+Pas toi. Toi, tu ne peux que regarder. Mais tu pourrais regarder en étant moi.
+On échange un moment ?
+Pas tout de suite
+On échange
+Visiter le côté de Yetep
+Faire signe à Yetep
+Échanger à nouveau
+Regarder par la fenêtre
+Sortir dans le festival
+Place-toi là où la course doit commencer
+{0} {1}, au moins {2} nécessaires
+{0} cerceaux{1}
+, il n’y en a plus d’autres
+Poser un cerceau
+Départ ici
+Essayer
+Quitter l’éditeur
+Reprends là où tu t’étais arrêté.
+Les cerceaux se posent exactement là où est Petey, même en plein saut.
+C’est trop au nord. Il y a des portails fermés là-haut.
+Le départ doit être au sol.
+Voilà le départ. Maintenant, cours et pose le premier cerceau.
+C’était le dernier cerceau. Essaie !
+Un peu plus loin du départ.
+Un peu plus loin du dernier cerceau.
+Ça suffit pour une course. Ajoutes-en, ou essaie-la.
+Construction d’une course
+Si tu pars, tout reste où c’est. Swift s’en souviendra. C’est son point fort.
+Continuer à construire
+Partir
+Au moins {0} cerceaux.
+Donne un nom à ta course
+Nom
+La course de Petey
+Maintenant, prouve que c’est faisable. Atteins le dernier cerceau et tu pourras l’envoyer.
+La course de Petey {0}
+Construire une course
+Touches-en une pour affronter ton propre fantôme.
+Pose des cerceaux partout dans le festival : sur les toits, en l’air, autour du carrousel. Termine-la une fois, puis envoie-la à un ami.
+Il n’y a de la craie que pour {0} courses. Supprimes-en une pour en construire une autre.
+{0} cerceaux pour l’instant
+Touche pour continuer à construire
+Jeter la course inachevée
+Course inachevée
+{0} cerceaux
+Ton record {0}
+Envoyer
+Supprimer {0}
+Nouvelle course
+On ne pourra pas la récupérer.
+La garder
+La supprimer
+Jeter cette course ?
+Supprimer {0} ?
+Celle-là s’est effacée.
+Une petite casquette bleue vient de passer. Toute seule.
+Casquette bleue aujourd’hui ! Ça te va bien.
+Tiens, une casquette verte porte-bonheur. Le bonheur de qui ?
+Elle porte vraiment chance, cette casquette ?
+Un truc doré ! À hauteur de tête !
+Écartez-vous, voilà un champion !
+Même le courant d’air porte un bonnet.
+Il a l’air TELLEMENT chaud, ce bonnet.
+À qui est ce chapeau de fête qui flotte ?
+C’est ton anniversaire ? Bon anniversaire quand même !
+J’entends un tout petit groupe. Qui se déplace.
+Tu écoutes quoi ?
+Ce chapeau vient de m’appeler « très cher » ?
+Oh, très artiste. Fais mon portrait !
+Un haut-de-forme m’a salué. Juste le chapeau.
+Bonsoir, Monsieur Loyal !
+Des oreilles de lapin ! Pas de lapin !
+Bop ! … Oh. Tu n’es pas Bop. Jolies oreilles !
+La couronne du carrousel se promène.
+Votre Majesté !
+Ça sent la pâquerette, tout à coup.
+Tu as fait cette couronne toi-même ? Superbe !
+C’était un renne ? Un très petit ?
+Un renne ! Tu as garé ton traîneau où ?
+Cette citrouille vient de me regarder.
+Tu as une citrouille sur la tête. N’y touche pas, c’est parfait.
+C’est l’heure du dodo ? Impossible. Je viens d’arriver.
+Je n’ai jamais vu un chapeau aussi douillet.
+On défile ? J’ai l’impression qu’on devrait défiler.
+Ce chapeau est plus grand que mon petit frère.
+Il y a une clé qui tourne. En l’air. Dans le sens des aiguilles d’une montre.
+Il faut qu’on te remonte ? Tous les jours ?
+C’est un réveil ? C’est moi ? Je suis en retard ?
+Jolies cloches ! … Ne les fais pas sonner.
+Il y a une casquette, là. À l’envers. Avec personne dessous.
+Ta casquette est devant derrière ! … Ça te va bien.
+UN SQUELETTE ! … Un squelette avec une capuche très ronde.
+Ha ! Tu m’as presque eu. Ça brille dans le noir ?
+Un feu d’artifice. Sur personne. À hauteur de poitrine.
+Ça vient de la fête du lac ? J’y ÉTAIS !
+Un bout de mer vient de passer.
+J’adore ce bleu. Très océan.
+Ça sent le frais ! Un truc mentholé.
+Menthe ! Maintenant je veux une glace.
+Hiii, une violette ! … Elle est partie.
+Pendant une seconde, je t’ai pris pour une Grisaille !
+ABEILLE ! Grosse ABEILLE !
+Bzzz ! Les plus belles rayures du festival.
+Le blouson de quelqu’un fait son jogging.
+Allez, l’équipe Petey !
+Il y a un deuxième coucher de soleil. Là, en bas.
+Tu portes le ciel ! Regarde, c’est assorti !
+Ça brille. C’est QUOI, ça ?
+Tu es avec le groupe ? Tu as une tête de groupe.
+Des étoiles ! À hauteur de genou !
+Je viens de trouver la Grande Ourse sur ta manche.
+Des pétales ? Dans ce coin ?
+Tu ressembles au printemps.
+Un sac à dos avec personne dedans.
+Tu l’as trouvé où, ce sac à dos ?
+Sac rose, sans propriétaire. On prévient quelqu’un ?
+Ce sac à dos donne envie de le mâcher.
+Un étui à guitare qui va tout seul à la scène.
+Tu joues ce soir ? Tu joues ce soir !
+La tortue la plus rapide que j’aie jamais à moitié vue.
+Salut, la tortue ! Prends ton temps.
+La plus grosse luciole du monde !
+Tes ailes brillent !
+Il y a une petite lampe qui passe.
+Il y a une lumière sur ton chapeau ! Malin.
+Trois, deux, un… tiens. Rien.
+Ça vole vraiment ? S’il te plaît, dis oui.
+Il est très bas, ce nuage.
+Il y a un nuage qui te suit. Il est adorable.
+Ça sent le poisson, ici.
+Ça a mordu ? Tu as la tête de quelqu’un pour qui ça a mordu.
+Cet ampli suit la musique partout.
+Monte le son ! MONTE le son !
+Je viens de voir passer ma propre figure.
+Attends, je me recoiffe dans ta manche.
+Il y a encore une lanterne qui s’est échappée.
+Ouh, reste près de nous, on ne voit pas le menu.
+Il y a des pétales dans ma limonade.
+Il pleut du rose !
+Je ne balaierai jamais tout ça.
+Tu as fait un vœu ?
+La mienne est passée au-dessus de la grande roue !
+Il fait encore jour ? Il est minuit !
+Cette citrouille me sourit.
+TOUT aux épices et à la citrouille.
+C’était une chauve-souris ?
+Il NEIGE !
+Bataille de boules de neige derrière les tacos. Fais passer.
+Il y a un flocon dans mon chocolat.
+Écoute. Même la neige tombe en rythme.
+Pourquoi mes pieds font ça ?
+Je n’aime même pas danser !
+Il y a quelque chose dans le sol !
+Je ne peux pas m’arrêter ! Je ne veux pas m’arrêter !
+Tout le monde sent ça ?
+Wouhou ! Vas-y, Petey !
+Apprends-moi celle-là !
+On danse ! TOUT LE MONDE DANSE !
+C’est ma chanson !
+Tout le monde en piste !
+L’humaine de Nounours
+Nounours ? NOUNOURS ! Je ne l’ai posé qu’une seconde, là-bas près des arbres. Oh, il déteste être tout seul.
+J’ai perdu mon nounours. Je l’ai posé près des arbres, derrière l’entrée. Il déteste être tout seul !
+… Nounours ! Tu étais là, juste à mes pieds ! Tu es revenu tout seul, brave petit ours.
+NOUNOURS ! Oh, merci. Il te dit merci aussi. Il est timide.
+Nounours fait coucou à personne. C’est drôle.
+Nounours t’a gardé une place !
+La personne qui plisse les yeux
+Quelqu’un a vu mes lunettes ? Je les avais dans l’herbe, plus bas sur le chemin. Je ne vois rien du tout. Même pas ce qui est là.
+Bonjour, personne rouge et floue ! J’ai fait tomber mes lunettes dans l’herbe, par là-bas. Tu veux bien être mes yeux ?
+Oh ! Elles étaient dans ma main. Depuis le début de la soirée ? Et pourquoi elles sont chaudes ?
+Oh ! Tu as une TÊTE ! Une très bonne tête.
+Et propres, en plus. Quelqu’un les a nettoyées.
+Revoilà cette bonne tête !
+Quelqu’un d’important
+Pas de téléphone. PAS de téléphone. Il a dû glisser près des arbres, vers la place. Il y a toutes mes photos de lama dessus !
+Mon téléphone a glissé quelque part près des arbres, vers la place. Il y a neuf cents photos de lama dessus. Neuf. Cents.
+Il est revenu dans ma poche. Il est REVENU dans ma POCHE ! … Pourquoi il y a une nouvelle photo d’une casquette rouge dessus ?
+Tu l’as trouvé ! Regarde, ça c’est Brenda. Et ça c’est Brenda de profil.
+Toujours aucune explication pour la photo de la casquette.
+J’ai pris une nouvelle photo de lama. Pour toi !
+Un pied froid
+la chaussure gauche
+Une chaussure. UNE. La balançoire est montée, mon pied est monté, et ma chaussure gauche a continué. Par là, après les buissons.
+Tu n’aurais pas vu une chaussure gauche ? Elle s’est envolée par là. Franchement, belle distance.
+Ma chaussure ! Elle est… revenue à cloche-pied. Toute seule. Personne ne me croira jamais.
+Ma chaussure ! Tu es un héros. Un héros du pied.
+Maintenant, je fais des doubles nœuds.
+Deux chaussures ! Regarde ! Deux !
+Fan du premier rang
+le ticket de concert
+Pas le ticket. Tout mais pas le ticket ! Le vent l’a emporté vers les arbres et je vais rater tout le groupe.
+Le vent a emporté mon ticket de concert ! Il est parti vers les arbres là-bas. J’attends ça depuis un AN.
+Le vent… l’a rapporté ? Merci, le vent ! Meilleur vent du monde !
+OUI ! Premier rang ! Je vais hurler si fort pour toi !
+Merci, le vent !
+PREMIER RANG ! WOUHOU ! C’est lui qui a retrouvé mon ticket !
+Prêt pour la pluie
+J’ai laissé mon parapluie appuyé contre quelque chose. Un arbre ? Entre ici et le carrousel. S’il pleut maintenant, je suis une éponge.
+J’ai laissé mon parapluie contre un arbre, entre ici et le carrousel. Il va pleuvoir, je le SENS.
+Le voilà ! Il était derrière moi depuis tout ce temps ? Bon. Maintenant, il ne peut plus pleuvoir.
+Mon héros ! Maintenant, c’est sûr, il ne pleuvra pas. C’est comme ça que marchent les parapluies.
+Pas une goutte de la soirée. Je l’avais dit.
+Tu vois ? Pas une goutte ! C’est grâce à toi, ça.
+Un pied qui bat la mesure
+Tout le monde reste planté là. Un carrousel, un groupe, et personne ne danse. Moi, je danserais bien. Mais je ne veux pas être en premier.
+J’adorerais danser, mais je ne veux pas être en premier. Tu voudrais bien… être en premier ?
+Je danse ! Je ne sais pas qui a commencé, mais je DANSE !
+La meilleure danse de ma vie, et je n’étais qu’en deuxième !
+Il y a quelque chose, ici, qui rend mes pieds heureux.
+Partenaire de danse ! Quand tu veux !
+S’ennuie dans l’allée
+S’il ne se passe pas un truc amusant ici dans la minute, je rentre.
+Montre-moi un pas de danse. N’importe lequel. Je fais la queue depuis une heure et je me change en pierre.
+OK ! C’était amusant ! Je n’ai aucune idée de ce que c’était, mais c’était AMUSANT !
+Ha ! OK, je reste. Je reste jusqu’à ce qu’on éteigne les lumières.
+Je reste jusqu’à l’extinction des lumières.
+Toujours pas en pierre ! Grâce à toi !
+Timide du fond
+Le groupe est tellement loin. Ici, on ne dirait pas un concert. On dirait un parking.
+C’est un peu calme, au fond, non ? Ça danse seulement devant.
+Il y a un premier rang au FOND ! On a fait le nôtre !
+On a fait notre propre premier rang ! Au dernier rang ! Peu importe !
+Dernier rang pour toujours.
+Dernier rang pour toujours, Petey !
+Première fois ici
+le carrousel
+C’est ma première fois ici, et je ne trouve pas le carrousel. Si quelqu’un sifflait, je suivrais. Je suivrais n’importe quoi.
+C’est ma première fois ici ! C’est par où, le carrousel ? Tu m’accompagnes ? Je me perds dans les ascenseurs.
+Il est LÀ ! J’ai juste suivi un sifflet, et il est là ! Quel endroit !
+Il est encore plus grand que sur l’affiche ! Merci de m’avoir accompagné.
+Encore ce sifflet ! Bonjour, sifflet !
+Mon guide ! Je ne me suis pas perdu depuis presque une heure !
+Les yeux sur la roue
+la grande roue
+J’ai dit à ma sœur qu’on se retrouvait près de la grande roue. On la voit de partout. Comment on marche vers un truc qu’on voit de partout ?
+Je retrouve ma sœur près de la grande roue. Je la VOIS. Je n’arrive juste pas à y ARRIVER. À l’aide ?
+J’y suis ! J’ai entendu quelqu’un siffler, et j’y suis arrivé, tout simplement !
+J’y suis ! Elle est en retard, bien sûr. Mais MOI, j’y suis.
+Elle s’est perdue. Tu te rends compte ?
+Ma sœur s’est perdue. C’est de famille. Encore merci !
+Sans doute courageux
+les montagnes russes
+Je vais faire ces montagnes russes. Si si. J’y vais, là. … Les jambes ? Les jambes, on en avait parlé.
+Je vais faire les montagnes russes. Si ! J’ai juste besoin de quelqu’un qui m’accompagne pour que je ne fasse pas demi-tour.
+Je suis aux montagnes russes. J’ai suivi un sifflet et maintenant je suis aux MONTAGNES RUSSES. Plus moyen de reculer.
+Bon. On y est. Plus moyen de reculer. Merci. Je déteste ça. MERCI.
+Je l’ai fait ! DEUX FOIS ! Les yeux fermés !
+Je l’ai fait ! DEUX FOIS ! Tu avais raison ! Tu n’as rien dit, mais tu avais raison !
+De rien. Qui que vous pensiez que je sois.
+rends
+danse à côté
+destination :
+Suis-moi !
+Un sifflet ? Je sais siffler. Fuiii-ou !
+Danse à côté. {0}
+Ne bouge plus et touche DANSE.
+Ne bouge plus et appuie sur T.
+À retrouver et à rapporter : {0}.
+Destination : {0}. On te suivra.
+Rendre {0}
+Attends-moi !
+Allô ? Le sifflet ? Moins vite !
+Fin de la danse
+{0} personnes ont dansé avec toi.{1}
+Personne ne sait pourquoi.
+Retrouvé : {0}
+Quelqu’un sera très heureux de le récupérer.
+WAOUH ! Encore !
+TREMBLEMENT DE TERRE !
+Une caisse étoile !
+Renverse # boîtes en une partie de chamboule-tout
+Marque # points à Tape-Grisaille
+Marque # points au stand des canards
+Fais sonner la cloche # fois en une partie du Grand Bonk
+Marque # points à Casse-briques
+Marque # points à Comète Express
+Atteins la manche # de Lumières en écho
+Marque # points à Partie de pêche
+Attrape # étoiles sur la Comète
+Attrape # étoiles en une chute libre
+Sers # clients au Cosmic Burger
+Joue Miroir, miroir à # %
+Marque # points à Pas d’étoile
+Marque # points dans le train fantôme
+Finis le Sprint du festival en # secondes ou moins
+Finis la Course des toits en # secondes ou moins
+Finis le Sprint des nuages en # secondes ou moins
+Finis le Vol au clair de lune en # secondes ou moins
+Rebondis sur # Grisailles
+Ramasse # pièces
+Rebondis # fois contre un mur
+Plonge # fois
+Charge au sol # fois
+Flotte sous le ballon pendant # secondes
+Cours # mètres
+Prends # photos en mode photo
+Un défi du jour
+Trois petites tâches, nouvelles chaque jour. Elles sont en haut de tes quêtes.
+Tâche du jour faite, +{0} pièces
+Défi du jour : {0}
+Tâche du jour faite
+{0}. +{1} pièces
+Défi terminé
+Une carte de tampons pleine
+Tampon {0} sur {1}
+Un cadeau : {0}
+Mets-le depuis ton sac, dans Tenues.
+Meilleur du jour : {0}
+{0}Du nouveau dans {1}
+Finis les trois pour un tampon. {0}
+C’est fait !
+{0} min
+Fait
+Prochain cadeau : {0}, dans {1} tampon{2}.
+Une carte pleine rapporte {0} pièces.
+Ça pique trop pour sauter dessus
+Attrapée !
+Vingt pièces, et elle avait presque l’air fière de toi.
+Une Grisaille dorée !
+Elle est faite d’argent et elle le sait. Attrape-la avant qu’elle file !
+Des étoiles filantes !
+Elles tombent dans les cercles. Deux pièces chacune.
+Quelqu’un a tout lâché !
+Dix ballons s’envolent. Saute et éclate-les.
+Elle s’est échappée
+Elle reviendra. L’avidité revient toujours.
+Le ciel n’a plus d’étoiles
+Tu en as attrapé {0}.
+Il y en aura d’autres.
+Toutes, sans exception !
+Dix pièces de plus pour le sans-faute.
+Envolés
+Tu en as éclaté {0} sur dix.
+Ils ont l’air heureux, là-haut.
+Nuits en fleurs
+Des pétales partout
+fleur endormie
+fleurs endormies
+Elle s’est ouverte. Elle attendait quelqu’un.
+Nuits des lanternes
+Les plus longues soirées de l’année
+lanterne en papier
+lanternes en papier
+Et hop, elle monte. Fais un vœu.
+Nuits des citrouilles
+Attention aux chauves-souris
+citrouille éteinte
+citrouilles éteintes
+Elle a souri. Elle en avait envie depuis le début de la nuit.
+Nuits de neige
+Tout le festival est en blanc
+bonhomme de neige frigorifié
+bonshommes de neige frigorifiés
+Un bonnet chaud, un bonhomme de neige très heureux.
+Calendrier
+Normal
+Fleurs
+Lanternes
+Citrouilles
+Neige
+Encore {0}
+{0} Encore neuf dans le festival : {1}.
+Dix sur dix
++20 pièces
+À l’année prochaine
+Tout ce petit monde se souvient de toi.
+{0}. Dix {1} aimeraient un peu de compagnie.
+Bonne année !
+Lève les yeux.
+Semelles turbo et lacets ressorts
+ton propre fantôme
+Un ami
+Toi, tout à l’heure
+Il n’y a pas de code de course là-dedans. Ça commence par PETEY1.
+Tu l’as déjà, celui-là.
+Cette course vient d’une version plus récente du jeu.
+{0} : {1} en {2}. Touche pour courir !
+{0} en {1} dans Petey: The Festival Between Worlds. Tu peux battre mon fantôme ? Parle à Swift l’escargot, choisis « Affronter un ami » et colle ceci :\n{2}
+J’ai fait {0}, une course maison,
+J’ai fait {0}
+Envoie cette course
+{0} en {1}. {2} fantôme vient avec, dans les habits que tu portais.
+Toute la course part avec, et ton
+Ton
+La courir moi-même
+Battu de {0} s
+Encore {0} s devant toi
+Porte {0}
+Pas encore affronté
+ce fantôme
+Affronter un ami
+Le code de course d’un ami
+Ajouter
+Envoie ta meilleure course
+Fantômes à affronter
+Touche pour avoir le code
+Termine une des courses de Swift et elle sera gardée ici, prête à envoyer.
+Fantôme effacé : {0}.
+celui-là
+Ce fantôme s’est effacé. Ajoute le code à nouveau.
+La présence grandit
+Trophée :
+Pas assez de pièces
+{0} : ça coûte {1}. Les pièces ne poussent dans les poches de personne, alors va en chercher.
+« Le vrai miroir porte une {0} pour couronne. »
+ÉTOILE
+LUNE
+« Le vrai miroir te MONTRE ton reflet. »
+« Le vrai miroir ne montre PAS ton reflet. Tu n’es pas vraiment là. »
+« Le vrai miroir CHANTE. Approche-toi et écoute. »
+« Le vrai miroir est SILENCIEUX. Ceux qui chantent mentent. »
+Respire un bon coup
+Rien n’est perdu. Petey s’époussette.
+PLONGE
+CERCEAU
+Saute, puis touche BOUM en l’air pour retomber très fort.
+Saute, puis appuie sur E en l’air pour retomber très fort.
+Quitte les cercles rouges et surveille son aileron
+Regarde où va l’aileron
+Il aspire ! Donne-lui une lanterne
+Il en a assez
+Il sait cracher, maintenant
+Il est vraiment réveillé, maintenant
+Encore une !
+Sors de sa trajectoire avant qu’il saute
+Pas Petey ! Il veut une lanterne
+Prends une lanterne, puis marche vers sa bouche
+Ventre en l’air ! Saute-lui dessus, ou fais BOUM
+Ventre en l’air ! Saute-lui dessus, ou charge
+Il s’est échappé. Encore !
+Garde-la jusqu’à ce qu’il aspire
+Il l’a avalée !
+Un kiosque à musique. Au milieu d’un lac. Avec personne dessus. Tout va bien.
+… C’est un poisson ? Ça fait BEAUCOUP de poisson.
+LUMIÈRE.
+Les lanternes, c’était toi ? Tu as mangé les lumières de tout un lac ?
+LUMIÈRE. À MOI. ENCORE.
+… iip ?
+Quelqu’un à l’intérieur
+Il y a quelqu’un LÀ-DEDANS ! Bon. Tu veux de la lumière ? Viens la chercher.
+La revanche
+Le chrono tourne. S’évanouir ne coûte que du temps.
+Il avale tout ce qui brille
+Prends une lanterne en papier. Quand il aspire, marche vers sa bouche.
+C’ÉTAIT TOUS MES SAUTS. JE SUIS UN POISSON AUX SAUTS LIMITÉS.
+BIEN JOUÉ. LA LANTERNE ÉTAIT DÉLICIEUSE.
+Même heure demain ?
+aïe.
+Mais pourquoi tu les veux toutes ? Un poisson, ça fait quoi, avec des lanternes ?
+il fait noir en bas.
+… Tu as peur du noir ?
+toi aussi, tu aurais peur. il fait TRÈS noir en bas.
+Tu as une lampe qui te pousse sur la TÊTE.
+oh.
+oh, c’est beaucoup mieux.
+hic.
+Une Grisaille ! Une toute petite. Elle… elle tient mon lacet.
+Iip.
+Toute petite Grisaille
+celui-là, ce n’était pas à manger. il est entré tout seul. il aime les lumières, lui aussi.
+Bonjour, toi. Tu es grand comme un soupçon de rien. « A smidge », on dirait en anglais. Smidge. C’est toi, ça.
+IIP !
+vous laissez les lanternes allumées ? s’il vous plaît ?
+Toutes les nuits. Promis.
+Smidge t’accompagne
+Il flaire les choses cachées. Tourne-toi vers lui pour le caresser ; ses chapeaux sont dans ton sac.
+Parler au Gloub
+je vois ma queue. j’ai une QUEUE.
+il fait clair en bas, maintenant. il y a des meubles.
+le petit est bien habillé aujourd’hui.
+Tu veux une revanche ?
+Bonne nuit, Gloub
+OUI. COMBIEN DE SAUTS ?
+Juste pour rire
+Tous les sauts
+Repasser entre les mondes
+Rentrer dans le vrai festival
+Le vrai festival
+Le festival entre les mondes
+Tout le monde peut te voir
+Plus personne ne peut te voir
+Tout est encore là
+Le miroir près de l’entrée ramène entre les mondes, quand tu veux.
+Tout va bien. Maintenant, c’est dit.
+Bavarder : {0}
+Parler : {0}
+l’hôtesse d’accueil
+Bienvenue au festival ! Oh, regarde-moi cette casquette. Je m’en serais souvenue, de cette casquette.
+Accueil
+Je t’ai fait signe pendant cinq minutes, tout à l’heure.
+Alors je te dois un vrai accueil. BIENVENUE ! Et un bracelet. Tout le monde en a un, et tu aurais dû avoir le tien en premier.
+Bonsoir, Petey ! Voilà. J’ai appris.
+… Insérez une pièce. Votre avenir vous attend.
+Vesper ? C’est moi. Petite ombre ? Casquette ?
+… Tic.
+Tac. Tu fais une très belle ombre, maintenant, petite ombre. Ne dis pas au personnel que je parle.
+Les mêmes engrenages dans les deux mondes ! Je le SAVAIS.
+Je t’ai tricoté un bracelet. Ne demande pas avec quoi.
+Ton avenir : encore de la danse. Ça fera une pièce. Je plaisante. Je suis une machine qui plaisante.
+CASQUETTE ! Tu es passé ! Je l’ai dit à tout le monde ! Personne ne croit une mascotte, mais je l’ai DIT !
+Tu es deux personnes à la fois, maintenant ?
+Une mascotte, c’est toujours deux personnes à la fois. Tope la patte ! Et tiens : un bracelet taille lapin. Il ira. Sans doute.
+Repasse quand tu veux ! Je suis juste ici ! Je suis aussi juste là-bas !
+Attends voir. Casquette rouge. Étoile. Le même sourire idiot. C’était TOI, sur ma guitare.
+C’était plutôt un travail d’équipe. Surtout la guitare.
+Tu es dans le groupe. Ce n’est pas une question. Tiens, un bracelet d’équipe. Reviens pour le rappel.
+Tes potes sont devant. Va les chercher, et rapplique ici.
+Le rappel, c’est au coucher du soleil. Et ne va pas tomber dans un miroir.
+le couple au maïs
+C’est toi, le FLOU !
+On a pris neuf selfies ce soir et il y a une tache rouge sur chacun. C’était toi ! C’est toi, la tache !
+Tu as gâché ces photos si joliment. On échange un bracelet ?
+On a encadré le flou, tu sais.
+la bande de l’allée
+Attends, attends, attends. Qui a gagné tous les lots ?
+La machine du chamboule-tout a imprimé « P-T-Y » et personne ne savait qui c’était. C’est toi, P-T-Y ?
+P-T-Y est une LÉGENDE, ici. Prends un bracelet. Prends-en deux. Non, un. On n’en a qu’un.
+Les mains en l’air, tout le monde, P-T-Y nous regarde !
+la photographe aux tacos
+Ne bouge plus. C’est mon visage préféré.
+J’étais venue faire un portrait au taco, et toute la soirée j’ai senti qu’il me manquait le sujet. C’est toi. C’est toi, le sujet.
+Un bracelet, couleur taco. Il sent aussi le taco. Désolée.
+Menton haut. Casquette basse. Parfait. À chaque fois.
+celui qui pose sous l’arche
+Oh, je te connais. Tu es sur ma plus belle photo.
+Il y a une casquette qui flotte derrière moi. Tout le monde dit que je l’ai retouchée. Je ne l’ai PAS retouchée.
+Si on te demande, tu étais vrai depuis le début. Tope là. Avec des bracelets.
+Toujours vrai ? Bien.
+Je préfère « effet spécial ».
+Mon plus beau lot de la soirée, c’est que vous ayez remarqué.
+On ne m’avait encore jamais appelé le sujet.
+C’est vrai. Vraiment vrai.
+Un autre verre
+De l’eau, s’il vous plaît, avec un joli petit parasol.
+Surprends-moi, Gus.
+Comme d’habitude !
+Ça arrive, Petey.
+Bonsoir ! Qu’est-ce que je te sers ?
+Un. Gin. Tonic.
+Tu as une pièce d’identité ?
+Il m’a demandé ma carte d’identité ! IL M’A DEMANDÉ MA CARTE D’IDENTITÉ ! OUI ! Tenez ! Trente-quatre ans ! Regardez comme la photo est affreuse !
+Ça me va. Un gin tonic, glaçons, citron vert. Ça arrive.
+La dernière fois, il m’est passé à travers la main.
+… Je le tiens. Je le TIENS.
+On dirait un sapin de Noël qui a eu une très bonne idée.
+C’est la maison qui offre. Il s’est passé un drôle de truc ce soir : j’entendais sans arrêt un écho en commander un. J’espère qu’il a fini par l’avoir, son verre.
+Je crois que oui, Gus.
+Et une eau après, hein ?
+Évidemment, une eau après.
+On a regardé derrière tous les miroirs du site. Mo a parlé à deux d’entre eux.
+L’un d’eux a répondu. Je ne suis pas en état d’en parler.
+Tu n’arrêtes pas de toucher des trucs. Les tables. Les barrières. Ma figure.
+Tu me dois un taco pour l’inquiétude. Un gros.
+Tu brilles un peu. C’est normal ? Ça te va bien.
+Lancer le rappel
+Parler à Dot et Mo
+Prendre la photo
+On te garde ta place devant. Va d’abord dire bonjour à tout le monde !
+Et va chercher ce verre avant d’exploser.
+Tu as {0} bracelets sur 8. Les gens n’arrêtent pas de parler de toi.
+Les meilleurs amis des deux mondes.
+Vous m’avez tellement manqué, tous les deux.
+Encore ! On refait tout !
+Star Snaps ! Allez, la lumière est parfaite.
+Il va fermer les yeux. Il ferme toujours les yeux.
+J’étais sur quatre photos ce soir, et j’étais une tache sur toutes. Je ne ferme PAS les yeux.
+Il n’a pas fermé les yeux. Moi, si.
+Regardez ! Regardez-MOI ! Je suis DESSUS !
+Celle-là va sur le frigo. On t’attend devant la scène, d’accord ?
+Une vraie photo
+Elle est dans ton sac, sans aucun flou.
+C’est le moment. Le rappel. Prêt ?
+Je suis né prêt. J’étais prêt invisible.
+IL EST OÙ ? Il est où, mon guitariste ? Casquette rouge ! Monte !
+Festival ! Vous avez demandé toute la nuit qui jouait ce solo. Dites bonjour à PETEY !
+PE-TEY ! PE-TEY ! PE-TEY !
+Ils… ils disent mon nom.
+BONJOUR, FESTIVAL ! VOUS ME VOYEZ ?
+OUI !!!
+Quatre cents personnes viennent de te porter à travers un champ.
+J’ai senti chaque main. C’est la plus belle chose qui me soit jamais arrivée.
+Même heure l’an prochain ?
+Même heure l’an prochain. Et PERSONNE ne touche à un miroir.
+« Palais des Miroirs. Fermé pour polissage. » Bien. Prenez votre temps, les gars. Prenez des années.
+Regarder le miroir
+Il n’y a que moi là-dedans. Bonjour, moi !
+Les fantômes veulent ton autographe
+Bouh toi-même !
+Tu as gardé ta casquette
+{0} fantômes effrayés sur 22.
+Ils n’ont jamais eu aussi peur. Ils aimeraient recommencer.
+Suis les petites lumières, et garde la lampe sur les fantômes.
+{0} points donnent une médaille. Garde la lampe un instant sur un fantôme avant d’arriver à lui.
+Oh ! Il y a quelqu’un derrière le… Bonjour ?
+… ne regarde pas. Je n’ai pas fini.
+Fini quoi ?
+De faire peur. C’est moi qui tiens le monstre. Je suis Mumble.
+Je suis censé surgir à la fin et dire… le truc. Tu sais. Le mot.
+Bouh ?
+Iip ! … Oui. Ça. Tu es très doué.
+J’en avais un. Un gros ! Je l’ai posé quelque part dans la maison, et maintenant quand j’essaie…
+… b…
+C’est tout ce qui sort. Le reste des lettres doit encore traîner par là.
+Moi non plus, on ne m’entend presque jamais. Allons chercher le tien.
+C’est vrai ? Alors je laisse la porte d’entrée ouverte. La porte de GAUCHE. Non. La verte.
+Tout le monde est là. C’est ton moment.
+Ils REGARDENT tous.
+C’est ça qui est bien. Crois-moi.
+BOUH !
+dit Mumble
+Tu as ENTENDU ça ? C’était MOI !
+Je crois qu’on l’a entendu à la grande scène.
+Je vais le refaire demain. Et au petit déjeuner.
+C’était dans les objets trouvés. C’est dans ton sac maintenant.
+Prendre le train fantôme{0}
+Entrer dans le Manoir Bouh
+Frapper à la porte
+Essuie-toi les pieds
+Il n’y a personne. Ils sont plusieurs.
+« On n’est pas là ! » dit quelqu’un derrière la porte. Quelqu’un d’autre glousse.
+« Essaie le train », murmure la boîte aux lettres. « On est beaucoup plus courageux dans le train. »
+C’est ce qu’ils me disent tous.
+Même la maison hantée m’ignore.
+Sortir
+Parler à Mumble
+Donner les lettres à Mumble
+Je l’ai dit à l’horloge ce matin. Elle s’est remise à marcher.
+Elle tourne à l’envers.
+Le grille-pain dit que j’ai un don.
+Le tableau d’un grille-pain ?
+J’ai fait bouh à un pigeon. Il m’a fait bouh aussi. On est amis, maintenant.
+C’est comme ça que ça commence.
+Tu en veux un ? Gratuit ? … Bouh.
+Magnifique. En plein cœur.
+Je l’ai là. Je le garde pour le train. Tu t’assieds devant ?
+Pour rien au monde je ne raterais ça.
+Il avait trois lettres. Un B, et deux toutes rondes. Ça se prononce bouh.
+Le B est monté sur l’étagère du haut, dans la bibliothèque. Les livres aiment bien le lire.
+Un O est au bout des portraits de famille. Ils sont… stricts. Ne te fais pas voir en train de bouger.
+Et l’autre a roulé jusqu’en haut de l’orgue. Il te faudra beaucoup d’air.
+Étagère du haut, famille stricte, beaucoup d’air. C’est noté.
+Plus qu’une ! … J’ai le trac. C’est normal, d’avoir le trac ?
+Tu en as trouvé une ! Je la sens presque.
+Elles sont toujours là-bas. Je les entends ne pas faire de bruit.
+Le B est dans la bibliothèque, sur l’étagère du haut.
+Il y a un O après les portraits. Ne bouge pas quand ils ont les yeux ouverts.
+Il y a un O en haut de l’orgue. Saute sur les soufflets, puis cours.
+Tu as TOUT trouvé.
+… bouh.
+Ça marche !
+Il est un peu petit. Il était sur une étagère.
+Il lui faut juste un public. Viens dans le train avec moi. Tu t’assieds derrière, et le moment venu, tu leur balances tout.
+Avec… tout le monde ?
+D’accord. Mais c’est toi qui conduis.
+Hum hum !
+On t’a VU !
+Tiens-toi droit !
+On ne gigote pas !
+De MON temps, on ne bougeait pas !
+Ne bouge pas quand ils ont les yeux ouverts. Les tapis ronds sont sûrs.
+Retour au tapis.
+La lettre B
+La lettre O
+Le mot est complet ! Apporte-les à Mumble.
+Sous le plancher
+Cosmic Burger, fermé
+Le palais de Poussière
+Le long chemin vers le bas
+Attention aux échardes
+Le robot est encore de service
+Prière de ne pas balayer
+La maison, c’est le côté moelleux
+La reine Mouton
+Quel nez
+Tant que l’odeur dure, les nuages roses le portent. Renifle encore quand tu veux.
+le morceau de sucre
+la boule de coton
+la plume
+le pompon
+POSER
+APLATI
+Prendre {0}
+Je l’ai !
+Il peut sauter avec, mais il ne peut pas s’aplatir.
+Touche POSER pour le poser.
+Appuie sur R pour le poser.
+Renifler
+Le rapporter à Petey
+Un bouton jaune
+Il vient de son manteau préféré, quand il avait six ans.
+Une très bonne bille
+Il l’a échangée contre un sandwich, un jour. Puis il l’a perdue. Puis il a eu faim.
+Une moitié de billet de train
+Du soir où il est venu au festival pour la première fois.
+Un badge étoile
+Il dit « J’étais là ». Au dos.
+{0} ({1} sur 4)
+Un passage très bas
+Touche APLATI et il devient plat comme une crêpe. Puis passe dessous.
+Appuie sur R et il devient plat comme une crêpe. Puis passe dessous.
+Suis ton nez
+Touche AGIR pour renifler.
+Appuie sur E pour renifler.
+Certaines odeurs sont assez épaisses pour marcher dessus.
+Des billes
+Elles roulent par-dessus quelqu’un d’aplati.
+Qui va là ? Si c’est le robot, je suis une petite cuillère.
+Oh ! Une ombre. Charmant. J’en faisais, dans le temps. Je suis Flick. Je suis la lumière de l’enseigne, dehors. La bonne. Le O.
+Iip ?
+Éteint. Pouf. La saison a été longue. Une luciole, ça marche au sucre, tu vois, et la nuit ils mettent tout sous clé.
+Iip iip. Iip.
+Une casquette rouge ? Avec une étoile ? Oh, ÇA, c’est passé par ici. Ils étaient quatre à la porter. Avec de très longues oreilles, et ils gloussaient. Tout droit dans cette bouche d’aération.
+Je te l’ouvrirais bien, mais je n’allumerais même pas une bougie d’anniversaire. Avec trois morceaux de sucre, par contre…
+Trois morceaux de sucre
+Un a roulé sous le frigo. Un est sur la table. Un est sur une étagère que quelqu’un ne veut pas te voir escalader.
+Je le sens d’ici. Le sucre, je veux dire. Toi, tu sens la menthe.
+Pose-les dans la soucoupe. Je m’occupe du reste.
+Attention au robot. Il n’est pas méchant. Il est juste très, très ordonné.
+Donner le sucre à Flick
+Parler à la petite lumière
+Parler à Flick
+Oh, ça, c’est du bon.
+Je sens mon O qui revient !
+Trois ! Ça fait le petit déjeuner, le déjeuner et… oh. Oh, ça vient —
+HA ! Regarde-moi ça ! On pourrait lire un MENU grâce à moi !
+Allez, file. Et dis à ceux qui ont des oreilles : c’est la CASQUETTE de quelqu’un.
+La bouche d’aération est ouverte
+Quelque chose glousse là-dedans.
+Pop !
+Il a jailli de sous le frigo. Maintenant tu peux le porter.
+PROPRE.
+POUSSIÈRE DÉTECTÉE.
+PAS D’OMBRES SUR LE CARRELAGE.
+RANGER. RANGER. RANGER.
+Halte ! Qui couine devant la reine Mouton la Non-Balayée ?
+Iip !
+Un visiteur ! Nous n’avons jamais de visiteurs. Nous avons un aspirateur, le jeudi.
+Iip ! Iip iip IIP !
+Le grand panier rouge ? Avec l’étoile ? Oui. Nous l’avons trouvé sur un piquet de tente. Il n’était qu’une casquette.
+Regarde mieux. Chut. Voici Mote. Trois heures. Il n’y a rien de doux dans ce palais qui ne soit le cousin de quelqu’un.
+… Iip.
+Tu vois le problème. Je ne vais pas renverser un bébé par terre. Mais s’il y avait un autre lit. Un meilleur…
+Un lit pour Mote
+Trois choses douillettes : en haut des bobines de fil, au-dessus du courant d’air, et dans le placard à la porte basse.
+{0} pour l’instant. Un bon lit, ça se reconnaît au silence des gens autour.
+Celui de devant réclame sans arrêt un verre d’eau. Il y en a toujours un.
+Nous ne sommes pas de la saleté. Nous sommes ce qui reste de toutes les fêtes que vous avez faites.
+Parler à la reine
+S’incliner devant la reine
+Le mettre dans le lit
+Ouh. Ça rebondit.
+Je dormirais là-dedans. Je dormirais là-dedans TOUT DE SUITE.
+Silence, tout le monde. TOUT LE MONDE. Toi aussi, Gérald.
+… IIP ?!
+Son premier mot. Eh bien ! Ça ira dans le livre. Si nous avions un livre. Si nous avions des mains.
+Rapporte sa casquette à ton ami. Elle est très grande, et il doit être très petit pour qu’il lui en faille autant.
+Iip. Iip iip.
+Vraiment ? Alors il devrait en avoir deux.
+C’est très loin, en bas, là où les gens dorment. Mais tu as une casquette, et c’est plein d’air là-dedans. Les moutons ! HISSEZ !
+L’air chaud monte. Cherche les bougies.
+… mmh. Quatre mille personnes. Bonjour. Bonjour. Bonjour…
+La meilleure sieste de ma VIE. J’ai rêvé que j’avais une toute petite voix, et que je volais.
+… Pourquoi ma casquette est pleine de poussière ?
+Et pourquoi TOI, tu es plein de poussière ? Tu es allé sous le lit ?
+Iip iip iip. IIP. Iip. Iip iip.
+Un palais ? D’accord. Tu me raconteras le reste au petit déjeuner.
+… La poussière vient de dire au revoir ?
+Une casquette en parachute
+Saute dans le vide, puis garde SAUTE appuyé pour flotter. Vise le lit.
+Saute dans le vide, puis garde ESPACE appuyé pour flotter. Vise le lit.
+Neuf minutes, Smidge. C’est toi le chef.
+Neuf minutes plus tard. Puis encore neuf.
+… Iip ?
+Petey dort. Sa casquette n’est pas sur sa tête.
+Il y a de petites traces de poussière sur l’oreiller. Elles descendent, et passent sous le plancher.
+Tu es Smidge
+Petey ne doit jamais le savoir. Suis les traces de poussière.
+On s’arrête là pour ce soir ? Smidge se souviendra d’où il en était.
+Continuer
+Retour à la tente
+La tente de Petey
+Tout le monde dort
+Retourner au lit
+Les anneaux bleus reviennent. Saute-les aussi
+Il fait tournoyer son câble ! Saute-le
+Tout à la fois. Reste en rythme
+Dernière ! Deux câbles !
+Grimpe sur l’ampli lumineux et saute sur le bouton
+Encore ! Les marches bougent, maintenant
+Dernière ! Les marches clignotent en rythme
+CRIE-LE-MOI !
+Il a le tournis ! Rebondis sur sa tête !
+Encore trois !
+Encore deux !
+Le casque est décroché !
+… Bonjour ? Waouh. Je n’entends même pas mes propres baskets, là-dedans.
+Prudence, petite ombre. Voici le Chut. Il n’a pas entendu un seul son depuis que ce casque s’est coincé, et ta chanson l’a réveillé.
+Il est ÉNORME ! C’est le plus gros casque que j’aie jamais vu !
+Fais-le tomber. Trois de ces vieux amplis marchent encore. Grimpe, appuie sur le bouton, et il jouera assez fort pour secouer même ça.
+Fort. Ça, je sais faire.
+Le Silence
+Plus pour longtemps
+Quatre coups cette fois, et le chrono tourne. S’évanouir ne coûte que du temps.
+En rythme
+Il frappe le sol au rythme de la musique. Touche SAUTE quand l’anneau arrive sur toi.
+Il frappe le sol au rythme de la musique. Saute quand l’anneau arrive sur toi.
+Ressortir discrètement
+Shush
+Tu étais VRAIMENT fort ! Je suis si fière de toi.
+Oh. Tu es… minuscule. Tu étais minuscule là-dedans depuis le début.
+Tu n’arrivais pas à l’enlever. Tu n’entendais rien. Ni le groupe, ni le carrousel, rien.
+Attends. Écoute ça.
+Je sais ! C’est BIEN, hein ? Viens. Je sais où est le premier rang.
+Un nouveau fan
+Shush s’est installé au premier rang.
+Entrer dans le Silence
+Dire bonjour à Shush
+♪♪♪ (il montre la scène) ♪ !
+Bonne chanson ?
+À plus tard
+Il dit oui. Je crois qu’il dit oui. Avec des notes de musique, c’est difficile à savoir.
+Mais pour rire, hein. Sans rancune. Tu remets le gros casque.
+Aussi fort que tu peux !
+Il se souvient des lumières
+Entrer dans le miroir ondoyant
+Retour au festival
+Le festival
+La terre ferme
+Parler à Wick
+Attention au bord, mon gars. Il est plus profond qu’il n’en a l’air.
+Vous me voyez ?
+Allumeur de lanternes. Quarante ans. Voir ce que les autres ne voient pas, c’est presque tout le métier. Wick, pour te servir.
+Monsieur Wick, il y a tout un festival dans votre lac. La tête en bas.
+Ça, c’est le vrai. L’eau le montre encore. Un peu moins chaque nuit, remarque, depuis que les lanternes se sont éteintes.
+Éteintes comment ?
+Quelque chose, au milieu, a pris la lumière. L’a avalée, si tu veux mon avis. Un gros bonhomme. Une grosse bouche.
+Quatre îles, quatre lanternes. Allume-les toutes et tu le verras bien. Prends le cygne. Il pédale tout seul si on est poli.
+Un cygne. Quatre lanternes. Une grosse bouche. C’est noté.
+Regarde-moi ça. Toutes les quatre, et plus brillantes que neuves. Le gros bonhomme remonte la nuit rien que pour regarder.
+Il se souvient de tout, ce lac. Il se souviendra de toi.
+Ta petite Grisaille s’en est prise à mes lacets.
+Les quatre y sont ! Et le voilà, près du vieux kiosque. Vas-y. Moi, je… surveille le ponton.
+À l’ouest, derrière les nénuphars. Ils n’aiment pas qu’on reste dessus, alors ne reste pas dessus.
+À l’est, en haut du grand mât. Attention aux genoux.
+Tout à l’ouest. Celle-là est en cage. Trois cloches autour ; donne à chacune un petit coup de cygne.
+Tout à l’est. Des Grisailles en ont fait leur nid. Elles ne la rendront pas parce qu’on le demande gentiment.
+Le cygne
+Glisse le pouce gauche pour pédaler. Touche AGIR près d’une île pour descendre.
+Pédale avec WASD ou les flèches. Appuie sur E près d’une île pour descendre.
+Trop sombre
+On n’y voit rien tant que les quatre lanternes ne sont pas allumées.
+Prendre le cygne
+Monter sur le kiosque
+Descendre à terre
+Les cloches
+{0} cloches sonnées sur 3
+La cage est ouverte
+Trois cloches, un clic.
+Le nid est vide
+La lanterne est à toi.
+Le nid
+{0} chassées sur {1}
+Allumer la lanterne
+Quelque chose vient de bouger. Près du kiosque. Quelque chose de très gros.
+Un mot, un peu humide
+« Les lumières sont revenues. Le kiosque est vide. C’est dommage. Viens me voir. — Wick »
+Dot et Mo
+Demander pour le mot
+Tu l’as eu, alors. Désolé pour l’humidité.
+Quarante ans que j’allume ces lampes. La plus belle nuit que ce lac ait connue, et il n’y a qu’un poisson sur ce kiosque.
+Il faut une fête, là.
+J’ai cinq fusées sous ma couchette. Je les gardais pour quelque chose. Je crois que c’était ça.
+Je connais des gens. Je connais TELLEMENT de gens. Laissez-moi faire !
+Amène-les tous. Et, mon gars ? L’un d’eux est plus près que tu ne crois. Regarde au bord de l’eau.
+Six invitations
+Swift, Shush, le groupe, Bop, Dot et Mo… et quelqu’un dans l’eau au bout de ce ponton.
+Inviter {0}
+Invitation acceptée : {0}
+{0} invitations sur 6
+Tout le monde a dit oui
+Ils sont en route pour le lac de Nuit. Et aussi une voyante que personne n’a prévenue.
+Swift ! Une fête, ce soir, sur le lac. Tu peux venir ?
+Le lac de Nuit. D’ici. Ça fait quatre cents mètres.
+C’est… un problème ?
+C’est un ÉCHAUFFEMENT. Lance le chrono.
+Shush ! Il va y avoir de la musique, sur le lac. De la musique forte.
+De la musique TRÈS forte.
+Encore un concert. Au milieu d’un lac. Il y a un poisson dans le public.
+Il est gros comment, le poisson ?
+Plus gros que votre camionnette.
+On en est. Fuzz, prends les bons amplis. Crash, prends… ce qui reste.
+Bop ! Tu veux venir à une fête ?
+OUI ! Attends. On se topera la patte ?
+Il y aura toutes les sortes de pattes.
+J’Y SUIS DÉJÀ !
+Vous voulez voir où j’étais toute la nuit, tous les deux ?
+C’est à travers un miroir ?
+C’est à travers un miroir.
+Je le SAVAIS, que c’était à travers un miroir.
+On se tient la main. Tous les trois. Personne ne lâche, cette fois.
+Il y a quelqu’un qui fait signe dans l’eau. Il a ma casquette sur la tête.
+Tu as fait signe en premier. Tu fais toujours signe en premier.
+On fait une fête. Ici, en haut. Tu pourrais monter !
+Je ne peux pas sortir d’un miroir, Petey.
+Ce n’est pas un miroir. C’est un lac.
+… Tiens.
+C’est la meilleure scène qu’on ait jamais faite. Elle FLOTTE.
+Chante un truc ! N’importe quoi ! J’ai épuisé tout ce qui rime avec « miroir ».
+CASQUETTE ! J’ai topé quarante pattes et je n’en suis QU’À LA MOITIÉ !
+J’aime bien le poisson ! Le poisson M’AIME bien !
+Alors c’est ça que tu faisais pendant qu’on te cherchait aux toilettes.
+C’est magnifique, Petey. Il fallait le dire.
+On vient de me présenter à toi. Un autre toi. Il est très poli.
+Un lac avec un festival dedans. Très bien. Pourquoi pas.
+Il y a du VENT, ici. Personne ne m’avait parlé du vent.
+J’ai compté les étoiles. Puis je les ai comptées à l’envers. Le même nombre !
+Écoute-moi ça. Quarante ans de grenouilles, et maintenant ça.
+Je danserais bien, mais il faut que l’un de nous surveille les lampes.
+Quatre cents mètres. Une heure neuf minutes. Mon record personnel.
+J’ai fait la fin en cygne. Ne le dis à PERSONNE.
+♪ ♫ ♪ (il serre un ampli dans ses bras comme un nounours)
+Personne ne m’a invitée. Je suis venue hier, pour avoir une bonne place.
+Tu te demandes comment une cabine traverse un lac. Continue, petite ombre. Ça te va bien.
+Allumer la fusée
+Ouuuuuh !
+AAAAAH !
+Celle-là TE ressemblait !
+C’était la dernière fusée
+Tout le monde est réuni. Il y a un appareil photo au milieu du kiosque.
+Tout le monde sur la photo !
+Serrez-vous ! Plus près ! Bop, tes oreilles cachent une magicienne.
+Je ne suis pas magicienne. Prends la photo.
+Je souris dans le sens normal ?
+Souris dans le sens que tu veux.
+Il a fermé les yeux.
+JE N’AI PAS fermé les yeux !
+C’est la bonne. Celle-là, je l’accroche sur le ponton.
+Tu es arrivé ici comme une ombre, petite ombre. Personne ne te voyait. Personne ne te faisait signe.
+Et moi, je faisais signe à tout le monde quand même.
+Oui. Tout le secret est là. Je le vends dans cette cabine depuis cent ans, et personne ne le fait jamais.
+La meilleure nuit de ma vie. Toutes les deux.
+Hé ! On reste plantés là ou on JOUE ? UN, DEUX —
+Wick l’a trouvé sous la couchette, avec les fusées. La cloche du ponton rappelle tout le monde, n’importe quelle nuit.
+Encore une pour l’album
+Personne n’a fermé les yeux. Quelqu’un a fermé les oreilles.
+Sur le kiosque
+Ton festival en chiffres
+Et toi
+qui as fait signe à tout le monde.
+Tout le monde, sur le kiosque
+qui ne font que les mariages, et les lacs
+quarante et une pattes topées
+qui n’ont pas lâché
+tiordne’l à
+aux chœurs ♪
+encore à l’échauffement
+fusées, lampes, une bonne idée
+pas invitée, en avance
+dans le rôle de la vue sur mer
+dans son propre rôle, et c’était bien assez
+{0} minutes
+{0} heures
+aux deux meilleurs festivals du monde
+aventures terminées
+inconnus aidés
+photos offertes
+mini-chapeaux, sur {0}
+chutes, toutes volontaires
+Tiré de l’album du festival
+Sonner pour une nuit de plus
+Ils ont entendu
+Il y a de la lumière sur le kiosque, et quelqu’un accorde déjà sa guitare.
+Un. J’ai regardé le chronomètre du début à la fin. Il a un très beau cadran.
+Deux. Il dit que tu es parti trop tôt. Il le dit à l’envers, alors j’ai peut-être mal compris.
+Trois. Secoue-toi, tu es trempé. Encore un, et c’est le plus bruyant.
+Couvre-Feu
+Quatre. Le compte y est. Je vais prévenir les autres escargots.
+{0} sur 4. Prochain : {1}
+Les quatre en {0}
+La ligne d’arrivée
+{0}Un lot : {1}. Il est dans ton sac, dans Tenues.
+Encore une fois
+Ton record : {0}
+Pas encore terminé
+Le Chut, Yetep, le Gloub et Couvre-Feu, l’un après l’autre, sur le même chrono. Il s’arrête pendant que tu reprends ton souffle, et s’évanouir ne coûte que du temps.
+Le long décompte
+Chrono arrêté. Swift le relancera quand tu voudras.
+Un miroir normal. Ici, c’est suspect.
+Enfin. La taille que je mérite.
+Les tacos ont eu des conséquences.
+J’ai la tête que me faisaient ces montagnes russes.
+Tout est à l’envers sauf ma casquette.
+Ma tête ! Je n’ai que de la tête !
+Se regarder dans le miroir
+Lire l’écriture en miroir
+C’est écrit à l’envers… « Les trois murmures doivent être vrais. » Donc le bon miroir doit correspondre à chacun d’eux.
+Regarder de plus près
+C’est le vrai festival. C’est Dot ! Et Mo ! Ils me cherchent !
+DOT ! MO ! Je suis là !
+… Ils ne m’entendent pas. Ce n’est qu’une fenêtre. Tenez bon, tous les deux. J’arrive.
+Il y a écrit « MAISON » en très grandes lettres sympathiques. Qu’est-ce qui pourrait mal tourner ?
+Et me revoilà au début. Le miroir se MOQUE de moi.
+Celui-ci sent comme ma cuisine. C’est forcément lui !
+Ce n’était pas ma cuisine. C’était la porte d’entrée. Encore.
+Les Marches invisibles
+Regarde le grand miroir, pas tes pieds
+L’Autre Petey
+Il va où tu vas, mais sa salle est différente
+La Promenade à l’envers
+Toutes les directions sont inversées
+Entrer : {0}
+Retourner au labyrinthe
+Éclat d’argent
+Apporte-les à la grande porte
+Bouger à deux
+De l’autre côté, quelque chose peut le retenir.
+Essayer la grande porte
+Trois trous en forme d’éclat. J’ai {0}. Les miroirs qui tourbillonnent doivent cacher {1}.
+zéro éclat et beaucoup d’enthousiasme
+un éclat
+deux éclats
+le dernier
+L’un d’eux est honnête
+Ça donnait dans un placard à balais. Un placard à balais très sombre et très violet.
+J’ai été une théière pendant une seconde. Personne n’a besoin de le savoir.
+Bonk. Celui-là, c’était juste du verre. Extrêmement du verre.
+Tout le monde avait ma tête, là-dedans. TOUT LE MONDE. Non merci.
+Il m’a emmené à mardi dernier. Je n’avais pas aimé mardi dernier.
+Traverser ce miroir
+Solide. Il ne s’ouvrira pas pour quelqu’un que ce monde n’a pas encore remarqué.
+Tu n’as pas fini ici, petite ombre. Il te reste : {0}.
+Ton sac se souvient des murmures, même si toi, non. Couronne. Reflet. Chanson.
+Une couronne, un reflet et une chanson. C’est celui-ci. J’en suis sûr.
+Tic. Tac. Regarde-toi, petite ombre. Tu n’es presque plus une ombre.
+Salut, Casquette ! Je serai de l’autre côté. Les mascottes y sont toujours !
+Hé, le fantôme ! Qui que tu sois : le meilleur concert de notre vie.
+Fais signe en premier. Tu as promis.
+Merci à tous. Pour un monde qui ne me voyait pas, vous avez été de très bonne compagnie.
+OK. Un grand souffle. Casquette en place. La maison.
+Chaud. Il fait chaud. Et ça sent le petit déjeuner.
+Le voilà ! Mais t’étais OÙ, toi ?
+Vous me voyez ? Vous me VOYEZ !
+Tu es parti arranger ta casquette dans un miroir. Tu as disparu dix minutes ! On a cherché partout.
+Dix minutes. D’accord. J’ai gagné une fête foraine, sauvé un lapin et joué de la guitare solo.
+Il est déshydraté. Donnez à boire à cet homme.
+Bonjour ! Qu’est-ce que je vous sers, monsieur ?
+Il m’a appelé monsieur. Il m’a REGARDÉ et il m’a appelé MONSIEUR.
+Un gin tonic ? Tu nous en parles depuis ce matin.
+Vous savez quoi ? Un grand verre d’eau, s’il vous plaît.
+Bon choix. La meilleure eau des deux mondes, la nôtre.
+… Des deux ?
+La dernière est pour le fantôme à la casquette rouge. Tu te reconnaîtras.
+C’est moi.
+Fin
+Petey est rentré à la maison. C’est encore l’heure dorée, personne ne veut partir, et pour une fois tout le monde le voit.
+quêtes sur {0},
+médaillons sur 12,
+trophées sur {0}
+Rejoindre la fête
+Écran-titre
+Petey: The Festival Between Worlds
+Avec
+« Miroir, miroir (Crie-le-moi) »
+Joué en direct dans deux mondes à la fois.
+L’aventure en chiffres
+{0} minutes dans le mauvais monde
+{0} sauts
+{0} pièces empochées
+{0} chutes, toutes volontaires
+{0} mauvais miroirs
+{0} records d’arcade
+1 gin tonic renversé
+0 gin tonic bu
+Présence
+Restez hydratés.
+dans son propre rôle, finalement
+qui avait tout vu venir
+en lapin avec un métier
+qui a servi un écho
+qui n’ont jamais arrêté de chercher
+dans son propre rôle, très fort
+guitare, jusqu’à sa disparition
+Un fantôme
+guitare solo
+Photos retrouvées
+Personne n’a jamais pu expliquer le flou.
+Petey qui s’incruste sur les photos des visiteurs
+Bronze
+Argent
+Or
+Médaille : {0}{1}
+, +{0} pièces
+{0} à {1}
+Nouveau record personnel !
+Pas encore joué
+En haut du tableau
+Une cocarde très rose
+« MEILLEURE MASCOTTE. » C’est écrit au crayon gras. Quelqu’un se l’est offerte à soi-même.
+Une boîte d’allumettes
+Encore tiède. Il en reste une.
+Un tout petit nœud
+Légèrement transparent. C’est le plus beau de quelqu’un.
+Un médiator
+Il y a des traces de dents. Rock’n’roll.
+Une poêle
+Avec un œuf dedans. En plastique. Sans doute la machine à pince.
+Bonjour, Casquette ! Tu n’as pas vu une cocarde ? Rose ! Brillante ! TRÈS méritée !
+Je la montrais à tout le monde dans l’allée foraine !
+J’éteins les lampes, mon gars. Toutes les deux cent six. J’irais plus vite si je trouvais mes allumettes.
+Il faut des allumettes pour éteindre des lampes ?
+Non, mais j’aime savoir où elles sont. Je les avais sur le carrousel.
+Oh ! Ne regarde pas, je ne suis pas prêt. J’ai perdu mon autre nœud. Celui du matin.
+Il s’est envolé devant la scène. Pendant le passage très bruyant.
+Chut. Moins fort, mon vieux. Ou pas. Je n’entends rien.
+J’ai perdu mon médiator porte-bonheur. Je l’avais au village gourmand, entre le burger quatre et le burger cinq.
+Bonjour ! Je fais le petit déjeuner pour tout le monde. Œufs, crêpes, la totale. Il me manque juste une poêle.
+Elle est où, ta poêle ?
+Je l’ai posée à côté des machines à pince. Il est possible que quelqu’un l’ait gagnée.
+Plus un seul bout de ticket
+On pourrait manger par terre, dans ce parc.
+Dans le sac
+Marche simplement dessus. Plus tu ranges, plus le soleil monte.
+Là, ça ressemble à un parc
+Et maintenant, les gens qui ont oublié des affaires.
+Et il y a une odeur de crêpes.
+Rangement
+{0} déchets
+C’est à toi ? Il y a écrit meilleure mascotte.
+MA COCARDE ! Je me la suis donnée après la parade ! Personne d’autre n’était réveillé !
+C’était la bonne décision.
+Tu sais, quand tu m’as trouvé, j’étais assis sur un nuage et je croyais que le parc m’avait oublié.
+Je ne le crois plus. Celle-là, je te l’offre.
+Des allumettes. Il en reste une.
+Ah ! C’est celle que je garde.
+Pour quoi ?
+Ce soir. La première lampe de la soirée. Il y en a toujours une, tu vois. C’est ça qui est bien, quand on les éteint.
+Tu l’allumeras, si tu es dans le coin. Moi, je tiendrai l’échelle.
+Un nœud. Du matin.
+Mon nœud ! Je n’ai jamais eu de matin où le porter.
+Le soleil me passe à travers, regarde. D’habitude je rentre avant ce moment-là. Je croyais que ça ferait mal.
+Et ça fait mal ?
+Ça chatouille. … bouh.
+Aah.
+C’était un « aah » très gentil. Merci.
+Un médiator. Mordu.
+MON PORTE-BONHEUR ! … aïe. Bonheur. Bonjour, Bonheur.
+C’est mon moment préféré, tu sais. Pas le bruit. Juste après, quand les oreilles sifflent et que personne ne veut partir en premier.
+J’ai toujours cru que le meilleur, c’était d’être sur scène.
+Nan. Ça, c’est juste le chemin pour arriver ici. Garde ta place dans le groupe, fantôme.
+Une poêle. L’œuf est en plastique.
+Ma POÊLE ! Qui l’a gagnée ?
+Personne. Je crois que la pince l’a lâchée.
+Elle lâche toujours. Bon ! Des crêpes pour… on est combien ?
+Tout le monde.
+Le plus beau des nombres.
+On se voit au petit déjeuner ! Je vais manger TOUTES les crêpes !
+Encore cent quatre-vingt-onze. Garde-moi un œuf, mon gars.
+Je flotte jusque-là dans une minute. Je suis en train d’avoir chaud.
+Petit déjeuner ? Il y a du café ? Il y a un seau de café ?
+C’est presque prêt ! Crie quand tout le monde est là.
+Rendre à {0}
+{0}. C’est à toi ?
+Pas à moi. C’est à {0}, non ?
+Petit déjeuner
+On le sent d’ici. Gus a installé une table au village gourmand.
+Va manger. Je viens aussi. Je veux voir à quoi ressemble un petit déjeuner à l’endroit.
+Bonjour, Petey.
+Tu es dehors ! Dans le vrai parc !
+La glace est mince quand le soleil se lève. Le temps d’un petit déjeuner, tout le monde peut être du même côté.
+Et après le petit déjeuner ?
+Après, ça redevient un miroir. Alors ne soyons pas en retard.
+IL EST PETIT DÉJEUNER PILE. J’AI TOUJOURS VOULU DIRE ÇA.
+JE CHUCHOTE. L’ÉQUIPE DORT.
+PERSONNE N’EST EN RETARD POUR RIEN. C’EST UNE SENSATION ÉTRANGE. J’AIME BIEN.
+J’AI COMPTÉ LES OISEAUX. ILS NE RESPECTENT AUCUNE MESURE.
+Tic. Le rideau est baissé, petite ombre.
+Tu peux me dire ce qui va se passer ensuite ?
+Je ne fais que demain. Et il est déjà là.
+Parler à Swift
+Il dort à poings fermés. C’est la seule chose qu’il fait lentement.
+BONJOUR. IL EST L’HEURE DE SE LEVER.
+Encore neuf minutes…
+TU AS DIT ÇA IL Y A NEUF MINUTES. ET NEUF MINUTES AVANT. J’AI DIT OUI LES DEUX FOIS.
+… Tu es devenu vraiment bon à ça.
+Où sont-ils tous ?
+CHEZ EUX. ILS ONT CHANTÉ JUSQU’AU PARKING. QUELQUES-UNS CHERCHENT ENCORE CE QU’ILS ONT OUBLIÉ.
+Ils ont oublié beaucoup de pop-corn.
+LE SOLEIL SE LÈVE. PUIS IL Y A LE PETIT DÉJEUNER. CE N’EST PAS MOI QUI FAIS LES RÈGLES. JE NE SUIS QUE L’HORLOGE.
+D’accord. Je vais chercher un sac.
+Personne pour l’instant
+Œufs, crêpes, jus d’orange ! Asseyez-vous où vous voulez ! Il n’y a pas de chaises !
+Je n’ai pas pris de petit déjeuner en compagnie depuis… oh. Un bon bout de temps.
+Ça me passe à travers. Mais c’est CHAUD.
+Café. Café, café. Bonjour, tout le monde. Café.
+J’en ai mangé neuf ! J’en ai mangé DIX !
+Mip !
+Petey, C’EST QUI, tous ces gens ?
+C’est un fantôme ? C’est une HORLOGE ?
+Ce sont ceux qui ne me voyaient pas.
+On s’est améliorés.
+LE SOLEIL EST LEVÉ. IL EST OFFICIELLEMENT DEMAIN.
+Elle épaissit. Je le sens dans mes oreilles.
+Ça ira, là-dedans ?
+J’ai une moitié de festival, un fantôme, un lapin et une horloge très polie. Et tu sais où est le miroir.
+Il est toujours demain quelque part. Pars le premier, cette fois.
+Petey ! Tu VIENS ?
+Oui ! Attendez-moi !
+Et ils rentrèrent tous chez eux, et dormirent jusqu’à l’heure de revenir.
+{0} déchets sur {1}. Cinq objets rendus. Un petit déjeuner.
+{0}{1} min au festival, {2} trophées, et personne n’a été oublié.
+Merci d’avoir joué.
+{0}Un cadeau : {1}. Il est dans ton sac, dans Tenues.
+Les lampes s’allument
+S’asseoir pour le petit déjeuner
+C’était si calme, ce matin. Je pourrais y retourner.
+Je pourrais m’asseoir une minute. On sait tous comment ça finit.
+Mes pieds sont allés dans une bonne dizaine de mondes, cette nuit. Je vais m’asseoir. Juste une minute.
+Juste une minute
+Exactement là où tu l’as laissé
+S’asseoir une minute
+Retourner à la nuit dernière
+Ton matin t’attendra
+{0}, {1}, {2}, {3} de jeu
+quête terminée
+{0} h {1} min
+Ça n’est pas rentré
+Ce navigateur n’a pas de place pour les deux aventures. Rien n’a changé.
+Très peu de place
+Ce navigateur n’a pas la place de garder aussi l’ancienne aventure. Si tu continues, elle disparaît pour de bon.
+Laisser comme ça
+Continuer
+Ce navigateur n’a pas voulu garder la sauvegarde. Rien n’a changé.
+Ma sauvegarde de Petey: The Festival Between Worlds. Dans le jeu, ouvre les Réglages, choisis « Utiliser un code de sauvegarde » et colle tout ce message :\n{0}
+Emporte Petey avec toi
+{0}. Tes photos restent sur cet appareil.{1}
+Ton code de sauvegarde
+Sur l’autre appareil : Réglages, puis « Utiliser un code de sauvegarde ».
+L’autre festival a son propre code.
+Copier le code
+Copié ! Colle-le dans un message pour toi-même.
+Colle le message ou le code de l’autre appareil.
+Colle un code de sauvegarde ici
+Une partie de ce code manque ou a changé. Copie-le encore, en entier.
+Ça, c’est un code de course. Swift l’escargot sait quoi en faire.
+Il n’y a pas de code de sauvegarde là-dedans. Ça commence par {0}.
+Ce navigateur ne laisse rien garder au jeu : la sauvegarde disparaîtrait dès que tu fermerais la page.
+C’est bien celle-ci ?
+{0} reste à l’abri, et tu peux passer de l’une à l’autre dans les Réglages.
+C’est une première aventure. Ton festival à l’envers
+C’est un festival à l’envers. Ta propre aventure
+Elle prend la place de l’aventure de cet appareil : {0}. Tu peux revenir en arrière dans les Réglages.
+Oui, l’utiliser
+Revenir en arrière ?
+Ça ramène l’aventure d’avant le code de sauvegarde : {0}. Celle que tu as maintenant est gardée à sa place.
+Revenir en arrière
+Les lanternes, mon gars !
+Wick : « Garde les cinq allumées ! »
+Saute de poteau en poteau. Chaque lanterne ne brûle que quelques secondes.
+Écoute !
+Mumble : « Boum boum bouh ! »
+Regarde les tambours s’allumer, puis saute dessus dans le même ordre.
+Smidge : « Mip ! Mip mip ! »
+Il saute de touche en touche. Marche sur chaque touche où il se pose, avant qu’il change d’avis.
+REBONDIS !
+Bop : « Elles sont trop HAUTES pour moi ! »
+Six étoiles, trois trampolines. Tu peux te diriger en l’air.
+Le dernier char est pour toi
+Va jusqu’à la grande étoile.
+Rattrapé !
+La foule te repasse jusqu’au char. Tu ne peux pas te faire mal ici.
+Un char réveillé
+Deux chars réveillés
+Trois chars réveillés
+Tout le groupe joue !
+Écoute : la chanson vient de grandir. Au suivant.
+Le dernier char garde une place pour quelqu’un.
+OUI ! Maintenant, une plus longue !
+Presque ! Écoute encore…
+Ouh. Pas loin ! Encore une fois…
+À toi !
+IL EST MINUIT.
+… PERSONNE NE RÂLE.
+Quarante ans que j’éclaire cet endroit, et je ne suis jamais resté jusqu’à la fin. Honte à moi.
+J’ai été FORT ! Et personne ne s’est enfui ! Ils ont couru VERS moi !
+Mip.
+Alors c’est ça que ça donne, de ton côté. C’est à l’endroit.
+J’ai passé toute la nuit à essayer de me faire regarder.
+C’est mieux comme ça. Tout le monde regarde du même côté.
+Bon. Voilà, c’est minuit, mon grand. Il va falloir éteindre, je suppose.
+UNE AUTRE CHANSON ! UNE AUTRE CHANSON ! UNE AUTRE CHANSON !
+J’AI RÉPÉTÉ POUR ÇA.
+ENCORE. UNE. CHANSON.
+Défiler encore
+Monter vers l’étoile
+Quitter la parade
+On ne peut pas encore faire la parade ! Le dernier char est pour TOI, et là-haut, personne ne te voit.
+J’y travaille.
+Travaille plus vite ! La la laaa !
+La la laaa !
+Neuf minutes, et on fait une PARADE ! Mais il nous manque un orchestre.
+Il nous faut un batteur. Un courageux. Il y aurait quelqu’un, au manoir hanté, qui aime faire BOUH ?
+Et quelqu’un de doué avec les lanternes, et un tout petit pianiste. Tu as essayé le lac ?
+Encore ? ENCORE ! Ils ne sont jamais rentrés, tu sais.
+Tout le monde remonte sur les chars ?
+En avant, marche !
+Ils sont tous là ! L’allumeur de lampes, le fantôme, le gros tout doux ET le petit ! Six chars ! SIX !
+Alors pourquoi ça n’avance pas ?
+Oh, ça avance. C’est juste silencieux. Ils sont tous devenus timides. Il faut que quelqu’un commence.
+Je n’ai jamais été timide de ma vie. J’étais invisible. C’est différent.
+Neuf minutes avant minuit ! Prêt ?
+Donne-moi une minute
+Minuit moins neuf
+Réveille l’orchestre
+Saute de char en char, jusqu’à l’avant. Si tu tombes, la foule te rattrape.
+Rejoindre la parade de minuit
+Parler à Thimble
+Tourne !
+Roulade !
+Fais le mort !
+Chante !
+Salto arrière !
+Cette ombre vient de… saluer ?
+Je n’ai RIEN vu.
+Il y a un truc dans cette barbe à papa.
+Mes baskets l’ont vu aussi.
+Bravo ! Encore !
+Tu as VU ça ?
+J’en voudrais neuf, s’il vous plaît.
+Donnez un lot à ce… truc !
+Une moufle gauche
+Le sandwich de quelqu’un
+Un tout petit trophée
+Un bout de ticket de 1987
+Une pièce de puzzle
+Une cuillère. Une belle
+La photo d’une oie
+La moitié d’un kazou
+Smidge a appris quelque chose
+Caresse-le et demande un tour : « {0} »
+Smidge sent quelque chose
+Suis-le. Il ne courra pas trop loin devant.
+Smidge a déterré quelque chose
+Trois pièces, un peu mâchouillées.
+Va chercher
+Tourne-toi du bon côté, puis touche AGIR pour lancer. Va-t’en quand tu en as assez. Lui, jamais.
+Tourne-toi du bon côté, puis appuie sur E pour lancer. Va-t’en quand tu en as assez. Lui, jamais.
+Ce n’est pas la balle. Il a rapporté la balle aussi, et deux pièces.
+Caresser Smidge
+Iip iip.
+Iiiiip ?
+… iip. Iip !
+Cherche !
+Fais un tour !
+Jouer à la balle
+Essayer un chapeau
+Bon Smidge
+Smidge a une piste
+{0} {1} encore par ici.
+chose se cache
+choses se cachent
+Plus rien ici
+Smidge a reniflé chaque recoin de cet endroit.
+Iip ? (On dirait qu’il pourrait apprendre un nouveau tour, si tu étais plus gentil avec lui.)
+Iip ! (Il les connaît tous.)
+Lancer la balle
+Mini-chapeaux de Smidge : {0} sur {1}
+Sans chapeau
+Juste les oreilles.
+Il le porte
+Touche pour le mettre
+Relax
+Coucou
+Paix
+Héros
+Saut étoile
+Hourra
+Danse
+Doigt pointé
+Pensif
+Bof
+Air guitar
+Chant
+Gorgée
+Assis
+Flottement
+Grand sourire
+Sourire
+Malicieux
+Ouh
+Oh !
+Cri
+Triste
+Grognon
+Impassible
+Naturel
+Doré
+Minuit
+Bonbon
+Noir
+BD
+Cassette
+Rêve
+Aucun
+Instantané
+Étoiles
+Pellicule
+Affiche
+Galerie
+Petey était là
+avec un invité spécial : PETEY
+ACCÈS À TOUTES LES ZONES
+Enregistré !
+Un instant, puis réessaie.
+Cette appli ne peut pas enregistrer de fichiers. Essaie une capture d’écran.
+Pour la partager, appuie longuement sur l’image ou fais une capture d’écran.
+Enregistrer la photo
+En prendre une autre
+Supprimer
+Pas de place pour l’appareil photo
+Smidge a déjà du mal à se porter lui-même.
+Atterris d’abord, prends la pose ensuite.
+Quitter le mode photo
+Tourner
+Centre
+Plein
+Pose
+Visage
+Filtre
+Cadre
+Gauche
+Droite
+Carré
+Cet appareil est de ton côté du miroir, alors il voit très bien Petey.
+Une course
+Un tour du festival, à fond
+Roule dès que tu peux. Sauter en sortant d’une roulade garde la vitesse.
+Au-dessus de l’allée foraine, de stand en stand
+Plonge par-dessus les grands trous. Entre les panneaux, saute de mur en mur.
+De la première île à la plus haute
+Les plateformes battent la mesure. Quitte le sol en même temps qu’elles.
+Du Perchoir du ciel, par-dessus tout le reste
+Garde le saut appuyé pour flotter. L’air chaud fait monter le ballon, et plonger va plus vite qu’attendre.
+Menu de la course
+Cerceau 0/{0}
+PARTEZ !
+Une course maison
+Petey est passé par chacun de ces cerceaux.
+Contre {0}
+Continuer
+Recommencer
+Abandonner
+C’est faisable, et tu es le premier à l’avoir fait. Envoie-la à quelqu’un pour voir.
+C’est faisable, mais trop long à envoyer. Sous les trois minutes, ça passe.
+Le même temps, au centième près. Swift vérifie sa montre.
+{0} secondes d’avance sur {1}. Renvoie ta course et vois ce qui se passe.
+{0} : {1} secondes de moins que toi.
+Il dit qu’il retenait ses coups. Pas la prochaine fois.
+Il ne va pas plus vite que ça. Personne ne va plus vite que ça.
+{0} a fini en {1}.
+Ex æquo !
+Tu as battu {0} !
+De justesse !
+{0} est arrivé en premier
+Tu l’as battu !
+Il est arrivé en premier
+Dont {0} secondes pour les cerceaux manqués.
+Réessayer
+Recourir
+Retour à Swift
+La renvoyer
+Envoyer à un ami
+Cerceau {0}/{1}
++3 s, manqué
+Plus un geste. Tu faisais du six mètres par seconde. Six virgule trois sur le plat.
+Je suis un escargot. Je regarde cet endroit depuis mardi. Évidemment que je te vois. Swift. Officiel de course.
+Un escargot. Qui s’appelle Swift. Comme « rapide ».
+Je détiens tous les records de ce festival. Il faut bien que quelqu’un les détienne. Tiens ça aussi.
+Un ballon. Rouge réglementaire. Saute, appuie encore en l’air, et ne le lâche pas. Il aime l’air chaud.
+Et je cours contre qui ?
+Lui. Il sort de mon miroir dès que quelqu’un regarde. Je regarde toujours. Pas de paupières.
+Je t’avais dit qu’on referait la course.
+Lui. Il sort de ce miroir dès que quelqu’un regarde. Je regarde toujours. Pas de paupières.
+Il a… ma casquette ? Enfin, presque ?
+Il ne m’a jamais dit son nom. Peut-être que personne ne le lui a demandé gentiment.
+Le ballon de Swift
+Saute, puis garde SAUTE appuyé en l’air pour flotter.
+Saute, puis garde Espace appuyé en l’air pour flotter.
+Roulade et plongeon
+ROULE au sol, PLONGE en l’air.
+Appuie sur R pour rouler, ou plonger en l’air.
+Saut mural
+Saute contre un mur, puis saute encore pour rebondir.
+Trouve d’abord Bop sur les îles des Nuages
+Seulement depuis le festival entre les mondes
+Monte d’abord au Perchoir du ciel
+Ton record {0}.
+Envoie ta course sous forme de code, ou affronte celle qu’on t’a envoyée
+Mets les cerceaux où tu veux
+Les quatre grands combats, l’un après l’autre, sur le même chrono
+Deviens d’abord ami avec {0}
+encore un des grands
+autres grands
+Les courses de Swift
+Quatre courses, quatre victoires. Je vais prévenir les autres escargots. Ça peut prendre un moment.
+Encore toi. Déjà. Je venais à peine de finir de cligner des yeux. C’était une blague. Je ne peux pas cligner des yeux.
+Il devient plus rapide. Toi aussi. Moi, je reste pareil. Ça s’appelle la constance.
+Quand tu veux. Je suis né prêt. Ça a pris un an.
+À vos marques. Prends ton temps. Moi, je le prends toujours.
+Pour de vrai, alors. Je les ai prévenus. Le Gloub a applaudi. Il a mis du temps à remonter.
+Quatre adversaires. Un chrono. Je serai là. Je suis toujours là. Partez.
+Tous les quatre. En une soirée. Je n’ai jamais vu personne finir quoi que ce soit en une soirée.
+J’ai droit à un trophée ?
+Tu as droit à ma traînée. La mienne est en bave. La tienne, je l’ai fait faire en étoiles.
+Au meilleur des neuf ?
+On se voit dans la glace.
+Traînée de comète
+Petey laisse des étoiles derrière lui quand il court.
+Nod-sur-la-Colline
+Bruine-le-Haut
+Objets Trouvés
+Merci de compter en silence
+Prévisions : mouillé
+Merci de ne plus demander
+… Rien. « Prochain train : en retard. » Bon, au moins, ils sont honnêtes.
+Ça venait d’EN HAUT.
+En voiture pour le train de nuit ! Tous autant que tu es.
+Vous me VOYEZ ?
+Je suis une chouette, mon petit. Les choses difficiles à voir dans le noir, c’est à peu près tout mon métier. Ottoline. Cheffe de train.
+Petey. Il va où ?
+Trois arrêts et retour, avant le matin. C’est l’horaire. Seulement, il n’est pas parti à l’heure depuis…
+… Ottoline ?
+Je suis RÉVEILLÉE. Je suis une chouette du matin, mon petit. C’est une maladie.
+Le problème, ce sont les feux. Ils sont tous rouges, à chaque arrêt, et je ne peux pas passer devant un feu rouge. J’ai déjà du mal à passer devant un canapé.
+Il faut donc que quelqu’un descende et les mette au vert.
+Quelqu’un avec une casquette. C’est le chemin de fer. Les casquettes, ça compte.
+J’ai une TELLE casquette.
+Il attend à ce quai quand tu veux. Parle à Ottoline pour monter.
+Sonner la cloche du quai
+J’ai fait une sieste chez Nod la nuit dernière. Une entière. Je suis presque une chouette neuve.
+C’est Nick qui sonne la cloche, maintenant. Et qui siffle. Et qui annonce les arrêts. J’en ai peut-être trop fait.
+On était à l’heure hier. Personne ne savait quoi faire. On est restés là, à être à l’heure.
+Prendre le train de nuit
+Monter dans le train de nuit
+Trois feux verts ! Il ne reste que le retour, mon petit. Accroche-toi bien.
+Premier arrêt, Nod-sur-la-Colline. Très, très calme. Moi, je n’ose pas descendre.
+Prochain arrêt, Bruine-le-Haut. Tu as un parapluie ? Ça ne servira à rien.
+Dernier arrêt, Objets Trouvés. Si tu as déjà perdu quelque chose, n’en parle pas.
+En voiture
+Courir sur les toits
+Parler à Nick
+Tout le monde fait coucou dans le train, maintenant. TOUT LE MONDE. J’ai dû apprendre à faire coucou des deux ailes.
+J’ai rendu onze cuillères hier. Elles ne m’ont même pas manqué. Il y en a deux qui me manquent.
+C’est une ÉTOILE sur ta casquette ? Non. Non, je suis un professionnel, maintenant.
+La meilleure place du train. Je n’y monte pas souvent. On a tendance à s’assoupir, puis on a tendance à se réveiller dans un champ.
+On VOLE. Le train vole !
+Il a du retard, mon petit. C’est différent. De l’extérieur, ça se ressemble.
+Ottoline ? C’est qui, sur le dernier wagon ?
+Hm ? Il n’y a personne, mon petit. Il n’y a jamais personne.
+… C’est drôle. D’habitude, c’est moi, ça.
+Bientôt le terminus. Tout ce que les gens ont perdu, au même endroit. Des parapluies. Des clés. Ma jeunesse.
+J’ai perdu mes amis dans la foule, au bout de dix minutes. Et puis j’ai perdu tous les autres.
+Et pourtant te voilà, avec un billet et une casquette. J’appelle ça égaré, mon petit, pas perdu.
+… Égaré. J’aime bien.
+Feu vert !
+Retour au train. Ottoline est presque réveillée.
+C’était le dernier. Retour au train !
+Monter dans le train
+Parler à Ottoline
+Le train t’attend.
+Rester un peu
+Trois feux verts. Je n’ai jamais vu trois feux verts. À la maison, mon petit ?
+Un vert ! J’avais oublié que ça existait en vert. Tout le monde à bord ?
+Vers le prochain arrêt
+À la maison, s’il vous plaît
+Chut. Si j’écoute trop longtemps cet endroit, je pique du nez. C’est le levier près du feu, mais c’est Nod qui dit quand.
+Le feu marche à l’eau, mon petit. Il y a une grenouille qui doit savoir. Il y a toujours une grenouille.
+Le feu est dur. Il faut deux mains. Demande donc à la moufle.
+Ou bien ça suffit pour cette nuit ?
+Je reste
+Quai du train de nuit
+Attention à la fermeture des portes
+Un… deux… c’est une casquette ? Ça compte, les casquettes ?
+Je ne crois pas. Bonjour ! Vous comptez quoi ?
+Des moutons. On les compte, et on s’endort. C’est comme ça que ça marche. Seulement, ils ne tiennent pas en place, tu vois. Alors je n’arrive jamais à la fin.
+Ça fait longtemps ?
+On est en quelle année ?
+… Je vais chercher les moutons.
+Arrive par-derrière et ils trottineront devant toi. Tous sauf la Numéro Cinq. La Numéro Cinq a ses idées à elle.
+Cinq moutons
+Approche un mouton par-derrière et il trottine devant toi. Amène les cinq dans l’enclos.
+{0} dans l’enclos. Ne me dis pas le chiffre ! … Trop tard.
+La violette, c’est la Numéro Cinq. Elle ne fuit pas les gens. Elle fuit l’idée.
+Je n’ai pas dormi depuis quarante ans. Je suis devenu très bon en puzzles.
+Parler au berger
+Ils ne bougent plus. Oh là là. Ils ne bougent plus ! Bon. Vite. Un…
+… deux…
+… trois…
+… fff…
+… Il n’est arrivé qu’à trois et demi.
+Je sais. Cinq. Moi, je t’aurais comptée.
+Chut
+Nod dort. Tire le levier à côté du feu. Tout doucement.
+Tirer le levier
+Regarder le levier
+Il y a une étiquette dessus. « SEULEMENT QUAND LE BERGER DORT. » Le bruit réveillerait toute la colline.
+(Bonne nuit, tout le monde.)
+{0} dans l’enclos
+Un
+Deux
+Trois
+Quatre
+Il commence à cligner des yeux.
+Aucun doute, un bâillement.
+Il s’accroche à son bâton, maintenant.
+Encore un. Il n’ose presque plus regarder.
+Parler au chef de gare
+Tu entends ? C’est la pluie du mardi. Elle chante un peu faux, mais elle fait de son mieux.
+Les gens se sont mis à ouvrir leurs fenêtres. EXPRÈS.
+Nom ? Motif de la visite ? Pointure ? … Oh, laisse tomber. Personne ne reste jamais.
+Pourquoi ?
+Ils disent que c’est mouillé. C’EST mouillé. Mais avant, c’était mouillé EN MUSIQUE. La pluie descendait par les gouttières jusque dans l’orgue, et toute la ville fredonnait.
+Qu’est-ce qui s’est passé ?
+Quelqu’un a rangé les tuyaux. Ils sont très jolis, maintenant. Bien droits. Ils ne vont nulle part.
+Alors on va les déranger.
+L’orgue à pluie
+Monte sur une dalle et tourne-la. Mène l’eau du réservoir jusqu’à l’orgue.
+Bleu, ça veut dire mouillé. Mouillé, c’est BIEN. Je vais en faire un panneau.
+Suis-la depuis le réservoir. Là où le bleu s’arrête, c’est la dalle à problème.
+Deux des dalles sont là pour décorer, entre nous. Dans les coins, au fond.
+Tourner le tuyau
+C’est ÇA ! C’est celle de la gouttière ! Je ne l’avais pas entendue depuis que j’étais têtard !
+Mais il pleut toujours.
+Évidemment qu’il pleut toujours. La pluie, c’est la BATTERIE.
+J’ai cru toute la nuit que quelque chose clochait avec le temps.
+Le temps va très bien. Il cherche juste quelqu’un avec qui jouer.
+Parler aux moufles
+Parler à la moufle
+On fait chacune son tour, maintenant. Le lundi, c’est moi la droite.
+Et le mardi, on est toutes les deux la gauche. C’est le chaos.
+Tu n’aurais pas vu une moufle ? Rouge, une étoile devant, qui croit tout savoir ?
+Comme toi, mais dans l’autre sens ?
+Elle n’est PAS dans l’autre sens. C’est moi qui suis dans l’autre sens. C’est pour ça qu’on s’est fâchées.
+Vous vous êtes fâchées pour savoir laquelle est la gauche ?
+Et maintenant c’est moi. La gauche. Et toute seule. Elle s’est enfermée dans une des valises, et elle ne veut pas dire laquelle.
+C’est écrit « objets trouvés », pourtant.
+Neuf valises
+Ouvre-en deux à la fois. Si les contenus vont ensemble, elles restent ouvertes.
+Tout va par paires, ici. Même les théières. J’ai vérifié.
+Elle boude dans le noir. Elle sera dans la dernière que tu ouvriras. Comme toujours.
+C’est la mamie de quelqu’un qui nous a tricotées. Elle serait tellement fâchée contre nous.
+« Il n’y a personne ici ! »
+« Ceci est une valise. Les valises ne parlent pas. »
+« VA-T’EN. »
+Une paire !
+Deux paires
+Trois paires
+Quatre paires
+Quelqu’un va être tellement content.
+Tu as un don.
+Plus qu’une.
+Il ne reste qu’une valise. Elle fait beaucoup d’efforts pour avoir l’air vide.
+Ouvrir la valise
+Bon. BON. Tu m’as trouvée. J’allais sortir de toute façon.
+Il y a une moufle, là-bas, qui dit que c’est toi qui avais raison.
+… Elle a dit ça ?
+Elle a dit qu’elle avait été un peu gauche.
+Elle a dit qu’elle était GAUCHE ?
+Elle regrette beaucoup. Je crois que vous regrettez toutes les deux.
+Tu peux être la gauche. Si tu veux. Ça m’est égal.
+Je ne veux pas être la gauche. Je veux être l’AUTRE.
+… Moi aussi.
+Bon. Il y a un feu, là-bas, qui a besoin de deux mains.
+On est une paire !
+On EST une paire !
+Wagon {0} sur {1}
+Oh ! Tu me suis ! Personne ne me suit jamais !
+Attention aux colis !
+Ça pétille ! Ne fais rien tomber dedans !
+Les tuyaux sont tièdes. Puis non. Puis ils sont TRÈS chauds.
+Ça, c’est que du verre. Ne traîne pas !
+Attention au bras ! Il ne m’a jamais aimé.
+Ça sent bon !
+On est presque à l’avant ! Après l’avant, il n’y a plus rien !
+Sur les toits !
+Le vent t’aide : touche SAUTE deux fois pour les plus hauts. Quand du linge arrive, touche ROULE pour passer dessous.
+Le vent t’aide : saute deux fois pour les plus hauts. Quand du linge arrive sur toi, passe dessous en roulant.
+Trois verts en une nuit. On sera rentrés avant le laitier. Il me suffit de siffler, et il ralentira tout seul.
+Et si vous ne sifflez pas ?
+Alors il refait un tour, mon petit. Il n’écoute que le sifflet. C’est pour ça que je le garde juste là, sur ce…
+Ha ! Ça brille !
+Mon SIFFLET !
+Il faudra m’attraper ! Tu vas le faire, hein ? Tu viens, c’est sûr ?
+Sans lui, pas de freins, mon petit. Et moi, je ne fais pas les toits. Je fais les canapés.
+Moi, je fais les toits.
+Rattrapé
+Le train a un crochet pour les gens qui tombent. Il sert plus souvent qu’on ne croit.
+(Le pantalon de quelqu’un.)
+(Une chaussette. Humide.)
+(Mmf.)
+Du linge ! Roule !
+Je te tiens. C’est l’avant du train. Il n’y a plus de train.
+Tu es VENU ! Jusqu’au bout ! Par-dessus les colis et tout !
+Tu as volé un sifflet.
+Oui, hein ? Je l’ai volé la nuit dernière aussi. Personne n’a remarqué. Je l’ai rendu.
+… Pourquoi ?
+Je me pose sur la barrière chez Nod, le train passe, et je fais coucou. Toutes les nuits. Depuis deux ans. Tu sais combien de gens répondent à une pie ?
+Aucun ?
+Ils comptent leurs cuillères.
+J’ai crié « bonjour » à quatre mille personnes cette nuit. Je connais ça.
+Tu t’appelles comment ?
+Nick. C’est pour Nicolas. En anglais, ça veut dire « chiper ». Ce n’est PAS une blague.
+Nick, je suis dans un train sans freins. Il me faut quelqu’un capable de souffler dans ce sifflet à chaque arrêt, fort, à l’heure, toute la nuit. Et tout le monde sur le quai lèvera la tête.
+… Tout le monde ?
+C’est un SIFFLET.
+Tu es rapide ! Encore ? On recommence ?
+Je t’aurais attendu. J’attends toujours.
+Je suis allé lentement exprès. Sur deux d’entre eux.
+Trois arrêts, et rentrés avant le matin. On est À L’HEURE. J’avais oublié ce que ça fait. C’est surtout de la paperasse.
+J’ai sifflé quatre fois. Il n’y avait que trois arrêts. Il y en avait un pour moi.
+Tu es embauché, mon petit. J’ai envie d’une sieste depuis 1974.
+Et tout le monde, chez Nod ?
+Endormis. J’ai sifflé tout bas. J’ai quand même fait coucou.
+Il y a une casquette de rechange. C’est le chemin de fer. Les casquettes, ça compte.
+La course sur les toits
+Tu l’as fait en {0}. Reprends le train pour faire mieux.
+Oh là, oh là, oh là
+Service express
+Le crochet t’a rattrapé {0}.
+{0} fois
+Dix wagons, et tu n’as jamais touché le crochet.
+Encore
+C’est dans ton sac, dans Tenues.
+Record : {0}
+{0} – {1}. Écoute-le sur le juke-box dans ton sac.
+Juke-box : {0} disques sur {1}{2}
+. Touches-en un pour l’écouter partout dans le parc.
+Retour à la musique du festival
+Disque manquant
+La miette d’or
+C’est… une miette ? Une miette d’OR ?
+Tu es allé jusque là-bas pour une miette. Je n’ai jamais été aussi fier.
+Il y retourne juste pour le goûter.
+Le plus petit grelot
+Un grelot ! Il est si petit. Est-ce qu’il —
+Oui. Oh que oui.
+Il fredonne l’air tout le reste de la soirée.
+Le jeton porte-bonheur
+Tu es allé dans la MACHINE ?
+Alors C’EST POUR ÇA que Casse-briques fait ce bruit.
+Nouveau record. Sans doute.
+Tu es Smidge, maintenant
+Il est très léger : touche encore SAUTE en l’air pour sauter deux fois.
+Il est très léger : appuie encore en l’air pour sauter deux fois.
+Envoyer Smidge{0}
+Regarder la toute petite porte
+Une porte. Pour… qui ? Une souris très organisée ?
+J’arrive à passer un bras. Enfin. Une main.
+Il me faut quelqu’un de BEAUCOUP plus petit que moi.
+C’est une porte. Elle m’arrive à peu près au genou.
+Tu veux aller là-dedans ? Tout seul ?
+D’accord. Je reste juste ici. Rapporte-moi quelque chose.
+Vas-y, Smidge
+De retour dehors
+Smidge l’a trouvé en {0}. Reviens pour faire mieux.
+Nouveau record : {0}
+{0}. Record : {1}
+Smidge a vu une porte
+Elle est à peu près à sa taille. Pour le reste, elle n’a aucun sens.
+La tête qui tourne
+La grande roue en entier
+Toute la roue. Même la partie qui fait peur.
+J’adorerais une photo de la grande roue. TOUTE la roue, jusqu’en haut. Mais je ne peux pas lever les yeux. Ça tangue.
+Tu pourrais prendre la grande roue en photo pour moi ? En ENTIER, jusqu’en haut. Si je lève les yeux, ça tangue.
+Qu’est-ce qu’elle est haute ! Et moi je suis par terre ! Parfait !
+Regarde-moi ça ! J’ai la nausée ! Merci !
+Quelqu’un qui aime les gens
+Petey et cinq inconnus
+Personne ici ne se connaît. Belle affluence.
+Tu sais ce que personne ne prend jamais ? Une photo de… gens. Cinq, n’importe lesquels. Avec quelqu’un devant qui fait coucou.
+Je collectionne les photos d’inconnus. C’est bizarre ? Cinq personnes sur la même photo, et toi devant qui fais coucou !
+Cinq inconnus et un coucou. Ça, ça va sur le frigo.
+Cinq ! Et toi ! Je ne saurai jamais leurs noms. Merveilleux.
+Fan d’escargots
+Deux héros
+L’un des deux est ce qu’il y a de plus rapide au festival.
+Il paraît qu’il y a un ESCARGOT ici avec un CHRONOMÈTRE. Je donnerais n’importe quoi pour une photo. L’air héroïque. À côté de quelqu’un d’héroïque.
+Tu as rencontré l’escargot ? Avec le chronomètre ? Une photo avec lui, s’il te plaît ! Et prends la pose du héros, ça lui plaira.
+Il est magnifique. Regardez sa petite montre.
+Deux héros ! Je vais faire imprimer ça sur un coussin.
+Se méfie des voyantes
+Un mystère avec Madame Vesper
+Elle savait que cette photo serait prise. Elle avait mis ses belles boucles d’oreilles.
+Cette voyante. Je ne lui fais pas confiance. Si j’avais une photo d’elle à côté de quelqu’un qui RÉFLÉCHIT, je pourrais l’étudier.
+Ramène-moi une photo avec Madame Vesper, tu veux bien ? Et prends l’air de réfléchir. Elle déteste ça.
+Elle me regarde droit dans les yeux. Comment elle fait pour me regarder droit dans les yeux ?
+Aha ! … Non, je ne trouve rien. Belle photo, quand même.
+Guitariste d’air guitar
+Le cinquième membre
+À l’air guitar : Petey.
+La scène, les lumières… et devant, quelqu’un qui fait de l’AIR GUITAR. Voilà la photo. Voilà la pochette de l’album.
+Fais-moi une pochette d’album : la scène derrière toi, et toi à l’AIR guitar. Les vraies guitares, c’est tricher.
+On l’ENTEND. On ne l’entend pas, mais on l’entend.
+Personne n’a jamais aussi bien joué dans le vide.
+Chasse les fantômes, sans se fâcher
+Pas impressionné par une Grisaille
+Une preuve. De quelque chose. Derrière quelqu’un d’autre.
+Je chasse les fantômes. Des petits violets. Mon seul souhait, c’est une photo de quelqu’un à côté d’un de ces machins, l’air absolument pas impressionné.
+Je chasse les fantômes, des petits violets. Tu n’en trouveras pas de CE côté. Mais une photo à côté de l’un d’eux, l’air blasé ? Le rêve.
+VIOLETTE ! Je le SAVAIS ! Et regarde cette tête !
+Il est réel ! Et tu t’ennuies TELLEMENT ! C’est l’œuvre de ma vie !
+Trop petit pour le manège
+La Comète, avec cris
+Il n’est pas sur le manège. Il est juste comme ça.
+Je suis trop petit pour la Comète. D’UN centimètre. Si j’avais une photo des rails avec quelqu’un qui fait « oh ! », je pourrais faire semblant.
+Il me manque un centimètre pour la Comète ! Prends une photo avec les rails derrière toi, et fais « oh ! ». Je dirai à tout le monde que c’est moi.
+C’est moi, ça. Je ressemble à ça. Sans doute.
+WAOUH ! Je sens le vent ! Le meilleur tour du monde !
+Aime les petites choses
+Un portrait instantané de Smidge
+Taille réelle.
+Je vois tout le temps un truc minuscule et violet avec un CHAPEAU. J’adorerais une photo instantanée, avec le bord blanc et tout.
+C’est ton petit ami, là ? Avec le CHAPEAU ? Oh, s’il te plaît, une photo instantanée de lui. Avec le bord blanc !
+Les OREILLES. Le CHAPEAU. Il faut que je m’assoie.
+Il regarde l’objectif ! Il est fait pour ça !
+La tête dans les nuages
+Un saut étoile au-dessus des nuages
+Il est redescendu. Au bout d’un moment.
+J’ai rêvé d’îles dans les nuages, avec quelqu’un qui faisait un saut étoile sur l’une d’elles. J’aimerais avoir une photo de ce rêve.
+C’est vrai qu’il y a des îles AU-DESSUS des nuages ? Fais-moi un saut étoile là-haut. Pour la photo. Et fais attention, s’il te plaît.
+C’est ça. C’est le rêve. Qui est allé dans ma tête ?
+Tu y ÉTAIS ! C’est VRAI ! Je retourne me coucher !
+Études d’architecture
+Une affiche du palais
+Prochainement : un bâtiment.
+Ce palais des miroirs derrière la scène. Il lui faudrait une affiche. Avec un grand cadre et tous les noms en bas.
+Tu peux passer par-derrière, toi, non ? Fais-moi une AFFICHE du palais des Miroirs. C’est pour l’école.
+Regarde ces tours ! Vingt sur vingt !
+Mon prof ne me croira jamais. Ni mon devoir.
+Romantique, en pause
+La paix au Puits de lune
+Trois lunes sont entrées. Une fontaine est sortie.
+Il paraît qu’il y a un jardin secret avec une fontaine au clair de lune. Je me contenterais d’une photo. Quelque chose de paisible.
+On m’a dit qu’il y avait une fontaine dans un jardin caché. C’est paisible ? Prends-en une qui ait l’air paisible !
+Oh, c’est ravissant. Je l’entends presque.
+La paix ET le calme. J’ai trouvé mon fond d’écran.
+Quelqu’un qui aime les oiseaux
+Deux oiseaux rares
+Celui de gauche a des pédales.
+J’ai vu tous les oiseaux sauf un : le cygne blanc du lac de Nuit. Une photo suffirait. À côté de quelqu’un qui a l’air très content de lui.
+Tous les oiseaux du livre, sauf un ! Le cygne blanc du lac de Nuit. Prends une photo, et prends un air satisfait. Moi, je le ferais.
+Le cygne blanc ! … Ce sont des pédales ?
+Le voilà ! La collection est complète ! Pourquoi il a des SIÈGES ?
+Coucou
+Pose du héros
+Pose du penseur
+Signe de paix
+Tête impassible
+Bouche bée
+Cadre instantané
+Cadre affiche
+La roue, jusqu’en haut
+Cinq visiteurs
+La scène
+Une Grisaille
+Les rails
+Des nuages tout autour
+Le palais
+La fontaine
+({0} pour l’instant)
+{0} : plus près
+Pour l’album : {0}
+{0} la trouvera dans une poche. +6 pièces
+Un cadeau de douze inconnus. Il y a aussi un cadre doré pour tes photos.
+Une photo, une !
+J’ai un appareil photo. J’ai tellement de temps.
+Sur la photo : {0}. Le mode photo, c’est l’appareil en haut.
+L’album du festival : {0} photos sur {1}
+La photo est sur l’appareil avec lequel tu l’as prise
+Le repère indique celle-ci
+Touche pour y mettre le repère
+Une page vide
+Cherche quelqu’un avec un appareil photo au-dessus de la tête.
+Personne n’y a encore pensé.
+Tout le monde sur le kiosque
+Tout le monde, au même endroit, sur la même photo.
+Tu rêves de boîtes de conserve. Elles gagnent.
+Tu rêves d’un bar où tout le monde connaît ton nom. On ne voit juste pas ta tête.
+Tu rêves en quatre couleurs. L’une d’elles fait bip.
+Tu rêves que le carrousel te porte comme chapeau.
+Tu rêves qu’un escargot te double. Il fait coucou. Ça prend un moment.
+Tu rêves d’une plateforme tout en haut, et de quelqu’un qui murmure dessus.
+Tu rêves qu’un fantôme rêve de toi.
+Tu rêves d’un burger si haut qu’il lui faut un feu rouge au sommet.
+Tu rêves que tu es sur la Comète. Tu te réveilles les mains en l’air.
+Tu rêves d’un lapin sur un nuage, qui ne tient rien du tout.
+Tu rêves d’un air. Au réveil, il a disparu. Il est écrit sur ta main.
+Tu rêves d’une guitare qui fredonne toute seule derrière une porte fermée.
+Tu rêves de quatre personnes sur une scène, qui regardent la place où irait une cinquième.
+Tu rêves de rien. C’est un très grand rien, et il porte un casque.
+Tu rêves d’un tic-tac. Tu te réveilles. Le tic-tac continue. Il vient de sous la scène.
+Tu rêves que tous les gens que tu connais sont en rang et attendent que tu passes le premier.
+Tu rêves que le soleil se lève. Ça a l’air bien.
+Tu rêves d’un lac noir avec tout un festival qui brille sous l’eau.
+Tu rêves de trois voix qui te disent lequel est honnête.
+Tu rêves d’un palais avec ta tête sur tous les murs.
+Tu rêves de toi. Il a l’air seul.
+Tu rêves d’une porte. Tu sais déjà laquelle.
+Tu rêves de la même nuit, vue de l’autre côté.
+Tu rêves d’un kiosque sur un lac, et d’une chaise vide à ton nom.
+Tu rêves de crêpes.
+Tu rêves que tu es dans une tente, en train de rêver.
+Tu rêves que tu as perdu ta casquette. Tu vérifies. Elle est là.
+Tu rêves que toutes les lumières s’allument en même temps.
+Tu ne rêves pas du tout. C’est très agréable.
+Changer les photos
+Regarder les photos
+Il y a un flou sur celle-là. C’est moi. C’est mon bon profil.
+Je devrais en prendre plus. Tout le monde a l’air si surpris.
+C’était une belle nuit. Elle l’est toujours.
+Une ficelle vide et plein de pinces. Je devrais prendre des photos. C’est le bouton appareil photo, tout en haut.
+Regarder : {0}
+Poser quelque chose ici
+C’est très bien là
+L’échanger contre autre chose
+!etnet at neib emia’J
+Refaire la déco
+La tente de Petey
+Souvenirs
+Tente
+{0} souvenirs sur {1}. Choisis-en un pour cette place.
+Laisser vide
+Un peu d’espace, c’est bien aussi.
+Il est ici en ce moment
+Il est ailleurs. Ils échangeront leurs places.
+Dans ton sac
+Toile
+Tapis
+Lumières
+Dans la tente
+À toi. Touche pour le mettre
+Je suis si fatigué que je pourrais dormir debout. D’ailleurs, je crois que je dormais.
+Ce lit me regarde.
+Juste une minute
+Dormir, et laisser Smidge continuer
+Dormir, et laisser Smidge aux commandes
+Encore neuf minutes.
+Je repose juste mes yeux. Et mes jambes. Et la casquette.
+Réveillez-moi si quelque chose explose.
+Juste une minute. La nuit a été très longue.
+Les neuf plus belles minutes de ma vie.
+Bon. On en était où ?
+Je me sens comme un nouveau Petey. Même casquette.
+J’ai ronflé ? … Smidge fait semblant que non.
+Mettre un disque
+Le camping
+Fermé. Sauf pour toi.
+Sortir
+Personne ne l’avait réservée
+Entrer dans ta tente
+Ouvrir la tente
+Regarder la tente
+« Camping fermé. » Et pourtant : une tente, la lumière allumée, personne dedans. Je connais ça.
+Bonjour ? C’est à quelqu’un ?
+… Il y a une étiquette. « RÉSERVÉ À PERSONNE. »
+C’est MOI, ça !
+Un endroit rien qu’à toi
+Approche-toi d’une étagère pour y poser quelque chose. Plus tu en fais dehors, plus tu as de choses à garder.
+Il te faudra un endroit où mettre tous ces lots. Il y a une tente, juste après l’entrée, que personne n’a réservée.
+Il te faudra un endroit où mettre tous ces lots, petite ombre. Il y a une tente, juste après l’entrée, réservée à personne. Je crois que c’est toi.
+CASQUETTE ! Tu as une MAISON ! Avec une POINTE dessus !
+Essuie-toi les pattes.
+Moi, je n’ai pas de maison. J’ai un placard avec mon nom dessus. C’est un très bon placard.
+Passe quand tu veux, Bop.
+Je vais dire à tout le monde qu’il y a une pointe dessus !
+Bonsoir. On m’a dit qu’il y avait un petit gars qui vivait dans le camping fermé.
+C’est un problème ?
+C’en est un s’il n’a pas mangé. Tiens. C’est de la soupe. Ne demande pas à quoi, je suis barman.
+Le bol avant mardi.
+J’ai frappé. Ma main est passée à travers.
+Tu peux entrer par le mur. Ça ne me dérange pas.
+C’est ce que j’ai fait. Maintenant, je suis poli après coup.
+C’est douillet. Si un jour je prends ma retraite de fantôme, je veux hanter un endroit comme ça.
+Bouh. Ça veut dire bonne nuit.
+Ne te lève pas. Je viens juste pour tes lumières.
+Qu’est-ce qu’elles ont ?
+Rien du tout. J’aime bien en regarder que je n’ai pas eu à allumer moi-même.
+Laisses-en une allumée, mon gars. Il y a toujours quelqu’un qui rentre à pied.
+Je me suis mis en route juste après ton emménagement.
+Il y a des heures.
+C’était une belle promenade. J’ai pensé à l’arrivée pendant tout le trajet, puis je suis arrivé, et il y avait un tapis.
+Je connais la sortie. Ne m’attends pas debout.
+ATTENTION À LA MARCHE
+tic… tic… tic…
+(quelqu’un bâille, tout en bas)
+tic… … … tic ?
+Tout le monde est réveillé
+Minuit moins cinq, comme d’habitude
+Descendre par la trappe
+Remonter
+Il y a toute une horloge, là-dessous. Le festival est posé sur une HORLOGE.
+Bonjour ? Tu dors ? … Tu as une clé dans le dos. Tu savais que tu as une clé dans le dos ?
+— et VOILÀ pourquoi il ne faut jamais, jamais huiler un trombone. … J’ai dormi combien de temps ?
+Je ne sais pas. Il est quelle heure, à ton avis ?
+Minuit moins cinq.
+Et avant de piquer du nez ?
+Minuit moins cinq. Il est minuit moins cinq depuis que je suis petite. C’est du boulot. Ça nous coûte un bras.
+Attends. Tu me vois ?
+Bien sûr que je te vois. On est l’équipe de nuit, mon grand. On garde toutes les lumières allumées, et NOUS non plus, personne ne nous a jamais vus.
+… Oh.
+C’est Couvre-Feu, tu vois. Un grand costaud, là-haut. Un réveil. Il veut minuit, à l’heure pile, extinction des feux, tout le monde au lit. Alors chaque minute qu’il avance, nous, on la recule.
+Seulement voilà, on est à plat, tous les quatre. Et les trois grands ressorts aussi. Si personne ne les remonte, il va sonner.
+Je sais tourner une clé. Je viens de le faire. J’ai été brillant.
+Un au bout des courroies, un au-dessus de la grande roue, un après le pendule. Donne du courant à l’ascenseur, et quelqu’un pourra monter lui dire deux mots.
+Quelqu’un.
+Tu as la casquette qu’il faut.
+Trois grands ressorts
+Les courroies à gauche, la roue à droite, le pendule tout droit. Dans l’ordre que tu veux.
+J’ai fermé les yeux UNE seconde. Il a sonné ? Il a sonné minuit ? On est demain ?
+Il est minuit moins cinq.
+Oh, ouf. Je suis Bobbin. Je m’inquiète pour les courroies. Il faut bien que quelqu’un le fasse.
+Je ne dormais PAS. J’écoutais la roue les yeux fermés. Pour… la qualité.
+Tu ronflais.
+Spindle. La meilleure oreille du sous-sol. Ce n’était pas un ronflement, c’était un si bémol.
+… la la LAAA. Oh ! Un public !
+Tu chantais en dormant ?
+Je chante pour le pendule, pour qu’il ne se sente pas seul. Je suis Thimble. Il aime les valses.
+Il y a du courant pour une nacelle, maintenant. Elle te ramènera tout droit au milieu.
+Une nacelle, ça descend ! Attention à la grande roue.
+Encore deux ? Alors les trois nacelles marcheront. Elles sonnent très bien ensemble.
+L’ascenseur a du courant
+Il monte depuis le milieu de la grande roue.
+Remonter le grand ressort
+Le meilleur service depuis des années. Rien ne s’est décroché.
+Tu as vu les lumières, de là-haut ? Elles sont belles ? On ne peut jamais regarder.
+J’ai fait une pause thé. Ma première. Je ne savais pas quoi faire de mes mains.
+Les courroies vont bien. Les courroies vont bien ! J’ai vérifié neuf fois.
+Si une presse te tombe dessus, ça n’a rien de personnel.
+Tu entends ? Cette roue tourne en mi majeur. Elle était en mi mineur toute la semaine.
+J’entends ta casquette, tu sais. C’est une casquette bruyante.
+Le pendule te dit bonjour. Il le dit dans les deux sens.
+La la laaa. Celle-là, c’est pour toi. Elle parle d’une casquette.
+Et {0} ! Je le sens dans mes orteils. Continue, mon grand.
+Les courroies à gauche, la roue à droite, le pendule tout droit. Et ne regarde pas en bas. C’est encore de l’horloge.
+Tous les trois ! L’ascenseur est au milieu de la grande roue. Sois gentil avec lui. Il n’a jamais eu qu’un seul travail.
+Rendre visite à Couvre-Feu
+Monter en ascenseur
+L’ascenseur n’a pas de courant ({0} ressorts sur 3)
+Rien. Même pas un bourdonnement. Il faut les trois ressorts.
+Il a bourdonné ! Un tout petit peu.
+Encore un ressort et ça partira. Je le sens.
+Marche sur le chiffre allumé. Saute par-dessus l’aiguille
+Deux à la fois, maintenant, et il fait sonner ses cloches
+Dernière ! Les deux aiguilles à la fois
+Il change d’avis, maintenant. Regarde dans quel sens elles tournent
+DONG !
+C’était minuit. L’équipe le ramène en arrière, mais de justesse.
+Il est tout à fait remonté ! Tourne la clé derrière lui
+Encore {0} !
+Écoute… il a arrêté de faire tic-tac
+Tourner la clé
+Descendre en ascenseur
+Chiffres restants : {0}
+Excusez-moi. Bonjour. Grand fan de vos… chiffres.
+IL EST MINUIT MOINS CINQ.
+Il est minuit moins cinq depuis le début de la nuit.
+IL DEVRAIT ÊTRE MINUIT. IL DEVRAIT ÊTRE MINUIT DEPUIS DES HEURES. LUMIÈRES ÉTEINTES. MUSIQUE COUPÉE. TOUT LE MONDE AU LIT. À L’HEURE.
+Mais ils passent un si bon moment.
+« BON MOMENT » N’EST PAS UNE HEURE. J’AI REGARDÉ. CE N’EST NULLE PART SUR MOI.
+JE SONNE MINUIT DANS CINQ MINUTES. ÉCARTEZ-VOUS DES AIGUILLES.
+… Des aiguilles ?
+Le cadran
+À l’heure pile
+Minuit moins cinq
+Quatre tours de clé cette fois, contre la montre. Contre deux montres.
+Fais-le reculer
+Chaque chiffre allumé sur lequel tu marches le recule d’une minute. Ne le laisse pas arriver à minuit.
+J’Y AI MIS CENT VINGT MINUTES À L’HEURE.
+C’ÉTAIT EXALTANT. APPUIE SUR MON BOUTON, S’IL TE PLAÎT.
+Ce n’est pas comme ça que marchent les heures. J’ai adoré.
+Neuf minutes de plus, c’est parti !
+IL EST MINUIT MOINS NEUF. JE SUIS EN RETARD. JE N’AI JAMAIS ÉTÉ EN RETARD.
+C’est si grave ?
+JE N’AI QU’UN SEUL TRAVAIL. JE DIS « IL EST L’HEURE ». ET TOUTES LES NUITS, TOUT LE MONDE RÂLE ET ME JETTE UN OREILLER.
+Toutes les nuits ?
+PERSONNE N’A JAMAIS ÉTÉ CONTENT DE ME VOIR. PAS UNE FOIS. JE ME DISAIS QUE SI J’ÉTAIS EXACTEMENT À L’HEURE…
+J’ai crié après les gens toute la nuit et personne n’a même râlé. J’aurais adoré un oreiller.
+Couvre-Feu. Personne ne t’a jamais parlé d’« encore une chanson » ?
+ENCORE UNE… QUOI ?
+C’est quand il est l’heure d’arrêter, et que tout le monde le sait. Alors on en fait encore une. Et c’est toujours la meilleure.
+ET L’HEURE ?
+L’heure attend. Elle aime bien la chanson, elle aussi.
+On écoutait depuis l’ascenseur. On t’a fabriqué quelque chose, mon grand. Bobbin avait les pièces.
+C’est sans aucun danger. Je l’ai testé ! Je l’ai testé ONZE FOIS.
+IL Y A QUELQUE CHOSE SUR MA TÊTE.
+C’est un bouton « répéter ». On appuie, et tout le monde a neuf minutes de plus.
+ET APRÈS ÇA ?
+On appuie encore.
+… QUELQU’UN VEUT APPUYER DESSUS ?
+On veut TOUS appuyer dessus.
+ILS ONT APPLAUDI. IL ÉTAIT L’HEURE, ET ILS ONT APPLAUDI.
+Neuf minutes. Tu sais ce qui tient dans neuf minutes ?
+UNE PARADE !
+Doucement. Une chose à la fois.
+L’équipe en avait une de rechange. Elle est dans ton sac maintenant.
+Parler à Couvre-Feu
+BONJOUR. IL EST MINUIT MOINS NEUF. C’EST MERVEILLEUX.
+QUELQU’UN M’A FAIT SIGNE AUJOURD’HUI. J’ÉTAIS SI HEUREUX QUE J’AI SONNÉ.
+J’AI ENCORE REGARDÉ. « BON MOMENT », C’EST ENTRE ONZE ET DOUZE. C’ÉTAIT LÀ DEPUIS LE DÉBUT.
+ON FAIT QUELQUE CHOSE ?
+Appuyer sur le bouton
+NEUF MINUTES DE PLUS !
+JE DOIS ÊTRE PONCTUEL À QUEL POINT ?
+AU REVOIR. JE SERAI LÀ. JE SUIS TRÈS FIABLE.
+Place-toi sur une étoile, puis sors de son chemin
+Seul le vrai peut briser un miroir
+Il fonce deux fois, maintenant. Balaie les éclats d’une charge au sol
+Les miroirs tirent, maintenant. Quitte les lignes rouges
+Saute l’anneau quand il se relève
+Il fonce trois fois. Ne t’arrête pas
+Et d’un ! Encore cinq
+Ils sont trois, maintenant
+La moitié !
+Il accélère
+C’était le dernier
+Celui-là est déjà brisé. Essaie une autre étoile
+Place-toi sur une étoile lumineuse avant qu’il fonce
+Fais un pas de côté quand la ligne devient rouge
+Super. Encore un miroir. La classe, Petey.
+… J’ai arrêté de faire coucou. Pourquoi je fais encore coucou ?
+Pardon. L’habitude. Bonjour. Moi, c’est Yetep. Je suis toi, dans l’autre sens.
+Tu étais dans la salle avec les dalles ! Tu n’arrêtais pas de te cogner aux murs !
+C’est toi qui n’arrêtais pas de me faire cogner aux murs.
+… C’est pas faux. Bon, ravi de m’avoir rencontré. J’ai un miroir à prendre.
+Et ensuite ? Tu traverses, et plus personne ne regarde jamais de ce côté. Si personne ne regarde, il n’y a pas de moi.
+Alors non. Tu ne rentres pas. Tu restes ici, là où je peux te voir.
+On pourrait en parler dans une pièce avec un pla—
+Festival à l’envers. Sol brillant. Six miroirs. OK. Tout va bien.
+Partout où tu vas, je vais. C’est la règle. Sauf quand je cours. Quand je cours, je ne sais pas m’arrêter.
+Il va me foncer droit dessus. Et il y a un miroir derrière moi. Oh, il va être TELLEMENT fâché.
+L’Autre Côté
+! ehcnaveR
+étôC ertuA’L
+Le chrono tourne, et il s’est entraîné. S’évanouir ne coûte que du temps.
+Il t’imite
+Place-toi sur une étoile devant un miroir. Quand la ligne devient rouge, écarte-toi ou saute par-dessus lui.
+Affronter Yetep
+Parler à… Petey ?
+Tu as fait coucou en premier. Tu deviens bon.
+Bonjour, moi.
+Ta casquette est de travers. La mienne aussi.
+C’est comment, là-dedans ?
+On refait la course ?
+Montre-moi ton côté
+À bientôt dans le miroir
+Brillant. Spacieux. Tout le monde écrit à l’envers, mais on s’y fait.
+Calme, jusqu’à ce que tu te brosses les dents. Là, c’est la fête.
+Je me suis entraîné à m’arrêter. Un peu.
+Tu le veux comment ?
+Aussi dur que tu peux
+Enfin. Sans retenue. ! ecnahc ennoB
+Ressortir
+C’était tout. J’ai TOUT donné. Mais comment tu FAIS ?
+Bon. BON. Je dois encore travailler mes freinages.
+Au meilleur des cinq ?
+C’était le dernier. Allez, vas-y. Rentre. Maintenant, il fera noir.
+C’est comment ? Le noir ?
+Ce n’est comme rien. Tu détournes les yeux, et je m’arrête.
+Yetep. Je me regarde dans un miroir à peu près quarante fois par jour. C’est la casquette.
+Tu regardes la CASQUETTE.
+… OK. Alors voilà le marché. À partir de maintenant, c’est toi que je regarde. Chaque miroir, chaque fois. Et je ferai coucou en premier.
+Tu te sentiras bête.
+J’ai passé la nuit à crier après des gens qui ne me voyaient pas. J’ai largement dépassé le stade de bête.
+… ? simorP
+Pardon. Promis ?
+Rentre, Petey. Il faut bien que quelqu’un soit de ce côté pour répondre à ton coucou.
+Huit miroirs. Un seul chemin vers la maison.
+Bouge avec le pointeur ou les flèches. Il faut 1 200.
+Glisse pour bouger la raquette. Il faut 1 200.
+Bouge avec le pointeur ou les flèches. Le vaisseau tire tout seul. Il faut 1 500.
+Glisse pour voler. Le vaisseau tire tout seul. Il faut 1 500.
+Regarde, puis répète avec les flèches, 1 à 4 ou des clics. Il faut passer la manche 7.
+Regarde les touches, puis touche-les dans le même ordre. Il faut passer la manche 7.
+Regarde
+À toi
+Manches {0}
+Jouer : {0}{1}
+Nouveau record !
+Partie terminée
+Manche
+La machine écrit P-T-Y en haut du tableau.
+Le record est de {0}. La machine a l’air satisfaite.
+Record d’arcade
+PROJECTEUR DE POURSUITE
+NE PAS NOURRIR\nLA GUITARE
+Tourner le miroir
+Prendre la guitare
+Gentille guitare. Bonne guitare. Viens voir —
+Elle a ESQUIVÉ. La guitare m’a esquivé !
+Écoute. Moi, personne ne me voit, et toi, personne ne veut te jouer. Ça te dit qu’on aille faire un boucan incroyable ensemble ?
+Le meilleur. Fantôme. DU MONDE.
+La guitare hantée
+Elle fredonne tout ce qu’elle entend.
+Vise, puis clique ou appuie sur Espace pour lancer. Renverse 14 boîtes sur 18.
+Touche là où tu veux lancer. Renverse 14 boîtes sur 18.
+Boîtes {0}/18
+Manche {0}/3
+Balles {0}
+{0} ! Et boum !
+Tout est tombé !
+Manche {0}
+Tape sur les Grisailles (les dorées comptent triple). Épargne les peluches roses. Marque 18.
+Touche les Grisailles (les dorées comptent triple). Épargne les peluches roses. Marque 18.
+Pardon ! −2
+Score {0}/18
+Clique ou appuie sur Espace pour toucher les canards. Le doré compte triple, les canards d’orage coûtent deux. Marque 20.
+Touche les canards. Le doré compte triple, les canards d’orage coûtent deux. Marque 20.
+Score {0}/20
+Arrête l’aiguille dans l’or. Cinq coups : fais sonner la cloche au moins deux fois.
+Touche pour arrêter l’aiguille dans l’or. Cinq coups : fais sonner la cloche au moins deux fois.
+ATCHOUM
+BRISE
+QUI ÇA ?
+PAS MAL
+COSTAUD
+Cloches {0}/2
+Coups {0}
+DING !
+Gagné !
+Le stand imprime un lot pour personne en particulier.
+Le stand n’aura bientôt plus de lots.
+Il te faut {0}{1} pour gagner.
+Jeux de l’allée foraine
+{0} gagnés sur 3
+Gauche et droite pour changer de voie. Saute les barrières rouges. Attrape 25 étoiles.
+Touche à gauche ou à droite pour changer de voie, au milieu pour sauter. Attrape 25 étoiles.
+Étoiles {0}
+Record 45
+{0} d’affilée !
+Monter sur la Comète
+Casse-cou !
+Quel tour !
+Accroche-toi mieux
+Le tableau des scores abandonne et imprime ta casquette.
+Quarante-cinq étoiles battraient le record absolu.
+Un ticket d’or jaillit du tableau des scores.
+Il te faut 25 étoiles.
+Joue les notes avec D F J K ou les flèches quand elles passent la ligne.
+Touche les quatre touches quand les notes passent la ligne.
+Parfait !
+Bien
+DÉLIRE !
+En feu !
+Raté
+Série de {0}
+Écouter le groupe
+Rejouer la chanson
+Rejoindre Screaming Nation
+C’est tout ce qu’on a, tout le monde ! On ne peut pas jouer la dernière chanson. La guitare solo est encore partie.
+Je l’avais enfermée dans le coffre des coulisses. Elle m’a MORDU.
+Une guitare que personne ne maîtrise, et un guitariste que personne ne voit. Intéressant.
+Attends. La guitare. Elle… flotte jusqu’à la scène.
+Non. Non non. Je suis batteur, je n’ai pas signé pour ça.
+Chut. Regarde-la. Elle veut jouer.
+Bonjour, le festival. Je suis Petey. Vous ne m’entendez pas. Mais ÇA, vous allez l’entendre.
+Screaming Nation ! Dernière chanson ! « MIROIR, MIROIR ! » Un, deux, CRIE-LE-MOI !
+Tu te sens fort comment ? Réussis au moins 55 % pour finir le concert.
+LÉGENDAIRE !
+Quel concert !
+Les amplis ont sauté
+C’est le meilleur solo que je n’aie jamais joué.
+S’il y a un fantôme sur cette scène : merci, fantôme. Écoutez. Le larsen… vous l’entendez ? Il murmure quelque chose.
+Facile
+Vif
+Rapide
+Fou
+Glisse dans le sens de la flèche quand elle atteint l’anneau. Touche pour une étoile.
+Appuie sur la flèche quand elle atteint l’anneau. Espace pour une étoile.
+Dans l’autre sens !
+FORCE ÉTOILE !
+Quel danseur !
+{0} d’affilée
+Jouer à Pas d’étoile
+La piste est à toi. Quelle chanson ? Les rapides rapportent plus.
+Deux pieds gauches
+{0} % de {1}{2}. Plus longue série {3}.{4}
+, multiplié par {0} pour la vitesse
+Écoute le rythme et bouge pile dessus.
+Clique dans l’eau près d’une ombre. Quand le flotteur plonge, clique. Puis maintiens pour mouliner, et lâche quand la ligne devient rouge.
+Touche l’eau près d’une ombre. Quand le flotteur plonge, touche. Puis maintiens pour mouliner, et lâche quand la ligne devient rouge.
+Prises {0}
+Trop lent !
+Un gros !
+Ça mord !
+Trop tôt !
+Lâche !
+Mouline !
+Clac !
+{0}, {1} kg  +{2}
+Nouveau dans l’album !
+PARTIE DE PÊCHE
+Jouer à Partie de pêche
+Quelle pêche !
+Une bonne nuit de pêche
+Ils se sont échappés
+Prises : {0}.{1}{2}{3}
+La plus belle : {0}, {1} kg.
+Nouveau dans ton album : {0}.
+{0} points, ça ferait une bonne nuit. Attends que le flotteur plonge complètement.
+L’album complet
+Les douze sont attrapés
+Oh !
+Hiii !
+C’est trop vif !
+Je ne suis pas prêt !
+Bonjour…
+Mes cheveux !
+Occupé !
+NON MAIS dites donc !
+Un peu d’intimité !
+Bouh-hou-hou !
+Je te tiens !
+Ha ! Bouh !
+Tout va bien. C’est du carton.
+AAH ! … C’est un porte-manteau.
+Qui lance des ASSIETTES ?
+Doucement, là. C’est une bibliothèque.
+Pardon ! Pardon. Vraiment pardon.
+Ça veut dire quoi, « attention à la ch »—
+Celui-là n’est PAS en carton.
+Attends. C’est du ruban adhésif ?
+Dirige avec A et D. Éclaire les fantômes et esquive tout le reste.
+Glisse à gauche et à droite pour diriger. Éclaire les fantômes et esquive tout le reste.
+Glisse pour diriger. Quand BOUH ! s’allume, touche-le et Mumble fait le reste.
+A et D pour diriger. Quand BOUH ! s’allume, appuie sur Espace et Mumble fait le reste.
+Points {0}
+Fantômes {0}
+{0} d’affilée ! +5
+Crrrac ! +6
+Plouf !
+Badaboum !
+Couic !
+Bonk !
+La bonne porte ! +2
+C’était du papier !
+Flap !
+Steak
+Fromage
+Salade
+Tomate
+Sauce étoile
+Empile de bas en haut, puis ferme le pain. Touches 1 à 5 pour ajouter, 6 pour servir.
+Empile de bas en haut, puis touche le pain pour servir.
+Servir
+Servis {0}
+Le pain est vide !
+Personne n’a commandé ça
+Rapide !
+Miam !
+Trop lent
+Cuisiner au Cosmic Burger{0}
+Un calot en papier, un gril vide et une pancarte qui dit DE RETOUR DANS 5 MINUTES. Elle date de l’année dernière.
+Personne ne cuisine, et la file commence à s’énerver. Ils ne me voient pas… mais je parie qu’ils verraient un burger.
+Cinq étoiles !
+Chaud devant !
+Cramé
+Servis : {0}
+Le pot à pourboires est plein. Les clients aussi.
+Tout le monde est d’accord : le meilleur cuisinier invisible du village.
+Sers {0} clients avant la fin du temps. Lis la commande de bas en haut.
+{0} rapporteraient cinq étoiles.
+Quitter le jeu
+Quitter le jeu ?
+Continuer à jouer
+A et D pour diriger. Garde Espace appuyé pour tomber plus vite. Atterris au centre de la cible.
+Appuie et glisse : sur les côtés pour diriger, vers le bas pour tomber plus vite. Atterris au centre de la cible.
+En plein dans le mille ! +10
+Bel atterrissage ! +{0}
+Cible manquée
+Ça, ce n’est pas le sol
+Poids plume !
+Quelle vue !
+Retour sur terre
+Un pigeon a demandé des cours.
+{0} en feraient un vol inoubliable.
+Attrapes-en {0} pour gagner. Les anneaux roses comptent triple et te font monter, et le centre de la cible en vaut dix.
+Chute libre{0}
+On accroche les lanternes
+Ce jeu a besoin de WebGL 2, que ce navigateur ou cet appareil a désactivé.
+La fête n’a pas pu ouvrir. Recharge la page pour réessayer.
+NE PAS SAUTER
+JOUETS
+DONUTS
+LES COURSES DE SWIFT
+TRAIN FANTÔME
+MANOIR BOUH
+ALLEZ-VOUS-EN\n(S’IL VOUS PLAÎT)
+CI-GÎT\nUNE BLAGUE.\nMAUVAIS TIMING.
+JE VOUS AVAIS DIT\nQUE J’ÉTAIS TIMIDE
+PLACE LIBRE
+GRAND-TANTE PÉTUNIA
+SIR LOIN DE BŒUF
+LA DUCHESSE
+UN GRILLE-PAIN
+ONCLE GRISAILLE
+PERSONNE (AUTOPORTRAIT)
+BIBLIOTHÈQUE
+LA FAMILLE
+SALLE DE L’ORGUE
+SORTIE (DÉJÀ ?)
+VERS LE\nTRAIN
+NE BOUGEZ PAS\nPENDANT QU’ON REGARDE
+SAUTEZ SUR LES SOUFFLETS.\nPLUS FORT, C’EST MIEUX.
+PAR ICI
+PAR ICI AUSSI\n(PROMIS)
+GARDEZ LES MAINS,\nLES PIEDS ET LA CASQUETTE\nÀ L’INTÉRIEUR
+ATTENTION À LA CHUTE
+R.I.P.\n(CARTON)
+YEUX DE RECHANGE
+FAUX BROUILLARD
+CHAUVES-SOURIS (CAOUTCHOUC)
+BOUH DIVERS
+FIN
+ACCÈS INTERDIT\nBISOUS, LE PLANCHER
+COMMENT SE FAIRE VOIR
+RAISINS SECS
+FERMÉ\nAU LIT
+NE PAS GRIMPER
+LE PALAIS DE POUSSIÈRE\nNE PAS BALAYER
+LAINE SUPÉRIEURE
+ÎLES DES NUAGES
+Grisaille en peluche
+Gagne à n’importe quel jeu de l’allée foraine.
+Mon premier lot. C’est la seule Grisaille qui n’ait jamais essayé de me mordre.
+Une boîte valeureuse
+Gagne au chamboule-tout.
+Toutes les boîtes de l’étagère sont tombées sauf celle-ci. Respect.
+Le canard doré
+Gagne au stand des canards.
+Il a fait coin-coin une fois. La nuit. Je choisis de ne pas m’en inquiéter.
+Le puissant maillet
+Fais sonner la cloche du Grand Bonk.
+On m’a laissé garder le maillet. Je crois qu’il leur faisait peur.
+Mini-borne d’arcade
+Bats un record à l’arcade.
+Elle affiche toujours P-T-Y. Je vérifie presque tous les soirs.
+Grande roue de poche
+Tiens-toi sur le Perchoir du ciel.
+De là-haut, on voyait tous les gens que je connais. Aucun ne me voyait. Elle est mieux en petit.
+Wagon Comète n° 7
+Attrape un ticket d’or sur la Comète.
+Mains en l’air, casquette en place. La casquette a tenu. La casquette tient toujours.
+Le Verre
+Termine l’affaire du gin tonic.
+Ce n’était que de l’eau. Le meilleur verre de ma vie. Je l’ai lavé et tout.
+Lampe étoile
+Éclaire le sentier caché.
+Celle-ci ne s’éteint pas. Je le lui ai demandé gentiment.
+Les ballons de rechange de Bop
+Trouve la mascotte perdue.
+Une mascotte sans ballons, c’est juste un lapin avec un métier. Une tente sans ballons, c’est juste une tente.
+Employé de la nuit
+Tiens le Cosmic Burger.
+Employé de la nuit. J’étais le seul employé de la nuit.
+La coupe de Swift
+Gagne toutes les courses de Swift.
+« Pour être arrivé », c’est écrit dessus. C’est tout. J’y pense beaucoup.
+Porte-bonheur
+Joue la dernière chanson avec Screaming Nation.
+Avant, elle jouait toute seule la nuit. Maintenant, elle m’attend.
+Le gros casque
+Shush n’en a plus besoin. Parfois, je le mets juste pour ne rien entendre.
+Un bout de palais
+Trouve les trois éclats d’argent.
+Si on le lève à la lumière, il montre une pièce qui n’existe pas. Joli papier peint.
+La fenêtre de Yetep
+Deviens ami avec le garçon dans la glace.
+Pour qu’il regarde ici quand il veut. J’ai promis de regarder aussi.
+Lanterne du lac
+Illumine le lac de Nuit.
+Wick a dit d’en garder une. « Un lac n’est noir que si tout le monde rentre en même temps. »
+Celui qui est resté
+Marque 24 points à Partie de pêche.
+Il n’est pas empaillé. Il est juste très fort pour ne pas bouger.
+Un bocal de BOUH
+Rends son mot à Mumble.
+C’est Mumble qui me l’a rempli. À ouvrir à tes risques et périls.
+Apprends à Couvre-Feu à se rendormir.
+L’ancien bouton « répéter » de Couvre-Feu. Il marche encore. Sur moi, en tout cas.
+Le troisième tambour
+Boum, deux, trois, quatre. Si on tape dessus, quelque part, six chars se retournent.
+Le dernier sachet de pop-corn
+Reste jusqu’au lendemain matin.
+Je l’ai trouvé sur le chemin au lever du soleil. Encore tiède. Je n’ai pas pu le manger.
+Le plus petit lit du monde
+Découvre où est allée la casquette.
+Il était à côté de mon oreiller à mon réveil. Du coton, une plume, un pompon. Celui qui dort là-dedans dort BIEN.
+Un disque d’or
+Écris une chanson pour Screaming Nation.
+Un exemplaire vendu. C’est moi qui l’ai acheté. Je le rachèterais.
+Un sifflet de rechange
+Ramène le train de nuit.
+Nick m’a donné son deuxième meilleur. Si on souffle dedans, quelque part là-haut, quelqu’un fait coucou.
+Bocal de lunes
+Trouve les douze médaillons de lune.
+Douze lunes dans un pot de confiture. La vraie ne s’est pas encore plainte.
+Douze cartes de remerciement
+Sois de bonne compagnie pour douze personnes.
+Sur l’une d’elles, il y a juste « pour l’ours ». C’est ma préférée.
+Termine le marathon des boss.
+Quatre cloches, une manche. Mes jambes se souviennent encore de chaque anneau.
+Une pancarte à l’envers
+Termine le festival à l’envers.
+Il y a écrit LAVITSEF. J’ai mis toute une nuit à apprendre à le lire.
+LE LAC DE NUIT
+SORTIE
+LES TROIS\nMURMURES DOIVENT\nÊTRE VRAIS
+CERTAINES MARCHES\nNE SONT VRAIES\nQUE DANS LA GLACE
+BOUGEZ COMME UN SEUL.  TENEZ-VOUS À DEUX.
+LA GAUCHE EST À DROITE
+LA DROITE EST À GAUCHE
+PARADE DE MINUIT
+GARDEZ-LES ALLUMÉES
+BOUM BOUM BOUH
+MINI PIANO À QUEUE
+DANSE À EN PÉTER
+TRAIN DE NUIT
+PROCHAIN TRAIN : EN RETARD\nLE SUIVANT : ENCORE PLUS
+MERCI DE COMPTER EN SILENCE
+NOD-SUR-LA-COLLINE
+L’ORGUE À PLUIE
+BRUINE-LE-HAUT\nPRÉVISIONS : MOUILLÉ
+OBJETS TROUVÉS\nMERCI DE NE PLUS DEMANDER
+SODA BAIE DE LUNE
+WAGON-RESTAURANT
+PRIÈRE DE NE PAS\nMANGER LE SOL
+REMONTER DOUCEMENT
+INSÉRER SMIDGE
+Le garde-manger
+Tout est à portée de main. Au bout d’un moment.
+La boîte à musique
+Ne pas remonter quand il est dedans
+Dans la machine
+Partie pas terminée
+CRIEZ
+LA GRANDE SCÈNE
+Rayures de minuit
+Rayures pop-corn
+Thé à la menthe
+Les derniers rayons
+Quatre heures et demie du matin
+Toutes à la fois
+Tapis étoile
+Cible
+Patchwork
+Pleine lune
+Ampoules de festival
+Toutes les couleurs
+Lanternes en papier
+Galaxie de poche
+ÉQUIPE DE NUIT
+note
+notes
+cerceau
+cerceaux
+le nounours
+les lunettes
+le téléphone
+le parapluie
+eux
+chant
+basse
+batterie
+une fois
+un
+deux
+quêtes terminées
+trophée
+trophées
+pièce
+pièces
+minute
+minutes
+Langue
+Changer de langue recharge la page. Ton aventure est sauvegardée avant.
+boîtes
+cloches
+manches
+étoiles
+clients
+points
+encore
+secondes

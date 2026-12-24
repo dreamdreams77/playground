@@ -35,7 +35,7 @@ export function buildSnaps(G) {
   };
   /** Is this point in the picture, and not behind anything? r: how big the thing is, so it does not hide itself. */
   const inside = ([x, y, z], r) => {
-    v.set(x, y, z).project(cam); if (v.z > 1 || v.z < -1) return false; const W = innerWidth, H = innerHeight, [cx, cy, cw, ch] = G.photo.crop(W, H), px = (v.x * 0.5 + 0.5) * W, py = (0.5 - v.y * 0.5) * H; if (px < cx + cw * 0.02 || px > cx + cw * 0.98 || py < cy + ch * 0.02 || py > cy + ch * 0.98) return false;
+    G.engine.toScreen(v.set(x, y, z)); if (v.z > 1 || v.z < -1) return false; const W = innerWidth, H = innerHeight, [cx, cy, cw, ch] = G.photo.crop(W, H), px = (v.x * 0.5 + 0.5) * W, py = (0.5 - v.y * 0.5) * H; if (px < cx + cw * 0.02 || px > cx + cw * 0.98 || py < cy + ch * 0.02 || py > cy + ch * 0.98) return false;
     const c = cam.position, d = Math.hypot(x - c.x, y - c.y, z - c.z); return G.phys.ray(c.x, c.y, c.z, x, y, z, 0) * d > d - r;
   };
   const SIZE = { wheel: 22, stage: 9, coaster: 7, palace: 12, fountain: 5, swan: 2.4, vesper: 2, swift: 1.4 };

@@ -3,6 +3,7 @@ import { Builder } from '../art/builder.js';
 import { M, festivalize } from '../art/materials.js';
 import { glowSprite } from '../art/fx.js';
 import { TAU, detail } from '../core/util.js';
+import { COINS, STARS } from './places.js';
 
 let coinMat, coinGeo;
 function coin(R) {
@@ -23,10 +24,10 @@ const LOOK = {
 export class Items {
   constructor(G) { this.G = G; this.sets = {}; this.combo = 0; this.comboT = 0; }
   region(id) { return (this.sets[id] ||= { coins: [], props: [], dyn: [] }); }
-  coin(R, x, y, z) { const s = this.region(R.id), id = `${R.id}c${s.coins.length}`; s.coins.push({ id, x: x + R.ox, y: y + 0.55, z: z + R.oz, got: this.G.state.got[id] }); }
+  coin(R, x, y, z) { const s = this.region(R.id), id = `${R.id}c${s.coins.length}`; const o = this.G.mirror && COINS[R.id]?.[s.coins.length]; if (o) [x, y, z] = o; s.coins.push({ id, x: x + R.ox, y: y + 0.55, z: z + R.oz, got: this.G.state.got[id] }); }
   line(R, a, b, n, arc = 0) { for (let i = 0; i < n; i++) { const t = n > 1 ? i / (n - 1) : 0; this.coin(R, a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t + Math.sin(t * Math.PI) * arc, a[2] + (b[2] - a[2]) * t); } }
   ring(R, x, y, z, r, n) { for (let i = 0; i < n; i++) this.coin(R, x + Math.sin(i / n * TAU) * r, y, z + Math.cos(i / n * TAU) * r); }
-  prop(R, kind, id, x, y, z, o = {}) { const L = LOOK[kind], g = new THREE.Group(), b = new Builder(R, kind); L.make(b, o); b.finish(g); const sp = glowSprite(o.c || L.glow, 2.1, 0.55); g.add(sp); g.position.set(x + R.ox, y + 0.8, z + R.oz); R.add(g); const p = { kind, id, g, x: x + R.ox, y: y + 0.8, z: z + R.oz, r: L.r, L, when: o.when, off: L.temp ? 0 : 0 }; p.got = !L.temp && this.G.state.got[id]; g.visible = !p.got; this.region(R.id).props.push(p); return p; }
+  prop(R, kind, id, x, y, z, o = {}) { if (this.G.mirror && STARS[id]) [x, y, z] = STARS[id]; const L = LOOK[kind], g = new THREE.Group(), b = new Builder(R, kind); L.make(b, o); b.finish(g); const sp = glowSprite(o.c || L.glow, 2.1, 0.55); g.add(sp); g.position.set(x + R.ox, y + 0.8, z + R.oz); R.add(g); const p = { kind, id, g, x: x + R.ox, y: y + 0.8, z: z + R.oz, r: L.r, L, when: o.when, off: L.temp ? 0 : 0 }; p.got = !L.temp && this.G.state.got[id]; g.visible = !p.got; this.region(R.id).props.push(p); return p; }
   build(R) { const s = this.region(R.id); if (!s.coins.length) return; coin(R); const m = new THREE.InstancedMesh(coinGeo, coinMat, s.coins.length), o = new THREE.Object3D(); s.coins.forEach((c, i) => { o.position.set(c.x, c.y, c.z); o.scale.setScalar(c.got ? 0 : 1); o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); m.frustumCulled = false; m.castShadow = true; R.add(m); s.mesh = m; }
   spill(x, y, z, n = 4) { for (let i = 0; i < n; i++) this.G.fx.burst({ x, y, z }, { n: 1, color: 0xffc040, kind: 1, size: 0.3, speed: 3, life: 0.7 }); this.G.addCoins(n); }
   take(c, i, s) { const G = this.G; c.got = true; G.state.got[c.id] = 1; const o = new THREE.Object3D(); o.scale.setScalar(0); o.updateMatrix(); s.mesh.setMatrixAt(i, o.matrix); s.mesh.instanceMatrix.needsUpdate = true; this.combo = this.comboT > 0 ? this.combo + 1 : 0; this.comboT = 1.2; G.audio.sfx('coin', this.combo); G.fx.burst(c, { n: 7, color: 0xffd860, kind: 1, speed: 2, size: 0.2, life: 0.45, grav: 2 }); G.addCoins(1); }

@@ -44,7 +44,7 @@ export class Enemies {
       if (live && d < 0.82 && dy > -0.9 && dy < (e.kind === 'hopper' ? 1.45 : 1.15)) { const spin = (P.rollT > 0 || P.dive) && e.kind !== 'spiky', above = (P.vel.y < -1 && dy > 0.32) || P.slam || spin; if (e.kind === 'gold' || (above && (e.kind !== 'spiky' || P.slam))) this.kill(e, !P.slam && !spin); else if (P.hurt(p) && above && !this.told) { this.told = 1; G.ui.toast('Too prickly to stomp', G.slamHint(), 'slam', 6000); } }
     }
   }
-  walk(e, ex, ez, ed, dt) { const v = e.body.vel, sp = e.pause > 0 || ed < 0.1 ? 0 : (e.st === 'flee' ? 5.6 : e.st === 'chase' ? 3.1 : 1.2) * e.sp; v.x = damp(v.x, sp ? ex / ed * sp : 0, 6, dt); v.z = damp(v.z, sp ? ez / ed * sp : 0, 6, dt); return sp; }
+  walk(e, ex, ez, ed, dt) { const v = e.body.vel, sp = e.pause > 0 || ed < 0.1 ? 0 : (e.st === 'flee' ? 5.6 : e.st === 'chase' ? 3.1 : 1.2) * e.sp * (this.G.mirror ? 1.22 : 1); v.x = damp(v.x, sp ? ex / ed * sp : 0, 6, dt); v.z = damp(v.z, sp ? ez / ed * sp : 0, 6, dt); return sp; }
   /** Crouch, then spring: a hopper only ever moves through the air. */
   hop(e, ex, ez, ed, dt) {
     const v = e.body.vel, G = this.G; if (!e.body.grounded) return 1; v.x = v.z = 0; if (e.air) { e.air = 0; e.wait = e.st === 'chase' ? 0.75 : 1.3; if (e.st === 'chase') { G.audio.sfx('land'); G.fx.ring(e.g.position, { n: 10, color: 0x8affe0, speed: 2.2, size: 0.12 }); } } if (e.pause > 0 || (e.wait -= dt) > 0 || ed < 0.3) return 0;

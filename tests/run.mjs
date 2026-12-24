@@ -6,10 +6,11 @@
  *   node tests/run.mjs isles --alone   one chapter from a synthetic save, no checkpoint needed
  * Set SUB=2 to run the game at 120 steps a second, as on a fast screen.
  * Set GENTLE=1 to fight the bosses with the gentle setting.
+ * Set MIRROR=1 to play the backwards festival.
  * Set GAME_URL to test a built copy, for example the one served by `npm run preview`.
  */
 import { drive } from './drive.mjs'; import fs from 'fs';
-const dir = new URL('./shots/ckpt/', import.meta.url).pathname; fs.mkdirSync(dir, { recursive: true }); const args = process.argv.slice(2), alone = args.includes('--alone'), [a, b] = args.filter((x) => x[0] !== '-'); let bad = 0;
+const dir = new URL(process.env.MIRROR ? './shots/ckptm/' : './shots/ckpt/', import.meta.url).pathname; fs.mkdirSync(dir, { recursive: true }); const args = process.argv.slice(2), alone = args.includes('--alone'), [a, b] = args.filter((x) => x[0] !== '-'); let bad = 0;
 await drive(async (p, shot) => {
   for (const f of ['./bot.js', './racer.js']) await p.evaluate(fs.readFileSync(new URL(f, import.meta.url), 'utf8')); await p.evaluate(`B.sub=${+process.env.SUB || 1};B.dbg=${+process.env.DBG || 0}`); const all = await p.evaluate('B.order'); let from = a ? all.indexOf(a) : 0, to = a ? all.indexOf(b || a) : all.length - 1; if (from < 0 || to < 0) throw new Error('unknown chapter');
   if (from === 0) await p.evaluate('(async()=>{ document.getElementById("title")?.remove(); G.halt=true; G.begin(false); })()'); else if (alone) { await p.evaluate(`(async()=>{ document.getElementById('title')?.remove(); G.halt=true; G.auto=true; G.wipe(); G.started=true; G.story.apply(); G.player.lockEmote=false; G.player.setEmote(null); G.camera.shot=null; G.enter('park'); G.ui.show(true); G.setMode('play'); B.grant(${JSON.stringify(all.slice(0, from))}); for(let i=0;i<60;i++){G.step(); await tick();} G.auto=false; })()`); }

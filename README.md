@@ -68,6 +68,14 @@ npm run preview    # serves the built file
 
 **The Morning After.** Sit down on the bench by the gate, just for a minute, and wake up in the park at sunrise. No crowds, no glooms, no clock. The more litter Petey tidies and the more lost things he gives back, the higher the sun climbs and the fuller the music gets, until Gus has breakfast ready for everybody.
 
+**Petey's tent.** The purple tent at the campsite is empty, and nobody has ever claimed it. Win something at the midway and it is yours: eight places for souvenirs, your own photos on the wall, a record player, a basket for Smidge, visitors, and a bed that knows what you should do next.
+
+**The chapter book.** Every chapter on one page: what opens it, your best time, and a button to play it again. It is in the Quests tab.
+
+**The Long Count.** Swift's board has one more race on it: the Hush, Yetep, the Glub and Curfew, back to back on one clock. There is a headband in it, and a hoodie for the ones who do it the hard way.
+
+**The Backwards Festival.** Once you have been home, play the whole night again from Yetep's side of the mirror. Left is right, coins and medallions have moved, and the big four do not hold back. Outfits, awards, best times and the tent come along; the first adventure is kept, and you can change between the two at any time.
+
 **Rematches.** Shush, Yetep, the Glub and Curfew can all be asked for a rematch, for fun or as hard as they can. The hard ones have attacks of their own (rings that roll back in, a swinging cable, mirrors that shoot), a clock with medals, and something to wear for winning.
 
 **Race a friend.** Every finished race can be sent as a short code of letters and digits (a few hundred). Whoever pastes it at Swift's races a see-through Petey who runs exactly that run, in the sender's outfit and under the sender's name. No server is involved: the whole run is inside the code.
@@ -109,6 +117,7 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 
 ```bash
 npm test                          # a bot plays from New game to the credits
+MIRROR=1 node tests/run.mjs      # the same, backwards
 node tests/run.mjs isles          # one chapter, from the last full run
 node tests/run.mjs isles --alone  # one chapter, from a made-up save
 node tests/reach.mjs park isles   # can every pickup be reached?
@@ -116,6 +125,7 @@ node tests/solid.mjs              # is everything that looks solid also solid? (
 node tests/comfort.mjs           # comfort options, and outfits kept in saves old and new
 node tests/codes.mjs             # race codes: exact both ways, damaged ones refused
 node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
+node tests/mirror.mjs            # two adventures side by side: changing between them loses nothing
 node tests/saves.mjs             # save codes: nothing lost, damaged ones refused (--built: also without internet)
 node tests/art.mjs               # draws the picture for shared links and the app icons again
 node tests/record.mjs             # record the rival's race runs again, after changing a course

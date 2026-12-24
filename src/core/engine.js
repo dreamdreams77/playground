@@ -46,7 +46,7 @@ export class Engine {
       void main(){vec3 c=(s(vec2(-2,0))+s(vec2(2,0))+s(vec2(0,-2))+s(vec2(0,2))+2.*(s(vec2(-1,1))+s(vec2(1,1))+s(vec2(1,-1))+s(vec2(-1,-1))))/12.;
       gl_FragColor=vec4(texture2D(b,vUv).rgb+c*k,1.);}`,
       { t: { value: null }, b: { value: null }, px: { value: new THREE.Vector2() }, k: { value: 0.9 } });
-    this.mOut = mk(`varying vec2 vUv;uniform sampler2D t,b;uniform float bloom,fade,flash,warp,sat,time,chroma,warm,asp,filt;uniform vec3 fadeCol;
+    this.mOut = mk(`varying vec2 vUv;uniform sampler2D t,b;uniform float bloom,fade,flash,warp,sat,time,chroma,warm,asp,filt,mir;uniform vec3 fadeCol;
       vec3 lens(vec3 c,vec2 u){float l=dot(c,vec3(.3,.59,.11)),e=length(u-.5);
         if(filt<1.5)return mix(c,c*vec3(1.16,1.01,.76)+vec3(.075,.03,.0),.95);
         if(filt<2.5)return mix(vec3(l)*vec3(.42,.62,1.22),c,.3)*(1.08-e*.6);
@@ -56,7 +56,7 @@ export class Engine {
         if(filt<6.5){float s=.93+.07*sin(gl_FragCoord.y*1.6);return mix(vec3(l),c,.8)*s*vec3(1.04,.98,1.08)+vec3(.05,.02,.06);}
         return mix(1.-(1.-c)*(1.-clamp(texture2D(b,u).rgb,0.,1.)*.75),vec3(1.,.94,.98),smoothstep(.3,.85,e)*.7);}
       vec3 aces(vec3 x){return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);}
-      void main(){vec2 u=vUv;vec2 c=(u-.5)*vec2(asp,1.);float r=length(c);
+      void main(){vec2 u=vec2(mix(vUv.x,1.-vUv.x,mir),vUv.y);vec2 c=(u-.5)*vec2(asp,1.);float r=length(c);
         if(warp>0.){float a=warp*2.2*exp(-r*2.5);float s=sin(a),k=cos(a);c=mat2(k,-s,s,k)*c;c*=1.-warp*.35*exp(-r*3.)+.012*warp*sin(r*40.-time*9.);u=c/vec2(asp,1.)+.5;}
         vec3 col;float ch=chroma*.012+.0009;vec2 d=(u-.5)*ch;
         col.r=texture2D(t,u+d).r;col.g=texture2D(t,u).g;col.b=texture2D(t,u-d).b;
@@ -69,7 +69,7 @@ export class Engine {
         col=mix(col,smoothstep(0.,1.,col),.18);
         col+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*43758.5)-.5)/255.;
         if(filt>.5)col=lens(col,vUv);col=mix(col,vec3(1.,.97,.92),flash);col=mix(col,fadeCol,fade);gl_FragColor=vec4(col,1.);}`,
-      { t: { value: null }, b: { value: null }, bloom: { value: 0.55 }, fade: { value: 0 }, flash: { value: 0 }, warp: { value: 0 }, sat: { value: 1 }, time: U.uTime, chroma: { value: 0 }, warm: { value: 0 }, asp: { value: 1 }, filt: { value: 0 }, fadeCol: { value: new THREE.Color() } });
+      { t: { value: null }, b: { value: null }, bloom: { value: 0.55 }, fade: { value: 0 }, flash: { value: 0 }, warp: { value: 0 }, sat: { value: 1 }, time: U.uTime, chroma: { value: 0 }, warm: { value: 0 }, asp: { value: 1 }, filt: { value: 0 }, mir: { value: 0 }, fadeCol: { value: new THREE.Color() } });
   }
   setQuality(q) {
     this.q = QUALITY[q]; this.qName = q; this.scale = 1;
@@ -99,6 +99,8 @@ export class Engine {
     if (med > 1 / 40 && this.scale > 0.55) { this.scale = Math.max(0.55, this.scale - 0.12); this.resize(); }
     else if (med < 1 / 57 && this.scale < 1 && (this._up = (this._up || 0) + 1) > 6) { this._up = 0; this.scale = Math.min(1, this.scale + 0.08); this.resize(); }
   }
+  /** Where a point in the world is on the screen, -1 to 1. The backwards festival is shown in a mirror, so left is right. */
+  toScreen(v) { v.project(this.cam); if (this.mirror) v.x = -v.x; return v; }
   focus(p) { // keep the shadow frustum on the player, snapped to texels to avoid shimmer
     const g = 52 / (this.q.shadow || 1024) * 4, x = Math.round(p.x / g) * g, z = Math.round(p.z / g) * g, y = Math.round(p.y / g) * g;
     this.sun.target.position.set(x, y, z); this.sun.position.set(x, y, z).addScaledVector(this.sunDir, 62);
@@ -114,7 +116,7 @@ export class Engine {
     for (let i = 0; i < n; i++) { const u = this.mDown.uniforms; u.t.value = src; u.px.value.set(1 / w, 1 / h); u.first.value = i ? 0 : 1; this.pass(this.mDown, this.mip[i][0]); src = this.mip[i][0].texture; w = this.mip[i][0].width; h = this.mip[i][0].height; }
     for (let i = n - 2; i >= 0; i--) { const u = this.mUp.uniforms, lo = this.mip[i + 1][i === n - 2 ? 0 : 1]; u.t.value = lo.texture; u.b.value = this.mip[i][0].texture; u.px.value.set(1 / lo.width, 1 / lo.height); this.pass(this.mUp, this.mip[i][1]); }
     const o = this.mOut.uniforms, f = this.fx; o.t.value = tex; o.b.value = this.mip[0][1].texture;
-    o.fade.value = f.fade; o.flash.value = f.flash; o.warp.value = f.warp; o.sat.value = f.sat; o.filt.value = f.filter || 0; o.chroma.value = f.filter === 6 ? 1.1 : f.chroma; o.warm.value = f.warm; o.fadeCol.value.copy(f.fadeCol);
+    o.fade.value = f.fade; o.flash.value = f.flash; o.warp.value = f.warp; o.sat.value = f.sat; o.filt.value = f.filter || 0; o.mir.value = this.mirror ? 1 : 0; o.chroma.value = f.filter === 6 ? 1.1 : f.chroma; o.warm.value = f.warm; o.fadeCol.value.copy(f.fadeCol);
     this.pass(this.mOut, target);
   }
   /** Small JPEG of the current view (used by the photo-bomb quest). */

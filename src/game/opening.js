@@ -1,3 +1,4 @@
+import { swapSides } from './backwards.js';
 import { glowSprite } from '../art/fx.js';
 
 /**
@@ -14,7 +15,7 @@ export function buildOpening(G) {
   const quiet = () => { if (shown) { shown = false; cap.classList.remove('on', 'say'); } };
   const speak = (dt) => {
     if (!cur) { if (!queue.length || G.mode !== 'play' || G.race?.on) return; cur = queue.shift(); left = 1.5 + cur[1].length * 0.055; G.log?.push(`${cur[0]}: ${cur[1]}`); G.audio.sfx('talk', -0.35); }
-    if (G.mode !== 'play') { quiet(); return; } if (!shown) { shown = true; cap.textContent = ''; const b = document.createElement('b'); b.textContent = cur[0]; cap.append(b, cur[1]); cap.classList.add('on', 'say'); }
+    if (G.mode !== 'play') { quiet(); return; } if (!shown) { shown = true; cap.textContent = ''; const b = document.createElement('b'); b.textContent = cur[0]; cap.append(b, G.mirror ? swapSides(cur[1]) : cur[1]); cap.classList.add('on', 'say'); }
     if ((left -= dt) <= 0) { cur = null; quiet(); }
   };
 

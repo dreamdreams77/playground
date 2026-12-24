@@ -16,7 +16,7 @@ const PLAIN = ['You dream about pancakes.', 'You dream you’re in a tent, dream
 /** Petey's own tent: eight places to put things, a wall of photographs, a bed, and people who drop in. */
 export function buildTentLife(G) {
   const R = G.regions.tent, park = G.park, ox = R.ox, E = R.refs, P = G.player, Q = G.quests, ui = G.ui, F = () => G.state.flags, st = () => { const t = (G.state.tent ||= {}); t.put ||= []; t.own ||= {}; return t; }, S = (G.tent = { KEEP }), petey = (t, m = 'talk') => { P.actor.setMood(m); return ui.say('petey', t, { name: 'Petey' }); };
-  const out = tentOutside(G), has = (k) => !!(k.q ? Q.st(k.q) === 2 : k.own(G.state)); S.has = has; S.owned = () => KEEP.filter(has); const by = (id) => KEEP.find((k) => k.id === id);
+  const out = tentOutside(G), has = (k) => !!(G.state.kept?.includes(k.id) || (k.q ? Q.st(k.q) === 2 : k.own(G.state))); S.has = has; S.owned = () => KEEP.filter(has); const by = (id) => KEEP.find((k) => k.id === id);
   G.targets['tent.find'] = { x: TENT.x + 3, y: 0, z: TENT.z, region: 'park' }; G.targets['tent.up'] = () => { const i = SPOTS.findIndex((_, k) => !st().put[k]); return G.region === R ? { x: ox + SPOTS[i < 0 ? 0 : i].x, y: SPOTS[i < 0 ? 0 : i].y, z: SPOTS[i < 0 ? 0 : i].z, region: 'tent' } : G.targets['tent.find']; }; G.targets['tent.nap'] = () => (G.region === R ? { x: ox + 3.6, y: 0, z: 0.8, region: 'tent' } : G.targets['tent.find']);
 
   /* ---------------- things on shelves ---------------- */

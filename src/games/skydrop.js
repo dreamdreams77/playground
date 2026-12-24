@@ -21,7 +21,7 @@ class SkyDrop extends Mini {
   teardown() { const P = this.G.player; for (const t of this.tok) t.m.visible = false; this.pad.visible = this.bal.visible = false; P.lockEmote = false; P.setEmote(null); this.G.focusAt = null; P.actor.group.rotation.set(0, 0, 0); P.place({ x: PAD.x, y: 0, z: PAD.z, r: Math.PI }); }
   reset() { const P = this.G.player; this.score = 0; this.combo = 0; this.bank = 0; this.sp = 0; this.down = false; this.land = null; this.lift = 0; this.org = null; P.pos.set(-58, 40.6, -14.6); P.vel.set(0, 0, 0); this.yaw = Math.PI; P.body.grounded = false; P.setEmote('float', 'happy'); for (const t of this.tok) { t.got = 0; t.m.visible = true; t.m.scale.setScalar(1); } this.snapCam = true; this.hud(); }
   hud() { this.pill('s', `Stars ${this.score}`); this.pill('h', `${Math.max(0, Math.round(this.G.player.pos.y))} m`); }
-  steer() { const i = this.G.input, a = i.axis(); let x = a.x, d = a.y > 0.45 || i.held.jump ? 1 : 0; for (const t of i.taps.splice(0)) this.org = { x: t.px, y: t.py }; if (!i.ptr.down) this.org = null; if (this.org && i.ptr.px !== undefined) { x = clamp((i.ptr.px - this.org.x) / 70, -1, 1); if (i.ptr.py - this.org.y > 45) d = 1; } return [x, d]; }
+  steer() { const i = this.G.input, a = i.axis(); let x = a.x, d = a.y > 0.45 || i.held.jump ? 1 : 0; for (const t of i.taps.splice(0)) this.org = { x: t.px, y: t.py }; if (!i.ptr.down) this.org = null; if (this.org && i.ptr.px !== undefined) { x = clamp((i.ptr.px - this.org.x) / 70, -1, 1) * i.flip; if (i.ptr.py - this.org.y > 45) d = 1; } return [x, d]; }
   fly(dt) {
     const G = this.G, P = G.player, b = P.body, a = P.actor, live = this.state === 'play' && !this.land; let [x, d] = this.steer(); if (!live) x = d = 0;
     if (live) {

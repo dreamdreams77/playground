@@ -7,7 +7,7 @@ export class Input {
     this.canvas = canvas; this.held = {}; this.edge = {}; this.raw = []; this.taps = []; this.ptr = { x: 0, y: 0, down: false };
     this.stick = { x: 0, y: 0, on: false }; this.lookX = 0; this.lookY = 0; this.zoom = 0;
     this.touch = matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window; document.body.classList.toggle('touch', !!this.touch);
-    this.mode = 'play'; this.sens = 1; this.invertY = false; this.onLockLost = null; this.lookIdle = 10;
+    this.mode = 'play'; this.sens = 1; this.invertY = false; this.onLockLost = null; this.lookIdle = 10; this.flip = 1; /* -1 in the backwards festival */
     addEventListener('keydown', (e) => {
       if (e.target.matches?.('input,select,textarea') || (this.mode !== 'play' && /^(Space|Enter|Tab)$/.test(e.code) && e.target.matches?.('button'))) return;
       const a = KEYS[e.code]; if (a || e.code.startsWith('Digit')) e.preventDefault();
@@ -44,7 +44,7 @@ export class Input {
     if (this.locked) { dx = e.movementX; dy = e.movementY; }
     else if (e.pointerId === this.lookId) { dx = e.clientX - this.lx; dy = e.clientY - this.ly; this.lx = e.clientX; this.ly = e.clientY; k = e.pointerType === 'touch' ? 0.0062 : 0.005; }
     else return;
-    this.lookX += clamp(dx, -150, 150) * k * this.sens; this.lookY += clamp(dy, -150, 150) * k * this.sens * (this.invertY ? -1 : 1); if (dx || dy) this.lookIdle = 0;
+    this.lookX += clamp(dx, -150, 150) * k * this.sens * this.flip; this.lookY += clamp(dy, -150, 150) * k * this.sens * (this.invertY ? -1 : 1); if (dx || dy) this.lookIdle = 0;
   }
   up(e) { if (e.pointerId === this.lookId) this.lookId = null; if (e.pointerId === this.ptr.id) this.ptr.down = false; }
   poll(dt) {
@@ -55,12 +55,12 @@ export class Input {
     for (const i of [0, 1, 12, 13, 14, 15]) { if (b(i) && !this._pn?.[i] && this.onPad?.(i)) this._pb[i] = true; (this._pn ||= {})[i] = b(i); } for (const i in map) { if (b(i) && !this._pb[i]) this.press(map[i]); if (!b(i) && this._pb[i]) this.release(map[i]); this._pb[i] = b(i); }
     const dz = (v) => (Math.abs(v) < 0.18 ? 0 : v); const [ax, ay, rx, ry] = pad.axes.map(dz);
     if (ax || ay || this._ps) { this.stick.x = ax; this.stick.y = ay; this._ps = ax || ay; }
-    if (rx || ry) { this.lookX += rx * dt * 2.6; this.lookY += ry * dt * 1.8; this.lookIdle = 0; }
+    if (rx || ry) { this.lookX += rx * dt * 2.6 * this.flip; this.lookY += ry * dt * 1.8; this.lookIdle = 0; }
   }
-  /** Movement vector in stick space: x right, y down (towards camera). */
-  axis() {
-    const h = this.held; let x = (h.right ? 1 : 0) - (h.left ? 1 : 0), y = (h.down ? 1 : 0) - (h.up ? 1 : 0);
+  /** Movement vector in stick space: x right, y down (towards camera). In a mirrored world that is the other way for anything in it; `flat` is for things drawn on the screen itself. */
+  axis(flat) {
+    const h = this.held, f = flat ? 1 : this.flip; let x = ((h.right ? 1 : 0) - (h.left ? 1 : 0)) * f, y = (h.down ? 1 : 0) - (h.up ? 1 : 0);
     if (x || y) { const l = Math.hypot(x, y), s = h.walk ? 0.45 : 1; return { x: (x / l) * s, y: (y / l) * s }; }
-    return { x: this.stick.x, y: this.stick.y };
+    return { x: this.stick.x * f, y: this.stick.y };
   }
 }

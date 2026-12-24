@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { carry } from './backwards.js';
 import { Engine } from '../core/engine.js';
 import { Physics } from '../core/physics.js';
 import { Input } from '../core/input.js';
@@ -28,7 +29,7 @@ const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
 export class Game {
   constructor(canvas) {
     this.engine = new Engine(canvas); this.phys = new Physics(); this.input = new Input(canvas); this.audio = new Audio(); this.bus = new Bus(); this.clock = new Clock(); this.fx = new Particles(this.engine.scene);
-    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', season: 'auto', gentle: false, big: false, buzz: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) };
+    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', season: 'auto', gentle: false, big: false, buzz: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) }; this.mirror = !!this.state.mirror; this.engine.mirror = this.mirror; this.input.flip = this.mirror ? -1 : 1;
     this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = [];
     const force = new URLSearchParams(location.search).get('quality'); if (['low', 'medium', 'high'].includes(force)) this.settings.quality = force;
     this.quality(); detail.low = this.engine.qName === 'low'; this.ui = new UI(this); this.input.onPad = (i) => this.ui.pad(i); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
@@ -81,7 +82,7 @@ export class Game {
 
   /* ---------- saving ---------- */
   save() { if (!this.started || this.noSave) return false; const p = this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id === 'quiet') pos = { region: 'park', x: 3, y: 0, z: -114, r: 0 }; if (id === 'glass') pos = { region: 'maze', x: 1200, y: 0, z: -46, r: Math.PI }; if (R[id].back) pos = { region: 'park', ...R[id].back }; if (R[id].form) pos = { region: 'park', ...this.small.front(id), r: 0 }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; return Save.store({ state: this.state, pos }); }
-  wipe() { Save.clear(); this.state = fresh(); this.items.reset(); this.player.hp = 3; this.refresh(); this.player.hp = this.player.maxHp; }
+  wipe() { Save.clear(); this.state = this.mirror ? carry(this.state, { ...fresh(), mirror: 1 }) : fresh(); if (this.mirror) this.state.flags = {}; this.items.reset(); this.player.hp = 3; this.refresh(); this.player.hp = this.player.maxHp; }
 
   /* ---------- loop ---------- */
   /** One fixed simulation step. Everything gameplay-related runs in here, so tests can fast-forward it. */

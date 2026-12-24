@@ -6,7 +6,7 @@
   const fail = (m) => { throw new Error(`${m} [mode ${G.mode}, region ${G.region.id}, at ${(P.pos.x - G.region.ox).toFixed(1)},${P.pos.y.toFixed(1)},${P.pos.z.toFixed(1)}, near ${G.near ? (typeof G.near.label === 'function' ? G.near.label() : G.near.label) : '-'}]`); };
   /* one simulated frame, clicking through dialogue and pop-ups like a player would */
   let uiT = 0; const frame = async () => {
-    if (G.ui.mod && !B.still) { const b = [...G.ui.mod.querySelectorAll('button')]; const w = B.pick ? b.find((x) => EN(x.textContent) === B.pick) : null; (w || (B.sel && G.ui.mod.querySelector(B.sel)) || b.find((x) => x.classList.contains('gold')) || b[0]).click(); await tick(); }
+    if (G.ui.mod && !B.still) { const b = [...G.ui.mod.querySelectorAll('button')]; const w = B.pick ? b.find((x) => EN(x.textContent) === B.pick || [...x.childNodes].map((n) => EN(n.textContent.trim())).join(' ') === B.pick) : null; (w || (B.sel && G.ui.mod.querySelector(B.sel)) || b.find((x) => x.classList.contains('gold')) || b[0]).click(); await tick(); }
     else if (G.ui.adv && (uiT = (uiT + 1) % 4) === 0) { const c = G.ui.dl?.querySelectorAll('.ch button'); if (c?.length) { ((B.choose && [...c].find((q) => B.choose.some((r) => r.test(EN(q.textContent))))) || c[c.length - 1]).click(); await tick(); } else I.press('use'); }
     if (I.held.use) I.release('use'); for (let k = 0; k < (B.sub || 1); k++) G.step(1 / 60 / (B.sub || 1)); G.camera.update(1 / 60); B.t++; const q = B.onFrame?.(); if (q) await q; if (B.t % 5 === 0) await tick(); else await null;
   };

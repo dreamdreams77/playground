@@ -18,6 +18,7 @@ const CHAPTERS = [
   { id: 'haunt', name: 'Boo Manor', pic: [-28, -10], lock: 'Say hello to somebody first.', about: 'A house full of ghosts, all of them shyer than you.', best: ['haunt'], at: { x: -29.6, y: 0, z: -2.4, r: Math.PI } },
   { id: 'works', name: 'Under the Festival', pic: [0, -91], lock: 'Make friends with the Hush.', about: 'Three mainsprings and one very punctual clock.', best: ['boss_clock'], fight: (h) => G().works.fight(h) },
   { id: 'parade', name: 'The Midnight Parade', pic: [-3.6, -89.6], lock: 'Get home, and give everybody nine more minutes.', about: 'Six floats, a thousand hands, and you at the front.', best: ['parade'], at: { x: -3.6, y: 0, z: -91.4, r: 0 } },
+  { id: 'hours', name: 'Small Hours', pic: [-16, 95], lock: 'Move into the tent, with Smidge.', about: 'Petey is asleep. His hat isn’t. One small shadow goes after it.', play: () => G().hours.begin(0) },
   { id: 'rail', name: 'The Night Train', pic: [90, -24], lock: 'Bring Bop home.', about: 'Three small stops, ten long roofs and somebody with a whistle.', best: ['rail'], at: { x: 90.5, y: 0.4, z: -22.4, r: 2.6 }, note: 'Ottoline is on the platform.' },
   { id: 'behind', name: 'Behind the Glass', pic: [-7, 86], lock: 'Go home, and wave to Yetep on the way.', about: 'The same night, from the other side of every mirror.', at: { x: -5.4, y: 0, z: 86.4, r: -2.3 } },
   { id: 'last', name: 'One Last Night', pic: [-86, 14], lock: 'Light the lake, go home, and make friends with the Hush and Yetep.', about: 'Five rockets, one bandstand, everybody you know.', region: 'lake', note: 'Ring the bell by the jetty.' },
@@ -33,7 +34,7 @@ let game; const G = () => game;
 /** The programme of everything that has happened so far, with a way back to each of them. */
 export function buildBook(g) {
   game = g; const Q = g.quests, ui = g.ui, S = (g.book = { chapters: CHAPTERS }), st = (S.st = (c) => (c.st ? c.st() : Q.st(c.id))), L = () => CHAPTERS.filter((c) => c.id); S.done = () => L().filter((c) => st(c) === 2).length;
-  const busy = () => (g.race?.on ? 'Finish the race first.' : g.marathon.on || g.region.fight?.on || ['glass', 'quiet'].includes(g.region.id) ? 'Finish the fight first.' : ['parade', 'train', 'behind', 'roomA', 'roomB', 'roomC'].includes(g.region.id) ? 'Finish this chapter first.' : g.race?.building ? 'Finish building first.' : g.lake?.sail ? 'Bring the swan ashore first.' : ''); S.busy = busy;
+  const busy = () => (g.race?.on ? 'Finish the race first.' : g.marathon.on || g.region.fight?.on || ['glass', 'quiet'].includes(g.region.id) ? 'Finish the fight first.' : ['parade', 'train', 'behind', 'rail', 'hoursA', 'hoursB', 'hoursC', 'hoursD', 'roomA', 'roomB', 'roomC'].includes(g.region.id) ? 'Finish this chapter first.' : g.race?.building ? 'Finish building first.' : g.lake?.sail ? 'Bring the swan ashore first.' : ''); S.busy = busy;
   /** Turn the page and be there. */
   S.go = async (c) => {
     const world = async () => { if (!!g.realNow === !!c.w || (!c.w && !['carnival', 'swift', 'album'].includes(c.id) && !c.at)) return; g.state.flags.real = c.w ? 1 : 0; g.real(!!c.w); };

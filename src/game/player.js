@@ -33,7 +33,7 @@ export class Player {
   }
   fall() { const G = this.G; if (this.falling) return; if (G.race?.on) { G.race.retry(); return; } this.falling = true; if (!G.region.soft) this.hp--; G.audio.sfx('hurt'); G.ui.hud(); if (this.hp <= 0) { this.falling = false; G.faint(); return; } G.respawn().then(() => { this.falling = false; }); }
   /** Tuck, hang for a blink, then come down like a dropped bass amp. A jump right after landing goes extra high. */
-  canSlam() { return !this.body.grounded && !this.slam && this.stun <= 0 && this.ctrl && this.coyote < 0 && ((h) => h > 0.6 && h < 60)(this.pos.y - this.G.phys.heightBelow(this.pos.x, this.pos.z, this.pos.y)); }
+  canSlam() { return !this.G.region.noSlam && !this.body.grounded && !this.slam && this.stun <= 0 && this.ctrl && this.coyote < 0 && ((h) => h > 0.6 && h < 60)(this.pos.y - this.G.phys.heightBelow(this.pos.x, this.pos.z, this.pos.y)); }
   startSlam() { this.slam = 0.16; this.jumping = false; this.buf = 0; this.flip = 0; this.G.audio.sfx('jump2'); this.G.fx.ring({ x: this.pos.x, y: this.pos.y + 0.5, z: this.pos.z }, { n: 12, color: 0xffd860, speed: 1.8, size: 0.13 }); }
   update(dt) {
     const G = this.G, b = this.body, v = this.vel, inp = G.input, a = this.actor; let mx = 0, mz = 0, mag = 0; this.inv = Math.max(0, this.inv - dt); this.stun = Math.max(0, (this.stun || 0) - dt); const can = this.ctrl && G.mode === 'play' && this.stun <= 0;

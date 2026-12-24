@@ -42,10 +42,10 @@ export function buildSmall(G) {
   };
   /* the prize spins over his head for a moment */
   G.tickers.push((dt) => {
-    const R = G.region; if (!R?.form) return; if (S.hold) S.hold.position.set(P.pos.x, P.pos.y + 1.95, P.pos.z); if (G.mode !== 'play' || S.busy) return; if (S.id !== R.id) { S.id = R.id; S.t = 0; } S.t += dt; const g = R.goal; if (P.body.grounded && Math.hypot(P.pos.x - g.x, P.pos.z - g.z) < 1.35 && Math.abs(P.pos.y - g.y) < 1) finish(R.id);
+    const R = G.region; if (!ROOMS[R?.id]) return; if (S.hold) S.hold.position.set(P.pos.x, P.pos.y + 1.95, P.pos.z); if (G.mode !== 'play' || S.busy) return; if (S.id !== R.id) { S.id = R.id; S.t = 0; } S.t += dt; const g = R.goal; if (P.body.grounded && Math.hypot(P.pos.x - g.x, P.pos.z - g.z) < 1.35 && Math.abs(P.pos.y - g.y) < 1) finish(R.id);
   });
-  G.targets['small.doors'] = () => { const R = G.region; if (R.form) return { x: R.goal.x, y: R.goal.y + 1, z: R.goal.z, region: R.id }; let q = null, bd = 1e9; for (const id in ROOMS) { if (S.done(id)) continue; const f = front(id, 0.3), d = Math.hypot(f.x - P.pos.x, f.z - P.pos.z); if (d < bd) { bd = d; q = f; } } return q && { ...q, y: 0, region: 'park' }; };
-  const wt = G.wayTo; G.wayTo = (r) => (G.region.form ? { x: G.region.goal.x, y: G.region.goal.y + 1, z: G.region.goal.z } : wt(r));
+  G.targets['small.doors'] = () => { const R = G.region; if (ROOMS[R.id]) return { x: R.goal.x, y: R.goal.y + 1, z: R.goal.z, region: R.id }; let q = null, bd = 1e9; for (const id in ROOMS) { if (S.done(id)) continue; const f = front(id, 0.3), d = Math.hypot(f.x - P.pos.x, f.z - P.pos.z); if (d < bd) { bd = d; q = f; } } return q && { ...q, y: 0, region: 'park' }; };
+  const wt = G.wayTo; G.wayTo = (r) => (ROOMS[G.region.id] ? { x: G.region.goal.x, y: G.region.goal.y + 1, z: G.region.goal.z } : wt(r));
   /* he notices them himself the first time he passes one */
   let near = 0; G.tickers.push((dt) => { if (G.mode !== 'play' || G.region !== park || !pal() || F().tiny || F().tinyHint || (near -= dt) > 0) return; near = 0.6; for (const id in ROOMS) { const f = front(id, 1); if (Math.hypot(P.pos.x - f.x, P.pos.z - f.z) < 9 && G.pet.here()) { F().tinyHint = 1; G.audio.sfx('blip', 14); ui.toast('Smidge has seen a door', 'It is about his size. Nothing else about it makes sense.', 'pin', 7000); Q.start('small', true); G.save(); return; } } });
 }

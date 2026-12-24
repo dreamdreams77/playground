@@ -17,16 +17,16 @@ export function tinyDoor(b, x, y, z, yaw, s, c = 0xd8404a) {
 }
 
 /** What the three rooms have in common: Smidge's size, a big version of the door behind him and a prize at the far end. */
-function room(G, id, ox, mood, len) {
+export function room(G, id, ox, mood, len, door = true) {
   const R = new Region(id, G, { ox, bounds: [ox - 24, -len - 8, ox + 24, 12], mood: { ...MOODS.maze, ...mood }, atlas: 512 }); Object.assign(R, { form: 'smidge', soft: true, camDist: 0.9, killY: -6, spawn: { x: ox, y: 0.05, z: 0.2, r: Math.PI }, movers: [], stages: [] });
   const b = new Builder(R, id); b.push(ox, 0, 0); const mk = (fn) => { const g = new THREE.Group(), q = new Builder(R, id + 'p'); q.noCol = 1; fn(q); q.finish(g); R.add(g); return g; };
   /** A platform that moves. f(t) gives [x, y, z, yaw] of its top. */
   const mover = (g, shape, f, o = {}) => { const [x, y, z, a = 0] = f(0), c = G.phys.add(new Collider({ ...shape, x: ox + x, z, y0: y - (o.h || 0.4), y1: y, moving: true, cam: false, ...o })), m = { g, c, f, o }; R.movers.push(m); return m; };
   R.tick((dt, t) => { for (const m of R.movers) { const [x, y, z, a = 0] = m.f(t, dt, m); m.c.pose(ox + x, y, z, a); m.g.position.set(ox + x, y, z); m.g.rotation.y = a; } });
   const goal = (x, y, z, c, fn) => { const g = mk(fn); g.position.set(ox + x, y + 1.0, z); const s = glowSprite(c, 4.2, 0.6); s.position.set(ox + x, y + 1.0, z); R.add(s); R.goal = { x: ox + x, y, z, g, s }; R.tick((dt, t) => { g.position.y = y + 1.05 + Math.sin(t * 2) * 0.12; g.rotation.y = t * 1.2; }); };
-  /* the way out */ tinyDoor(b, 0, 0, 4.4, Math.PI, 3.1, mood.door); b.solid(0, 0, 4.7, 20, 30, 0.6); b.solidCyl(-1.24, 0, 4.12, 0.26, 0.8, { cam: false }); return { R, b, mk, mover, goal, ox };
+  if (door) { /* the way out */ tinyDoor(b, 0, 0, 4.4, Math.PI, 3.1, mood.door); b.solid(0, 0, 4.7, 20, 30, 0.6); b.solidCyl(-1.24, 0, 4.12, 0.26, 0.8, { cam: false }); } return { R, b, mk, mover, goal, ox };
 }
-const wrapUp = (R, b) => { b.finish(R.group); R.bake(); return R; };
+export const wrapUp = (R, b) => { b.finish(R.group); R.bake(); return R; };
 
 /** Behind Cosmic Burger: a pantry, seen from the bottom shelf. */
 export function buildSmallA(G) {

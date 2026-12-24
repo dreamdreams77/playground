@@ -104,7 +104,7 @@ export function buildBefore(G) {
   /** Change which of the two is there. Everything else on the way stays exactly where it was. */
   R.setEra = (e) => { R.era = e; g.forEach((q, i) => (q.visible = i === e)); cols.forEach((l, i) => l.forEach((c) => (c.enabled = i === e))); E.treeCols.forEach((c) => (c.enabled = e === NOW && E.tree.visible)); E.car.children.forEach((q, i) => (q.visible = i !== e)); R.mood = MOOD[e]; R.lm = maps[e]; if (G.region === R) R.enter(); };
   /** Is there something solid in the other time, right where somebody is standing? */
-  const o = { d: 0, nx: 0, nz: 0, top: 0 }; R.blocked = (e, p) => [...cols[e], ...(e === NOW && E.tree.visible ? E.treeCols : [])].some((c) => { if (Math.abs(c.x - p.x) > 6 || Math.abs(c.z - p.z) > 6) return false; c.near(p.x, p.z, o); return o.d < 0.12 && c.y1 > p.y + 0.35 && c.y0 < p.y + 1.25; });
+  R.blocked = (e, p) => [...cols[e], ...(e === NOW && E.tree.visible ? E.treeCols : [])].some((c) => { if (Math.abs(c.x - p.x) > 6 || Math.abs(c.z - p.z) > 6) return false; return c.near(p.x, p.z, {}).d < 0.12 && c.y1 > p.y + 0.35 && c.y0 < p.y + 1.25; });
   R.tick((dt, t) => { if (R.era === THEN) E.carT += dt; const x = E.carX(E.carT), y = LIFT.y; E.carCol.pose(ox + x, y, LIFT.z); E.car.position.set(ox + x, y, LIFT.z); E.seed.rotation.y = t * 1.5; E.seed.position.y = 1.35 + Math.sin(t * 2.4) * 0.07; E.flame.scale.y = 1 + Math.sin(t * 13) * 0.14; E.inGlass.scale.y = E.flame.scale.y; for (const [i, q] of E.birds.entries()) { q.g.position.y = q.y + Math.sin(t * 2.2 + i) * 0.14; q.g.rotation.y = t * 0.9 + i; } });
   R.setEra(NOW); return R;
 }

@@ -4387,7 +4387,7 @@ Porta Winnie sulle tue montagne russe.
 Sacca da golf
 Quattro mazze, un ombrello e un panino di scorta.
 Finisci nove buche, e poi bussa.
-Occhiali da vetraia
+Occhiali di Opal
 Per guardare le cose come si deve.
 Riporta qualcuno domani.
 La giostra di Petey
@@ -4466,7 +4466,7 @@ Punteggio urla: una caduta di {0} m, {1} km/h, {2} m di binari.
 {0} stelle su {1}{2}
 Esattamente quante {0}.
 {0} ne ha prese il {1}%.
-Le tue montagne russe
+Il tuo tracciato
 Torna al tavolo
 Il nome
 Vernice

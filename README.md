@@ -62,6 +62,12 @@ npm run preview    # serves the built file
 
 **Boo Manor.** The house with the big purple mouth, on the way to the Ferris wheel, is a ghost train. The cart wobbles, the lamp points where Petey steers, and the ghosts are a good deal more frightened than he is. Behind the last scare is Mumble, a ghost who has mislaid their BOO. Its three letters are somewhere indoors: up a staircase of flying books, past a family of portraits who can't stand fidgeting, and on top of an organ that needs air. Then the two of them ride again, and this time Mumble does the scaring.
 
+**Off the Drawing Board.** Beside the Comet Coaster stands Winnie Bolt, a mole who has built forty-one roller coasters and never been on one. Put down the track piece by piece (hills, loops, corkscrews, jumps, rockets, spirals, a tunnel), ride it, and see how loudly it is screamed at. A ride fits in a short code for a friend.
+
+**Nine Small Worlds.** Behind the popcorn stall is a hill with nine chimneys, and people have been hitting golf balls into them for years. Nine holes of crazy golf, each one a place Petey has been, and a gopher at the bottom who has kept every ball.
+
+**Back Tomorrow.** After the ending, Madame Vesper finally gets asked the other question: why could nobody see Petey? She lends him an eye that remembers. One tap swaps this evening for one a hundred years ago, even in the middle of a jump, and somewhere between the two is the person who made the mirrors.
+
 **The festival programme.** Madame Vesper hands every newcomer a programme that suggests one good thing at a time, with a piece of the map and a hint. It moves on by itself, and it does not mind being ignored.
 
 **The Festival Album.** Twelve visitors want a picture of something in particular: the whole big wheel, a gloom with somebody unimpressed, a star jump above the clouds. The viewfinder ticks things off as they line up, and the finished pictures fill an album in the bag.
@@ -104,14 +110,14 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 - **Side quests:** the Gin & Tonic Incident, the star lamps, photo-bombing, glooms, hidden medallions and high scores.
 - **Four bosses:** the Hush, a giant gloom that slams the floor on the beat, and Yetep, Petey's own reflection, who has to be tricked into running through six mirrors. Out on the lake is the Glub, an enormous fish who eats lanterns because he is afraid of the dark, and under the main stage is Curfew, an alarm clock who wants the festival to stop on time.
 - **Ground slam:** bursts star crates, flattens spiky glooms, and a jump right after it goes extra high.
-- **Medals:** bronze, silver and gold for all fourteen games and four races.
+- **Medals:** bronze, silver and gold for every game and race.
 - **Races:** Swift the snail times four courses near the main plaza: a dash round the park, a run over the rooftops, the Cloudtop Isles, and a glide from the Sky Perch. The boy from the mirror runs them too and gets faster each time he loses. Swift also hands over the balloon.
 - **Music:** a tune for every corner of the park, plus ten hidden records and seventeen earned ones for the jukebox in Petey's bag.
 - **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
-- **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a ghost train, a beam-and-mirror puzzle and a rhythm game on the main stage.
-- **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor, the back of the mirror, the clockwork under the stage, the Midnight Parade, the Night Train and its three stops, Smidge's small hours, three very small rooms and three mirror rooms.
+- **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a ghost train, a beam-and-mirror puzzle, nine holes of crazy golf, a roller coaster of your own and a rhythm game on the main stage.
+- **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor, the back of the mirror, the clockwork under the stage, the Midnight Parade, the Night Train and its three stops, Smidge's small hours, the Glassworks in two different centuries, three very small rooms and three mirror rooms.
 
 ## Code map
 

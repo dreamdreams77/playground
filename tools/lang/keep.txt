@@ -79,14 +79,4 @@ FUZZ
 SCREAMING
 NATION
 SMIDGE
-RIGHT
-LEFT
-East
-West
-{0}-hand
-DROITE
-GAUCHE
-Est
-Ovest
-DESTRA
-SINISTRA
+haunt.ride

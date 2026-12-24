@@ -3,15 +3,10 @@ import { KEEP } from '../world/keepsakes.js';
 import { MEDALS, OUTFITS, QUESTS } from './data.js';
 import { I } from '../ui/icons.js';
 import { $lang as LANG } from '../lang/index.js';
+import { SIDES } from '../lang/sides.js';
 
-const PAIR = { left: 'right', right: 'left', west: 'east', east: 'west', LEFT: 'RIGHT', RIGHT: 'LEFT', West: 'East', East: 'West' };
-/** In a mirror the midway is east of the carousel. Only directions change: "all right" stays all right. */
-const SWAP = {
-  en: (t) => t.replace(/\b(south-|north-)?(west|east|West|East)\b/g, (_, p, w) => (p || '') + PAIR[w]).replace(/\b(to|on|To|On) (the) (left|right)\b(?! way| side of)/g, (_, a, b, w) => `${a} ${b} ${PAIR[w]}`).replace(/\b(LEFT|RIGHT)-hand\b/g, (_, w) => `${PAIR[w]}-hand`),
-  fr: (t) => t.replace(/(l’|L’|sud-|nord-)(ouest|est)(?![\wÀ-ÿ-])/g, (_, a, w) => a + (w === 'est' ? 'ouest' : 'est')).replace(/(gauche (?:est )?)?(^|[\s«])(à|À|de) (gauche|droite|GAUCHE|DROITE)(?= d|[.,;:!?]| a |$)/g, (m, x, a, b, w) => (x ? m : `${a}${b} ${{ gauche: 'droite', droite: 'gauche', GAUCHE: 'DROITE', DROITE: 'GAUCHE' }[w]}`)),
-  it: (t) => t.replace(/\b(ovest|est|Ovest|Est)\b(?!’)/g, (w) => ({ ovest: 'est', est: 'ovest', Ovest: 'Est', Est: 'Ovest' })[w]).replace(/(sinistra (?:è )?)?(^|[\s«])([aA]) (sinistra|destra|SINISTRA|DESTRA)(?= d|[.,;:!?]| ha |$)/g, (m, x, a, b, w) => (x ? m : `${a}${b} ${{ sinistra: 'destra', destra: 'sinistra', SINISTRA: 'DESTRA', DESTRA: 'SINISTRA' }[w]}`)),
-};
-export const swapSides = SWAP[LANG];
+/** In a mirror the midway is east of the carousel. */
+export const swapSides = SIDES[LANG];
 
 /** What a new adventure takes along from the other one, and what the other one gets back. */
 export function carry(from, to) {

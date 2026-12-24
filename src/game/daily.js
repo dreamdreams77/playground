@@ -1,5 +1,5 @@
 import { rng } from '../core/util.js';
-import { OUTFITS, MEDALS } from './data.js';
+import { OUTFITS } from './data.js';
 import { SWIFT } from '../world/courses.js';
 import { I } from '../ui/icons.js';
 
@@ -26,9 +26,9 @@ export function buildDaily(G) {
   const can = {
     coaster: () => true, cook: () => true, drop: () => G.state.got.t3 || F().drop, show: () => F().rocked, race_dash: () => F().balloon, race_roofs: () => F().balloon, race_isles: () => F().balloon && Q.st('mascot') === 2, race_glide: () => F().balloon && G.state.ach.sky, glide: () => F().balloon, walljump: () => F().moves || F().kicked, dive: () => F().moves, stomp: () => Q.st('glooms') || F().done,
   };
-  const at = (o) => ({ x: o.x, y: 0, z: o.z, region: 'park' }), thing = (re) => { const o = G.things.find((q) => re.test(typeof q.label === 'function' ? q.label() || '' : q.label || '')); return o && at(o); }, get = (k) => (typeof T[k] === 'function' ? T[k]() : T[k]);
+  const at = (o) => ({ x: o.x, y: 0, z: o.z, region: 'park' }), thing = (id) => { const o = G.things.find((q) => q.game === id); return o && at(o); }, get = (k) => (typeof T[k] === 'function' ? T[k]() : T[k]);
   /** Where a task is done, for the marker. The things to count can be done anywhere. */
-  const where = (id) => (BY[id].slot === 2 ? null : id.startsWith('race_') ? get('swift') : id === 'coaster' ? get('daredevil') : id === 'cook' ? get('order.serve') : id === 'drop' ? get('drop.fly') : id === 'show' ? get('concert') : thing(new RegExp('^Play ' + MEDALS[id].name)));
+  const where = (id) => (BY[id].slot === 2 ? null : id.startsWith('race_') ? get('swift') : id === 'coaster' ? get('daredevil') : id === 'cook' ? get('order.serve') : id === 'drop' ? get('drop.fly') : id === 'show' ? get('concert') : id === 'haunt' ? get('haunt.ride') : thing(id));
   const dayOf = (d) => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), hash = (n, s) => { let h = 2166136261 ^ n; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h ^ (h >>> 13); };
   /** The pool is dealt like a pack of cards: everything comes up once before anything comes up again, and never twice running. After the day's own task come the others, for anyone who cannot do it yet. */
   const deal = (round, slot) => { const r = rng(hash(round, 'slot' + slot)), L = POOL.filter((q) => q.slot === slot); for (let i = L.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [L[i], L[j]] = [L[j], L[i]]; } return L; };

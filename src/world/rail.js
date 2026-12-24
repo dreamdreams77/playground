@@ -43,7 +43,7 @@ const smoke = (G, x, y, z, vx, vz, k = 1) => G.fx.one(x + (Math.random() - 0.5) 
 
 /* ---------------- people of the railway ---------------- */
 /** Something with eyes, a mouth and a way of bobbing about. */
-class Folk {
+export class Folk {
   constructor(R, body, { eyes, mouth, lid = 0xffffff, bob = 0.03, s = 1 }) { this.g = new THREE.Group(); this.in = new THREE.Group(); this.g.add(this.in); this.in.add(part(body)); this.t = Math.random() * 9; this.bob = bob; this.talking = false; this.mood = 'smile'; this.sleep = 0; this.extra = []; const P = (fn, x, y, z) => { const e = part(fn); e.position.set(x, y, z); this.in.add(e); return e; }; this.part = P; const [ex, ey, ez, er] = eyes; this.eyes = [-1, 1].map((k) => P((b) => { b.sph(0, 0, 0, er, 0x1c1030, { mat: 'gloss', s: [0.9, 1.15, 0.5], seg: 14 }); b.sph(er * 0.3, er * 0.4, er * 0.45, er * 0.32, 0xffffff, { mat: 'glow', i: 1.2, seg: 6 }); }, k * ex, ey, ez)); this.lids = [-1, 1].map((k) => P((b) => { b.sph(0, 0, 0, er * 1.18, lid, { s: [1, 1.12, 0.6], seg: 14 }); b.torus(0, -er * 0.1, er * 0.6, er * 0.7, er * 0.14, 0x2a1840, { arc: PI, rx: PI, seg: 10, rs: 5 }); }, k * ex, ey, ez)); if (mouth) this.mouth = P((b) => b.sph(0, 0, 0, mouth[2], 0x5a1a2a, { mat: 'gloss', s: [1.3, 1, 0.4], seg: 12 }), 0, mouth[0], mouth[1]); this.g.scale.setScalar(s); R?.add(this.g); }
   get pos() { return this.g.position; }
   setMood(m) { this.mood = m; }

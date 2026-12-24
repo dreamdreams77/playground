@@ -1,6 +1,6 @@
 import { QUESTS, ORDER, MANDATORY, WORLD } from './data.js';
 /** Quest state machine: unlock chain, progress, completion and navigation targets. */
-const UNLOCK = { invisible: ['tickets', 'carnival', 'arcade', 'mascot', 'whispers', 'gin', 'glooms', 'swift', 'lake', 'haunt'], mascot: ['backstage', 'rail'], backstage: ['concert'], tickets: ['maze'], maze: ['yetep', 'home'], arcade: ['legend'], home: ['party', 'behind'], concert: ['hush', 'works'], hush: ['band'], works: ['parade'], parade: ['morning'], carnival: ['drop', 'tent'], gin: ['order'], photo: ['album'] };
+const UNLOCK = { invisible: ['tickets', 'carnival', 'arcade', 'mascot', 'whispers', 'gin', 'glooms', 'swift', 'lake', 'haunt'], mascot: ['backstage', 'rail'], backstage: ['concert'], tickets: ['maze', 'track'], maze: ['yetep', 'home'], arcade: ['legend'], home: ['party', 'behind'], concert: ['hush', 'works'], hush: ['band'], works: ['parade'], parade: ['morning'], carnival: ['drop', 'tent'], gin: ['order'], photo: ['album'] };
 export class Quests {
   constructor(G) { this.G = G; }
   get s() { return this.G.state.quests; }

@@ -66,6 +66,8 @@ npm run preview    # serves the built file
 
 **Nine Small Worlds.** Behind the popcorn stall is a hill with nine chimneys, and people have been hitting golf balls into them for years. Nine holes of crazy golf, each one a place Petey has been, and a gopher at the bottom who has kept every ball.
 
+**Room for Three More.** Petey met three people after the party on the Night Lake was over: a mole, a gopher and a mirror maker who is a hundred years late. Put out three more chairs, ring the bell, and take the picture again.
+
 **Back Tomorrow.** After the ending, Madame Vesper finally gets asked the other question: why could nobody see Petey? She lends him an eye that remembers. One tap swaps this evening for one a hundred years ago, even in the middle of a jump, and somewhere between the two is the person who made the mirrors.
 
 **The festival programme.** Madame Vesper hands every newcomer a programme that suggests one good thing at a time, with a piece of the map and a hint. It moves on by itself, and it does not mind being ignored.
@@ -87,6 +89,10 @@ npm run preview    # serves the built file
 **Petey's band.** The board of lights on the main stage writes music. Any note goes with any other; a button hands out surprises. The band plays the finished tune live, the carousel hums it from then on, and a short code sends it to a friend.
 
 **Petey's tent.** The purple tent at the campsite is empty, and nobody has ever claimed it. Win something at the midway and it is yours: eight places for souvenirs, your own photos on the wall, a record player, a basket for Smidge, visitors, and a bed that knows what you should do next.
+
+**Build your own golf hole.** The tenth chimney is yours. Draw with walls, ramps, windmills, tunnels, bouncers, ghosts and water on a tray, play it, and send it to a friend as a short code. It checks that the hole can be finished before anybody has to try.
+
+**A party for two to four.** Pass one phone round and take turns at golf, the midway games, the rides and the races, with a podium at the end. It is on the title screen and in the Quests tab, and it leaves your own adventure exactly as it was.
 
 **The chapter book.** Every chapter on one page: what opens it, your best time, and a button to play it again. It is in the Quests tab.
 

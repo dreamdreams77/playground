@@ -4561,3 +4561,179 @@ LÂCHE
 BIS
 TAILLE\nMINIMUM
 DÉPART
+Eau
+Herbe
+Mur
+Coin
+Bosse
+Rampe
+Moulin
+Rebond
+Flèches
+Sable
+Fantôme
+Prairie
+Nuages
+Bonbons
+Couchant
+C’est là qu’est le départ. Déplace-le d’abord.
+C’est là qu’est le trou. Déplace-le d’abord.
+Il n’y en a pas plus que ça.
+Par-dessus la mare
+Autour du moulin
+En bas et tout droit
+Pic de sucre
+Le grand détour
+Ça, c’est un trou de golf. Porte-le à la colline de Divot et choisis « Construire un trou ».
+Fête de 2 à 4
+Une scène qui flotte ! Qui a validé ÇA ? … C’est très bien fait. J’ai vérifié deux fois.
+Quelqu’un compte se servir de ce lac pour un plongeon final ? C’est une question professionnelle.
+Winnie ! Il y a une fête sur le lac. Il y a une chaise à ton nom.
+C’est quoi, sa charge maximale ?
+… C’est une chaise.
+Tout a une charge maximale, mon grand. J’apporte une clé. Et un gâteau. Le gâteau aussi a une charge maximale.
+Mon casque gêne ? Tant mieux. C’est un très beau casque.
+J’ai compté treize personnes. TREIZE. Et pas une seule ne m’a lancé quoi que ce soit.
+Quelqu’un a dit « content de te voir ». À MOI. J’ai noté l’heure.
+Divot, tu voudrais venir à une fête ?
+Oh ! Qu’est-ce que je dois attraper ?
+Rien. Tu as juste à venir.
+… Juste venir. Et les gens seront… contents ?
+Très.
+Je vais mettre le pull propre.
+C’est là que je ne bouge plus ? Je suis TRÈS fort pour ne pas bouger.
+Quand je suis partie, c’était une mare aux canards. UN canard. On l’appelait la Direction.
+J’ai dit bonsoir au poisson. Je crois bien qu’il a rougi.
+Opal ! On prend une photo sur le lac. Tout le monde y sera.
+Une photographie ! De mon temps, il fallait rester immobile onze secondes.
+C’est plus rapide, maintenant. Mo cligne quand même des yeux.
+Et Vesper sera là ?
+Elle est arrivée hier.
+Évidemment. Je vais chercher mon beau manteau.
+Bonsoir, tout le monde ! Oh, j’ai toujours voulu dire ça à une FOULE.
+Trois chaises de plus
+Sonne la cloche sur le ponton de Wick. Puis tout le monde se remet sur la photo.
+chaises, vérifiées deux fois
+qui n’avait qu’à venir
+cent ans de retard, et pile à l’heure
+De la place pour trois
+Petey a rencontré trois autres personnes depuis la fête. Il n’y a personne qu’il aimerait plus voir sur la photo.
+Tout le monde. Cette fois, vraiment tout le monde.
+Prends d’abord la photo sur le kiosque.
+Invite Winnie, Divot et Opal
+Reprends la photo, avec tout le monde dessus
+Serrez-vous !
+Fais tenir tout le monde sur une photo. Vraiment tout le monde
+Fais tourner
+Termine une fête avec quelqu’un à côté de toi
+Chef jardinier
+Rentre une balle dans un trou que tu as construit
+À l’extérieur
+Termine un trou construit par un ami
+Construire un trou
+C’est la dixième cheminée. Je n’ai jamais décidé quoi mettre autour.
+Fais-le, toi ! Tout ce que tu laisses vide se remplit d’eau. Je ne sais pas pourquoi. Ça a toujours été comme ça.
+Pas cette fois
+{0} l’a fait en {1}.
+Ça marche ! Maintenant, tu peux l’envoyer à un ami.
+Huit, c’est bien assez. Tu peux toujours déplacer les meubles.
+Ton trou
+Retour au plateau
+Décor
+Réussis-le une fois toi-même, et tu pourras l’envoyer.
+Record : {0}
+Tes trous gardés
+J’ai construit « {0} » dans Petey: The Festival Between Worlds. Va à la colline de Divot, choisis « Construire un trou », touche « Plus », puis « Utiliser un code », et colle ceci :\n{1}
+Envoie ton trou
+Il n’y a pas de trou de golf là-dedans. Ça commence par {0}.
+On t’a envoyé un trou de golf ? Colle tout le message ici.
+Le code du trou d’un ami
+Creuser
+Installe trois chaises de plus
+Winnie, Divot et Opal n’ont jamais vu le lac. Chacun d’eux serait très bien sur une photo.
+Quand ils auront dit oui tous les trois, sonne la cloche du ponton.
+Première place
+Deuxième place
+Troisième place
+Quatrième place
+{0} coups
+Mini-golf
+Un trou, en aussi peu de coups que possible.
+Le dixième trou
+Un trou fait maison, en aussi peu de coups que possible.
+Fais tomber autant de boîtes que possible.
+Touche-les avant qu’ils se baissent.
+Touche autant de canards que possible.
+Cinq coups de maillet. Fais sonner la cloche.
+1 cloche
+{0} cloches
+Regarde les lumières, puis rejoue-les.
+1 manche
+{0} manches
+Attrape des étoiles en descendant, et pose-toi sur la cible.
+Change de voie pour les étoiles. Saute les barrières rouges.
+Bouge pile en rythme.
+Attends que le bouchon s’enfonce pour de bon.
+Monte chaque commande de bas en haut.
+Braque la lampe sur chaque fantôme que tu vois.
+Passe dans tous les cerceaux, le plus vite possible.
+Un peu de tout
+Golf
+Stands
+Courses
+Fais tourner
+Un téléphone, de deux à quatre joueurs, et un podium à la fin. Ton aventure reste exactement comme elle était.
+Démarrer
+Joueur {0}
+Nom du joueur {0}
+Joueurs
+Manches
+Au choix
+1 point
+{0} points
+Manche {0} sur {1}
+C’est parti
+Arrêter la fête
+Passe-le à
+À battre :
+C’est bon
+Passer mon tour
+Manche suivante
+Vers le podium
+La victoire !
+Égalité !
+Reviens d’abord au festival.
+Une fête de deux à quatre joueurs, sur un seul téléphone.
+Qui a monté cette tente ? Un piquet. UN. C’était du courage ou de la précipitation ?
+Elle était comme ça quand je l’ai trouvée.
+Bon, elle a tenu toute la nuit, alors je leur tire mon casque. Façon de parler. Je n’enlève jamais mon casque.
+Tu sais ce qu’il manque ici ? Une toute petite montée à chaîne.
+Pense à la montée à chaîne !
+J’ai frappé ! Tu m’as entendu frapper ? C’est une tente, alors c’était plutôt une petite tape.
+J’ai entendu. C’était une très bonne petite tape.
+Je n’ai jamais été un invité. Je m’assois ? Je dis quelque chose sur les rideaux ?
+Tu peux juste être là, Divot.
+… Oh, j’ADORE être invité.
+Je retape demain !
+Bonsoir, Petey. J’espère que je ne suis pas en retard.
+On n’avait pas dit d’heure.
+Alors je suis en avance ! Je n’ai jamais été en avance de ma vie.
+Tu n’as pas de miroir ici. Je pourrais t’en faire un. … Non. Je crois que tu sais à quoi tu ressembles, maintenant.
+Bonsoir ! Je reviens demain. Cette fois, c’est vrai.
+Départ
+Trou
+Jouer
+Il manque l’autre bout du tunnel.
+Il n’y a pas encore de chemin jusqu’au trou.
+Touche une case pour le mettre là.
+Touche une case pour le poser. Touche encore pour le tourner.
+Touche une case, ou dessine avec le doigt.
+Bout de montagnes russes
+Monte sur des montagnes russes que tu as construites.
+Winnie dit que tout constructeur devrait garder un morceau en trop. Elle dit de ne pas demander lequel.
+La deuxième tasse de Divot
+Joue neuf trous. Puis frappe.
+Il m’a donné sa deuxième plus belle tasse. La plus belle, c’est pour quand je passe le voir.
+Une hirondelle de verre
+Découvre qui a fabriqué les miroirs.
+Opal l’a faite avant le petit déjeuner. Elle montre toujours la personne qui va dire bonsoir.

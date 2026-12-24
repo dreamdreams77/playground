@@ -4561,3 +4561,179 @@ LASCIA
 BIS
 ALTEZZA\nMINIMA
 VIA
+Acqua
+Erba
+Muro
+Angolo
+Dosso
+Rampa
+Mulino
+Molla
+Frecce
+Sabbia
+Spettro
+Prato
+Nuvole
+Dolci
+Tramonto
+Lì c’è la partenza. Prima spostala.
+Lì c’è la buca. Prima spostala.
+Di quelli non ce ne sono altri.
+Oltre lo stagno
+Intorno al mulino
+Giù e poi avanti
+Febbre da zucchero
+Il giro lungo
+Quella è una buca da golf. Portala alla collina di Divot e scegli «Costruisci una buca».
+Festa da 2 a 4
+Un palco che galleggia! E chi l’ha approvato? …È fatto molto bene. Ho controllato due volte.
+Qualcuno userà quel lago per un tuffo finale? Lo chiedo da professionista.
+Winnie! C’è una festa sul lago. C’è una sedia con il tuo nome.
+Quanto peso regge?
+…È una sedia.
+Tutto ha un peso massimo, tesoro. Porto una chiave inglese. E una torta. Anche la torta ha un peso massimo.
+Il mio casco è in mezzo? Bene. È un casco bellissimo.
+Ho contato tredici persone. TREDICI. E nessuna mi ha tirato niente.
+Qualcuno ha detto «che bello vederti». A ME. Mi sono segnato l’ora.
+Divot, ti va di venire a una festa?
+Oh! Che cosa devo prendere al volo?
+Niente. Devi solo venire.
+…Solo venire. E la gente sarà… contenta?
+Molto.
+Mi metto il maglione pulito.
+È adesso che devo stare fermo? Sono BRAVISSIMO a stare fermo.
+Quando sono partita, questo era uno stagno per anatre. UNA sola anatra. La chiamavamo la Direzione.
+Ho detto buonasera al pesce. Credo proprio che sia arrossito.
+Opal! Facciamo una foto sul lago. Ci siamo tutti.
+Una fotografia! Ai miei tempi bisognava stare fermi undici secondi.
+Adesso è più veloce. Mo chiude gli occhi lo stesso.
+E ci sarà anche Vesper?
+È arrivata ieri.
+Ma certo. Vado a prendere il cappotto buono.
+Buonasera a tutti! Oh, ho sempre voluto dirlo a una FOLLA.
+Altre tre sedie
+Suona la campana sul molo di Wick. Poi tutti di nuovo nella foto.
+sedie, controllate due volte
+che doveva solo venire
+cent anni di ritardo, e in perfetto orario
+Posto per altri tre
+Dopo la festa Petey ha conosciuto altre tre persone. Non c’è nessuno che vorrebbe di più nella foto.
+Tutti. Stavolta, davvero tutti.
+Prima scatta la foto sul palchetto.
+Invita Winnie, Divot e Opal
+Rifai la foto, con tutti dentro
+Stringetevi!
+Fai entrare tutti in una foto. Davvero tutti
+Passalo
+Finisci una festa con qualcuno accanto a te
+Capo giardiniere
+Manda la palla in una buca costruita da te
+In trasferta
+Finisci una buca costruita da un amico
+Costruisci una buca
+Questo è il decimo camino. Non ho mai deciso cosa metterci intorno.
+Fallo tu! Quello che lasci vuoto si riempie d’acqua. Non so perché. È sempre stato così.
+Stavolta no
+{0} ce l’ha fatta in {1}.
+Funziona! Ora puoi mandarla a un amico.
+Otto bastano. Puoi sempre spostare i mobili.
+La tua buca
+Torna al vassoio
+Aspetto
+Finiscila una volta tu, e poi potrai mandarla.
+Record: {0}
+Le buche salvate
+Ho costruito «{0}» in Petey: The Festival Between Worlds. Vai alla collina di Divot, scegli «Costruisci una buca», tocca «Altro», poi «Usa un codice», e incolla questo:\n{1}
+Manda la tua buca
+Lì dentro non c’è nessuna buca da golf. Il codice comincia con {0}.
+Qualcuno ti ha mandato una buca da golf? Incolla qui tutto il messaggio.
+Il codice della buca di un amico
+Scava
+Metti fuori altre tre sedie
+Winnie, Divot e Opal non hanno mai visto il lago. Verrebbero tutti molto bene in una fotografia.
+Quando tutti e tre avranno detto di sì, suona la campana sul molo.
+Primo posto
+Secondo posto
+Terzo posto
+Quarto posto
+{0} colpi
+Minigolf
+Una buca, con meno colpi che puoi.
+La decima buca
+Una buca fatta in casa, con meno colpi che puoi.
+Butta giù più barattoli che puoi.
+Toccali prima che si abbassino.
+Colpisci più papere che puoi.
+Cinque colpi di martello. Fai suonare la campana.
+1 campana
+{0} campane
+Guarda le luci, poi ripetile.
+1 giro
+{0} giri
+Prendi le stelle mentre scendi e atterra sul bersaglio.
+Cambia corsia per le stelle. Salta le barriere rosse.
+Muoviti a tempo.
+Aspetta che il galleggiante vada sotto del tutto.
+Prepara ogni ordine dal basso verso l’alto.
+Punta la lampada su ogni fantasma che vedi.
+Passa in tutti i cerchi, più in fretta che puoi.
+Un po’ di tutto
+Golf
+Stand
+Gare
+Passalo
+Un telefono, da due a quattro giocatori e un podio alla fine. La tua avventura resta esattamente com’era.
+Via
+Giocatore {0}
+Nome del giocatore {0}
+Giocatori
+Turni
+Giochi
+1 punto
+{0} punti
+Turno {0} di {1}
+Si parte
+Ferma la festa
+Passalo a
+Da battere:
+Ci sono
+Salto il turno
+Prossimo turno
+Al podio
+Vittoria!
+Pareggio!
+Prima torna al festival.
+Una festa da due a quattro giocatori, su un solo telefono.
+Chi ha montato questa tenda? Un palo. UNO. Era coraggio o era fretta?
+Era così quando l’ho trovata.
+Be’, è rimasta su tutta la notte, quindi tanto di cappello. Per modo di dire. Il casco non lo tolgo mai.
+Sai cosa ci vuole qui? Una piccolissima salita a catena.
+Pensa alla salita a catena!
+Ho bussato! Mi hai sentito bussare? È una tenda, quindi era più una pacca.
+Ho sentito. Era un’ottima pacca.
+Non sono mai stato un ospite. Mi siedo? Dico qualcosa sulle tende?
+Puoi semplicemente stare qui, Divot.
+…Oh, mi PIACE fare visita.
+Domani passo a dare un’altra pacca!
+Buonasera, Petey. Spero di non essere in ritardo.
+Non avevamo detto un’ora.
+Allora sono in anticipo! Non sono mai stata in anticipo in vita mia.
+Qui non hai uno specchio. Potrei fartene uno. …No. Credo che ormai tu sappia che aspetto hai.
+Buonasera! Torno domani. Stavolta dico sul serio.
+Via
+Buca
+Gioca
+A quel tunnel manca l’altra uscita.
+Non c’è ancora una strada fino alla buca.
+Tocca una casella per spostarlo lì.
+Tocca una casella per metterlo. Toccala ancora per girarlo.
+Tocca una casella, o disegna con il dito.
+Pezzo di montagne russe
+Sali su montagne russe costruite da te.
+Winnie dice che ogni costruttore dovrebbe tenere un pezzo avanzato. Dice di non chiedere quale.
+La seconda tazza di Divot
+Gioca nove buche. Poi bussa.
+Mi ha dato la sua seconda tazza più bella. La più bella è per quando vado a trovarlo.
+Una rondine di vetro
+Scopri chi ha fatto gli specchi.
+Opal l’ha fatta prima di colazione. Indica sempre chi sta per dire buonasera.

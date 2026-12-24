@@ -4561,3 +4561,179 @@ LET GO
 ENCORE
 YOU MUST BE\nTHIS TALL
 START
+Water
+Grass
+Wall
+Corner
+Hill
+Ramp
+Windmill
+Bouncer
+Arrows
+Sand
+Ghost
+Meadow
+Clouds
+Sweets
+Sunset
+The tee is there. Move it first.
+The hole is there. Move it first.
+That is as many of those as there are.
+Over the Pond
+Round the Mill
+Down and Along
+Sugar Rush
+The Long Way
+That is a golf hole. Take it to Divot’s hill and choose “Build a hole”.
+Party for 2 to 4
+A stage that floats! Who signed THAT off? …It’s very good. I’ve checked it twice.
+Is anybody going to use that lake for a splashdown? Asking as a professional.
+Winnie! There’s a party on the lake. There’s a chair with your name on it.
+What’s its weight limit?
+…It’s a chair.
+Everything’s got a weight limit, love. I’ll bring a spanner. And a cake. The cake’s also got a weight limit.
+Is my helmet in the way? Good. It’s a lovely helmet.
+I counted thirteen people. THIRTEEN. And not one of them has thrown anything at me.
+Somebody said “nice to see you”. To ME. I’ve written down the time.
+Divot, would you like to come to a party?
+Oh! What do I have to catch?
+Nothing. You only have to turn up.
+…Just turn up. And people will be… pleased?
+Very.
+I’ll put the clean jumper on.
+Is this the bit where I hold still? I’m VERY good at holding still.
+When I left, this was a duck pond. ONE duck. We called him The Management.
+I said good evening to the fish. I do believe it blushed.
+Opal! We’re taking a picture on the lake. Everybody’s in it.
+A photograph! In my day you had to hold still for eleven seconds.
+It’s quicker now. Mo still blinks.
+And will Vesper be there?
+She got there yesterday.
+Of course she did. I shall fetch my good coat.
+Good evening, everybody! Oh, I’ve wanted to say that to a CROWD.
+Three more chairs
+Ring the bell on Wick’s pier. Then everybody back in the picture.
+chairs, checked twice
+who only had to turn up
+a hundred years late, and right on time
+Room for Three More
+Petey has met three more people since the party. There is nobody he would like in the picture more.
+Everybody. This time, really everybody.
+Take the picture on the bandstand first.
+Invite Winnie, Divot and Opal
+Take the picture again, with everybody in it
+Squeeze In
+Get everybody into one picture. Really everybody
+Pass It On
+Finish a party with somebody next to you
+Head Greenkeeper
+Sink a ball in a hole you built yourself
+Away Game
+Finish a hole a friend has built
+Build a hole
+This is the tenth chimney. I never decided what to put round it.
+You do it! Anything you leave empty fills up with water. I don’t know why. It’s always been like that.
+Not this time
+{0} did it in {1}.
+It works! Now you can send it to a friend.
+Eight is plenty. You can always move the furniture.
+Your hole
+Back to the tray
+Looks like
+Sink it once yourself, and then you can send it.
+Best: {0}
+Holes you have kept
+I built “{0}” in Petey: The Festival Between Worlds. Go to Divot’s hill, choose “Build a hole”, press “More”, then “Use a code”, and paste this:\n{1}
+Send your hole
+There is no golf hole in there. It starts with {0}.
+Somebody has sent you a golf hole? Paste the whole message here.
+A friend’s golf hole code
+Dig it
+Put out three more chairs
+Winnie, Divot and Opal have never seen the lake. They would each look very good in a photograph.
+When all three have said yes, ring the bell on the pier.
+First
+Second
+Third
+Fourth
+{0} strokes
+Crazy golf
+One hole, as few strokes as you can.
+The tenth hole
+A home-made hole, as few strokes as you can.
+Knock down as many cans as you can.
+Tap them before they duck.
+Shoot as many ducks as you can.
+Five swings. Ring the bell.
+1 bell
+{0} bells
+Watch the lights, then play them back.
+1 round
+{0} rounds
+Catch stars on the way down, and land on the target.
+Change lanes for the stars. Jump over red barriers.
+Move right on the beat.
+Wait until the float goes right under.
+Build each order from the bottom up.
+Shine the lamp on every ghost you see.
+Through every hoop, as fast as you can.
+A bit of everything
+Golf
+Midway
+Races
+Pass it on
+One phone, two to four players, and a podium at the end. It leaves your adventure exactly as it was.
+Start
+Player {0}
+Name of player {0}
+Players
+Rounds
+Playing
+1 point
+{0} points
+Round {0} of {1}
+Let’s go
+Stop the party
+Pass it to
+Best so far:
+I’m ready
+Skip my turn
+Next round
+To the podium
+We have a winner!
+It’s a draw!
+Come back to the festival first.
+A party for two to four players, on one phone.
+Who put this tent up? One pole. ONE. Were they brave or were they in a hurry?
+It was like that when I found it.
+Well, it’s stood all night, so I take my hat off to them. Not really. I never take my hat off.
+You know what this place wants? A very small lift hill.
+Think about the lift hill!
+I knocked! Did you hear me knock? It’s a tent, so it was more of a pat.
+I heard. It was a very good pat.
+I’ve never been a visitor before. Do I sit down? Do I say something about the curtains?
+You can just be here, Divot.
+…Oh, I LIKE visiting.
+I’ll pat again tomorrow!
+Good evening, Petey. I hope I’m not late.
+We didn’t say a time.
+Then I’m early! I’ve never been early in my life.
+You’ve no mirror in here. I could make you one. …No. I think you know what you look like now.
+Good evening! Back tomorrow. I mean it this time.
+Tee
+Hole
+Play it
+That tunnel needs another end.
+There is no way to the hole yet.
+Tap a square to move it there.
+Tap a square to put it down. Tap it again to turn it.
+Tap a square, or draw with your finger.
+Bit of a Roller Coaster
+Ride a roller coaster you built yourself.
+Winnie says every builder should keep one bit left over. She says not to ask which bit.
+Divot’s Second-Best Cup
+Play nine holes. Then knock.
+He gave me his second-best teacup. The best one is for when I come round.
+A Glass Swallow
+Find out who made the mirrors.
+Opal made it before breakfast. It always points at whoever is about to say good evening.

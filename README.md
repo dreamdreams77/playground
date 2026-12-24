@@ -52,6 +52,8 @@ npm run preview    # serves the built file
 
 **Smidge.** The smallest Gloom there is comes home with Petey from the lake. He walks where Petey walked, sniffs out star crates and records nobody has found yet and leads the way to them, digs up the odd coin, and owns up to ten very small hats. He learns five tricks as he grows fond of you, plays fetch for as long as you can throw, and fits through three doors that are as tall as Petey's knee: a pantry, a music box and the inside of an arcade machine, all played as Smidge.
 
+**Behind the Glass.** After the ending, Yetep gets a story of his own. A small silver mirror by the gate leads to his side of the festival: the same stalls in teal, every sign back to front, and nobody there. The player is Yetep for this one. He walks into one mirror and out of another, falls into a puddle here and flies out of a puddle there, and can leave a reflection of himself behind and change places with it. Five windows show the night as he saw it.
+
 **Boo Manor.** The house with the big purple mouth, on the way to the Ferris wheel, is a ghost train. The cart wobbles, the lamp points where Petey steers, and the ghosts are a good deal more frightened than he is. Behind the last scare is Mumble, a ghost who has mislaid their BOO. Its three letters are somewhere indoors: up a staircase of flying books, past a family of portraits who can't stand fidgeting, and on top of an organ that needs air. Then the two of them ride again, and this time Mumble does the scaring.
 
 **The festival programme.** Madame Vesper hands every newcomer a programme that suggests one good thing at a time, with a piece of the map and a hint. It moves on by itself, and it does not mind being ignored.
@@ -78,7 +80,7 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 - **Ground slam:** bursts star crates, flattens spiky glooms, and a jump right after it goes extra high.
 - **Medals:** bronze, silver and gold for all fourteen games and four races.
 - **Races:** Swift the snail times four courses near the main plaza: a dash round the park, a run over the rooftops, the Cloudtop Isles, and a glide from the Sky Perch. The boy from the mirror runs them too and gets faster each time he loses. Swift also hands over the balloon.
-- **Music:** a tune for every corner of the park, plus ten hidden records and twelve earned ones for the jukebox in Petey's bag.
+- **Music:** a tune for every corner of the park, plus ten hidden records and thirteen earned ones for the jukebox in Petey's bag.
 - **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.

@@ -2,6 +2,7 @@ import { english } from '../lang/index.js';
 import * as THREE from 'three';
 import { TAU, rng } from '../core/util.js';
 import { M } from './materials.js';
+import { Later } from './later.js';
 
 const _c = new THREE.Color(), _c2 = new THREE.Color(), _v = new THREE.Vector3(), _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _e = new THREE.Euler(), _s = new THREE.Vector3(1, 1, 1), _p = new THREE.Vector3();
 const cache = new Map();
@@ -26,13 +27,16 @@ function bevelBox(w, h, d, b) {
   return { P, N, I };
 }
 
+let ruler;
 /** All signage lives in one atlas so every sign in a region is a single draw call. */
 export class SignAtlas {
   constructor(size = 2048) {
-    this.cv = document.createElement('canvas'); this.cv.width = this.cv.height = size; this.g = this.cv.getContext('2d'); this.size = size;
-    this.x = 4; this.y = 4; this.row = 0; this.map = new Map();
-    this.tex = new THREE.CanvasTexture(this.cv); this.tex.colorSpace = THREE.SRGBColorSpace; this.tex.anisotropy = 4; this.tex.generateMipmaps = true;
+    this.size = size; this.x = 4; this.y = 4; this.row = 0; this.map = new Map(); this.jobs = [];
+    this.tex = new THREE.CanvasTexture(); this.tex.version = 0; this.tex.colorSpace = THREE.SRGBColorSpace; this.tex.anisotropy = 4; this.tex.generateMipmaps = true;
   }
+  /** Signs are measured and given a place at once, but the paint only comes out when one of them is about to be seen. */
+  show() { if (this.cv) return; this.cv = document.createElement('canvas'); this.cv.width = this.cv.height = this.size; this.g = this.cv.getContext('2d'); for (const j of this.jobs) this.brush(...j); this.jobs = null; this.tex.image = this.cv; this.tex.needsUpdate = true; }
+  brush(s, w, h, fn) { const g = this.g; g.save(); g.translate(s.x, s.y); g.beginPath(); g.rect(0, 0, w, h); g.clip(); fn(g, w, h); g.restore(); this.tex.needsUpdate = true; }
   slot(w, h) {
     if (this.x + w + 4 > this.size) { this.x = 4; this.y += this.row + 6; this.row = 0; }
     const r = { x: this.x, y: this.y, w, h }; this.x += w + 6; this.row = Math.max(this.row, h);
@@ -41,11 +45,11 @@ export class SignAtlas {
   /** Paint(g,w,h) draws into a fresh slot; returns uv rect. */
   paint(key, w, h, fn) {
     if (this.map.has(key)) return this.map.get(key);
-    const s = this.slot(w, h), g = this.g; g.save(); g.translate(s.x, s.y); g.beginPath(); g.rect(0, 0, w, h); g.clip(); fn(g, w, h); g.restore(); this.tex.needsUpdate = true;
+    const s = this.slot(w, h); if (this.cv) this.brush(s, w, h, fn); else this.jobs.push([s, w, h, fn]);
     const uv = [s.x / this.size, 1 - (s.y + h) / this.size, (s.x + w) / this.size, 1 - s.y / this.size]; this.map.set(key, uv); return uv;
   }
   text(txt, { px = 64, fg = '#fff4c8', bg = '#5b1f9e', edge = '#ffc94a', glow = '#ff9a2e', w, font = 'Lilita One', neon = false, sub } = {}) {
-    px = Math.round(px * 0.68); const k = [txt, fg, bg, edge, w, neon].join('|'), g = this.g; g.font = `${px}px "${font}"`;
+    px = Math.round(px * 0.68); const k = [txt, fg, bg, edge, w, neon].join('|'), g = (ruler ||= document.createElement('canvas').getContext('2d')); g.font = `${px}px "${font}"`;
     const lines = txt.split('\n'), tw = Math.max(...lines.map((l) => g.measureText(l).width)), src = english(txt), room = src === txt ? 900 : 1.18 * Math.max(...src.split('\n').map((l) => g.measureText(l).width)) + px * 0.9;
     const W = Math.ceil(Math.min(900, w || Math.min(room, tw + px * 0.9))), H = Math.ceil(px * (1.05 * lines.length + 0.45));
     const uv = this.paint(k, W, H, (c) => {
@@ -75,22 +79,10 @@ export class Builder {
   pop() { this.stack.pop(); this.yaw.pop(); return this; }
   at(x, y, z, yaw, fn) { this.push(x, y, z, yaw); fn(this); this.pop(); return this; }
   w(x, y, z) { return new THREE.Vector3(x, y, z).applyMatrix4(this.m); }
-  bucket(n) { return (this.b[n] ||= { p: [], n: [], c: [], i: [], u: [], ph: [], sw: [] }); }
-  raw(P, N, I, mat4, color, o = {}) {
-    const B = this.bucket(o.mat || 'matte'), base = B.p.length / 3, M4 = _m.multiplyMatrices(this.m, mat4), nm = new THREE.Matrix3().getNormalMatrix(M4);
-    _c.set(color); if (o.i) _c.multiplyScalar(o.i); const two = o.c2 !== undefined; if (two) { _c2.set(o.c2); if (o.i) _c2.multiplyScalar(o.i); }
-    let lo = 0, hi = 1; if (two) { lo = Infinity; hi = -Infinity; for (let i = 1; i < P.length; i += 3) { lo = Math.min(lo, P[i]); hi = Math.max(hi, P[i]); } }
-    for (let i = 0; i < P.length; i += 3) {
-      _v.set(P[i], P[i + 1], P[i + 2]).applyMatrix4(M4); B.p.push(_v.x, _v.y, _v.z);
-      _v.set(N[i], N[i + 1], N[i + 2]).applyMatrix3(nm).normalize(); B.n.push(_v.x, _v.y, _v.z);
-      if (two) { const t = (P[i + 1] - lo) / (hi - lo || 1); B.c.push(_c2.r + (_c.r - _c2.r) * t, _c2.g + (_c.g - _c2.g) * t, _c2.b + (_c.b - _c2.b) * t); } else B.c.push(_c.r, _c.g, _c.b);
-      B.ph.push(o.phase ?? -1);
-    }
-    const flip = M4.determinant() < 0; for (let i = 0; i < I.length; i += 3) flip ? B.i.push(base + I[i], base + I[i + 2], base + I[i + 1]) : B.i.push(base + I[i], base + I[i + 1], base + I[i + 2]);
-    if (o.uv) B.u.push(...o.uv); return this;
-  }
+  /** Shapes are only written down here. fill() turns the list into corners when somebody looks. */
+  raw(P, N, I, mat4, color, o = {}) { (this.b[o.mat || 'matte'] ||= []).push(P, N, I, new THREE.Matrix4().multiplyMatrices(this.m, mat4).elements, color, o); return this; }
   geo(g, x, y, z, color, o = {}) {
-    const a = g.attributes, idx = g.index ? g.index.array : a.position.array.map((_, i) => i).slice(0, a.position.count);
+    const a = g.attributes, idx = g.index ? g.index.array : (g.userData.each ||= Uint16Array.from({ length: a.position.count }, (_, i) => i));
     const s = o.s ?? 1; _q.setFromEuler(_e.set(o.rx || 0, o.yaw || 0, o.rz || 0, 'YXZ')); if (Array.isArray(s)) _s.set(...s); else _s.setScalar(s);
     return this.raw(a.position.array, a.normal.array, idx, new THREE.Matrix4().compose(_p.set(x, y, z), _q, _s), color, o);
   }
@@ -161,14 +153,31 @@ export class Builder {
 
   finish(group, { cast = true } = {}) {
     for (const n in this.b) {
-      const B = this.b[n]; if (!B.i.length) continue; const g = new THREE.BufferGeometry();
-      g.setAttribute('position', new THREE.Float32BufferAttribute(B.p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(B.n, 3));
-      g.setAttribute('color', new THREE.Float32BufferAttribute(B.c, 3)); if (n === 'glow') g.setAttribute('aPhase', new THREE.Float32BufferAttribute(B.ph, 1)); if (B.u.length) g.setAttribute('uv', new THREE.Float32BufferAttribute(B.u, 2));
-      g.setIndex(B.p.length / 3 > 65535 ? new THREE.Uint32BufferAttribute(B.i, 1) : new THREE.Uint16BufferAttribute(B.i, 1));
+      const L = this.b[n], g = new Later((q) => { if (n === 'sign') this.atlas?.show(); fill(q, L, n); });
       const mat = n === 'sign' ? this.region.signMat : M[n] || this.region.mats?.[n]; if (!mat) throw new Error('no material ' + n);
       const me = new THREE.Mesh(g, mat); me.name = this.name + ':' + n; const lit = n === 'matte' || n === 'gloss' || n === 'metal'; me.castShadow = cast && lit; me.receiveShadow = lit; if (n === 'glass') me.renderOrder = 3;
       group.add(me);
     }
     this.b = {}; return group;
   }
+}
+const _n3 = new THREE.Matrix3(), _m4 = new THREE.Matrix4();
+/** One buffer for a whole list of shapes: [corners, normals, faces, matrix, colour, options] and so on. */
+function fill(g, L, n) {
+  let nv = 0, ni = 0, uv = false; for (let k = 0; k < L.length; k += 6) { nv += L[k].length / 3; ni += L[k + 2].length; if (L[k + 5].uv) uv = true; }
+  const p = new Float32Array(nv * 3), nr = new Float32Array(nv * 3), c = new Float32Array(nv * 3), ph = n === 'glow' ? new Float32Array(nv) : null, u = uv ? new Float32Array(nv * 2) : null, ix = nv > 65535 ? new Uint32Array(ni) : new Uint16Array(ni); let v = 0, q = 0, t2 = 0;
+  for (let k = 0; k < L.length; k += 6) {
+    const P = L[k], N = L[k + 1], I = L[k + 2], o = L[k + 5], M4 = _m4.fromArray(L[k + 3]), nm = _n3.getNormalMatrix(M4), base = v / 3;
+    _c.set(L[k + 4]); if (o.i) _c.multiplyScalar(o.i); const two = o.c2 !== undefined; if (two) { _c2.set(o.c2); if (o.i) _c2.multiplyScalar(o.i); }
+    let lo = 0, hi = 1; if (two) { lo = Infinity; hi = -Infinity; for (let i = 1; i < P.length; i += 3) { lo = Math.min(lo, P[i]); hi = Math.max(hi, P[i]); } }
+    for (let i = 0; i < P.length; i += 3, v += 3) {
+      _v.set(P[i], P[i + 1], P[i + 2]).applyMatrix4(M4); p[v] = _v.x; p[v + 1] = _v.y; p[v + 2] = _v.z;
+      _v.set(N[i], N[i + 1], N[i + 2]).applyMatrix3(nm).normalize(); nr[v] = _v.x; nr[v + 1] = _v.y; nr[v + 2] = _v.z;
+      if (two) { const t = (P[i + 1] - lo) / (hi - lo || 1); c[v] = _c2.r + (_c.r - _c2.r) * t; c[v + 1] = _c2.g + (_c.g - _c2.g) * t; c[v + 2] = _c2.b + (_c.b - _c2.b) * t; } else { c[v] = _c.r; c[v + 1] = _c.g; c[v + 2] = _c.b; }
+      if (ph) ph[v / 3] = o.phase ?? -1;
+    }
+    const flip = M4.determinant() < 0; for (let i = 0; i < I.length; i += 3) { ix[q++] = base + I[i]; ix[q++] = base + I[i + (flip ? 2 : 1)]; ix[q++] = base + I[i + (flip ? 1 : 2)]; }
+    if (o.uv) { u.set(o.uv, t2); t2 += o.uv.length; }
+  }
+  g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.BufferAttribute(nr, 3)); g.setAttribute('color', new THREE.BufferAttribute(c, 3)); if (ph) g.setAttribute('aPhase', new THREE.BufferAttribute(ph, 1)); if (u) g.setAttribute('uv', new THREE.BufferAttribute(u, 2)); g.setIndex(new THREE.BufferAttribute(ix, 1));
 }

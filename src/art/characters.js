@@ -1,6 +1,7 @@
 import * as THREE from 'three';
-import { S, sculpt, field } from './sdf.js';
+import { S, sculpting, field } from './sdf.js';
 import { M } from './materials.js';
+import { Later } from './later.js';
 import { clamp, damp, lerp, rng, TAU, detail } from '../core/util.js';
 
 const { ell, cap, box, tor } = S;
@@ -15,7 +16,7 @@ const joints = (k = {}) => {
 const END = { hips: 'chest', chest: 'head', armL: 'foreL', foreL: 'handL', armR: 'foreR', foreR: 'handR', legL: 'shinL', shinL: 'footL', footL: 'toeL', legR: 'shinR', shinR: 'footR', footR: 'toeR' };
 
 export class Sculptor {
-  constructor(J, cell) { this.J = J; this.cell = cell; this.p = []; this.n = []; this.c = []; this.i = []; this.sw = []; this.si = []; this.tint = []; }
+  constructor(J, cell) { this.J = J; this.cell = cell; this.jobs = []; this.p = []; this.n = []; this.c = []; this.i = []; this.sw = []; this.si = []; this.tint = []; }
   put(P, N, I, color, bones, tint = 0) {
     const base = this.p.length / 3, c = new THREE.Color(), J = this.J;
     for (let v = 0; v < P.length; v += 3) {
@@ -26,14 +27,17 @@ export class Sculptor {
     }
     for (const k of I) this.i.push(base + k); return this;
   }
-  sdf(prims, color, bones, o = {}) { const g = sculpt(prims, o.cell || this.cell); this.put(g.P, g.N, g.I, color, bones, o.tint); return g; }
-  geo(g, color, bone, mat, tint) { g = g.clone(); if (mat) g.applyMatrix4(mat); const idx = g.index ? g.index.array : [...Array(g.attributes.position.count).keys()]; return this.put(g.attributes.position.array, g.attributes.normal.array, idx, color, [bone], tint); }
+  /** Sculpting is only written down here, and done when the figure is first seen. */
+  sdf(prims, color, bones, o = {}) { const cell = o.cell || this.cell; this.jobs.push(function* () { const g = yield* sculpting(prims, cell); yield; this.put(g.P, g.N, g.I, color, bones, o.tint); }); return this; }
+  bit() { if (!this.job && this.jobs.length) { const r = this.jobs.shift().call(this); if (r?.next) this.job = r; } if (this.job?.next().done) this.job = null; return !!this.job || this.jobs.length > 0; }
+  work() { while (this.bit()); return this; }
+  geo(g, color, bone, mat, tint) { this.jobs.push(() => { g = g.clone(); if (mat) g.applyMatrix4(mat); const idx = g.index ? g.index.array : [...Array(g.attributes.position.count).keys()]; this.put(g.attributes.position.array, g.attributes.normal.array, idx, color, [bone], tint); }); return this; }
   /** Remember which corners and faces belong to a piece of clothing, so it can be recoloured or left out later. */
-  part(name, end) { const v = this.p.length / 3, i = this.i.length, q = ((this.parts ||= {})[name] ||= [v, v, i, i]); if (end) { q[1] = v; q[3] = i; } }
-  build() {
-    const g = new THREE.BufferGeometry(); g.userData.parts = this.parts || {}; g.setAttribute('position', new THREE.Float32BufferAttribute(this.p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(this.n, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(this.c, 3));
-    g.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(this.si, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(this.sw, 4)); g.setIndex(this.i); return g;
-  }
+  part(name, end) { this.jobs.push(() => { const v = this.p.length / 3, i = this.i.length, q = ((this.parts ||= {})[name] ||= [v, v, i, i]); if (end) { q[1] = v; q[3] = i; } }); return this; }
+  build() { return new Later((g) => {
+    this.work(); g.userData.parts = this.parts || {}; g.setAttribute('position', new THREE.Float32BufferAttribute(this.p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(this.n, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(this.c, 3));
+    g.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(this.si, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(this.sw, 4)); g.setIndex(this.i); if (!this.keep) this.p = this.n = this.c = this.i = this.sw = this.si = this.tint = null;
+  }, () => this.bit()); }
 }
 export const starGeo = (() => { let g; return () => { if (g) return g; const s = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + Math.PI / 2, q = i % 2 ? 0.48 : 1; s[i ? 'lineTo' : 'moveTo'](Math.cos(a) * q, Math.sin(a) * q); } g = new THREE.ExtrudeGeometry(s, { depth: 0.12, bevelEnabled: true, bevelSize: 0.08, bevelThickness: 0.08, bevelSegments: 1 }); return g; }; })();
 export const mtx = (x, y, z, rx = 0, ry = 0, rz = 0, s = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz)), Array.isArray(s) ? new THREE.Vector3(...s) : new THREE.Vector3(s, s, s));

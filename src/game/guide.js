@@ -43,6 +43,7 @@ const PLAN = [
   { id: 'golf', q: 'golf', pic: [25.6, 53.4], size: 1, title: 'Play nine holes', why: 'Somebody lives under the nine chimneys behind the popcorn stall.', tip: 'Pull back and let go. The dots show where the ball starts, not where it ends up.' },
   { id: 'small', q: 'small', begin: 1, pic: [41, -16], size: 1, title: 'Open a very small door', why: 'There are three of them, about as tall as your knee. You know somebody who would fit.', tip: 'You need Smidge for this. The Night Lake is where people meet him.' },
   { id: 'last', q: 'last', pic: [-86, 14], size: 2, title: 'One last night', why: 'Wick has five rockets and an empty bandstand. You have friends in two worlds and a lake.', tip: 'Six invitations. Some of them can only be handed over on the real side of the mirror.' },
+  { id: 'chairs', q: 'chairs', pic: [69, -27], size: 1, title: 'Put out three more chairs', why: 'Winnie, Divot and Opal have never seen the lake. They would each look very good in a photograph.', tip: 'When all three have said yes, ring the bell on the pier.' },
 ];
 const SIZE = ['A quick one', 'Take your time', 'A big adventure'];
 

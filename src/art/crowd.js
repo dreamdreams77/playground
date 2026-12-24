@@ -7,8 +7,8 @@ const SKIN = ['#ffd6b5', '#f0b48c', '#d9976a', '#a86b45', '#7a4a30', '#ffe0c8'],
 const GEO = {};
 function geo(kind, cell = 0.092) {
   const key = kind + cell; if (GEO[key]) return GEO[key]; const spec = { short: { hair: 'short', sleeve: 0.3 }, bob: { hair: 'bob', sleeve: 0.9 }, bun: { hair: 'pony', sleeve: 0.3, skirt: 1 }, cap: { hair: 'short', cap: '#ffffff', capTint: 1, sleeve: 0.9, hood: true } }[kind];
-  const { sc, J } = humanGeometry({ ...spec, cell, crowdEyes: true, leg: 1.18, torso: 1.08, wide: 1.02 }), g = sc.build(), n = sc.p.length / 3, limb = new Float32Array(n * 4);
-  for (let i = 0; i < n; i++) for (let q = 0; q < 4; q++) { const b = sc.si[i * 4 + q], w = sc.sw[i * 4 + q]; if (b === 3 || b === 4) limb[i * 4] += w; else if (b === 5 || b === 6) limb[i * 4 + 1] += w; else if (b >= 7 && b <= 9) limb[i * 4 + 2] += w; else if (b >= 10 && b <= 12) limb[i * 4 + 3] += w; }
+  const { sc, J } = humanGeometry({ ...spec, cell, crowdEyes: true, leg: 1.18, torso: 1.08, wide: 1.02 }), g = sc.work().build(), n = sc.p.length / 3, limb = new Float32Array(n * 4);
+  sc.keep = true; for (let i = 0; i < n; i++) for (let q = 0; q < 4; q++) { const b = sc.si[i * 4 + q], w = sc.sw[i * 4 + q]; if (b === 3 || b === 4) limb[i * 4] += w; else if (b === 5 || b === 6) limb[i * 4 + 1] += w; else if (b >= 7 && b <= 9) limb[i * 4 + 2] += w; else if (b >= 10 && b <= 12) limb[i * 4 + 3] += w; }
   g.deleteAttribute('skinIndex'); g.deleteAttribute('skinWeight'); g.setAttribute('aLimb', new THREE.BufferAttribute(limb, 4)); g.setAttribute('aTint', new THREE.Float32BufferAttribute(sc.tint, 1)); g.userData = { sy: J.sy, hy: J.hy, sx: J.armL[0] }; return (GEO[key] = g);
 }
 let mat; export const crowdU = { ghost: { value: 1 } };

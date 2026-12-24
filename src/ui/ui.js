@@ -26,7 +26,7 @@ export class UI {
 <div id="obj"></div><div id="mark" class="hide">${I.pin}<span></span></div><div id="prompt" class="hide"></div>
 <div id="touch"><div id="joyz"><div id="joy"><i></i></div></div><button class="tb" id="tj">JUMP</button><button class="tb off" id="tu">USE</button><button class="tb" id="td">ROLL</button><button class="tb no" id="te">DANCE</button></div></div>
 <div id="barks"></div><div id="area"></div><div id="mg" class="hide"></div><div id="toasts"></div><div id="cap"></div>`;
-    this.$ = (s) => u.querySelector(s); this.q = []; this.port = {}; this.barks = []; const on = (s, f) => this.$(s).addEventListener('click', (e) => { e.stopPropagation(); G.audio.sfx('ui'); f(); });
+    this.$ = (s) => u.querySelector(s); this.q = []; this.port = {}; this.later = []; this.barks = []; const on = (s, f) => this.$(s).addEventListener('click', (e) => { e.stopPropagation(); G.audio.sfx('ui'); f(); });
     on('#bj', () => this.open('quests')); on('#bm', () => this.open('map')); on('#bp', () => this.open('settings')); this.$('#obj').style.pointerEvents = 'auto'; on('#obj', () => this.open('quests')); this.touch();
   }
   touch() {
@@ -35,7 +35,8 @@ export class UI {
     const b = (s, a) => { const el = this.$(s); el.addEventListener('pointerdown', (e) => { e.preventDefault(); inp.press(a); }); for (const q of ['pointerup', 'pointercancel', 'pointerleave']) el.addEventListener(q, () => inp.release(a)); }; b('#tj', 'jump'); b('#tu', 'use'); b('#td', 'roll'); b('#te', 'dance');
   }
   /** Portraits are real renders of the in-game models. */
-  portrait(key, url) { this.port[key] = url; if (key === 'petey') this.$('#pres img').src = url; }
+  /** A function is a picture that has not been taken yet. */
+  portrait(key, url, who) { if (typeof url === 'function') { this.later.push([key, who]); Object.defineProperty(this.port, key, { configurable: true, enumerable: true, get: () => { const u = url(); this.portrait(key, u); return u; } }); return; } this.later = this.later.filter((q) => q[0] !== key); Object.defineProperty(this.port, key, { configurable: true, enumerable: true, writable: true, value: url }); if (key === 'petey') this.$('#pres img').src = url; }
   show(on) { this.$('#hud').classList.toggle('hide', !on); if (on) this.hud(); }
   hud() {
     const G = this.G, s = G.state, p = G.player; let o = ''; for (let i = 0; i < p.maxHp; i++) o += `<span class="${i < p.hp ? '' : 'off'}">${I.heart}</span>`; this.$('#hearts').innerHTML = o; this.$('#pc').innerHTML = I.coin + s.coins; const t = G.items.count('ticket') + (s.flags.t1 ? 1 : 0) + (s.flags.t2 ? 1 : 0) + (s.flags.t5 ? 1 : 0); this.$('#pt').innerHTML = G.region?.id === 'maze' || s.flags.palace ? I.shard + `${G.items.count('shard')}/3` : I.ticket + `${t}/5`;

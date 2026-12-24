@@ -18,11 +18,13 @@ import { CameraRig } from './camera.js';
 import { Quests } from './quests.js';
 import { ReflectionPass } from '../world/mirrors.js';
 import { LEVELS, ACH } from './data.js';
+import { Ahead } from '../art/later.js';
 
 export const STEP = 1 / 60;
 /** Music zones in the park: song, then x0, z0, x1, z1. Everywhere else hears the calliope. */
 const ZONES = [['midway', -90, 30, -18, 50], ['arcade', 50, 26, 84, 54], ['food', 24, -18, 72, 18], ['wheel', -84, -13, -34, 24], ['manor', -41, -23, -17, -3], ['garden', -100, -114, -56, -17], ['backstage', -34, -166, 34, -87]];
 const fresh = () => ({ v: 1, seed: (Math.random() * 1e9) | 0, got: {}, coins: 0, xp: 0, flags: {}, up: {}, hat: null, top: null, pack: null, photos: {}, ach: {}, quests: {}, wins: {}, recs: {}, best: {}, stats: { time: 0, falls: 0, jumps: 0, coins: 0, wrong: 0 }, track: null, greeted: [], bands: {}, album: [] });
+const AT = new THREE.Vector3();
 const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
 
 /** The game object every system shares. Owns state, modes, the fixed-step loop and travel between worlds. */
@@ -30,7 +32,7 @@ export class Game {
   constructor(canvas) {
     this.engine = new Engine(canvas); this.phys = new Physics(); this.input = new Input(canvas); this.audio = new Audio(); this.bus = new Bus(); this.clock = new Clock(); this.fx = new Particles(this.engine.scene);
     this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', season: 'auto', gentle: false, big: false, buzz: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) }; this.mirror = !!this.state.mirror; this.engine.mirror = this.mirror; this.input.flip = this.mirror ? -1 : 1;
-    this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = [];
+    this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = []; this.ahead = new Ahead();
     const force = new URLSearchParams(location.search).get('quality'); if (['low', 'medium', 'high'].includes(force)) this.settings.quality = force;
     this.quality(); detail.low = this.engine.qName === 'low'; this.ui = new UI(this); this.input.onPad = (i) => this.ui.pad(i); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
     this.input.onLockLost = () => { if (this.mode === 'play' && this.started) { if (this.race?.on) this.race.menu(); else this.ui.open('settings'); } };
@@ -105,7 +107,12 @@ export class Game {
   /** Called once per displayed frame. */
   /** Every drawn frame advances the world by its own share of time, so motion is even at 60, 90 or 120 Hz and when frames run long. */
   frame(ms) {
-    const raw = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1), dt = this.even(raw); this.last = ms; if (!this.paused && dt > 0) { const all = dt * this.speed, n = Math.ceil(all / (STEP * 1.05)); for (let i = 0; i < n; i++) this.step(all / n); } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(raw);
+    const raw = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1), dt = this.even(raw); this.last = ms; if (!this.paused && dt > 0) { const all = dt * this.speed, n = Math.ceil(all / (STEP * 1.05)); for (let i = 0; i < n; i++) this.step(all / n); } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(raw); this.getAhead();
+  }
+  /** People and things further off in this place are made a little at a time while there is nothing better to do, so that nobody stutters into view. */
+  getAhead() {
+    const R = this.region; if (!R || this.mini && this.mode !== 'title') return; if (this.ahead.work(R.group, this.mode === 'title' ? 6 : 2)) return; if (this.mode !== 'play' || this.t - (this.tookAt || 0) < 1.5) return; this.tookAt = this.t;
+    const q = this.ui.later.find(([, o]) => { if (!o) return false; for (let p = o; p; p = p.parent) if (p === R.group) return o.getWorldPosition(AT).distanceToSquared(this.player.pos) < 200; return false; }); if (q) void this.ui.port[q[0]];
   }
   /** Browser timestamps wobble by a millisecond or three although the screen itself is regular: use the typical gap and pay back the difference slowly. */
   even(raw) {

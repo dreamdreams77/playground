@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { S } from '../art/sdf.js';
-import { M } from '../art/materials.js';
+import { M, U } from '../art/materials.js';
 import { Sculptor, PETEY, starGeo, mtx } from '../art/characters.js';
 import { clamp } from '../core/util.js';
 import { OUTFITS } from './data.js';
@@ -9,10 +9,16 @@ const { ell, cap, box, tor } = S, C = (h) => new THREE.Color(h);
 /** Photographs a model on a plain background and returns a canvas. The model is put back where it was. */
 let rig; export function picture(G, obj, { w = 192, h = 192, y, z, yaw = 0.25, bg = 0x5a2ab0, fov = 24 }) {
   if (!rig) { const sc = new THREE.Scene(); sc.add(new THREE.HemisphereLight(0xfff0ff, 0x8a5a9a, 2.0)); const s = new THREE.DirectionalLight(0xffe0c0, 2.6); s.position.set(2, 3, 4); sc.add(s); sc.background = new THREE.Color(); rig = { sc, cam: new THREE.PerspectiveCamera(24, 1, 0.1, 20) }; }
-  const { sc, cam } = rig, r = G.engine.r, was = r.getRenderTarget(), rt = new THREE.WebGLRenderTarget(w, h, { samples: 4 }), p = obj.parent, pos = obj.position.clone(), rot = obj.rotation.clone(), vis = obj.visible;
-  sc.add(obj); obj.position.set(0, 0, 0); obj.rotation.set(0, yaw, 0); obj.visible = true; sc.background.set(bg); cam.fov = fov; cam.aspect = w / h; cam.updateProjectionMatrix(); cam.position.set(0, y, z); cam.lookAt(0, y, 0); r.setRenderTarget(rt); r.render(sc, cam); const px = new Uint8Array(w * h * 4); r.readRenderTargetPixels(rt, 0, 0, w, h, px); r.setRenderTarget(was); rt.dispose();
-  if (p) p.add(obj); else sc.remove(obj); obj.position.copy(pos); obj.rotation.copy(rot); obj.visible = vis;
+  const { sc, cam } = rig, r = G.engine.r, was = r.getRenderTarget(), rt = new THREE.WebGLRenderTarget(w, h, { samples: 4 }), p = obj.parent, pos = obj.position.clone(), rot = obj.rotation.clone(), vis = obj.visible, body = obj.userData.actor ? obj.children[0] : null, seen = body?.visible; if (body) body.visible = true; /* too far off to be drawn is not too far off to be photographed */
+  sc.add(obj); obj.position.set(0, 0, 0); obj.rotation.set(0, yaw, 0); obj.visible = true; sc.background.set(bg); cam.fov = fov; cam.aspect = w / h; cam.updateProjectionMatrix(); cam.position.set(0, y, z); cam.lookAt(0, y, 0); const lit = [U.uLMI.value, U.uRim.value.getHex(), U.uGlow.value, U.uSn.value.clone(), U.uLeaf.value.clone()]; /* a studio: no lamps, no snow */ U.uSn.value.set(0, 0, 0, 0); U.uLeaf.value.set(1, 1, 1, 0); U.uLMI.value = 0; U.uRim.value.set(0x8a6bff); U.uGlow.value = 1; r.setRenderTarget(rt); r.render(sc, cam); U.uLMI.value = lit[0]; U.uRim.value.set(lit[1]); U.uGlow.value = lit[2]; U.uSn.value.copy(lit[3]); U.uLeaf.value.copy(lit[4]); const px = new Uint8Array(w * h * 4); r.readRenderTargetPixels(rt, 0, 0, w, h, px); r.setRenderTarget(was); rt.dispose();
+  if (p) p.add(obj); else sc.remove(obj); obj.position.copy(pos); obj.rotation.copy(rot); obj.visible = vis; if (body) body.visible = seen;
   const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'), d = g.createImageData(w, h); for (let i = 0; i < h; i++) for (let j = 0; j < w; j++) { const a = (i * w + j) * 4, b = ((h - 1 - i) * w + j) * 4; for (let k = 0; k < 3; k++) d.data[b + k] = 255 * Math.pow(px[a + k] / 255, 1 / 2.2); d.data[b + 3] = 255; } g.putImageData(d, 0, 0); return c;
+}
+
+/** Remembers how somebody looks at this moment. The photograph itself is taken when it is first needed, and by then they may be anywhere. */
+export function sitting(G, obj, o) {
+  const look = () => { const L = []; obj.traverse((q) => { const m = q.material?.map; L.push([q, q.position.clone(), q.quaternion.clone(), q.scale.clone(), q.visible, m, m?.offset.x, m?.offset.y]); }); return L; }, pose = (L) => { for (const [q, p, r, s, v, m, x, y] of L) { q.position.copy(p); q.quaternion.copy(r); q.scale.copy(s); q.visible = v; m?.offset.set(x, y); } }, then = look(), known = new Set(then.map((q) => q[0]));
+  return () => { const now = look(); for (const [q] of now) if (!known.has(q)) q.visible = false; pose(then); const url = picture(G, obj, o).toDataURL(); pose(now); return url; };
 }
 
 /** New colours for clothes he already has. A function gets a colour to fill in and a place on the body. */

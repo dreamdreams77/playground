@@ -13,13 +13,15 @@ export class Region {
   }
   add(o) { this.group.add(o); return o; }
   tick(fn) { this.updaters.push(fn); return fn; }
-  bake() { this.lm?.dispose(); this.lm = bakeLights(this.lights, this.bounds); }
+  /** The light map is painted when somebody arrives and thrown away when they leave: it takes a few milliseconds, and thirty of them take up a lot of a phone. */
+  bake() { this.lm = null; } lamps() { return bakeLights(this.lights, this.bounds); }
+  get lm() { return (this._lm ||= this.lamps()); } set lm(t) { if (this._lm && this._lm !== t && !this.keep) this._lm.dispose(); this._lm = t; }
   enter() {
     const e = this.G.engine, m = this.mood, [a, b, c, d] = this.bounds; this.group.visible = true; U.uLM.value = this.lm; U.uLMB.value.set(a, b, 1 / (c - a), 1 / (d - b)); U.uLMI.value = m.lm ?? 1.6;
     e.fog.color.set(m.fog); e.fog.density = m.fogD; e.hemi.color.set(m.sky); e.hemi.groundColor.set(m.ground); e.hemi.intensity = m.hemi; e.sun.color.set(m.sun); e.sun.intensity = m.sunI; e.sunDir.set(...m.sunDir).normalize(); U.uRim.value.set(m.rim);
     skyU.top.value.set(m.top); skyU.mid.value.set(m.mid); skyU.low.value.set(m.low); skyU.stars.value = m.stars ?? 1; skyU.cloud.value = m.cloud ?? 1; e.sky.visible = !m.noSky; e.scene.background = m.noSky ? new THREE.Color(m.fog) : null; for (const v of U.uDL.value) v.y = -999;
   }
-  exit() { this.group.visible = false; }
+  exit() { this.group.visible = false; if (!this.keep && this.id !== 'park') this.lm = null; }
   update(dt, t) { for (const f of this.updaters) f(dt, t); }
 }
 export const MOODS = {

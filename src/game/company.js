@@ -42,7 +42,7 @@ export const bubble = (ch) => { const c = document.createElement('canvas'); c.wi
 export function buildCompany(G) {
   const park = G.regions.park, C = park.refs.crowd, P = G.player, Q = G.quests, ui = G.ui, S = (G.company = { floor: new Set(), hold: null, lead: null, best: 0 }), world = () => (G.realNow ? 1 : 0), kind = () => (G.state.kind ||= {}), petey = (t, m) => { P.actor.setMood(m); return ui.say('petey', t, { name: 'Petey' }); };
   const near = (p, q = P.pos) => Math.hypot(p.x - q.x, p.z - q.z), stand = C.list.filter((p) => !p.path), dirty = (p) => { C.place(p); p.mesh.instanceMatrix.needsUpdate = true; }; for (const p of C.list) { p.r0 = p.r; p.x0 = p.x; p.z0 = p.z; p.m0 = p.mode || 0; }
-  const mood = (p, m) => { if (p.now === m) return; p.now = m; C.setMode(p, m, G.t); }, react = (p, m, s) => { if (p.dance) return; mood(p, m); p.busy = s; }, look = (p, s = 2.5) => { p.eye = s; };
+  const mood = (p, m) => { if (p.now === m) return; p.now = m; C.setMode(p, m, G.t); }, react = (G.crowdReact = (p, m, s) => { if (p.dance) return; mood(p, m); p.busy = s; }), look = (p, s = 2.5) => { p.eye = s; };
   const heart = (p) => G.fx.burst({ x: p.x, y: 2.1, z: p.z }, { n: 12, color: [0xff6fa0, 0xffc0dc, 0xffe08a], kind: 1, speed: 1.8, size: 0.22, life: 0.9 });
   const talkable = () => G.mode === 'play' && !G.traveling && !G.race?.on && ui.barks.length < 2;
   const bark = (p, t, d) => ui.bark({ get x() { return p.x; }, y: 0, get z() { return p.z; }, h: 2.2 }, t, d);

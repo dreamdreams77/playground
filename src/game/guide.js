@@ -7,6 +7,7 @@ import { I } from '../ui/icons.js';
  */
 const PLAN = [
   { id: 'midway', q: 'carnival', pic: [-40, 43], size: 0, title: 'Win something', why: 'The booths west of the carousel run themselves tonight. Any three wins will do.', tip: 'Can Smash and the Duck Gallery are the friendliest two.' },
+  { id: 'tent', q: 'tent', pic: [-16, 95], size: 0, title: 'Move in', why: 'There is a tent on the closed campsite, reserved for nobody. That is you, for now.', tip: 'Everything you win and everybody you help leaves you something to put on a shelf.' },
   { id: 'gin', q: 'gin', pic: [52, -10], size: 0, title: 'Try to order a drink', why: 'Petey is thirty-four and has ID. What could go wrong?', tip: 'The Thirsty Moon is in the food village.' },
   { id: 'arcade', q: 'arcade', pic: [73, 38], size: 0, title: 'Beat a machine', why: 'Three cabinets at the back of the Neon Arcade keep score. One of them needs a new name at the top.', tip: 'Echo Lights only asks for a good memory.' },
   { id: 'crown', q: 'tickets', step: 't4', pic: [0, 30], size: 0, title: 'Climb the carousel', why: 'There is a golden ticket on its crown, and the best view of the plaza.', tip: 'Start on the red platforms beside the popcorn stall.' },

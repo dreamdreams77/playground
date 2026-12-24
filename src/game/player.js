@@ -41,7 +41,7 @@ export class Player {
     if (this.script) { const s = this.script, dx = s.x - this.pos.x, dz = s.z - this.pos.z, d = Math.hypot(dx, dz); if (d < 0.14) { this.script = null; s.done(); } else { mag = s.sp ?? 0.5; mx = dx / d * mag; mz = dz / d * mag; } }
     let go = can && inp.hit('roll'); if (go && G.region.onRoll) { go = false; G.region.onRoll(); } const slide = this.moves(dt, can, mag, mx, mz, go); if (this.rollT > 0 || this.dive) { mx = this.rx; mz = this.rz; mag = 1; } else if (this.kickT > 0) { mx = this.rx * 0.9; mz = this.rz * 0.9; mag = 1; }
     if (this.slam) mx = mz = mag = 0; this.slamT = Math.max(0, (this.slamT || 0) - dt);
-    const max = (RUN * this.speedMul + (this.burst || 0)) * (G.boosts.speed || 1) * (this.glide ? 1.06 : 1), tx = mx * max, tz = mz * max, acc = b.grounded ? (mag ? 11.5 : 13) : this.glide ? (mag ? 3.4 : 1.2) : (mag ? 6.5 : 1.6);
+    const max = (RUN * this.speedMul + (this.burst || 0)) * (G.boosts.speed || 1) * (G.boosts.rush || 1) * (this.glide ? 1.06 : 1), tx = mx * max, tz = mz * max, acc = b.grounded ? (mag ? 11.5 : 13) : this.glide ? (mag ? 3.4 : 1.2) : (mag ? 6.5 : 1.6);
     this.wx = damp(this.wx || 0, tx, acc, dt); this.wz = damp(this.wz || 0, tz, acc, dt); if (this.stun <= 0) { v.x = damp(v.x, tx, acc, dt); v.z = damp(v.z, tz, acc, dt); }
     this.coyote = b.grounded ? 0.12 : this.coyote - dt; this.buf -= dt;
     if (b.grounded) this.airPress = false;

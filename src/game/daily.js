@@ -35,7 +35,7 @@ export function buildDaily(G) {
   const order = (day, slot) => { const n = POOL.filter((q) => q.slot === slot).length, c = Math.floor(day / n), L = deal(c, slot), last = deal(c - 1, slot)[n - 1]; if (L[0] === last) L.splice(0, 2, L[1], L[0]); const k = day - c * n; return [...L.slice(k), ...L.slice(0, k)]; };
   const amount = (day, q) => { const [a, b, s] = q.of; return a + s * Math.floor(rng(hash(day, q.id))() * ((b - a) / s + 1)); };
   S.pick = (day, all) => [0, 1, 2].map((s) => { const q = order(day, s).find((x) => all || !can[x.id] || can[x.id]()); return { id: q.id, n: amount(day, q), p: 0 }; });
-  S.open = () => Q.st('invisible') === 2 && (!!G.state.daily || !G.guide.on() || G.guide.seen() > 1); /* a newcomer has enough on their plate */ S.today = () => { const D = G.state.daily; return S.open() && D?.day === dayOf(S.now()) ? D : null; };
+  S.open = () => Q.st('invisible') === 2 && (!!G.state.daily || Object.keys(G.state.wins).length > 1 || F().done) && (!!G.state.daily || !G.guide.on() || G.guide.seen() > 1); /* a newcomer has enough on their plate */ S.today = () => { const D = G.state.daily; return S.open() && D?.day === dayOf(S.now()) ? D : null; };
   S.text = (t) => BY[t.id].text.replace('#', (t.id.startsWith('race_') ? t.n / 100 : t.n).toLocaleString('en')).replace(/\b1 (pictures|times)\b/, (_, w) => `1 ${w.slice(0, -1)}`);
   const gifts = OUTFITS.filter((o) => o.gift), ready = (t) => S.due.push(t);
 

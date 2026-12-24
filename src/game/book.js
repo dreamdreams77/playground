@@ -24,6 +24,7 @@ const CHAPTERS = [
   { id: 'rail', name: 'The Night Train', pic: [90, -24], lock: 'Bring Bop home.', about: 'Three small stops, ten long roofs and somebody with a whistle.', best: ['rail'], at: { x: 90.5, y: 0.4, z: -22.4, r: 2.6 }, note: 'Ottoline is on the platform.' },
   { id: 'golf', name: 'Nine Small Worlds', pic: [25.6, 53.4], lock: 'Mend the Mirror Palace.', about: 'Nine silly holes, and the gopher at the bottom of every one of them.', best: ['golf'], at: { x: 24.4, y: 0, z: 58.4, r: Math.PI }, note: 'Divot’s hill is right in front of you.' },
   { id: 'behind', name: 'Behind the Glass', pic: [-7, 86], lock: 'Go home, and wave to Yetep on the way.', about: 'The same night, from the other side of every mirror.', at: { x: -5.4, y: 0, z: 86.4, r: -2.3 } },
+  { id: 'vesper', name: 'Back Tomorrow', pic: [-12, 49], lock: 'Be seen at the real festival.', about: 'Two evenings, a hundred years apart, and somebody who only meant to be a minute.', at: { x: -9.6, y: 0, z: 46.6, r: -0.9 }, note: 'Opal works beside Vesper’s stall.' },
   { id: 'last', name: 'One Last Night', pic: [-86, 14], lock: 'Light the lake, go home, and make friends with the Hush and Yetep.', about: 'Five rockets, one bandstand, everybody you know.', region: 'lake', note: 'Ring the bell by the jetty.' },
   { id: 'morning', name: 'The Morning After', pic: [5.4, 68], lock: 'March in the Midnight Parade.', about: 'Everybody has gone home. Somebody has to put the chairs away.', at: { x: 4.1, y: 0, z: 68, r: Math.PI / 2 } },
   { head: 'Between the chapters' },
@@ -37,7 +38,7 @@ let game; const G = () => game;
 /** The programme of everything that has happened so far, with a way back to each of them. */
 export function buildBook(g) {
   game = g; const Q = g.quests, ui = g.ui, S = (g.book = { chapters: CHAPTERS }), st = (S.st = (c) => (c.st ? c.st() : Q.st(c.id))), L = () => CHAPTERS.filter((c) => c.id); S.done = () => L().filter((c) => st(c) === 2).length;
-  const busy = () => (g.race?.on ? 'Finish the race first.' : g.marathon.on || g.region.fight?.on || ['glass', 'quiet'].includes(g.region.id) ? 'Finish the fight first.' : ['parade', 'train', 'behind', 'rail', 'hoursA', 'hoursB', 'hoursC', 'hoursD', 'roomA', 'roomB', 'roomC'].includes(g.region.id) ? 'Finish this chapter first.' : g.race?.building ? 'Finish building first.' : g.lake?.sail ? 'Bring the swan ashore first.' : ''); S.busy = busy;
+  const busy = () => (g.race?.on ? 'Finish the race first.' : g.marathon.on || g.region.fight?.on || ['glass', 'quiet'].includes(g.region.id) ? 'Finish the fight first.' : ['parade', 'train', 'behind', 'before', 'rail', 'hoursA', 'hoursB', 'hoursC', 'hoursD', 'roomA', 'roomB', 'roomC'].includes(g.region.id) ? 'Finish this chapter first.' : g.race?.building ? 'Finish building first.' : g.lake?.sail ? 'Bring the swan ashore first.' : ''); S.busy = busy;
   /** Turn the page and be there. */
   S.go = async (c) => {
     const world = async () => { if (!!g.realNow === !!c.w || (!c.w && !['carnival', 'swift', 'album'].includes(c.id) && !c.at)) return; g.state.flags.real = c.w ? 1 : 0; g.real(!!c.w); };

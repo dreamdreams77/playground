@@ -4,15 +4,21 @@ A 3D adventure platformer that runs in the browser. Petey loves this festival, b
 
 Everything is made in code: the models, textures, music and sound effects. There are no downloaded assets apart from two fonts.
 
-[![Watch the trailer](media/trailer-poster.jpg)](media/petey-trailer.mp4)
+In English, **aussi en français, anche in italiano**.
 
-[![Watch the Night Lake trailer](media/night-lake-poster.jpg)](media/petey-night-lake.mp4)
+[![Watch the new trailer: The Night Goes On](media/night-goes-on-poster.jpg)](media/petey-night-goes-on.mp4)
 
-The [first trailer](media/petey-trailer.mp4) and the [Night Lake trailer](media/petey-night-lake.mp4) are filmed entirely in the game.
+| [![The first trailer](media/trailer-poster.jpg)](media/petey-trailer.mp4) | [![The Night Lake trailer](media/night-lake-poster.jpg)](media/petey-night-lake.mp4) |
+|---|---|
+| [The first trailer](media/petey-trailer.mp4) | [The Night Lake](media/petey-night-lake.mp4) |
+
+All three are filmed entirely in the game.
 
 ## Play it
 
 **[Play in the browser](https://dreamdreams77.github.io/playground/)**, on a phone or a computer. Nothing to install, but it can be: *Menu → Play it like an app* puts Petey on the home screen, where the game opens full screen and works without internet.
+
+**Languages.** The game starts in the language of the browser when that is English, French or Italian, and it can be changed on the title screen or in the menu at any time without losing anything. Every word is translated, signs and jokes included. Links that open in one language: [français](https://dreamdreams77.github.io/playground/?lang=fr), [italiano](https://dreamdreams77.github.io/playground/?lang=it).
 
 To run it from the source:
 
@@ -68,6 +74,12 @@ npm run preview    # serves the built file
 
 **The Morning After.** Sit down on the bench by the gate, just for a minute, and wake up in the park at sunrise. No crowds, no glooms, no clock. The more litter Petey tidies and the more lost things he gives back, the higher the sun climbs and the fuller the music gets, until Gus has breakfast ready for everybody.
 
+**The Night Train.** Behind the food village is a platform, and on it Ottoline, an owl with a train that is running very late. Count sheep on a hill made of quilts, turn pipes until the rain can play its organ, and climb a desert of lost suitcases. Then somebody makes off with the whistle, and the way back is over ten carriage roofs.
+
+**Small Hours.** Petey lies down in the tent, and his hat goes missing. Smidge goes after it alone: under the floorboards, through a closed burger kitchen and into the court of the dust bunnies, squishing, sniffing and carrying things twice his size.
+
+**Petey's band.** The board of lights on the main stage writes music. Any note goes with any other; a button hands out surprises. The band plays the finished tune live, the carousel hums it from then on, and a short code sends it to a friend.
+
 **Petey's tent.** The purple tent at the campsite is empty, and nobody has ever claimed it. Win something at the midway and it is yours: eight places for souvenirs, your own photos on the wall, a record player, a basket for Smidge, visitors, and a bed that knows what you should do next.
 
 **The chapter book.** Every chapter on one page: what opens it, your best time, and a button to play it again. It is in the Quests tab.
@@ -99,7 +111,7 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
 - **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a ghost train, a beam-and-mirror puzzle and a rhythm game on the main stage.
-- **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor, the back of the mirror, the clockwork under the stage, the Midnight Parade, three very small rooms and three mirror rooms.
+- **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor, the back of the mirror, the clockwork under the stage, the Midnight Parade, the Night Train and its three stops, Smidge's small hours, three very small rooms and three mirror rooms.
 
 ## Code map
 
@@ -111,7 +123,12 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 | `src/game` | player, camera, quests, story, enemies, items |
 | `src/games` | the minigames |
 | `src/ui` | interface and styles |
+| `src/lang` | the word lists for English, French and Italian |
 | `tests` | the playthrough bot, the race pilot and the reachability check |
+
+## Words and translations
+
+Text is written in English in the source. `src/lang/en.txt`, `fr.txt` and `it.txt` hold the same texts line by line, with `{0}` for the parts that change, and a small Vite plugin (`tools/lang/plugin.mjs`) swaps them in when the game is built. To improve a translation, edit its line and build again. After changing English text, run `node tests/lang.mjs`: it lists every text that is missing a line, or no longer used. A text that is not in the lists is simply shown in English.
 
 ## Tests
 
@@ -126,6 +143,9 @@ node tests/comfort.mjs           # comfort options, and outfits kept in saves ol
 node tests/codes.mjs             # race codes: exact both ways, damaged ones refused
 node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
 node tests/mirror.mjs            # two adventures side by side: changing between them loses nothing
+node tests/lang.mjs              # does every text exist in every language?
+SPEAK=fr node tests/run.mjs       # the playthrough in French (or it)
+SPEAK=it node tests/langfit.mjs   # do the words fit on a phone?
 node tests/saves.mjs             # save codes: nothing lost, damaged ones refused (--built: also without internet)
 node tests/art.mjs               # draws the picture for shared links and the app icons again
 node tests/record.mjs             # record the rival's race runs again, after changing a course
@@ -143,4 +163,4 @@ node tools/trailer/sound.mjs /tmp/film /tmp/film/sound.wav
 node tools/trailer/edit.mjs /tmp/film /tmp/film/sound.wav media/petey-trailer.mp4
 ```
 
-The Night Lake trailer has its own shots, words and music in `tools/trailer/shots-lake.mjs`. Put `TRAILER=lake` in front of the same three commands, and name its shots (`mirror arrive swan …`, the list called `CUT`) for the first one.
+The other two have their own shots, words and music: `tools/trailer/shots-lake.mjs` and `tools/trailer/shots-more.mjs`. Put `TRAILER=lake` or `TRAILER=more` in front of the same three commands, and name the shots (the list called `CUT`) for the first one. A shot can be filmed in another language or back to front (`lang`, `mirror`).

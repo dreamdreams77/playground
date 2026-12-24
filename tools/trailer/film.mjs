@@ -6,7 +6,7 @@
 import { drive } from '../../tests/drive.mjs'; import { SHOTS } from './pick.mjs'; import fs from 'fs';
 const [out, ...ids] = process.argv.slice(2), scout = !!process.env.SCOUT, FPS = 30, W = scout ? 480 : +process.env.W || 1920, H = W * 9 / 16; const read = (f) => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
 for (const id of ids) {
-  const S = SHOTS[id], dir = `${out}/${id}`; if (!S) throw new Error(`no shot ${id}`); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); const T0 = Date.now();
+  const S = SHOTS[id], dir = `${out}/${id}`; if (!S) throw new Error(`no shot ${id}`); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true }); const T0 = Date.now(); for (const [k, v] of [['SPEAK', S.lang], ['MIRROR', S.mirror]]) if (v) process.env[k] = v; else delete process.env[k];
   await drive(async (p) => {
     let n = 0; p.setDefaultTimeout(120000); await p.exposeFunction('snapFrame', async () => { await p.screenshot({ path: `${dir}/${String(n++).padStart(4, '0')}.jpg`, type: 'jpeg', quality: scout ? 80 : 96, animations: 'allow', timeout: 120000 }); });
     for (const f of ['../../tests/bot.js', '../../tests/racer.js']) await p.evaluate(read(f));
@@ -21,10 +21,10 @@ for (const id of ids) {
         clock += 1 / 60; if (state === 0 && start()) state = 1; if (state === 1 && (wait += 1 / 60) >= cut.skip) { state = 2; if (cam) { G.camera.to((t) => cam(t)[0], (t) => cam(t)[1], 0); G.camera.update(0); } }
         if (state === 2) { each?.(S0.t); if (k % cut.every === 0) { G.view(cut.every / 60); await window.snapFrame(); } k++; S0.t = k / 60; if (S0.t >= cut.secs - 1e-6) throw DONE; }
       };
-      document.getElementById('title')?.remove(); G.auto = true; G.wipe(); G.started = true; G.story.apply(); G.player.lockEmote = false; G.player.setEmote(null); G.camera.shot = null; G.settings.season = S.season || 'none'; G.applySettings(); G.enter('park'); G.setMode('play'); const to = B.order.indexOf(S.save || S.chapter || 'hello'); B.grant(B.order.slice(0, to)); const hook = B.onFrame; B.onFrame = null; for (let i = 0; i < 60; i++) { G.step(); await tick(); } G.auto = false; G.ui.toast = () => {}; B.onFrame = hook;
+      document.getElementById('title')?.remove(); G.auto = true; G.wipe(); G.started = true; G.story.apply(); G.player.lockEmote = false; G.player.setEmote(null); G.camera.shot = null; G.settings.season = S.season || 'none'; G.applySettings(); G.enter('park'); G.setMode('play'); B.from = S.stage || 0; const to = B.order.indexOf(S.save || S.chapter || 'hello'); B.grant(B.order.slice(0, to)); const hook = B.onFrame; B.onFrame = null; for (let i = 0; i < 60; i++) { G.step(); await tick(); } G.auto = false; G.ui.toast = () => {}; B.onFrame = hook;
       try { if (S.pet) { G.state.flags.pet = 1; G.state.pet = { hat: S.pet, own: { cap: 1 }, finds: 0 }; G.story.apply(); G.pet.cool = 1e3; } if (S.setup) await E(S.setup)(); if (S.chapter) await B.chapters[S.chapter](); else await E(S.play)(); throw new Error('the scene ended before the cut'); } catch (e) { if (e !== DONE) return { fail: String(e.message), log, k }; } return { log, k };
     }, { S, cut });
     fs.writeFileSync(`${dir}/sfx.json`, JSON.stringify(log.log)); console.log(`${id}: ${n} pictures in ${((Date.now() - T0) / 1000).toFixed(0)} s${log.fail ? ' FAILED ' + log.fail : ''}`);
-  }, { w: W / (S.big || 1), h: H / (S.big || 1), dpr: S.big || 1, quality: scout ? 'low' : 'high', port: 6000 + (process.pid % 900) }).catch((e) => console.log(id, 'ERROR', String(e.message).split('\n')[0]));
+  }, { w: W / (S.big || 1), h: H / (S.big || 1), dpr: S.big || 1, quality: scout ? 'low' : 'high', port: 7100 + (process.pid % 900) }).catch((e) => console.log(id, 'ERROR', String(e.message).split('\n')[0]));
 }
 process.exit(0);

@@ -92,8 +92,14 @@ export class Audio {
     if (!w) return; const b = await this.render(w.name); if (this.want[ch] !== w || this.play[ch]?.name === w.name) return; const s = this.ctx.createBufferSource(), g = this.ctx.createGain(); s.buffer = b; s.loop = true; g.gain.value = 0; g.gain.setTargetAtTime(w.vol, this.ctx.currentTime, fade / 3); s.connect(g); g.connect(this.mus); s.start(); this.play[ch] = { name: w.name, s, g, t0: this.ctx.currentTime, bpm: SONGS[w.name]().bpm };
   }
   level(ch, v) { const p = this.play[ch]; if (this.want[ch]) this.want[ch].vol = v; if (p && Math.abs((p.v ?? -1) - v) > 0.01) { p.v = v; p.g.gain.setTargetAtTime(v, this.ctx.currentTime, 0.25); } }
+  /** Several songs of the same length started together, so that parts of a tune can be brought in one at a time. */
+  async stack(names, vols) { const tok = (this._st = {}); this.stk = vols.slice(); this.music('main', null, 0.8); if (!this.ready) return; const bs = []; for (const n of names) { bs.push(await this.render(n)); if (this._st !== tok) return; } const t0 = this.ctx.currentTime + 0.08; bs.forEach((b, i) => { const s = this.ctx.createBufferSource(), g = this.ctx.createGain(); s.buffer = b; s.loop = true; g.gain.value = this.stk[i]; s.connect(g); g.connect(this.mus); s.start(t0); this.play[`L${i}`] = { name: names[i], s, g, t0, bpm: SONGS[names[0]]().bpm }; }); }
+  layer(i, v, k = 0.25) { if (this.stk) this.stk[i] = v; const p = this.play[`L${i}`]; if (p) p.g.gain.setTargetAtTime(v, this.ctx.currentTime, k); }
+  /** Turn the whole stack down for a moment, or back up again. */
+  stackAll(k) { this.stk?.forEach((v, i) => { const p = this.play[`L${i}`]; if (p) p.g.gain.setTargetAtTime(v * k, this.ctx.currentTime, 0.3); }); }
+  unstack() { this._st = null; this.stk = null; for (const k in this.play) if (/^L\d/.test(k)) { const p = this.play[k]; p.g.gain.setTargetAtTime(0, this.ctx.currentTime, 0.3); try { p.s.stop(this.ctx.currentTime + 1.5); } catch { /* already stopped */ } delete this.play[k]; } }
   /** Current beat of the stage performance (drives lights, band and LED wall). */
-  beat() { const p = this.play.stage || this.play.main; return this.song ? this.song.beat() : p && this.ctx ? (this.ctx.currentTime - p.t0) * p.bpm / 60 : performance.now() / 1000 * 2.1; }
+  beat() { const p = this.play.L0 || this.play.stage || this.play.main; return this.song ? this.song.beat() : p && this.ctx ? (this.ctx.currentTime - p.t0) * p.bpm / 60 : performance.now() / 1000 * 2.1; }
   /** One-shot playback for the concert; returns handles for the rhythm game clock. */
   async playSong(name, delay = 0) { const b = await this.render(name), s = this.ctx.createBufferSource(), g = this.ctx.createGain(); s.buffer = b; s.loop = SONGS[name]().loop !== false; s.connect(g); g.connect(this.mus); const t0 = this.ctx.currentTime + delay; s.start(t0); return { t0, g, stop: () => { g.gain.setTargetAtTime(0, this.ctx.currentTime, 0.15); try { s.stop(this.ctx.currentTime + 0.8); } catch { /* done */ } }, time: () => this.ctx.currentTime - t0 }; }
 

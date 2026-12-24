@@ -11,6 +11,7 @@ const CHAPTERS = [
   { id: 'backstage', name: 'Access All Areas', pic: [6, -102], lock: 'Bring Bop home. He knows a way in.', about: 'Mirrors, a locked vault, and something in it, humming.', at: { x: 8, y: 0, z: -94, r: Math.PI } },
   { id: 'concert', name: 'Scream It Back', pic: [0, -72], lock: 'Find the guitar backstage.', about: 'One song, five frets, nobody on lead.', best: ['show'], at: { x: 2.9, y: 2.1, z: -69.8, r: Math.PI } },
   { id: 'hush', name: 'The Hush', pic: [0, -118], lock: 'Play the last song.', about: 'It is very big, very quiet, and it can’t get its headphones off.', best: ['boss_hush'], fight: (h) => G().hush.fight(true, h) },
+  { id: 'band', name: 'Petey’s Band', pic: [-8, -76], lock: 'Make friends with the Hush.', about: 'One board of lights, four musicians, and a tune that won’t go away.', at: { x: -10.4, y: 2.1, z: -75, r: Math.PI }, note: 'The board is right behind you.' },
   { id: 'maze', name: 'The Mirror Palace', pic: [0, -145], lock: 'Finish the concert, and find five golden tickets.', about: 'Three trick rooms, three shards, eight ways out.', region: 'maze' },
   { id: 'yetep', name: 'The Boy in the Glass', pic: [0, -150], lock: 'Open the Hall of Eight, in the Mirror Palace.', about: 'He has your face and your hat, and he is rubbish at stopping.', best: ['boss_yetep'], fight: (h) => G().yetep.fight(h) },
   { id: 'party', name: 'The Guest of Honour', pic: [46, -4], lock: 'Find the one honest mirror.', about: 'Golden hour, in the festival where everybody can see you.', w: 1, at: { x: 0, y: 0, z: 80, r: Math.PI } },

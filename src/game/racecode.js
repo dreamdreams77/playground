@@ -8,7 +8,7 @@ export const HZ = 5, TAG = 'PETEY1', RACES = ['dash', 'roofs', 'isles', 'glide',
 const ABC = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz', BITS = Math.log2(62), BAD = 'bad code';
 
 /** Both directions share one description of the format: `bit` either writes the bit it is given or reads one. */
-class Coder {
+export class Coder {
   constructor(bytes) { this.in = bytes; this.out = []; this.a = 0; this.b = 0xffffffff; this.ctx = new Map(); this.i = 0; this.x = 0; if (bytes) for (let k = 0; k < 4; k++) this.x = (this.x * 256 + this.next()) >>> 0; }
   next() { if (this.i > this.in.length + 8) throw new Error(BAD); return this.in[this.i++] || 0; }
   bit(k, v) {
@@ -38,7 +38,7 @@ const pass = (c, r) => {
 };
 /** Names are shown to other people: short, on one line and without control or direction characters. */
 export const clean = (s, n = 12) => [...String(s).replace(/[\p{C}\p{Zl}\p{Zp}\ufffd<>]/gu, '').replace(/\s+/g, ' ').trim()].slice(0, n).join('').trim();
-const check = (b) => { let h = 0x811c9dc5; for (const x of b) h = Math.imul(h ^ x, 0x01000193) >>> 0; h ^= h >>> 15; return [(h >>> 8) & 255, h & 255]; };
+export const check = (b) => { let h = 0x811c9dc5; for (const x of b) h = Math.imul(h ^ x, 0x01000193) >>> 0; h ^= h >>> 15; return [(h >>> 8) & 255, h & 255]; };
 export const pack = (b) => { let s = ''; for (let i = 0; i < b.length; i += 32) { const q = b.slice(i, i + 32); let v = 0n, t = ''; for (const x of q) v = v * 256n + BigInt(x); for (let k = Math.ceil((q.length * 8) / BITS); k > 0; k--) { t = ABC[Number(v % 62n)] + t; v /= 62n; } s += t; } return s; };
 export const unpack = (s) => { const b = []; for (let i = 0; i < s.length; i += 43) { const q = s.slice(i, i + 43), n = Math.floor((q.length * BITS) / 8), t = []; let v = 0n; for (const c of q) v = v * 62n + BigInt(ABC.indexOf(c)); for (let k = 0; k < n; k++) { t.unshift(Number(v & 255n)); v >>= 8n; } if (v) return null; b.push(...t); } return b; };
 

@@ -1,5 +1,6 @@
 import { clamp } from './util.js';
 import { SONGBOOK } from './songbook.js';
+import { bandSong, organSong, marchSong } from './tunes.js';
 /**
  * Everything you hear is synthesised here. Songs are written as compact note patterns and rendered once
  * through an OfflineAudioContext into loops, so playback costs a phone almost nothing.
@@ -102,6 +103,9 @@ export class Audio {
   beat() { const p = this.play.L0 || this.play.stage || this.play.main; return this.song ? this.song.beat() : p && this.ctx ? (this.ctx.currentTime - p.t0) * p.bpm / 60 : performance.now() / 1000 * 2.1; }
   /** One-shot playback for the concert; returns handles for the rhythm game clock. */
   async playSong(name, delay = 0) { const b = await this.render(name), s = this.ctx.createBufferSource(), g = this.ctx.createGain(); s.buffer = b; s.loop = SONGS[name]().loop !== false; s.connect(g); g.connect(this.mus); const t0 = this.ctx.currentTime + delay; s.start(t0); return { t0, g, stop: () => { g.gain.setTargetAtTime(0, this.ctx.currentTime, 0.15); try { s.stop(this.ctx.currentTime + 0.8); } catch { /* done */ } }, time: () => this.ctx.currentTime - t0 }; }
+
+  /** Petey's own tune. Every change gets new names, because a song is rendered once and then kept. Returns the names. */
+  tune(t) { const k = JSON.stringify([t.m, t.s, t.b, t.p, t.l]); if (this.mine?.k === k) return this.mine; const n = (this.tuneNo = (this.tuneNo || 0) + 1), old = this.mine, M = (this.mine = { k, band: `mine${n}`, show: `mine${n}s`, organ: `mine${n}o`, march: [0, 1, 2, 3, 4, 5].map((i) => `mine${n}m${i}`) }), c = { ...t, l: [...t.l] }; SONGS[M.band] = () => bandSong(c); SONGS[M.show] = () => bandSong(c, 2); SONGS[M.organ] = () => organSong(c); M.march.forEach((m, i) => (SONGS[m] = () => marchSong(c, i))); if (old) for (const o of [old.band, old.show, old.organ, ...old.march]) if (!Object.values(this.play).some((p) => p.name === o)) { delete this.buf[o]; delete this[`_r${o}`]; } return M; }
 
   /* ---------- live sound effects ---------- */
   tone(f0, f1, d, { type = 'sine', v = 0.25, t = 0, a = 0.004 } = {}) { const c = this.ctx, T = c.currentTime + t, o = c.createOscillator(), g = c.createGain(); o.type = type; o.frequency.setValueAtTime(f0, T); if (f1 !== f0) o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), T + d); g.gain.setValueAtTime(0.0001, T); g.gain.linearRampToValueAtTime(v, T + a); g.gain.exponentialRampToValueAtTime(0.0001, T + d); o.connect(g); g.connect(this.sfxG); o.start(T); o.stop(T + d + 0.02); }

@@ -4565,10 +4565,10 @@ Eau
 Herbe
 Mur
 Coin
-Bosse
+Butte
 Rampe
 Moulin
-Rebond
+Ressort
 Flèches
 Sable
 Fantôme

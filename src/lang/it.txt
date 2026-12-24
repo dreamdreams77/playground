@@ -4692,7 +4692,7 @@ Giochi
 1 punto
 {0} punti
 Turno {0} di {1}
-Si parte
+Andiamo
 Ferma la festa
 Passalo a
 Da battere:
@@ -4720,7 +4720,7 @@ Non avevamo detto un’ora.
 Allora sono in anticipo! Non sono mai stata in anticipo in vita mia.
 Qui non hai uno specchio. Potrei fartene uno. …No. Credo che ormai tu sappia che aspetto hai.
 Buonasera! Torno domani. Stavolta dico sul serio.
-Via
+Partenza
 Buca
 Gioca
 A quel tunnel manca l’altra uscita.

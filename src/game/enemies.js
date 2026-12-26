@@ -147,7 +147,7 @@ export class Enemies {
   }
 
   steal(e) {
-    const G = this.G, n = Math.min(FULL, G.state.coins), p = e.g.position; e.bag = n; e.run = 5.5; e.st = 'flee'; e.pause = 0; e.inv = 0.6; e.turn = 0; if (n) { G.addCoins(-n); this.owe(); G.ui.toast(`${n} coins gone!`, 'After it! It can’t keep that up for long.', 'coin', 3200); } else { e.puff = 3; e.st = 'walk'; e.run = 0; } G.audio.sfx('steal', 0, p); G.fx.burst({ x: p.x, y: p.y + 0.8, z: p.z }, { n: 10, color: 0xffc040, kind: 1, size: 0.26, speed: 3, life: 0.5 });
+    const G = this.G, n = Math.min(FULL, G.state.coins), p = e.g.position; e.bag = n; e.run = 5.5; e.st = 'flee'; e.pause = 0; e.inv = 0.6; e.turn = 0; if (n) { G.addCoins(-n); this.owe(); G.ui.toast(`Coins gone: ${n}`, 'After it! It can’t keep that up for long.', 'coin', 3200); } else { e.puff = 3; e.st = 'walk'; e.run = 0; } G.audio.sfx('steal', 0, p); G.fx.burst({ x: p.x, y: p.y + 0.8, z: p.z }, { n: 10, color: 0xffc040, kind: 1, size: 0.26, speed: 3, life: 0.5 });
   }
   /** After it has taken something: run, get out of breath, run again. */
   sneak(e, d, dx, dz, dt) {

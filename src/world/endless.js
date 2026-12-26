@@ -38,7 +38,7 @@ export function bed(R) {
   b.torus(0, 3.45, -0.5, 1.45, 0.1, PAL.gold, { mat: 'metal', arc: PI, seg: 30 }); for (let i = 1; i < 6; i++) { const a = i / 6 * PI; b.rod([Math.cos(a) * 0.4, 3.5, -0.5], [Math.cos(a) * 1.4, 3.45 + Math.sin(a) * 1.4, -0.5], 0.035, PAL.gold, { mat: 'metal' }); } b.box(0, 3.2, -0.44, 2.6, 0.6, 0.55, 0xffffff, { bevel: 0.26, c2: 0xc8b8f0 }); b.star(0, 3.5, -0.12, 0.26, 0xffe08a, { mat: 'glow', i: 1.2 });
   b.sign('THE ENDLESS NIGHT', 0, 5.35, -0.5, 0.62, { px: 90, bg: '#2a1c7a', ring: true }); b.box(0, 0.16, -0.72, 2.9, 3.4, 0.1, 0x2a1c5a); b.solid(0, 0, -0.62, 2.9, 3.9, 0.3); b.light(0, 1.2, 9, 0x9a8aff, 1.1); b.pop(); b.finish(R.group);
   const m = new THREE.Mesh(new THREE.PlaneGeometry(2.1, 3.1), portalMat(0x1a1060, 0x7a9aff, 0xffe8b0)); m.material.uniforms.I.value = 0.7; m.position.set(x - Math.cos(0) * 0, 1.72, z); m.rotation.y = YAW; m.translateZ(-0.5); R.add(m); const s = glowSprite(0x8a9aff, 6, 0.35); s.position.set(x - 0.4, 1.8, z); R.add(s);
-  const o = lull(R); o.pos.set(x - 1.5, 0.16, z + 1.75); o.g.rotation.y = YAW - 0.4; R.add(o.g); return o;
+  const o = lull(R); o.pos.set(x - 1.5, 0.16, z + 1.75); o.g.rotation.y = YAW - 0.15; R.add(o.g); return o;
 }
 
 /** One slice of a ring, as a solid. */

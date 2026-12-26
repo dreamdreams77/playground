@@ -4775,3 +4775,198 @@ Carry on here
 Just look around
 Your link is waiting
 It opens as soon as you have finished here.
+Finish the night first.
+The Loud One
+Dazes every gloom that can hear it. A dizzy gloom hurts nobody, and can simply be jumped on.
+The Early One
+Wakes anything that is asleep. Sleeping cushions rise, and stay up for a little while.
+The Long One
+Pulls Petey to a hanging star. Jump to let go, or play it again to swing to the next.
+Look towards a hanging star first. It lights up when the chord can reach it.
+There is a new button on the screen.
+Press the left shoulder button.
+Press the right shoulder button.
+Press the right trigger.
+Press 1.
+Press 2.
+Press 3.
+Got it
+A guitar string
+{0} of 6. {1}
+It twangs.
+It twangs back.
+Half a guitar.
+It is nearly in tune.
+One more.
+Six new strings
+The Loud One carries much further now.
+…You’re still humming. The concert’s finished. You can stop.
+Was that a yes?
+Right. I’ve been on my feet for thirty-four years and now I’m arguing with a guitar.
+All right, all right! One more song.
+You can see everything from up here. The whole festival. Every single light.
+Yeah. I know. Best seats in the house, and nobody knew they were here.
+Listen to the guitar
+Ring the bell
+Three Chords
+The concert is over, and the haunted guitar has not stopped humming. It seems to think there is more to learn.
+Three chords, one bell, and the best seat in the house.
+Play the last song first. Then listen beside the main stage.
+Find out what is humming beside the main stage
+Daze glooms with the Loud One
+Fetch the golden pick from the long grass behind the coaster
+Wake the cushions, and climb to the next pick
+Swing from star to star, and ring the bell on the roof of the stage
+Six Strings
+Six more picks are hanging about in high places. Somebody had a good arm, or a very bad concert.
+Six new strings. The Loud One has never been louder.
+Learn all three chords.
+Find the picks that only the chords can reach
+A small moon sits on the end of a very tall bed. Every time it nods off, there is something in the room.
+Lull is asleep. The night goes on without him, and you can go back in whenever you like.
+Play the last song first. Then look for a bed standing up, east of the plaza.
+Talk to the small moon by the tall bed
+Tidy five rooms in one night
+Tell Lull how it went
+Three Chords and the Truth
+Ring the bell on the roof of the main stage
+High Strung
+Find all six hidden picks
+Sound Asleep
+Tidy ten rooms in one night
+Slept Until Thursday
+Tidy twenty rooms in one night
+Gloriously Overpowered
+Carry ten charms at once
+The Haunted Guitar
+It hums when it is happy. It is always happy.
+Learn all three chords, and ring the bell on the roof of the stage.
+Lull’s Night Light
+A small moon on a spring. It nods when you do.
+Tidy five rooms of the Endless Night.
+The Endless Night
+THE ENDLESS NIGHT
+Spare Jump
+One more jump in the air.
+Hot Socks
+Rolling leaves a trail of fire. Glooms hate it.
+Warm Coins
+Twelve coins mend a heart. Fewer, if you take it again.
+Light Feet
+Run a little faster.
+Another Heart
+One more heart, and it comes full.
+Big Boots
+A ground slam reaches much further.
+Upstairs Neighbour
+Every slam is followed by another one.
+New Batteries
+The Loud One is ready sooner, and carries further.
+Sticky Pyjamas
+Stars and coins come to you.
+Spare Pillow
+The first bump in every room does not count.
+Soft Landing
+The first fall in every room costs nothing.
+Prickly Jumper
+A gloom that bumps into you regrets it.
+Pet Star
+A star circles round you and pops glooms.
+Lazy Clock
+Six more seconds in every room with a clock.
+Deep Pockets
+Every coin counts twice.
+Five More Minutes
+When you run out of hearts, get up again. Once.
+The Big Sulk
+Lord Boing
+Sir Clang
+Two for One
+Captain Kernel
+Auntie Ouch
+It is just very large.
+It has brought friends.
+Somebody has turned the lights off.
+The floor is not staying.
+There are two of it.
+Somebody has left a window open.
+It has had a lot of sugar.
+House Clearing
+Clear every gloom.
+Mind the Gaps
+Reach the big star before the clock runs out.
+Popcorn Weather
+Stay on your feet until it stops.
+Falling Stars
+Collect every star before the clock runs out.
+The Night Is Rising
+Climb! Don’t let the dark catch you.
+Stop, Thief!
+Catch every thief before the clock runs out.
+Return to Sender
+Roll into the popcorn to send it back.
+Room {0}: {1}
+Something large
+Room {0}
+What shall we dream about next?
+Sweet dreams, big one
+All quiet
+Wake up
+Out of time
+That cost a heart, and there is no charm for this one.
+Up you get.
+Good morning
+Wide awake
+room tidied
+rooms tidied
+That is your best night yet.
+Your best night is {0}.
+Your best night: {0}.
+Coins found: {0}.
+The next medal is at {0} rooms.
+There is no higher medal than this.
+Are you… the moon?
+Understudy. He does the outdoors. I do the bit behind people’s eyelids.
+Lull. I would get up, but I’ve only just nearly lain down.
+You look exhausted.
+I have not slept since the festival opened. Every time I nod off, there is something in the room. A gloom. A lot of popcorn. Once, an aunt.
+In your dream?
+It goes on for ever in there. It’s one small room after another, and they’re never the same ones twice.
+What if somebody went in and tidied up?
+…You would do that? Every room you tidy is about five minutes’ sleep. I have worked it out. I’ve had time.
+Take something nice to dream about after each one. They add up. And if you run out of hearts, you only wake up out here. Nothing is lost.
+Lull? I did five. There was a very big one at the end.
+Zzz… mm? No. Five more minutes.
+You were ASLEEP!
+Was I? …I was. There was a boy in it, with a rucksack. He was jumping on things. It was lovely.
+That sounds like somebody I know.
+Have my spare night light. You wear it on your head. And come back, if you like. It really does go on for ever.
+There’s a door in there that only opens if you don’t look at it. I have never found it. Obviously.
+I dreamed I was a pancake. It was the best night of my life.
+The big ones turn up every five rooms. You can set your watch by them. I did. It went off.
+Coins, stars, socks. It’s all in there somewhere. I should really have a clear-out.
+If it gets too much, just wake up. That’s what I do. All the time. Constantly.
+Somebody once tidied twenty rooms. I slept until Thursday.
+One small room after another, never the same ones twice. Take a charm after each. Something large turns up every fifth room.
+If you run out of hearts, you wake up out here. Nothing is lost.
+Go to sleep
+Talk to the small moon
+Talk to Lull
+Look at the bed
+A bed. Standing up. With a sky in it. I’ll come back when I’m tired.
+A gloom with a lid
+Jumping on it only makes it ring. Roll into it, down where the lid isn’t.
+Popcorn, incoming
+It throws where you are going to be. Roll into the popcorn to send it back.
+A gloom with a zip
+There are two more inside, and they are quicker. Don’t stand still.
+Hold on to your coins!
+It wants your coins, not your hearts. It runs fast, but it gets tired.
+Coins gone: {0}
+After it! It can’t keep that up for long.
+Learn three chords
+The concert is over, and the guitar is still humming. One chord dazes glooms, one wakes the cushions and one pulls you to the stars.
+It is leaning on an amp to the right of the main stage.
+Tidy somebody’s dreams
+There is a bed standing up beside the plaza, and a small moon who cannot sleep. The rooms inside are never the same twice.
+Take a charm after every room. They add up.

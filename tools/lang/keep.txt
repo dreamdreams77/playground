@@ -86,3 +86,12 @@ btn small
 golf{0}
 {0}.meet
 https://dreamdreams77.github.io/playground/
+Lull
+chord{0}
+{0}deg
+str{0}
+met_{0}
+♪ Mmmm-hm.
+♪ Mm-mm.
+♪ Mm-hm-HMMM!
+♪ Mmmmm.

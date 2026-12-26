@@ -4775,3 +4775,198 @@ Continuer ici
 Juste regarder
 Ton lien attend
 Il s’ouvrira dès que tu auras fini ici.
+Finis d’abord la nuit.
+Le Bruyant
+Il étourdit toutes les Grisailles qui l’entendent. Une Grisaille étourdie ne fait de mal à personne, et il suffit de lui sauter dessus.
+Le Matinal
+Il réveille tout ce qui dort. Les coussins endormis se lèvent, et restent debout un petit moment.
+Le Long
+Il tire Petey jusqu’à une étoile suspendue. Saute pour lâcher, ou rejoue-le pour passer à la suivante.
+Regarde d’abord vers une étoile suspendue. Elle s’allume quand l’accord peut l’atteindre.
+Il y a un nouveau bouton à l’écran.
+Appuie sur la gâchette haute gauche.
+Appuie sur la gâchette haute droite.
+Appuie sur la gâchette droite.
+Appuie sur 1.
+Appuie sur 2.
+Appuie sur 3.
+Compris
+Une corde de guitare
+{0} sur 6. {1}
+Elle fait dzoing.
+Elle répond dzoing.
+Une demi-guitare.
+Elle est presque accordée.
+Encore une.
+Six cordes neuves
+Le Bruyant porte beaucoup plus loin, maintenant.
+…Tu fredonnes encore. Le concert est fini. Tu peux arrêter.
+C’était un oui ?
+Bon. Trente-quatre ans que je suis debout, et voilà que je me dispute avec une guitare.
+D’accord, d’accord ! Encore une chanson.
+On voit tout, d’ici. Tout le festival. Chaque petite lumière.
+Ouais. Je sais. Les meilleures places, et personne ne savait qu’elles étaient là.
+Écouter la guitare
+Sonner la cloche
+Trois accords
+Le concert est fini, et la guitare hantée n’a pas cessé de fredonner. On dirait qu’elle a encore des choses à apprendre à quelqu’un.
+Trois accords, une cloche, et la meilleure place de la maison.
+Joue d’abord la dernière chanson. Puis tends l’oreille à côté de la grande scène.
+Trouve ce qui fredonne à côté de la grande scène
+Étourdis des Grisailles avec le Bruyant
+Va chercher le médiator doré dans les hautes herbes, derrière la Comète
+Réveille les coussins, et grimpe jusqu’au prochain médiator
+Va d’étoile en étoile, et sonne la cloche sur le toit de la scène
+Six cordes
+Six autres médiators traînent en hauteur. Quelqu’un avait un bon bras, ou un très mauvais concert.
+Six cordes neuves. Le Bruyant n’a jamais été aussi bruyant.
+Apprends les trois accords.
+Trouve les médiators que seuls les accords peuvent atteindre
+Une petite lune est assise au bout d’un très grand lit. Chaque fois qu’elle s’endort, il y a quelque chose dans la chambre.
+Lull dort. La nuit continue sans lui, et tu peux y retourner quand tu veux.
+Joue d’abord la dernière chanson. Puis cherche un lit debout, à l’est de la place.
+Parle à la petite lune près du grand lit
+Range cinq chambres en une nuit
+Raconte à Lull comment ça s’est passé
+Trois accords et la vérité
+Sonne la cloche sur le toit de la grande scène
+Corde sensible
+Trouve les six médiators cachés
+Sommeil de plomb
+Range dix chambres en une nuit
+Dormi jusqu’à jeudi
+Range vingt chambres en une nuit
+Glorieusement trop fort
+Porte dix porte-bonheur à la fois
+La Guitare hantée
+Elle fredonne quand elle est contente. Elle est toujours contente.
+Apprends les trois accords, et sonne la cloche sur le toit de la scène.
+La veilleuse de Lull
+Une petite lune sur un ressort. Elle hoche la tête avec toi.
+Range cinq chambres de la Nuit sans fin.
+La Nuit sans fin
+LA NUIT SANS FIN
+Saut de rechange
+Un saut de plus en l’air.
+Chaussettes brûlantes
+Rouler laisse une traînée de feu. Les Grisailles détestent ça.
+Pièces chaudes
+Douze pièces réparent un cœur. Moins, si tu le reprends.
+Pieds légers
+Cours un peu plus vite.
+Un cœur de plus
+Un cœur en plus, et il arrive plein.
+Grosses bottes
+La charge au sol porte beaucoup plus loin.
+Voisin du dessus
+Chaque charge est suivie d’une autre.
+Piles neuves
+Le Bruyant revient plus vite, et porte plus loin.
+Pyjama collant
+Les étoiles et les pièces viennent à toi.
+Oreiller de rechange
+Le premier choc de chaque chambre ne compte pas.
+Atterrissage en douceur
+La première chute de chaque chambre ne coûte rien.
+Pull qui pique
+Une Grisaille qui te rentre dedans le regrette.
+Étoile de compagnie
+Une étoile tourne autour de toi et fait éclater les Grisailles.
+Horloge paresseuse
+Six secondes de plus dans chaque chambre avec une horloge.
+Poches profondes
+Chaque pièce compte double.
+Encore cinq minutes
+Quand tu n’as plus de cœurs, relève-toi. Une fois.
+La Grande Bouderie
+Lord Boing
+Sire Clang
+Deux pour le prix d’une
+Capitaine Maïs
+Tata Aïe
+Elle est juste très grosse.
+Elle a amené des amies.
+Quelqu’un a éteint la lumière.
+Le sol ne reste pas.
+Il y en a deux.
+Quelqu’un a laissé une fenêtre ouverte.
+Elle a mangé beaucoup de sucre.
+Grand ménage
+Élimine toutes les Grisailles.
+Attention aux trous
+Atteins la grande étoile avant la fin du temps.
+Temps à pop-corn
+Reste debout jusqu’à ce que ça s’arrête.
+Étoiles filantes
+Ramasse toutes les étoiles avant la fin du temps.
+La nuit monte
+Grimpe ! Ne laisse pas le noir te rattraper.
+Au voleur !
+Attrape tous les voleurs avant la fin du temps.
+Retour à l’envoyeur
+Roule dans le pop-corn pour le renvoyer.
+Chambre {0} : {1}
+Quelque chose de gros
+Chambre {0}
+De quoi on rêve, maintenant ?
+Fais de beaux rêves, ma grande
+Tout est calme
+Se réveiller
+Temps écoulé
+Ça a coûté un cœur, et il n’y a pas de porte-bonheur cette fois.
+Allez, debout.
+Bonjour
+Bien réveillé
+chambre rangée
+chambres rangées
+C’est ta meilleure nuit.
+Ta meilleure nuit : {0}.
+Ta meilleure nuit : {0}.
+Pièces trouvées : {0}.
+La prochaine médaille est à {0} chambres.
+Il n’y a pas de plus haute médaille.
+Tu es… la lune ?
+Sa doublure. Elle s’occupe du dehors. Moi, je fais la partie derrière les paupières.
+Lull. Je me lèverais bien, mais je viens presque de m’allonger.
+Tu as l’air épuisé.
+Je n’ai pas dormi depuis l’ouverture du festival. Chaque fois que je m’endors, il y a quelque chose dans la chambre. Une Grisaille. Beaucoup de pop-corn. Une fois, une tante.
+Dans ton rêve ?
+Ça n’en finit pas, là-dedans. Une petite chambre après l’autre, et jamais deux fois les mêmes.
+Et si quelqu’un allait y faire le ménage ?
+…Tu ferais ça ? Une chambre rangée, c’est à peu près cinq minutes de sommeil. J’ai calculé. J’ai eu le temps.
+Après chacune, prends quelque chose de joli à rêver. Ça s’additionne. Et si tu n’as plus de cœurs, tu te réveilles ici, c’est tout. Rien n’est perdu.
+Lull ? J’en ai fait cinq. Il y en avait une très grosse à la fin.
+Zzz… mm ? Non. Encore cinq minutes.
+Tu DORMAIS !
+Ah bon ? …Mais oui. Il y avait un garçon, avec un sac à dos. Il sautait sur des choses. C’était charmant.
+Ça me rappelle quelqu’un.
+Prends ma veilleuse de rechange. Ça se porte sur la tête. Et reviens, si tu veux. Ça n’en finit vraiment pas.
+Il y a une porte, là-dedans, qui ne s’ouvre que si on ne la regarde pas. Je ne l’ai jamais trouvée. Évidemment.
+J’ai rêvé que j’étais une crêpe. La plus belle nuit de ma vie.
+Les grosses arrivent toutes les cinq chambres. On peut régler sa montre dessus. Je l’ai fait. Elle a sonné.
+Des pièces, des étoiles, des chaussettes. Tout est là-dedans, quelque part. Il faudrait vraiment que je trie.
+Si c’est trop, réveille-toi. C’est ce que je fais. Tout le temps. Sans arrêt.
+Quelqu’un a rangé vingt chambres, une fois. J’ai dormi jusqu’à jeudi.
+Une petite chambre après l’autre, jamais deux fois les mêmes. Prends un porte-bonheur après chacune. Toutes les cinq chambres, quelque chose de gros arrive.
+Si tu n’as plus de cœurs, tu te réveilles ici. Rien n’est perdu.
+S’endormir
+Parler à la petite lune
+Parler à Lull
+Regarder le lit
+Un lit. Debout. Avec un ciel dedans. Je reviendrai quand je serai fatigué.
+Une Grisaille à couvercle
+Lui sauter dessus la fait juste sonner. Roule dedans, en bas, là où il n’y a pas de couvercle.
+Pop-corn en approche
+Elle vise là où tu vas être. Roule dans le pop-corn pour le renvoyer.
+Une Grisaille à fermeture éclair
+Il y en a deux autres dedans, et elles sont plus rapides. Ne reste pas sur place.
+Accroche-toi à tes pièces !
+Elle veut tes pièces, pas tes cœurs. Elle court vite, mais elle fatigue.
+Pièces envolées : {0}
+Rattrape-la ! Elle ne tiendra pas longtemps.
+Apprends trois accords
+Le concert est fini, et la guitare fredonne encore. Un accord étourdit les Grisailles, un autre réveille les coussins, et un autre te tire jusqu’aux étoiles.
+Elle est posée contre un ampli, à droite de la grande scène.
+Range les rêves de quelqu’un
+Il y a un lit debout au bord de la place, et une petite lune qui n’arrive pas à dormir. Les chambres, dedans, ne sont jamais deux fois les mêmes.
+Prends un porte-bonheur après chaque chambre. Ils s’additionnent.

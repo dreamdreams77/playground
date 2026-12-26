@@ -4775,3 +4775,198 @@ Continua qui
 Solo un’occhiata
 Il tuo link aspetta
 Si apre appena hai finito qui.
+Prima finisci la notte.
+Quello Forte
+Stordisce tutti i Cupetti che lo sentono. Un Cupetto stordito non fa male a nessuno, e basta saltargli addosso.
+Quello Mattiniero
+Sveglia tutto quello che dorme. I cuscini addormentati si alzano, e restano su per un po’.
+Quello Lungo
+Tira Petey fino a una stella appesa. Salta per lasciarla, o suonalo di nuovo per passare alla prossima.
+Prima guarda verso una stella appesa. Si illumina quando l’accordo ci arriva.
+C’è un nuovo pulsante sullo schermo.
+Premi il dorsale sinistro.
+Premi il dorsale destro.
+Premi il grilletto destro.
+Premi 1.
+Premi 2.
+Premi 3.
+Capito
+Una corda di chitarra
+{0} su 6. {1}
+Fa dzoing.
+Risponde dzoing.
+Mezza chitarra.
+È quasi accordata.
+Ancora una.
+Sei corde nuove
+Quello Forte ora arriva molto più lontano.
+…Stai ancora canticchiando. Il concerto è finito. Puoi smettere.
+Era un sì?
+Bene. Sono in piedi da trentaquattro anni e adesso litigo con una chitarra.
+Va bene, va bene! Un’altra canzone.
+Da quassù si vede tutto. Tutto il festival. Ogni singola luce.
+Già. Lo so. I posti migliori, e nessuno sapeva che ci fossero.
+Ascolta la chitarra
+Suona la campana
+Tre accordi
+Il concerto è finito, e la chitarra stregata non ha smesso di canticchiare. Sembra convinta che ci sia ancora da imparare.
+Tre accordi, una campana e il posto migliore di tutti.
+Prima suona l’ultima canzone. Poi ascolta accanto al palco principale.
+Scopri cosa canticchia accanto al palco principale
+Stordisci dei Cupetti con Quello Forte
+Prendi il plettro d’oro nell’erba alta, dietro la Cometa
+Sveglia i cuscini, e sali fino al prossimo plettro
+Dondola di stella in stella, e suona la campana sul tetto del palco
+Sei corde
+Altri sei plettri se ne stanno in alto. Qualcuno aveva un bel braccio, o un pessimo concerto.
+Sei corde nuove. Quello Forte non è mai stato così forte.
+Impara tutti e tre gli accordi.
+Trova i plettri che si raggiungono solo con gli accordi
+Una piccola luna sta seduta in fondo a un letto altissimo. Ogni volta che si appisola, c’è qualcosa nella stanza.
+Lull dorme. La notte va avanti senza di lui, e puoi tornarci quando vuoi.
+Prima suona l’ultima canzone. Poi cerca un letto in piedi, a est della piazza.
+Parla con la piccola luna accanto al letto alto
+Riordina cinque stanze in una notte
+Racconta a Lull com’è andata
+Tre accordi e la verità
+Suona la campana sul tetto del palco principale
+Corde tese
+Trova tutti e sei i plettri nascosti
+Sonno di piombo
+Riordina dieci stanze in una notte
+Dormito fino a giovedì
+Riordina venti stanze in una notte
+Gloriosamente troppo forte
+Porta dieci portafortuna insieme
+La Chitarra stregata
+Canticchia quando è contenta. È sempre contenta.
+Impara tutti e tre gli accordi, e suona la campana sul tetto del palco.
+La lucina di Lull
+Una piccola luna su una molla. Annuisce quando annuisci tu.
+Riordina cinque stanze della Notte infinita.
+La Notte infinita
+LA NOTTE INFINITA
+Salto di scorta
+Un salto in più in aria.
+Calzini bollenti
+Rotolare lascia una scia di fuoco. I Cupetti la odiano.
+Monete calde
+Dodici monete riparano un cuore. Meno, se lo riprendi.
+Piedi leggeri
+Corri un po’ più veloce.
+Un altro cuore
+Un cuore in più, e arriva pieno.
+Stivaloni
+Lo schianto a terra arriva molto più lontano.
+Vicino di sopra
+Ogni schianto è seguito da un altro.
+Pile nuove
+Quello Forte torna prima, e arriva più lontano.
+Pigiama appiccicoso
+Stelle e monete vengono da te.
+Cuscino di scorta
+La prima botta in ogni stanza non conta.
+Atterraggio morbido
+La prima caduta in ogni stanza non costa niente.
+Maglione che punge
+Un Cupetto che ti viene addosso se ne pente.
+Stella da compagnia
+Una stella ti gira intorno e fa scoppiare i Cupetti.
+Orologio pigro
+Sei secondi in più in ogni stanza con un orologio.
+Tasche profonde
+Ogni moneta vale doppio.
+Altri cinque minuti
+Quando finisci i cuori, rialzati. Una volta.
+Il Gran Broncio
+Lord Boing
+Ser Clang
+Due per uno
+Capitan Pannocchia
+Zia Ahi
+È solo molto grande.
+Ha portato degli amici.
+Qualcuno ha spento la luce.
+Il pavimento non resta.
+Ce ne sono due.
+Qualcuno ha lasciato una finestra aperta.
+Ha mangiato tanto zucchero.
+Grandi pulizie
+Elimina tutti i Cupetti.
+Attenti ai vuoti
+Raggiungi la stella grande prima che scada il tempo.
+Tempo da popcorn
+Resta in piedi finché non smette.
+Stelle cadenti
+Raccogli tutte le stelle prima che scada il tempo.
+La notte sale
+Sali! Non farti prendere dal buio.
+Al ladro!
+Prendi tutti i ladri prima che scada il tempo.
+Ritorno al mittente
+Rotola contro il popcorn per rispedirlo.
+Stanza {0}: {1}
+Qualcosa di grosso
+Stanza {0}
+E adesso cosa sogniamo?
+Sogni d’oro, bestione
+Tutto tranquillo
+Svegliati
+Tempo scaduto
+È costato un cuore, e stavolta niente portafortuna.
+Su, in piedi.
+Buongiorno
+Sveglissimo
+stanza riordinata
+stanze riordinate
+È la tua notte migliore.
+La tua notte migliore: {0}.
+La tua notte migliore: {0}.
+Monete trovate: {0}.
+La prossima medaglia è a {0} stanze.
+Non c’è medaglia più alta di questa.
+Sei… la luna?
+La sua riserva. Lei fa l’esterno. Io faccio la parte dietro le palpebre.
+Lull. Mi alzerei, ma mi ero appena quasi sdraiato.
+Hai l’aria distrutta.
+Non dormo da quando ha aperto il festival. Ogni volta che mi appisolo, c’è qualcosa nella stanza. Un Cupetto. Un sacco di popcorn. Una volta, una zia.
+Nel tuo sogno?
+Là dentro non finisce mai. Una stanzetta dopo l’altra, e mai due volte le stesse.
+E se qualcuno entrasse a riordinare?
+…Lo faresti? Ogni stanza riordinata sono circa cinque minuti di sonno. Ho fatto i conti. Ho avuto tempo.
+Dopo ognuna, prendi qualcosa di bello da sognare. Si sommano. E se finisci i cuori, ti svegli qui fuori e basta. Non è perso niente.
+Lull? Ne ho fatte cinque. Alla fine ce n’era uno molto grosso.
+Zzz… mm? No. Altri cinque minuti.
+Stavi DORMENDO!
+Davvero? …È vero. C’era un ragazzo, con uno zaino. Saltava addosso alle cose. Era bellissimo.
+Mi ricorda qualcuno.
+Prendi la mia lucina di scorta. Si porta in testa. E torna, se vuoi. Non finisce davvero mai.
+Là dentro c’è una porta che si apre solo se non la guardi. Non l’ho mai trovata. Ovviamente.
+Ho sognato di essere una frittella. La notte più bella della mia vita.
+Quelli grossi arrivano ogni cinque stanze. Ci puoi regolare l’orologio. L’ho fatto. Ha suonato.
+Monete, stelle, calzini. È tutto là dentro, da qualche parte. Dovrei proprio fare ordine.
+Se è troppo, svegliati e basta. È quello che faccio io. Sempre. In continuazione.
+Una volta qualcuno ha riordinato venti stanze. Ho dormito fino a giovedì.
+Una stanzetta dopo l’altra, mai due volte le stesse. Prendi un portafortuna dopo ognuna. Ogni cinque stanze arriva qualcosa di grosso.
+Se finisci i cuori, ti svegli qui fuori. Non è perso niente.
+Addormentati
+Parla con la piccola luna
+Parla con Lull
+Guarda il letto
+Un letto. In piedi. Con dentro un cielo. Tornerò quando sarò stanco.
+Un Cupetto col coperchio
+Se gli salti addosso suona e basta. Rotolagli contro, in basso, dove il coperchio non c’è.
+Popcorn in arrivo
+Lancia dove stai per essere. Rotola contro il popcorn per rispedirlo.
+Un Cupetto con la cerniera
+Dentro ce ne sono altri due, e sono più veloci. Non stare fermo.
+Tieni strette le monete!
+Vuole le tue monete, non i tuoi cuori. Corre veloce, ma si stanca.
+Monete sparite: {0}
+Prendilo! Non può andare avanti a lungo.
+Impara tre accordi
+Il concerto è finito, e la chitarra canticchia ancora. Un accordo stordisce i Cupetti, uno sveglia i cuscini e uno ti tira fino alle stelle.
+È appoggiata a un amplificatore, a destra del palco principale.
+Riordina i sogni di qualcuno
+C’è un letto in piedi accanto alla piazza, e una piccola luna che non riesce a dormire. Le stanze, dentro, non sono mai le stesse.
+Prendi un portafortuna dopo ogni stanza. Si sommano.

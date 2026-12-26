@@ -53,14 +53,14 @@ export class Enemies {
   }
   /** One that is only here for now: taken out of the cupboard, and put back when it is gone. */
   spawn(R, kind, x, y, z, o = {}) {
-    let e = this.list.find((q) => q.free && q.kind === kind); const size = o.size || (kind === 'mini' ? 0.62 : 1); if (!e) { e = this.add(R, 0, 0, 0, { kind }); e.pool = 1; } R.add(e.g); Object.assign(e, { R, free: 0, size, hp: o.hp || 1, full: o.hp || 1, back: 1e6, rad: o.rad ?? 5, leash: o.leash ?? 4, sp: (o.sp ?? 1) * ({ spiky: 0.8, guard: 0.85, mini: 1.35 }[kind] || 1), onKill: o.onKill, onHit: o.onHit, twist: o.twist, idle: 0, inv: 0.3 }); e.body.r = 0.36 * size; e.body.h = 0.8 * size; e.home.set(x + R.ox, y, z + R.oz); this.revive(e); e.pause = o.pause ?? 0.7; e.g.scale.setScalar(0.01); e.pop = 0; e.tx = e.home.x; e.tz = e.home.z; return e;
+    let e = this.list.find((q) => q.free && q.kind === kind); const size = o.size || (kind === 'mini' ? 0.62 : 1); if (!e) { e = this.add(R, 0, 0, 0, { kind }); e.pool = 1; } R.add(e.g); Object.assign(e, { R, free: 0, size, hp: o.hp || 1, full: o.hp || 1, back: 1e6, rad: o.rad ?? 5, leash: o.leash ?? 4, sp: (o.sp ?? 1) * ({ spiky: 0.8, guard: 0.85, mini: 1.35 }[kind] || 1), onKill: o.onKill, onHit: o.onHit, twist: o.twist, loot: 0, born: null, kids: null, idle: 0, inv: 0.3 }); e.body.r = 0.36 * size; e.body.h = 0.8 * size; e.home.set(x + R.ox, y, z + R.oz); this.revive(e); e.pause = o.pause ?? 0.7; e.g.scale.setScalar(0.01); e.pop = 0; e.tx = e.home.x; e.tz = e.home.z; if (o.loot) e.bag = e.loot = o.loot; return e;
   }
-  drop(e) { this.give(e); e.free = 1; e.dead = 0; e.g.visible = false; e.onKill = e.onHit = e.twist = null; }
+  drop(e) { if (e.loot) e.bag = e.loot = 0; this.give(e); e.free = 1; e.dead = 0; e.g.visible = false; e.onKill = e.onHit = e.twist = null; }
   clear(R) { for (const e of this.list) if (e.pool && !e.free && (!R || e.R === R)) this.drop(e); for (const s of this.shots) this.fizz(s, true); }
   /** Coins in a sack go back to their owner, whatever happens to the sack. */
   give(e) { if (!e.bag) return 0; const n = e.bag; e.bag = 0; this.owe(); this.G.state.coins += n; this.G.ui.hud(); return n; }
   /** Written down, so a game closed in the middle of a chase loses nothing. */
-  owe() { this.G.state.flags.owed = this.list.reduce((a, e) => a + (e.bag || 0), 0); }
+  owe() { this.G.state.flags.owed = this.list.reduce((a, e) => a + (e.loot ? 0 : e.bag || 0), 0); }
 
   /** Something happened to a gloom. Says what came of it: 'out', 'hit' (a big one, still standing), 'clang' or 'ouch'. */
   hit(e, how) {

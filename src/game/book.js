@@ -38,7 +38,7 @@ let game; const G = () => game;
 /** The programme of everything that has happened so far, with a way back to each of them. */
 export function buildBook(g) {
   game = g; const Q = g.quests, ui = g.ui, S = (g.book = { chapters: CHAPTERS }), st = (S.st = (c) => (c.st ? c.st() : Q.st(c.id))), L = () => CHAPTERS.filter((c) => c.id); S.done = () => L().filter((c) => st(c) === 2).length;
-  const busy = () => (g.race?.on ? 'Finish the race first.' : g.marathon.on || g.region.fight?.on || ['glass', 'quiet'].includes(g.region.id) ? 'Finish the fight first.' : ['parade', 'train', 'behind', 'before', 'rail', 'hoursA', 'hoursB', 'hoursC', 'hoursD', 'roomA', 'roomB', 'roomC'].includes(g.region.id) ? 'Finish this chapter first.' : g.race?.building ? 'Finish building first.' : g.lake?.sail ? 'Bring the swan ashore first.' : ''); S.busy = busy;
+  const busy = () => (g.race?.on ? 'Finish the race first.' : g.endless?.run ? 'Finish the night first.' : g.marathon.on || g.region.fight?.on || ['glass', 'quiet'].includes(g.region.id) ? 'Finish the fight first.' : ['parade', 'train', 'behind', 'before', 'rail', 'hoursA', 'hoursB', 'hoursC', 'hoursD', 'roomA', 'roomB', 'roomC'].includes(g.region.id) ? 'Finish this chapter first.' : g.race?.building ? 'Finish building first.' : g.lake?.sail ? 'Bring the swan ashore first.' : ''); S.busy = busy;
   /** Turn the page and be there. */
   S.go = async (c) => {
     const world = async () => { if (!!g.realNow === !!c.w || (!c.w && !['carnival', 'swift', 'album'].includes(c.id) && !c.at)) return; g.state.flags.real = c.w ? 1 : 0; g.real(!!c.w); };

@@ -32,6 +32,8 @@ const CHAPTERS = [
   { id: 'tent', name: 'Reserved for Nobody', pic: [-16, 95], lock: 'Win at the midway. You will need somewhere to put the prizes.', about: 'One tent on a closed campsite, with the lights on.', region: 'tent' },
   { id: 'swift', name: 'Swift’s Races', pic: [-9, 10], lock: 'Say hello to somebody first.', about: 'Four races, one snail, no hurry.', best: ['race_dash', 'race_roofs', 'race_isles', 'race_glide'], at: { x: -7.4, y: 0, z: 11.4, r: -2.2 } },
   { id: 'endless', name: 'The Endless Night', pic: [31, 25], lock: 'Play the last song.', about: 'One small room after another, never the same ones twice.', best: ['endless'], at: { x: 28.2, y: 0, z: 26.6, r: 2.2 }, note: 'Lull is on the end of the bed.' },
+  { id: 'bump', name: 'The Big Bump', pic: [71.6, 1.6], lock: 'Find the tent behind the food village.', about: 'Six cars, one floor, and everybody’s stars all over it.', best: ['bump'], at: { x: 64.8, y: 0, z: 2.2, r: 1.57 }, note: 'Prang is beside the cars.', st: (g) => (g.state.ach.bump ? 2 : g.state.flags.prang ? 1 : 0) },
+  { id: 'pinball', name: 'The Little Festival', pic: [80, 19], lock: 'Find the big machine behind the arcade.', about: 'A pinball machine the size of a house, and Petey is the ball.', best: ['pinball'], at: { x: 80, y: 0, z: 15, r: 0 }, note: 'Step up to the coin slot.', st: (g) => (g.state.best.pinball ? 2 : g.state.flags.pinned ? 1 : 0) },
   { id: 'album', name: 'The Festival Album', pic: [12, 45], lock: 'Say hello to somebody first.', about: 'Twelve people who would like a picture of something in particular.' },
   { id: 'long', name: 'The Long Count', pic: [-9, 10], lock: 'Make friends with the Hush, Yetep, the Glub and Curfew.', about: 'All four of them, one after another, on one clock.', best: ['marathon', 'marathonHard'], st: () => (!G().marathon.open() ? 0 : G().state.best.marathon || G().state.best.marathonHard ? 2 : 1), play: async () => { const v = await G().marathon.menu(); if (v) await G().marathon.start(v === 2); } },
 ];
@@ -39,7 +41,7 @@ let game; const G = () => game;
 
 /** The programme of everything that has happened so far, with a way back to each of them. */
 export function buildBook(g) {
-  game = g; const Q = g.quests, ui = g.ui, S = (g.book = { chapters: CHAPTERS }), st = (S.st = (c) => (c.st ? c.st() : Q.st(c.id))), L = () => CHAPTERS.filter((c) => c.id); S.done = () => L().filter((c) => st(c) === 2).length;
+  game = g; const Q = g.quests, ui = g.ui, S = (g.book = { chapters: CHAPTERS }), st = (S.st = (c) => (c.st ? c.st(g) : Q.st(c.id))), L = () => CHAPTERS.filter((c) => c.id); S.done = () => L().filter((c) => st(c) === 2).length;
   const busy = () => (g.race?.on ? 'Finish the race first.' : g.endless?.run ? 'Finish the night first.' : g.marathon.on || g.region.fight?.on || ['glass', 'quiet'].includes(g.region.id) ? 'Finish the fight first.' : ['parade', 'train', 'behind', 'before', 'rail', 'hoursA', 'hoursB', 'hoursC', 'hoursD', 'roomA', 'roomB', 'roomC'].includes(g.region.id) ? 'Finish this chapter first.' : g.race?.building ? 'Finish building first.' : g.lake?.sail ? 'Bring the swan ashore first.' : ''); S.busy = busy;
   /** Turn the page and be there. */
   S.go = async (c) => {

@@ -4974,3 +4974,132 @@ Une guitare qui fredonne, des coussins qui dorment, et une cloche que personne n
 La meilleure place de la maison. Attention au bord.
 Une petite chambre après l’autre, jamais deux fois les mêmes.
 Lull est au bout du lit.
+Le Grand Boum
+Trouve le chapiteau derrière le village gourmand.
+Six autos, une piste, et les étoiles de tout le monde par terre.
+Prang est à côté des autos.
+Le Petit Festival
+Trouve la grande machine derrière la salle d’arcade.
+Un flipper grand comme une maison, et Petey est la bille.
+Approche-toi de la fente à pièces.
+Le Chapiteau
+Rien de compliqué. Juste toi, eux et le bord.
+Le Tourne-disque
+Le milieu tourne, et les champignons ripostent.
+La Glace
+Des freins ? Là-dessus ?
+Prang
+Première place !
+Deuxième place
+Troisième place
+Quatrième place
+Cinquième place
+Sixième place
+Nouvelle piste
+Tu as GAGNÉ ? Après ça, tout le monde va vouloir la rouge. Tiens. Il ne s’est fait rentrer dedans que neuf fois.
+Attention à la peinture ! …Il n’y en a plus. Ils l’ont toute fait sauter.
+Toi aussi, tu me vois ?
+Je suis un hérisson, mon chou. Je sors la nuit. J’en vois de toutes les couleurs.
+Prang. Moi je répare, eux ils cabossent. Tout le monde commence avec trois étoiles. Si tu cognes quelqu’un, il en perd.
+Et on a le droit ?
+Il n’y a que ça sur le panneau !
+Swift s’est entraîné. Il dit que non. Que si.
+L’aimant attire les étoiles. Le gros poids écarte tous les autres.
+Fonce juste après qu’ils ont foncé. Ils ne peuvent plus t’éviter.
+Quand tu gagnes, tout le monde voit que tu gagnes. C’est la couronne. Désolée pour la couronne.
+Parler au hérisson
+Jouer au Grand Boum
+Deux choses en plus
+Il y a un chapiteau plein d’autos tamponneuses derrière le village gourmand, et un flipper grand comme une maison derrière la salle d’arcade.
+Cogné, secoué et toujours debout. Les deux sont ouverts toute la nuit.
+Regarde derrière le village gourmand.
+Finis une manche du Grand Boum
+Finis une partie du Petit Festival
+Attention à la peinture
+Finis dans les trois premiers au Grand Boum
+Froid comme la glace
+Gagne sur la Glace
+Il y en a pour tous les goûts
+Termine trois attractions en une partie du Petit Festival
+Tout le festival
+Allume toutes les attractions du flipper et lance le Grand Final
+Casque cabossé
+Neuf bosses. Aucune à regretter.
+Gagne une manche du Grand Boum.
+Champignon de flipper
+Fait ding quand on le touche. Tout le monde le touche.
+Termine trois attractions en une partie du Petit Festival.
+Conduis une auto tamponneuse
+Six autos, une piste, et trois étoiles chacun au départ. Elles tombent si on cogne assez fort.
+Fonce sur quelqu’un qui vient de foncer.
+Deviens la bille
+Derrière la salle d’arcade, il y a un flipper avec tout le festival dedans. Il lui manque une bille.
+Garde la bille immobile sur un batteur levé avant de viser.
+Cogne les autres pour leurs étoiles. Accroche-toi aux tiennes.
+1 étoile
+{0} étoiles
+Une seule bille. Ne la laisse pas tomber.
+Roley
+Trois attractions d’un coup. Je n’en ai jamais fait plus de deux. Tiens. Il s’est décroché en soixante-seize, et il fait toujours ding.
+En panne, désolée. La machine n’a rien. C’est la bille.
+Qu’est-ce qu’elle a, la bille ?
+Elle s’est coincé le dos. Mardi. En attrapant un biscuit.
+…C’est TOI, la bille ?
+Roley. Cinquante-trois ans, et pas un seul tilt. Là-dedans, vois-tu, c’est tout un festival. Un petit. Il faut bien que quelqu’un en fasse le tour pour l’allumer.
+Je suis plutôt petit. Et je sais rouler.
+…Mais c’est VRAI, ça. Rentre bien le menton. Et si tu croises un garçon en turquoise, il est avec toi.
+Fais tomber les trois boîtes et la scène s’ouvre. Passe derrière.
+Les petites lampes sur les côtés font un filet. Allume les deux.
+Par les couloirs du milieu, au-dessus de toutes les têtes. C’est la Comète. Fais-la deux fois de suite.
+Le docteur a dit six semaines sans rouler. Je me suis retournée dans mon lit et elle l’a SU.
+Les six lumières à la fois, et toute la table s’emballe. Je l’ai vu en mille neuf cent quatre-vingt-huit.
+Parler au pangolin
+Jouer au Petit Festival
+Toi
+Costaud !
+Aimant !
+Rapide !
+WASD pour conduire, Espace pour foncer. Cogne les autres pour faire tomber leurs étoiles.
+Glisse le doigt n’importe où pour conduire. Touche FONCE pour cogner quelqu’un.
+FONCE
+BOUM !
+Aïe !
+VITE, VITE !
+TERMINÉ !
+Pop-corn
+Grande scène
+Grande roue
+La Comète
+Ça fait BEAUCOUP de pop-corn
+Plus une seule boîte
+Un rappel !
+Et ça tourne, et ça tourne
+Bouh à toi aussi
+Accroche ta casquette
+A et D pour les batteurs. Maintiens Espace puis relâche pour lancer. E pour secouer la table.
+Touche à gauche ou à droite pour les batteurs. Maintiens puis relâche pour lancer.
+Secouer
+Tout vaut plus
+Couloir chanceux !
+Filet de sécurité !
+La prochaine bille qui tombe revient
+La scène est ouverte !
+Passe derrière les boîtes
+En scène !
+Yetep arrive par le couloir
+Des Grisailles sur la table !
+Renverse-les
+Toutes parties !
+Le Grand Final !
+Tout compte double
+Quelle soirée
+Toutes les lumières repartent de zéro
+Yetep n’a rien !
+Pas encore !
+Celle-là, on te la rend
+Plouf.
+Encore {0} billes
+Dernière bille
+LE GRAND BOUM
+LE PETIT FESTIVAL
+Des étoiles partout

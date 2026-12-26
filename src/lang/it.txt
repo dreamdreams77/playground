@@ -4974,3 +4974,132 @@ Una chitarra che canticchia, dei cuscini che dormono e una campana che nessuno r
 Il posto migliore di tutti. Attento al bordo.
 Una stanzetta dopo l’altra, mai due volte le stesse.
 Lull è in fondo al letto.
+Il Grande Botto
+Trova il tendone dietro il villaggio del cibo.
+Sei macchine, una pista, e le stelle di tutti sparse dappertutto.
+Prang è accanto alle macchine.
+Il Piccolo Festival
+Trova la grande macchina dietro la sala giochi.
+Un flipper grande come una casa, e Petey è la pallina.
+Avvicinati alla fessura per le monete.
+Il Tendone
+Niente di complicato. Solo tu, loro e il bordo.
+Il Giradischi
+Il centro gira, e i funghi rispondono.
+Il Ghiaccio
+I freni? Qui sopra?
+Prang
+Primo posto!
+Secondo posto
+Terzo posto
+Quarto posto
+Quinto posto
+Sesto posto
+Nuova pista
+Hai VINTO? Adesso vorranno tutti quella rossa. Tieni. Le macchine l’hanno preso solo nove volte.
+Attento alla vernice! …Non ce n’è più. L’hanno fatta saltare tutta.
+Mi vedi anche tu?
+Sono un riccio, tesoro. Esco di notte. Ne vedo di tutti i colori.
+Prang. Io le aggiusto, loro le ammaccano. Tutti partono con tre stelle. Se urti qualcuno, gliene cadono un po’.
+E si può?
+Sul cartello c’è scritto solo quello!
+Swift si è allenato. Dice di no. E invece sì.
+La calamita attira le stelle. Il peso grosso allontana tutti gli altri.
+Carica appena hanno caricato loro. Non riescono a schivarti.
+Se stai vincendo, lo vedono tutti. È la corona. Scusa per la corona.
+Parla con il riccio
+Gioca al Grande Botto
+Altre due cose
+C’è un tendone pieno di autoscontri dietro il villaggio del cibo, e un flipper grande come una casa dietro la sala giochi.
+Urtato, scosso e ancora in piedi. Restano aperti tutta la notte.
+Guarda dietro il villaggio del cibo.
+Finisci un turno del Grande Botto
+Finisci una partita al Piccolo Festival
+Attento alla vernice
+Arriva fra i primi tre al Grande Botto
+Freddo come il ghiaccio
+Vinci sul Ghiaccio
+Ce n’è per tutti i gusti
+Completa tre attrazioni in una partita al Piccolo Festival
+Tutto il festival
+Accendi tutte le attrazioni del flipper e fai partire il Gran Finale
+Casco ammaccato
+Nove ammaccature. Tutte meritate.
+Vinci un turno del Grande Botto.
+Fungo da flipper
+Fa din se lo tocchi. Lo toccano tutti.
+Completa tre attrazioni in una partita al Piccolo Festival.
+Guida un autoscontro
+Sei macchine, una pista, e tre stelle a testa per cominciare. Se urti abbastanza forte, cadono.
+Carica qualcuno che ha appena caricato.
+Diventa la pallina
+Dietro la sala giochi c’è un flipper con dentro tutto il festival. Gli manca una pallina.
+Tieni ferma la pallina su una paletta alzata prima di mirare.
+Urta gli altri per le loro stelle. Tieniti strette le tue.
+1 stella
+{0} stelle
+Una sola pallina. Non farla cadere.
+Roley
+Tre attrazioni in un colpo solo. Io non ne ho mai fatte più di due. Tieni. Si è staccato nel settantasei, e fa ancora din.
+Fuori servizio, mi dispiace. La macchina sta benissimo. È la pallina.
+Che cos’ha la pallina?
+Il colpo della strega. Martedì. Per prendere un biscotto.
+…Sei TU la pallina?
+Roley. Cinquantatré anni, e mai un tilt. Lì dentro, vedi, c’è un festival intero. Piccolino. Qualcuno deve pur fare il giro ad accenderlo.
+Io sono piccolino. E so rotolare.
+…Ma è VERO. Tieni giù il mento. E se vedi un ragazzo in turchese, è con te.
+Butta giù le tre lattine e il palco si apre. Infilati lì dietro.
+I lampioncini ai lati fanno da rete. Accendili tutti e due.
+Su per le corsie centrali e sopra la testa di tutti. È la Cometa. Falla due volte di fila.
+La dottoressa ha detto niente capriole per sei settimane. Mi sono girata nel letto e lei lo SAPEVA.
+Tutte e sei le luci insieme e si scatena l’intero tavolo. L’ho visto nel millenovecentottantotto.
+Parla con il pangolino
+Gioca al Piccolo Festival
+Tu
+Pesante!
+Calamita!
+Veloce!
+WASD per guidare, Spazio per caricare. Urta gli altri per far cadere le loro stelle.
+Trascina ovunque per guidare. Tocca CARICA per urtare qualcuno.
+CARICA
+BOTTO!
+Ahi!
+ORA O MAI PIÙ!
+TEMPO!
+Popcorn
+Palco principale
+Ruota panoramica
+La Cometa
+Ma quanti popcorn!
+Neanche una lattina in piedi
+Il bis!
+E gira, e gira, e gira
+Bu anche a te
+Tieni stretto il cappello
+A e D per le palette. Tieni premuto Spazio e rilascia per lanciare. E per scuotere il tavolo.
+Tocca a sinistra o a destra per le palette. Tieni premuto e rilascia per lanciare.
+Scossa
+Vale tutto di più
+Corsia fortunata!
+Rete di sicurezza!
+La prossima pallina che cade torna su
+Il palco è aperto!
+Infilati dietro le lattine
+Si va in scena!
+Yetep arriva dalla corsia
+Cupetti sul tavolo!
+Buttali giù
+Spariti tutti!
+Il Gran Finale!
+Vale tutto doppio
+Che serata
+Tutte le luci ricominciano da capo
+Yetep sta bene!
+Non ancora!
+Questa te la ridiamo
+Pluf.
+Ancora {0} palline
+Ultima pallina
+IL GRANDE BOTTO
+IL PICCOLO FESTIVAL
+Stelle dappertutto

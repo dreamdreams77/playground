@@ -101,6 +101,12 @@ npm run preview    # serves the built file
 
 **A party for two to four.** Pass one phone round and take turns at golf, the midway games, the rides and the races, with a podium at the end. It is on the title screen and in the Quests tab, and it leaves your own adventure exactly as it was.
 
+**The Big Bump.** Six bumper cars behind the food village, and everybody's stars all over the floor. Bump the others to knock theirs loose, hold on to yours, and win your way from the plain floor to the turntable and the ice.
+
+**The Little Festival.** A pinball machine the size of a house behind the arcade, with the whole park inside it and Petey as the ball. Six rides to light, a second ball called Yetep, and a Grand Finale when every light is on.
+
+Neither of them is part of the story, and nothing in the story waits for them.
+
 **The chapter book.** Every chapter on one page: what opens it, your best time, and a button to play it again. It is in the Quests tab.
 
 **The Long Count.** Swift's board has one more race on it: the Hush, Yetep, the Glub and Curfew, back to back on one clock. There is a headband in it, and a hoodie for the ones who do it the hard way.
@@ -129,7 +135,7 @@ The game saves by itself. Graphics quality is chosen automatically and can be ch
 - **Surprises:** golden glooms, shooting stars and runaway balloons turn up in the park now and then.
 - **After the ending:** the real festival at golden hour, where everybody can see Petey. A mirror by the gate leads back and forth.
 - **Photo mode:** poses, expressions, filters, frames and an album in the bag.
-- **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a ghost train, a beam-and-mirror puzzle, nine holes of crazy golf, a roller coaster of your own and a rhythm game on the main stage.
+- **Playable games:** four midway booths, three arcade cabinets, the Comet Coaster, a balloon glide from the top of the Ferris wheel, a burger stall, a ghost train, a beam-and-mirror puzzle, nine holes of crazy golf, bumper cars, a pinball table, a roller coaster of your own and a rhythm game on the main stage.
 - **Other worlds:** the Cloudtop Isles, the Night Lake, Boo Manor, the back of the mirror, the clockwork under the stage, the Midnight Parade, the Night Train and its three stops, Smidge's small hours, the Glassworks in two different centuries, three very small rooms and three mirror rooms.
 
 ## Code map
@@ -166,6 +172,7 @@ node tests/feel.mjs [0|1]        # sounds come from where things are, and contro
 node tests/glooms.mjs            # the glooms with a lid, a throw, a zip and light fingers
 node tests/chords.mjs [picks]    # the guitar: three chords, and the six picks only they can reach
 node tests/endless.mjs [rooms|charms|run|gaps]  # the Endless Night: every room, every charm, no gap too wide
+node tests/sidegames.mjs [bump|pin]  # bumper cars and pinball by the rules alone: fair, never stuck, nothing out of reach
 node tests/mend.mjs              # things that once went wrong: two windows, sleeping controllers, races saved in mid-air
 node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
 node tests/mirror.mjs            # two adventures side by side: changing between them loses nothing

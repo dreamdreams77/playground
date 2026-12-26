@@ -4974,3 +4974,132 @@ A guitar that hums, some cushions that sleep, and a bell that nobody can reach.
 The best seat in the house. Mind the edge.
 One small room after another, never the same ones twice.
 Lull is on the end of the bed.
+The Big Bump
+Find the tent behind the food village.
+Six cars, one floor, and everybody’s stars all over it.
+Prang is beside the cars.
+The Little Festival
+Find the big machine behind the arcade.
+A pinball machine the size of a house, and Petey is the ball.
+Step up to the coin slot.
+The Big Top
+Nothing clever. Just you, them and the wall.
+The Turntable
+The middle goes round, and the mushrooms push back.
+The Ice
+Brakes? On this?
+Prang
+First place!
+Second place
+Third place
+Fourth place
+Fifth place
+Sixth place
+New floor
+You WON? Everybody wants the red one after that. Here. This has only been hit by a car nine times.
+Mind the paint! …There isn’t any. They bumped it all off.
+You can see me too?
+I’m a hedgehog, love. I come out at night. I see all sorts.
+Prang. I mend them, they bend them. Everybody starts with three stars. Bump somebody and some of theirs fall off.
+And that’s allowed?
+It’s the only thing on the sign!
+Swift’s been practising. He says he hasn’t. He has.
+The horseshoe pulls the stars in. The big weight pushes everybody else out.
+Charge when they’ve just charged. They can’t steer out of it.
+If you’re winning, everybody can see you’re winning. That’s the crown. Sorry about the crown.
+Talk to the hedgehog
+Play The Big Bump
+Two More Things
+There is a tent full of bumper cars behind the food village, and a pinball machine the size of a house behind the arcade.
+Bumped, tilted and still standing. Both of them are open all night.
+Look behind the food village.
+Finish a round of The Big Bump
+Finish a game of The Little Festival
+Mind the Paint
+Finish in the first three at The Big Bump
+Ice Cold
+Win on The Ice
+Something for Everybody
+Finish three rides in one game of The Little Festival
+The Whole Festival
+Light every ride on the pinball table and start the Grand Finale
+Crash Helmet
+Nine dents. All of them were worth it.
+Win a round of The Big Bump.
+Pop Bumper
+Goes ding if you poke it. Everybody pokes it.
+Finish three rides in one game of The Little Festival.
+Drive a bumper car
+Six cars, one floor, and everybody starts with three stars. They fall off if you bump hard enough.
+Charge at somebody who has just charged.
+Be the ball
+There is a pinball machine behind the arcade with the whole festival inside it. It is one ball short.
+Hold the ball still on a raised flipper before you aim.
+Bump people for their stars. Hold on to yours.
+1 star
+{0} stars
+One ball. Keep it off the floor.
+Roley
+Three rides in one go. I never managed more than two. Here. It came off in seventy-six, and it still dings.
+Out of order, I’m afraid. There’s nothing wrong with the machine. It’s the ball.
+What’s the matter with the ball?
+Her back went. Tuesday. Reaching for a biscuit.
+…YOU’RE the ball?
+Roley. Fifty-three years, and never once tilted. It’s all one festival in there, you see. A little one. Somebody has to go round and light it up.
+I’m quite small. And I can roll.
+…You CAN, can’t you? Tuck your chin in. And if you see a boy in teal, he’s with you.
+Knock all three cans down and the stage opens. Get in behind them.
+The little lamps at the sides make a safety net. Light both.
+Up the middle lanes and over everybody’s heads. That’s the Comet. Do it twice in a row.
+The doctor says no rolling for six weeks. I rolled over in bed and she KNEW.
+All six lights at once and the whole table goes. I saw it in nineteen eighty-eight.
+Talk to the pangolin
+Play The Little Festival
+You
+Heavy!
+Magnet!
+Quick!
+WASD to drive, Space to charge. Bump into people to shake their stars loose.
+Drag anywhere to drive. Tap CHARGE to bump somebody.
+CHARGE
+BUMP!
+Ouch!
+RUSH!
+TIME!
+Popcorn
+Main stage
+Ferris wheel
+The Comet
+That is a LOT of popcorn
+Every last can
+An encore!
+Round and round and round
+Boo to you too
+Hold on to your hat
+A and D move the flippers. Hold Space and let go to launch. E nudges the table.
+Tap the left or right side for the flippers. Hold and let go to launch.
+Nudge
+Everything is worth more
+Lucky lane!
+Safety net!
+The next ball that falls comes back
+The stage is open!
+Get in behind the cans
+Showtime!
+Yetep is in the other lane
+Glooms on the table!
+Bowl them over
+All gone!
+The Grand Finale!
+Everything counts double
+What a night
+All the lights start again
+Yetep’s all right!
+Not yet!
+Have that one back
+Plop.
+{0} balls left
+Last ball
+THE BIG BUMP
+THE LITTLE FESTIVAL
+Stars everywhere

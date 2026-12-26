@@ -1,6 +1,6 @@
 import { clamp } from './util.js';
 /** Unified keyboard + mouse, touch and gamepad input. Game code only reads the abstract state here. */
-const KEYS = { KeyW: 'up', ArrowUp: 'up', KeyS: 'down', ArrowDown: 'down', KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right', Space: 'jump', ShiftLeft: 'walk', ShiftRight: 'walk', KeyE: 'use', Enter: 'use', KeyF: 'use', KeyR: 'roll', KeyX: 'roll', KeyJ: 'journal', Tab: 'journal', KeyM: 'map', Escape: 'pause', KeyP: 'pause', KeyI: 'bag', KeyV: 'photo', KeyT: 'dance', KeyQ: 'camL', KeyC: 'camR' };
+const KEYS = { KeyW: 'up', ArrowUp: 'up', KeyS: 'down', ArrowDown: 'down', KeyA: 'left', ArrowLeft: 'left', KeyD: 'right', ArrowRight: 'right', Space: 'jump', ShiftLeft: 'walk', ShiftRight: 'walk', KeyE: 'use', Enter: 'use', KeyF: 'use', KeyR: 'roll', KeyX: 'roll', KeyJ: 'journal', Tab: 'journal', KeyM: 'map', Escape: 'pause', KeyP: 'pause', KeyI: 'bag', KeyV: 'photo', KeyT: 'dance', KeyQ: 'camL', KeyC: 'camR', Digit1: 'chord0', Digit2: 'chord1', Digit3: 'chord2' };
 
 export class Input {
   constructor(canvas) {
@@ -55,7 +55,7 @@ export class Input {
   poll(dt) {
     this.lookIdle += dt;
     const pad = this.pad(); if (!pad) { if (this._pads) { this._pads = false; for (const k in this._pb) if (this._pb[k] && this._map[k]) this.release(this._map[k]); this._pb = {}; this._pn = {}; if (this._ps) { this.stick.x = this.stick.y = 0; this._ps = 0; } } return; } /* it went to sleep with the stick held over */ this._pads = true;
-    const b = (i) => pad.buttons[i]?.pressed, map = { 0: 'jump', 1: 'roll', 2: 'use', 3: 'journal', 9: 'pause', 8: 'map', 12: 'dance' };
+    const b = (i) => pad.buttons[i]?.pressed, map = { 0: 'jump', 1: 'roll', 2: 'use', 3: 'journal', 9: 'pause', 8: 'map', 12: 'dance', 4: 'chord0', 5: 'chord1', 7: 'chord2' };
     this._pb ||= {}; this._map = map;
     for (const i of [0, 1, 12, 13, 14, 15]) { if (b(i) && !this._pn?.[i] && this.onPad?.(i)) this._pb[i] = true; (this._pn ||= {})[i] = b(i); } for (const i in map) { if (b(i) && !this._pb[i]) this.press(map[i]); if (!b(i) && this._pb[i]) this.release(map[i]); this._pb[i] = b(i); }
     const dz = (v) => (Math.abs(v) < 0.18 ? 0 : v); const [ax, ay, rx, ry] = pad.axes.map(dz);

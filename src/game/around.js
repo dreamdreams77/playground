@@ -15,6 +15,6 @@ export function buildAround(G) {
     { const h = park && !G.musicOverride ? A.hear(stage) : null; A.lean('stage', h ? h.pan * 0.75 * clamp(h.d / 30) : 0); }
     { const f = G.park.refs.fountain, h = park && G.mode !== 'minigame' ? A.hear({ x: f.x, y: 2, z: f.z }, 7, 30) : null; A.stream('fall', h, { v: 0.11 }); }
     if (!live) return; if (park) for (const q of P) if ((q.t -= dt) < 0) { q.t = rnd(...q.gap); const [n, p] = q.s[Math.floor(Math.random() * q.s.length)], at = { x: q.at.x + rnd(-6, 6), y: q.at.y, z: q.at.z + rnd(-6, 6) }; if (Math.hypot(at.x - G.player.pos.x, at.z - G.player.pos.z) > 9) A.sfx(n, p, at, q.far); }
-    for (const e of G.enemies.list) { if (e.R !== G.region || e.dead > 0 || e.idle || !e.g.visible || (e.hum = (e.hum ?? rnd(0.5, 3)) - dt) > 0) continue; e.hum = e.st === 'chase' ? rnd(0.9, 1.5) : rnd(2.4, 4.6); if (e.g.position.distanceTo(G.player.pos) < MURMUR) A.sfx('grum', { hopper: 0.5, spiky: -0.25, gold: 0.9 }[e.kind] || 0, e.g.position, 24); }
+    for (const e of G.enemies.list) { if (e.R !== G.region || e.dead > 0 || e.idle || e.free || !e.g.visible || (e.hum = (e.hum ?? rnd(0.5, 3)) - dt) > 0) continue; e.hum = e.st === 'chase' ? rnd(0.9, 1.5) : rnd(2.4, 4.6); if (e.g.position.distanceTo(G.player.pos) < MURMUR) A.sfx('grum', { hopper: 0.5, spiky: -0.25, gold: 0.9, guard: -0.35, thrower: 0.15, splitter: 0.3, mini: 1.1, thief: 0.7 }[e.kind] || 0, e.g.position, 24); }
   };
 }

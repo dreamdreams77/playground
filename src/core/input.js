@@ -7,9 +7,9 @@ export class Input {
     this.canvas = canvas; this.held = {}; this.edge = {}; this.raw = []; this.taps = []; this.ptr = { x: 0, y: 0, down: false };
     this.stick = { x: 0, y: 0, on: false }; this.lookX = 0; this.lookY = 0; this.zoom = 0;
     this.touch = matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window; document.body.classList.toggle('touch', !!this.touch);
-    this.mode = 'play'; this.sens = 1; this.invertY = false; this.onLockLost = null; this.lookIdle = 10; this.flip = 1; /* -1 in the backwards festival */
+    this.mode = 'play'; this.shaky = true; this.byPad = false; this.sens = 1; this.invertY = false; this.onLockLost = null; this.lookIdle = 10; this.flip = 1; /* -1 in the backwards festival */
     addEventListener('keydown', (e) => {
-      if (e.target.matches?.('input,select,textarea') || (this.mode !== 'play' && /^(Space|Enter|Tab)$/.test(e.code) && e.target.matches?.('button'))) return;
+      this.byPad = false;       if (e.target.matches?.('input,select,textarea') || (this.mode !== 'play' && /^(Space|Enter|Tab)$/.test(e.code) && e.target.matches?.('button'))) return;
       const a = KEYS[e.code]; if (a || e.code.startsWith('Digit')) e.preventDefault();
       if (e.repeat) return; if (a) this.press(a); this.raw.push(e.code); if (this.touch && a) this.setTouch(false);
     });
@@ -31,6 +31,7 @@ export class Input {
   flush() { this.edge = {}; this.raw.length = 0; this.taps.length = 0; }
   ndc(e) { const r = this.canvas.getBoundingClientRect(); return { x: ((e.clientX - r.left) / r.width) * 2 - 1, y: -((e.clientY - r.top) / r.height) * 2 + 1, px: e.clientX - r.left, py: e.clientY - r.top }; }
   down(e) {
+    this.byPad = false;
     if (e.pointerType === 'touch' && !this.touch) this.setTouch(true);
     Object.assign(this.ptr, this.ndc(e)); this.ptr.down = true; this.ptr.id = e.pointerId;
     if (this.mode !== 'play') { this.taps.push(this.ndc(e)); return; }
@@ -47,14 +48,19 @@ export class Input {
     this.lookX += clamp(dx, -150, 150) * k * this.sens * this.flip; this.lookY += clamp(dy, -150, 150) * k * this.sens * (this.invertY ? -1 : 1); if (dx || dy) this.lookIdle = 0;
   }
   up(e) { if (e.pointerId === this.lookId) this.lookId = null; if (e.pointerId === this.ptr.id) this.ptr.down = false; }
+  /** The controller in use, whichever socket it is in. */
+  pad() { let L; try { L = navigator.getGamepads?.(); } catch { return null; /* not allowed in this frame */ } if (!L) return null; let any = null; for (const p of L) if (p?.connected) { if (p.mapping === 'standard') return p; any ||= p; } return any; }
+  /** Shake the controller: k from 0 to 1. A small shake never cuts a bigger one short. */
+  rumble(k, ms = 120, buzz = k) { if (!this.shaky || !this.byPad || k <= 0.02) return; const now = performance.now(); if (this._ru && now < this._ru.end && this._ru.k > k) return; const a = this.pad()?.vibrationActuator; if (!a?.playEffect) return; this._ru = { k, end: now + ms }; try { a.playEffect('dual-rumble', { startDelay: 0, duration: ms, strongMagnitude: clamp(k), weakMagnitude: clamp(buzz) })?.catch?.(() => {}); } catch { /* a controller without motors */ } }
   poll(dt) {
     this.lookIdle += dt;
-    const pad = navigator.getGamepads?.()[0]; if (!pad) return;
+    const pad = this.pad(); if (!pad) return;
     const b = (i) => pad.buttons[i]?.pressed, map = { 0: 'jump', 1: 'roll', 2: 'use', 3: 'journal', 9: 'pause', 8: 'map', 12: 'dance' };
     this._pb ||= {};
     for (const i of [0, 1, 12, 13, 14, 15]) { if (b(i) && !this._pn?.[i] && this.onPad?.(i)) this._pb[i] = true; (this._pn ||= {})[i] = b(i); } for (const i in map) { if (b(i) && !this._pb[i]) this.press(map[i]); if (!b(i) && this._pb[i]) this.release(map[i]); this._pb[i] = b(i); }
     const dz = (v) => (Math.abs(v) < 0.18 ? 0 : v); const [ax, ay, rx, ry] = pad.axes.map(dz);
     if (ax || ay || this._ps) { this.stick.x = ax; this.stick.y = ay; this._ps = ax || ay; }
+    if (ax || ay || rx || ry || pad.buttons.some((q) => q.pressed)) this.byPad = true;
     if (rx || ry) { this.lookX += rx * dt * 2.6 * this.flip; this.lookY += ry * dt * 1.8; this.lookIdle = 0; }
   }
   /** Movement vector in stick space: x right, y down (towards camera). In a mirrored world that is the other way for anything in it; `flat` is for things drawn on the screen itself. */

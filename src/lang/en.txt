@@ -1391,7 +1391,7 @@ Songbook
 Keep this one
 Remove
 Tunes you keep and tunes from friends end up here.
-I wrote “{0}” for the band in Petey: The Festival Between Worlds. Go to the tune board on the main stage, pick “Use a code” and paste this:\n{1}
+I wrote “{0}” for the band in Petey: The Festival Between Worlds. Tap to play it:\n{1}
 Send your tune
 Your name
 The message to send
@@ -1902,7 +1902,7 @@ There is no race code in there. It starts with PETEY1.
 You already have that one.
 That race is from a newer game.
 {0}: {1} in {2}. Tap to race!
-{0} in {1} in Petey: The Festival Between Worlds. Can you beat my ghost? Talk to Swift the snail, pick "Race a friend" and paste this:\n{2}
+{0} in {1} in Petey: The Festival Between Worlds. Can you beat my ghost? Tap to race it:\n{2}
 I ran {0}, a home-made race,
 I ran {0}
 Send this run
@@ -4476,7 +4476,7 @@ Stay upright
 Start again
 Scream score {0}
 Rides you have kept
-I built “{0}” in Petey: The Festival Between Worlds. Go to the drawing board by the Comet Coaster, press “More”, then “Use a code”, and paste this:\n{1}
+I built “{0}” in Petey: The Festival Between Worlds. Tap to ride it:\n{1}
 Send your ride
 There is no ride in there. It starts with {0}.
 Somebody has sent you a ride? Paste the whole message here.
@@ -4643,7 +4643,7 @@ Looks like
 Sink it once yourself, and then you can send it.
 Best: {0}
 Holes you have kept
-I built “{0}” in Petey: The Festival Between Worlds. Go to Divot’s hill, choose “Build a hole”, press “More”, then “Use a code”, and paste this:\n{1}
+I built “{0}” in Petey: The Festival Between Worlds. Tap to play it:\n{1}
 Send your hole
 There is no golf hole in there. It starts with {0}.
 Somebody has sent you a golf hole? Paste the whole message here.
@@ -4737,3 +4737,33 @@ He gave me his second-best teacup. The best one is for when I come round.
 A Glass Swallow
 Find out who made the mirrors.
 Opal made it before breakfast. It always points at whoever is about to say good evening.
+Share
+A golf hole
+A golf hole from {0}
+{0} did it in one. Can you?
+{0} did it in {1} strokes. Can you beat that?
+As few strokes as you can.
+Divot has it at the tenth chimney.
+A roller coaster
+A roller coaster from {0}
+{0} caught {1}% of the stars. Hold on to your hat.
+Hold on to your hat.
+Winnie has the drawing at the Comet Coaster.
+A tune for the band
+A tune from {0}
+Four musicians, one very big stage, and you on guitar.
+It is in the songbook on the main stage.
+A race against {0}
+{0} took {1}. Follow the hoops and get there first.
+Race
+Swift the snail is looking after the ghost.
+That link didn’t work
+Part of it is missing or changed. Ask for it to be sent again.
+Slide your left thumb to run, and tap JUMP to jump.
+Run with WASD or the arrow keys, and jump with Space.
+Keep it? {0}
+No, thanks
+Sound comes from
+All around
+The middle
+Controller shakes

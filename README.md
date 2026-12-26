@@ -154,6 +154,8 @@ node tests/solid.mjs              # is everything that looks solid also solid? (
 node tests/comfort.mjs           # comfort options, and outfits kept in saves old and new
 node tests/codes.mjs             # race codes: exact both ways, damaged ones refused
 node tests/crowd.mjs             # nobody can bump Petey out of the festival
+node tests/links.mjs [golf]      # links from friends: tapped, played, kept, and nothing else touched
+node tests/feel.mjs [0|1]        # sounds come from where things are, and controllers shake
 node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
 node tests/mirror.mjs            # two adventures side by side: changing between them loses nothing
 node tests/lang.mjs              # does every text exist in every language?

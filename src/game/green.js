@@ -4,7 +4,8 @@ import { runMini } from '../games/shell.js';
 import { LOOKS, NAME, PLOT9, STARTS, blank } from '../core/green.js';
 import { TAG, decodeHole, encodeHole, mendHole } from './holecode.js';
 import { clean } from './racecode.js';
-import { copyBox } from './friends.js';
+import { SEND, wireSend } from './friends.js';
+import { linkTo } from './links.js';
 import { I } from '../ui/icons.js';
 
 const KEEP = 12, h = (s) => { const t = document.createElement('template'); t.innerHTML = s.trim(); return t.content.firstChild; };
@@ -44,10 +45,10 @@ export function buildGreenLife(G, golf) {
     const L = list(), k = h('<div class="rcs"></div>'); L.forEach((q) => { const w = decodeHole(q); if (!w || same(w, t)) return; const r = h(`<div class="rcrow"><button class="rc">${I.star}<span><b></b><small></small></span></button><button class="rx" aria-label="Remove">✕</button></div>`); r.querySelector('b').textContent = title(w); r.querySelector('small').textContent = w.by ? `By ${w.by}` : w.s ? `Best: ${w.s}` : 'Not finished yet'; r.firstChild.onclick = shut(() => swap(w)); r.lastChild.onclick = () => { A.sfx('back'); const at = L.indexOf(q); if (at >= 0) L.splice(at, 1); G.save(); r.remove(); }; k.append(r); }); if (k.children.length) s.append(h('<div class="sec">Holes you have kept</div>'), k);
     await ask; G.save();
   };
-  S.message = (t, name) => `I built “${title(t)}” in Petey: The Festival Between Worlds. Go to Divot’s hill, choose “Build a hole”, press “More”, then “Use a code”, and paste this:\n${encodeHole({ ...t, n: title(t), by: t.by || name || 'Petey', s: t.by ? t.s : t.b || 0 })}`;
+  S.message = (t, name) => `I built “${title(t)}” in Petey: The Festival Between Worlds. Tap to play it:\n${linkTo(encodeHole({ ...t, n: title(t), by: t.by || name || 'Petey', s: t.by ? t.s : t.b || 0 }))}`;
   S.share = () => new Promise((done) => {
-    const t = now(); ui.modal('<h2>Send your hole</h2><p style="margin:4px 0 6px" data-n></p><label class="lab"><span>Your name</span><input type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Petey"></label><textarea class="code" readonly aria-label="The message to send"></textarea><p class="msg" aria-live="polite"></p>', [{ t: 'Copy message', v: 'copy', gold: 1 }, { t: 'Back', v: 0, auto: 1 }]).then(done); const m = ui.mod; if (!m) return; m.querySelector('[data-n]').textContent = `“${title(t)}”`;
-    const [name, box, msg] = ['input', 'textarea', '.msg'].map((q) => m.querySelector(q)), fill = () => { box.value = S.message(t, clean(st().nick || '')); }; name.value = st().nick || ''; name.onkeydown = (e) => e.stopPropagation(); name.oninput = () => { st().nick = clean(name.value); fill(); msg.textContent = ''; }; fill(); m.querySelector('.btn').onclick = async () => { A.sfx('ui'); const ok = await copyBox(box); if (!m.isConnected) return; if (ok) A.sfx('coin'); msg.classList.toggle('bad', !ok); msg.textContent = ok ? 'Copied! Paste it into a message to a friend.' : 'Press and hold the text above to copy it.'; G.save(); };
+    const t = now(); ui.modal('<h2>Send your hole</h2><p style="margin:4px 0 6px" data-n></p><label class="lab"><span>Your name</span><input type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Petey"></label><textarea class="code" readonly aria-label="The message to send"></textarea><p class="msg" aria-live="polite"></p>', [...SEND(), { t: 'Back', v: 0, auto: 1 }]).then(done); const m = ui.mod; if (!m) return; m.querySelector('[data-n]').textContent = `“${title(t)}”`;
+    const [name, box, msg] = ['input', 'textarea', '.msg'].map((q) => m.querySelector(q)), fill = () => { box.value = S.message(t, clean(st().nick || '')); }; name.value = st().nick || ''; name.onkeydown = (e) => e.stopPropagation(); name.oninput = () => { st().nick = clean(name.value); fill(); msg.textContent = ''; }; fill(); wireSend(G, m, box, msg);
   });
   /** Take in whatever was pasted. Returns [message, is it bad]. */
   S.add = (text) => { if (!text.trim()) return ['Paste a code into the box first.', true]; const t = decodeHole(text); if (!t) return [/PETEYGOLF1/.test(text) ? 'Part of that code is missing or changed. Ask for it to be sent again.' : /PETEYRIDE1/.test(text) ? 'That is a roller coaster. Take it to the drawing board by the Comet Coaster.' : /PETEYTUNE1/.test(text) ? 'That is a tune. Take it to the board on the main stage.' : /PETEY1/.test(text) ? 'That is a race. Swift the snail would love it.' : `There is no golf hole in there. It starts with ${TAG}.`, true]; hold(); take(t); hold(); A.sfx('quest'); G.save(); return ['', false]; };

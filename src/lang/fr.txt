@@ -1391,7 +1391,7 @@ Recueil
 Garder celui-ci
 Supprimer
 Les airs que tu gardes et ceux de tes amis arrivent ici.
-J’ai écrit « {0} » pour le groupe dans Petey: The Festival Between Worlds. Va au tableau lumineux de la grande scène, choisis « Utiliser un code » et colle ceci :\n{1}
+J’ai écrit « {0} » pour le groupe dans Petey: The Festival Between Worlds. Touche pour y jouer :\n{1}
 Envoie ton air
 Ton nom
 Le message à envoyer
@@ -1902,7 +1902,7 @@ Il n’y a pas de code de course là-dedans. Ça commence par PETEY1.
 Tu l’as déjà, celui-là.
 Cette course vient d’une version plus récente du jeu.
 {0} : {1} en {2}. Touche pour courir !
-{0} en {1} dans Petey: The Festival Between Worlds. Tu peux battre mon fantôme ? Parle à Swift l’escargot, choisis « Affronter un ami » et colle ceci :\n{2}
+{0} en {1} dans Petey: The Festival Between Worlds. Tu peux battre mon fantôme ? Touche pour l’affronter :\n{2}
 J’ai fait {0}, une course maison,
 J’ai fait {0}
 Envoie cette course
@@ -4476,7 +4476,7 @@ Rester droite
 Recommencer
 {0} cris
 Tes manèges gardés
-J’ai construit « {0} » dans Petey: The Festival Between Worlds. Va à la planche à dessin près de la Comète, touche « Plus », puis « Utiliser un code », et colle ceci :\n{1}
+J’ai construit « {0} » dans Petey: The Festival Between Worlds. Touche pour faire un tour :\n{1}
 Envoyer ton manège
 Il n’y a pas de manège là-dedans. Ça commence par {0}.
 On t’a envoyé un manège ? Colle tout le message ici.
@@ -4643,7 +4643,7 @@ Décor
 Réussis-le une fois toi-même, et tu pourras l’envoyer.
 Record : {0}
 Tes trous gardés
-J’ai construit « {0} » dans Petey: The Festival Between Worlds. Va à la colline de Divot, choisis « Construire un trou », touche « Plus », puis « Utiliser un code », et colle ceci :\n{1}
+J’ai construit « {0} » dans Petey: The Festival Between Worlds. Touche pour y jouer :\n{1}
 Envoie ton trou
 Il n’y a pas de trou de golf là-dedans. Ça commence par {0}.
 On t’a envoyé un trou de golf ? Colle tout le message ici.
@@ -4737,3 +4737,33 @@ Il m’a donné sa deuxième plus belle tasse. La plus belle, c’est pour quand
 Une hirondelle de verre
 Découvre qui a fabriqué les miroirs.
 Opal l’a faite avant le petit déjeuner. Elle montre toujours la personne qui va dire bonsoir.
+Partager
+Un trou de golf
+Un trou de golf de la part de {0}
+{0} l’a fait en un coup. Et toi ?
+{0} l’a fait en {1} coups. Tu peux faire mieux ?
+Le moins de coups possible.
+Divot le garde à la dixième cheminée.
+Des montagnes russes
+Des montagnes russes de la part de {0}
+{0} a attrapé {1} % des étoiles. Tiens bien ta casquette.
+Tiens bien ta casquette.
+Winnie garde le plan près de la Comète.
+Un air pour le groupe
+Un air de la part de {0}
+Quatre musiciens, une très grande scène, et toi à la guitare.
+Il est dans le recueil, sur la grande scène.
+Une course contre {0}
+{0} a mis {1}. Suis les cerceaux et arrive en premier.
+Courir
+Swift l’escargot s’occupe du fantôme.
+Ce lien n’a pas marché
+Il en manque un bout, ou il a changé. Demande qu’on te le renvoie.
+Glisse le pouce gauche pour courir, et touche SAUTE pour sauter.
+Cours avec WASD (ZQSD) ou les flèches, et saute avec Espace.
+On le garde ? {0}
+Non, merci
+Le son vient
+De partout
+Du milieu
+La manette vibre

@@ -4,6 +4,7 @@ import { M } from '../art/materials.js';
 import { I } from '../ui/icons.js';
 import { Wardrobe } from './wardrobe.js';
 import { encode, decode, clean, HZ, LIMIT } from './racecode.js';
+import { linkTo } from './links.js';
 
 const MOVES = ['move', 'jump', 'fall', 'roll', 'dive', 'glide', 'wall', 'flip'], KEEP = 12;
 /** Writes down where Petey is five times a second while the clock runs. */
@@ -19,6 +20,12 @@ export class Recorder {
 const el = (html) => { const d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstElementChild; };
 
 export const copyBox = async (box) => { try { await navigator.clipboard.writeText(box.value); return true; } catch { try { box.focus({ preventScroll: true }); box.select(); box.setSelectionRange(0, box.value.length); return document.execCommand('copy'); } catch { return false; } } };
+/** The buttons under a message that is ready to go: straight into another app where that is possible, and always the clipboard. */
+export const SEND = () => [...(navigator.share ? [{ t: 'Share', v: 'share', gold: 1 }] : []), { t: 'Copy message', v: 'copy', gold: navigator.share ? 0 : 1 }];
+export const wireSend = (G, m, box, msg) => {
+  const b = [...m.querySelectorAll('.btns .btn')], copy = async () => { const ok = await copyBox(box); if (!m.isConnected) return; if (ok) G.audio.sfx('coin'); msg.classList.toggle('bad', !ok); msg.textContent = ok ? 'Copied! Paste it into a message to a friend.' : 'Press and hold the text above to copy it.'; G.save(); };
+  if (navigator.share) b.shift().onclick = async () => { G.audio.sfx('ui'); try { await navigator.share({ text: box.value }); G.save(); } catch (e) { if (e?.name !== 'AbortError') await copy(); /* not allowed in this frame */ } }; b[0].onclick = () => { G.audio.sfx('ui'); return copy(); };
+};
 /** Everything about racing other people: their ghosts, the codes, and the screens for both. */
 export function buildFriends(G, S) {
   const secs = (t) => S.fmt(t / 100) + (t < 6000 ? ' seconds' : ''), ui = G.ui, st = () => G.state, mine = () => (st().runs ||= {}), list = () => (st().friends ||= []), esc = (s) => S.esc(s), F = {}, title = (r) => (r.course ? `“${r.course.name}”` : S.COURSES[r.id].name), KIT = ['', 'Turbo Soles', 'Spring Laces', 'Turbo Soles and Spring Laces'];
@@ -41,14 +48,12 @@ export function buildFriends(G, S) {
     if (!text.trim()) return ['Paste a code into the box first.', true]; const r = decode(text); if (!r) return [/PETEY1/.test(text) ? 'Part of that code is missing or changed. Ask for it to be sent again.' : /PETEYGOLF1/.test(text) ? 'That is a golf hole. Take it to Divot’s hill and choose “Build a hole”.' : /PETEYRIDE1/.test(text) ? 'That is a roller coaster. Take it to the drawing board by the Comet Coaster.' : /PETEYTUNE1/.test(text) ? 'That is a tune. Take it to the board on the main stage.' : 'There is no race code in there. It starts with PETEY1.', true]; const L = list(), i = L.findIndex((q) => q.code === r.code); if (i >= 0) return ['You already have that one.', false]; if (!r.course && !S.COURSES[r.id]) return ['That race is from a newer game.', true];
     L.unshift({ code: r.code, id: r.id, t: r.t, name: r.name, kit: r.kit, ...(r.course ? { course: r.course.name } : {}) }); L.length = Math.min(L.length, KEEP); G.audio.sfx('quest'); G.save(); return [`${r.name || 'A friend'}: ${title(r)} in ${secs(r.t)}. Tap to race!`, false];
   };
-  F.message = (code) => { const r = decode(code), name = clean(st().nick || ''); return `${r.course ? `I ran ${title(r)}, a home-made race,` : `I ran ${title(r)}`} in ${secs(r.t)} in Petey: The Festival Between Worlds. Can you beat my ghost? Talk to Swift the snail, pick "Race a friend" and paste this:\n${encode({ ...r, name })}`; };
-  const copy = copyBox;
+  F.message = (code) => { const r = decode(code), name = clean(st().nick || ''); return `${r.course ? `I ran ${title(r)}, a home-made race,` : `I ran ${title(r)}`} in ${secs(r.t)} in Petey: The Festival Between Worlds. Can you beat my ghost? Tap to race it:\n${linkTo(encode({ ...r, name }))}`; };
   const over = (m, v, r) => { G.audio.sfx('ui'); m.remove(); ui.mod = null; r(v); };
   /** The code, ready to copy into a message. */
   F.share = (code, race) => new Promise((done) => {
-    const r = decode(code); ui.modal(`<h2>Send this run</h2><p style="margin:4px 0 6px">${esc(title(r))} in ${secs(r.t)}. ${r.course ? 'The whole race goes with it, and your' : 'Your'} ghost comes along in the clothes you wore.</p><label class="lab"><span>Your name</span><input type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Petey"></label><textarea class="code" readonly aria-label="The message to send"></textarea><p class="msg" aria-live="polite"></p>`, [{ t: 'Copy message', v: 'copy', gold: 1 }, ...(race ? [{ t: 'Race it myself', v: 'race' }] : []), { t: 'Back', v: 0, auto: 1 }]).then(done);
-    const m = ui.mod; if (!m) return; const [name, box, msg] = ['input', 'textarea', '.msg'].map((q) => m.querySelector(q)), fill = () => { box.value = F.message(code); }; name.value = st().nick || ''; name.oninput = () => { st().nick = clean(name.value); fill(); msg.textContent = ''; }; fill();
-    m.querySelector('.btn').onclick = async () => { G.audio.sfx('ui'); const ok = await copy(box); if (!m.isConnected) return; if (ok) G.audio.sfx('coin'); msg.classList.toggle('bad', !ok); msg.textContent = ok ? 'Copied! Paste it into a message to a friend.' : 'Press and hold the text above to copy it.'; G.save(); };
+    const r = decode(code); ui.modal(`<h2>Send this run</h2><p style="margin:4px 0 6px">${esc(title(r))} in ${secs(r.t)}. ${r.course ? 'The whole race goes with it, and your' : 'Your'} ghost comes along in the clothes you wore.</p><label class="lab"><span>Your name</span><input type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Petey"></label><textarea class="code" readonly aria-label="The message to send"></textarea><p class="msg" aria-live="polite"></p>`, [...SEND(), ...(race ? [{ t: 'Race it myself', v: 'race' }] : []), { t: 'Back', v: 0, auto: 1 }]).then(done);
+    const m = ui.mod; if (!m) return; const [name, box, msg] = ['input', 'textarea', '.msg'].map((q) => m.querySelector(q)), fill = () => { box.value = F.message(code); }; name.value = st().nick || ''; name.oninput = () => { st().nick = clean(name.value); fill(); msg.textContent = ''; }; fill(); wireSend(G, m, box, msg);
   });
   const board = (lock, note) => new Promise((done) => {
     const L = list(), R = mine(), ids = Object.keys(S.COURSES).filter((id) => R[id]), row = (q, i) => { const l = lock(q.id), d = q.you ? q.you - q.t : 0; return `<div class="rcrow"><button class="rc" data-pal="${i}" ${l ? 'disabled' : ''}>${G.medals.icon(q.you && d <= 0 ? 3 : 0)}<span><b>${esc(q.name || 'A friend')}</b>${q.course ? esc(`“${q.course}”`) : S.COURSES[q.id].name}, ${S.fmt(q.t / 100)}<small>${l || (q.you ? (d <= 0 ? `Beaten by ${S.fmt(-d / 100)} s` : `Still ${S.fmt(d / 100)} s ahead of you`) : q.kit ? `Wearing ${KIT[q.kit]}` : 'Not raced yet')}</small></span></button><button class="rx" data-del="${i}" aria-label="Remove ${esc(q.name || 'this ghost')}">✕</button></div>`; };

@@ -5,7 +5,8 @@ import { I } from '../ui/icons.js';
 import { STEPS, ROWS, MOODS, SOUNDS, BEATS, SPEEDS, BPM, blank, count, chords, notes, surprise, hzOf } from '../core/tunes.js';
 import { encodeTune, decodeTune, mend, FEW, NAME, TAG } from './tunecode.js';
 import { clean } from './racecode.js';
-import { copyBox } from './friends.js';
+import { SEND, wireSend } from './friends.js';
+import { linkTo } from './links.js';
 import { runMini } from '../games/shell.js';
 
 const COL = ['#ff5f7a', '#ff9a4a', '#ffd23a', '#8be04a', '#3ad8b0', '#4ab8ff', '#8a7aff', '#ff6ad8'], AT = { x: -11.2, y: 2.06, z: -77.6 }, KEEP = 12, NAMES = ['C', 'C♯', 'D', 'D♯', 'E', 'F', 'F♯', 'G', 'G♯', 'A', 'A♯', 'B'];
@@ -58,10 +59,10 @@ export function buildBand(G) {
   };
 
   /* ---------------- sending and receiving ---------------- */
-  S.message = (t, name) => `I wrote “${title(t)}” for the band in Petey: The Festival Between Worlds. Go to the tune board on the main stage, pick “Use a code” and paste this:\n${encodeTune({ ...t, n: title(t), by: t.by || name })}`;
+  S.message = (t, name) => `I wrote “${title(t)}” for the band in Petey: The Festival Between Worlds. Tap to play it:\n${linkTo(encodeTune({ ...t, n: title(t), by: t.by || name }))}`;
   S.share = () => new Promise((done) => {
-    const t = cur(); ui.modal(`<h2>Send your tune</h2><p style="margin:4px 0 6px" data-n></p><label class="lab"><span>Your name</span><input type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Petey"></label><textarea class="code" readonly aria-label="The message to send"></textarea><p class="msg" aria-live="polite"></p>`, [{ t: 'Copy message', v: 'copy', gold: 1 }, { t: 'Back', v: 0, auto: 1 }]).then(done); const m = ui.mod; if (!m) return; m.querySelector('[data-n]').textContent = `“${title(t)}”`;
-    const [name, box, msg] = ['input', 'textarea', '.msg'].map((q) => m.querySelector(q)), fill = () => { box.value = S.message(t, clean(st().nick || '')); }; name.value = st().nick || ''; name.oninput = () => { st().nick = clean(name.value); fill(); msg.textContent = ''; }; fill(); m.querySelector('.btn').onclick = async () => { A.sfx('ui'); const ok = await copyBox(box); if (!m.isConnected) return; if (ok) A.sfx('coin'); msg.classList.toggle('bad', !ok); msg.textContent = ok ? 'Copied! Paste it into a message to a friend.' : 'Press and hold the text above to copy it.'; G.save(); };
+    const t = cur(); ui.modal(`<h2>Send your tune</h2><p style="margin:4px 0 6px" data-n></p><label class="lab"><span>Your name</span><input type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="Petey"></label><textarea class="code" readonly aria-label="The message to send"></textarea><p class="msg" aria-live="polite"></p>`, [...SEND(), { t: 'Back', v: 0, auto: 1 }]).then(done); const m = ui.mod; if (!m) return; m.querySelector('[data-n]').textContent = `“${title(t)}”`;
+    const [name, box, msg] = ['input', 'textarea', '.msg'].map((q) => m.querySelector(q)), fill = () => { box.value = S.message(t, clean(st().nick || '')); }; name.value = st().nick || ''; name.oninput = () => { st().nick = clean(name.value); fill(); msg.textContent = ''; }; fill(); wireSend(G, m, box, msg);
   });
   /** Take in whatever was pasted. Returns [message, is it bad]. */
   S.add = (text) => { if (!text.trim()) return ['Paste a code into the box first.', true]; const t = decodeTune(text); if (!t) return [/PETEYTUNE1/.test(text) ? 'Part of that code is missing or changed. Ask for it to be sent again.' : /PETEYGOLF1/.test(text) ? 'That is a golf hole. Take it to Divot’s hill and choose “Build a hole”.' : /PETEYRIDE1/.test(text) ? 'That is a roller coaster. Take it to the drawing board by the Comet Coaster.' : /PETEY1/.test(text) ? 'That is a race. Swift the snail would love it.' : `There is no tune in there. It starts with ${TAG}.`, true]; if (count(cur()) >= FEW) hold(); take(t); hold(); if (V) V.page = 0; A.sfx('quest'); G.save(); return ['', false]; };

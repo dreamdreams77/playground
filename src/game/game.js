@@ -31,7 +31,7 @@ const isPhone = () => matchMedia?.('(pointer: coarse)').matches;
 export class Game {
   constructor(canvas) {
     this.engine = new Engine(canvas); this.phys = new Physics(); this.input = new Input(canvas); this.audio = new Audio(); this.bus = new Bus(); this.clock = new Clock(); this.fx = new Particles(this.engine.scene);
-    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', season: 'auto', gentle: false, big: false, buzz: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) }; this.mirror = !!this.state.mirror; this.engine.mirror = this.mirror; this.input.flip = this.mirror ? -1 : 1;
+    this.mode = 'title'; this.settings = { music: 0.7, sfx: 0.9, sens: 1, invertY: false, quality: 'auto', season: 'auto', gentle: false, big: false, buzz: false, rumble: true, mono: false, ...(Save.loadSettings() || {}) }; this.saved = Save.load(); this.state = { ...fresh(), ...(this.saved?.state || {}) }; this.mirror = !!this.state.mirror; this.engine.mirror = this.mirror; this.input.flip = this.mirror ? -1 : 1;
     this.boosts = { speed: 1, double: false, magnet: 0 }; this.regions = {}; this.things = []; this.targets = {}; this.t = 0; this.acc = 0; this.started = false; this.auto = false; this.log = []; this.mini = null; this.speed = 1; this.tickers = []; this.ahead = new Ahead();
     const force = new URLSearchParams(location.search).get('quality'); if (['low', 'medium', 'high'].includes(force)) this.settings.quality = force;
     this.quality(); detail.low = this.engine.qName === 'low'; this.ui = new UI(this); this.input.onPad = (i) => this.ui.pad(i); this.quests = new Quests(this); this.items = new Items(this); this.enemies = new Enemies(this); this.reflection = new ReflectionPass(this.engine);
@@ -39,7 +39,7 @@ export class Game {
     document.addEventListener('visibilitychange', () => { if (document.hidden) { this.save(); this.audio.ctx?.suspend?.(); } else this.audio.ctx?.resume?.(); });
   }
   quality() { const s = this.settings.quality; let q = s; if (s === 'auto') q = isPhone() || (navigator.hardwareConcurrency || 8) <= 4 ? 'low' : 'medium'; if (s === 'auto' && isPhone() && (navigator.deviceMemory || 4) >= 6) q = 'medium'; if (this.engine.qName !== q) this.engine.setQuality(q); this.engine.autoRes = s === 'auto' || s === 'medium'; }
-  applySettings() { const s = this.settings; this.audio.vol.music = s.music; this.audio.vol.sfx = s.sfx; this.audio.setVol(); this.input.sens = s.sens; this.input.invertY = s.invertY; document.body.classList.toggle('bigt', !!s.big); if (s.buzz && !this.buzzed && this.ui) this.buzz(40); this.buzzed = s.buzz; this.quality(); Save.storeSettings(s); }
+  applySettings() { const s = this.settings; this.audio.vol.music = s.music; this.audio.vol.sfx = s.sfx; this.audio.setVol(); this.audio.mono = !!s.mono; this.input.shaky = s.rumble !== false; this.input.sens = s.sens; this.input.invertY = s.invertY; document.body.classList.toggle('bigt', !!s.big); if (s.buzz && !this.buzzed && this.ui) this.buzz(40); this.buzzed = s.buzz; this.quality(); Save.storeSettings(s); }
   makePlayer() { this.camera = new CameraRig(this); this.player = new Player(this); this.refresh(); }
 
   /* ---------- progression ---------- */
@@ -107,7 +107,7 @@ export class Game {
   /** Called once per displayed frame. */
   /** Every drawn frame advances the world by its own share of time, so motion is even at 60, 90 or 120 Hz and when frames run long. */
   frame(ms) {
-    const raw = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1), dt = this.even(raw); this.last = ms; if (!this.paused && dt > 0) { const all = dt * this.speed, n = Math.ceil(all / (STEP * 1.05)); for (let i = 0; i < n; i++) this.step(all / n); } this.camera.update(this.paused ? 0 : dt * this.speed); this.view(raw); this.getAhead();
+    const raw = clamp((ms - (this.last ?? ms)) / 1000, 0, 0.1), dt = this.even(raw); this.last = ms; if (!this.paused && dt > 0) { const all = dt * this.speed, n = Math.ceil(all / (STEP * 1.05)); for (let i = 0; i < n; i++) this.step(all / n); } this.camera.update(this.paused ? 0 : dt * this.speed); this.around.update(raw); this.view(raw); this.getAhead();
   }
   /** People and things further off in this place are made a little at a time while there is nothing better to do, so that nobody stutters into view. */
   getAhead() {

@@ -4,7 +4,7 @@ import { clamp, damp, dampAngle, wrapAngle, smooth, lerp } from '../core/util.js
 export class CameraRig {
   constructor(G) { this.G = G; this.cam = G.engine.cam; this.yaw = 0; this.pitch = 0.24; this.dist = 5.4; this.want = 5.4; this.t = new THREE.Vector3(); this.sh = 0; this.shot = null; this.cur = 5.4; this.roll = 0; this.fov = 0; this.tmp = new THREE.Vector3(); this.look = new THREE.Vector3(); }
   snap(yaw) { this.yaw = yaw; this.pitch = 0.22; const p = this.G.player.pos; this.t.set(p.x, p.y + 1.25, p.z); this.cur = this.wd = this.want + (this.G.region?.camDist || 0); this.fol = 0; this.ry = 9; this.px = this.py = 0; }
-  shake(v) { this.sh = Math.max(this.sh, v); }
+  shake(v) { if (v > this.sh + 0.05) this.G.input.rumble(v * 1.1, 90 + v * 380); this.sh = Math.max(this.sh, v); }
   /** Cut or ease to a fixed view. pos/look are arrays or functions of time returning arrays. */
   to(pos, look, dur = 1.2) { this.shot = { pos, look, dur, t: 0, p0: this.cam.position.clone(), l0: this.look.clone() }; }
   release(dur = 0.8) { if (this.shot) { this.back = { t: 0, dur, p0: this.cam.position.clone(), l0: this.look.clone() }; this.shot = null; } }

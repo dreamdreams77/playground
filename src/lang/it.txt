@@ -1391,7 +1391,7 @@ Canzoniere
 Tieni questo
 Rimuovi
 Qui finiscono i motivi che tieni e quelli degli amici.
-Ho scritto «{0}» per la band in Petey: The Festival Between Worlds. Vai alla lavagna di luci sul palco principale, scegli «Usa un codice» e incolla questo:\n{1}
+Ho scritto «{0}» per la band in Petey: The Festival Between Worlds. Tocca per suonarla:\n{1}
 Invia il tuo motivo
 Il tuo nome
 Il messaggio da inviare
@@ -1902,7 +1902,7 @@ Lì dentro non c’è un codice gara. Comincia con PETEY1.
 Quello ce l’hai già.
 Quella gara viene da una versione più nuova del gioco.
 {0}: {1} in {2}. Tocca per gareggiare!
-{0} in {1} in Petey: The Festival Between Worlds. Riesci a battere il mio fantasma? Parla con Swift la lumaca, scegli «Sfida un amico» e incolla questo:\n{2}
+{0} in {1} in Petey: The Festival Between Worlds. Riesci a battere il mio fantasma? Tocca per sfidarlo:\n{2}
 Ho corso {0}, una gara fatta in casa,
 Ho corso {0}
 Invia questa corsa
@@ -4476,7 +4476,7 @@ Resta dritta
 Ricomincia
 {0} urla
 Le montagne russe salvate
-Ho costruito «{0}» in Petey: The Festival Between Worlds. Vai al tavolo da disegno vicino alla Cometa, tocca «Altro», poi «Usa un codice», e incolla questo:\n{1}
+Ho costruito «{0}» in Petey: The Festival Between Worlds. Tocca per farci un giro:\n{1}
 Invia le tue montagne russe
 Lì dentro non ci sono montagne russe. Il codice comincia con {0}.
 Qualcuno ti ha mandato delle montagne russe? Incolla qui tutto il messaggio.
@@ -4643,7 +4643,7 @@ Aspetto
 Finiscila una volta tu, e poi potrai mandarla.
 Record: {0}
 Le buche salvate
-Ho costruito «{0}» in Petey: The Festival Between Worlds. Vai alla collina di Divot, scegli «Costruisci una buca», tocca «Altro», poi «Usa un codice», e incolla questo:\n{1}
+Ho costruito «{0}» in Petey: The Festival Between Worlds. Tocca per giocarci:\n{1}
 Manda la tua buca
 Lì dentro non c’è nessuna buca da golf. Il codice comincia con {0}.
 Qualcuno ti ha mandato una buca da golf? Incolla qui tutto il messaggio.
@@ -4737,3 +4737,33 @@ Mi ha dato la sua seconda tazza più bella. La più bella è per quando vado a t
 Una rondine di vetro
 Scopri chi ha fatto gli specchi.
 Opal l’ha fatta prima di colazione. Indica sempre chi sta per dire buonasera.
+Condividi
+Una buca di golf
+Una buca di golf da {0}
+{0} ce l’ha fatta in un colpo. E tu?
+{0} ce l’ha fatta in {1} colpi. Sai fare di meglio?
+Meno colpi che puoi.
+La tiene Divot al decimo camino.
+Una montagna russa
+Una montagna russa da {0}
+{0} ha preso il {1}% delle stelle. Tieniti forte il cappello.
+Tieniti forte il cappello.
+Winnie tiene il disegno vicino alla Cometa.
+Una melodia per la band
+Una melodia da {0}
+Quattro musicisti, un palco enorme, e tu alla chitarra.
+È nel canzoniere, sul palco principale.
+Una gara contro {0}
+{0} ci ha messo {1}. Segui i cerchi e arriva per primo.
+Corri
+Swift la lumaca si prende cura del fantasma.
+Il link non ha funzionato
+Ne manca un pezzo, o è cambiato. Chiedi di rimandartelo.
+Fai scorrere il pollice sinistro per correre, e tocca SALTA per saltare.
+Corri con WASD o le frecce, e salta con Spazio.
+Lo teniamo? {0}
+No, grazie
+Il suono arriva
+Da ogni parte
+Dal centro
+Il controller vibra

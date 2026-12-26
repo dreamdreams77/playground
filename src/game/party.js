@@ -91,13 +91,19 @@ export function buildParty(G) {
     look(L.length, 1, 0.3); return show(`<h2>${top.length === 1 ? 'We have a winner!' : 'It’s a draw!'}</h2>${table(L, (a, b) => b.pts - a.pts, (p) => `<span>${NTH[rank[p.i]]}</span><em>${pts(p.pts)}</em>`)}`, [{ t: 'Play again', v: 1, gold: 1 }, { t: 'Done', v: 0, auto: 1 }], L);
   };
 
+  /** Do something that leaves the adventure exactly as it was: nothing counts, nothing is saved, and Petey ends up where he started. */
+  S.apart = async (title, run) => {
+    const home = { id: G.region.id, x: P.pos.x, y: P.pos.y, z: P.pos.z, r: P.yaw }, quietly = G.noSave, lock = P.lockEmote, wear = { hat: st().hat, top: st().top, pack: st().pack }; G.events?.end?.(); G.setMode('cutscene');
+    if (!title) G.save(); const kept = JSON.stringify(st()); S.on = true; G.noSave = true; const real = G.started; G.started = true; P.lockEmote = false; P.setEmote(null); document.body.classList.add('together');
+    try { await G.fade(1, 0.3); G.camera.shot = null; ui.show(false); await run(); }
+    finally { G.setMode('cutscene'); await G.fade(1, 0.3); hide(); back(st(), JSON.parse(kept)); G.items.sync(); G.story.apply(); G.refresh(); S.on = false; G.started = real; G.noSave = quietly; document.body.classList.remove('together'); G.musicOverride = null; G._mv = -1; G.wardrobe.wear(wear); P.hidden = false; P.ctrl = true; P.lockEmote = lock; G.camera.shot = null; ui.show(!title); }
+    if (title) { await G.toTitle(); return; } G.enter(home.id, home); G.music(); G.camera.release(0); await G.fade(0, 0.3); G.setMode('play');
+  };
   /** The whole evening. */
   S.open = async () => {
-    if (S.on || (G.mode !== 'play' && G.mode !== 'title')) return; const title = G.mode === 'title'; if (!title) G.save(); const home = { id: G.region.id, x: P.pos.x, y: P.pos.y, z: P.pos.z, r: P.yaw }, quietly = G.noSave, lock = P.lockEmote, wear = { hat: st().hat, top: st().top, pack: st().pack }; G.events?.end?.(); G.setMode('cutscene'); const set = await setup(); if (!set) { G.setMode(title ? 'title' : 'play'); return false; }
-    if (!title) G.save(); const kept = JSON.stringify(st()); S.on = true; G.noSave = true; let full = false; /* somebody has stood on the podium tonight */ const real = G.started; G.started = true; P.lockEmote = false; P.setEmote(null); document.body.classList.add('together');
-    try { await G.fade(1, 0.3); G.camera.shot = null; ui.show(false); cast(set.who.length); for (;;) { let k = 0; for (; k < set.list.length; k++) if (!(await round(GAMES[set.list[k]], k, set.list.length, set.who, k % set.who.length))) break; if (k < set.list.length) break; full = true; S.rounds = k; if (!(await podium(set.who))) break; set.who.forEach((p) => { p.pts = 0; }); set.list = S.plan(MIX[st().party.m][1], set.list.length); } }
-    finally { G.setMode('cutscene'); await G.fade(1, 0.3); hide(); back(st(), JSON.parse(kept)); G.items.sync(); G.story.apply(); G.refresh(); S.on = false; G.started = real; G.noSave = quietly; document.body.classList.remove('together'); G.musicOverride = null; G._mv = -1; G.wardrobe.wear(wear); P.hidden = false; P.ctrl = true; P.lockEmote = lock; G.camera.shot = null; ui.show(!title); }
-    if (title) { await G.toTitle(); return true; } G.enter(home.id, home); G.music(); G.camera.release(0); await G.fade(0, 0.3); G.setMode('play'); if (full) { G.ach('podium'); G.save(); } return true;
+    if (S.on || (G.mode !== 'play' && G.mode !== 'title')) return; const title = G.mode === 'title'; if (!title) G.save(); G.events?.end?.(); G.setMode('cutscene'); const set = await setup(); if (!set) { G.setMode(title ? 'title' : 'play'); return false; }
+    let full = false; /* somebody has stood on the podium tonight */
+    await S.apart(title, async () => { cast(set.who.length); for (;;) { let k = 0; for (; k < set.list.length; k++) if (!(await round(GAMES[set.list[k]], k, set.list.length, set.who, k % set.who.length))) break; if (k < set.list.length) break; full = true; S.rounds = k; if (!(await podium(set.who))) break; set.who.forEach((p) => { p.pts = 0; }); set.list = S.plan(MIX[st().party.m][1], set.list.length); } }); if (!title && full) { G.ach('podium'); G.save(); } return true;
   };
   S.busy = () => G.book.busy() || (G.region.id !== 'park' && !G.regions[G.region.id].back && !['isles', 'lake', 'maze', 'golf', 'yard', 'tent'].includes(G.region.id) ? 'Come back to the festival first.' : '');
   S.card = () => { const e = ui.node(`<button class="bookc partyc">${I.cup}<span><b>Pass it on</b>A party for two to four players, on one phone.</span></button>`); e.onclick = () => { const b = S.busy(); if (b) { A.sfx('no'); e.querySelector('span').lastChild.textContent = b; return; } A.sfx('ui'); ui.close(); if (G.mode === 'play') S.open(); }; return e; };

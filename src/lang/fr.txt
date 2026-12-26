@@ -105,8 +105,8 @@ Vibrations
 Non
 Oui
 Commandes
-Glisse le pouce gauche pour bouger. Glisse n’importe où à droite pour regarder autour de toi. Sauter et agir ont leurs boutons. En l’air, le bouton AGIR devient une charge au sol, et un saut juste après monte encore plus haut. ROULE fait une roulade au sol et un plongeon en l’air. Saute contre un mur, puis saute encore pour rebondir. Avec le ballon de Swift, garde SAUTE appuyé en l’air pour flotter. Les icônes du haut ouvrent le mode photo, tes quêtes, la carte et ce menu.
-Déplace-toi avec WASD (ZQSD sur un clavier français) ou les flèches. Espace pour sauter, E pour agir, Maj pour marcher lentement. Appuie sur E en l’air pour charger au sol, et saute juste après pour monter encore plus haut. R fait une roulade au sol et un plongeon en l’air. Saute contre un mur, puis saute encore pour rebondir. Avec le ballon de Swift, garde Espace appuyé en l’air pour flotter. Bouge la souris pour regarder autour de toi, et la molette pour zoomer. J ouvre les quêtes, M la carte, V le mode photo. Les manettes marchent aussi.
+Glisse le pouce gauche pour bouger. Glisse n’importe où à droite pour regarder autour de toi. Sauter et agir ont leurs boutons. En l’air, le bouton AGIR devient une charge au sol, et un saut juste après monte encore plus haut. ROULE fait une roulade au sol et un plongeon en l’air. Saute contre un mur, puis saute encore pour rebondir. Avec le ballon de Swift, garde SAUTE appuyé en l’air pour flotter. Les accords de la guitare ont leurs propres boutons, quand Petey les connaît. Les icônes du haut ouvrent le mode photo, tes quêtes, la carte et ce menu.
+Déplace-toi avec WASD (ZQSD sur un clavier français) ou les flèches. Espace pour sauter, E pour agir, Maj pour marcher lentement. Appuie sur E en l’air pour charger au sol, et saute juste après pour monter encore plus haut. R fait une roulade au sol et un plongeon en l’air. Saute contre un mur, puis saute encore pour rebondir. Avec le ballon de Swift, garde Espace appuyé en l’air pour flotter. Bouge la souris pour regarder autour de toi, et la molette pour zoomer. J ouvre les quêtes, M la carte, V le mode photo. 1, 2 et 3 jouent les accords de la guitare, quand Petey les connaît. Les manettes marchent aussi.
 Cette aventure
 Sauvegarder
 Je suis coincé
@@ -4970,3 +4970,7 @@ Elle est posée contre un ampli, à droite de la grande scène.
 Range les rêves de quelqu’un
 Il y a un lit debout au bord de la place, et une petite lune qui n’arrive pas à dormir. Les chambres, dedans, ne sont jamais deux fois les mêmes.
 Prends un porte-bonheur après chaque chambre. Ils s’additionnent.
+Une guitare qui fredonne, des coussins qui dorment, et une cloche que personne ne peut atteindre.
+La meilleure place de la maison. Attention au bord.
+Une petite chambre après l’autre, jamais deux fois les mêmes.
+Lull est au bout du lit.

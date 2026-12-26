@@ -105,8 +105,8 @@ Vibrazione
 No
 Sì
 Comandi
-Fai scorrere il pollice sinistro per muoverti. Trascina ovunque a destra per guardarti intorno. Salto e azione hanno i loro pulsanti. In aria, il pulsante USA diventa uno schianto a terra, e un salto subito dopo arriva ancora più in alto. ROTOLA fa una capriola a terra e un tuffo in aria. Salta contro un muro, poi salta di nuovo per rimbalzare. Con il palloncino di Swift, tieni premuto SALTA in aria per planare. Le icone in alto aprono la modalità foto, le missioni, la mappa e questo menu.
-Muoviti con WASD o le frecce. Spazio per saltare, E per agire, Maiusc per camminare piano. Premi E in aria per schiantarti a terra, e salta subito dopo per arrivare ancora più in alto. R fa una capriola a terra e un tuffo in aria. Salta contro un muro, poi salta di nuovo per rimbalzare. Con il palloncino di Swift, tieni premuto Spazio in aria per planare. Muovi il mouse per guardarti intorno, e la rotella per lo zoom. J apre le missioni, M la mappa, V la modalità foto. Funzionano anche i gamepad.
+Fai scorrere il pollice sinistro per muoverti. Trascina ovunque a destra per guardarti intorno. Salto e azione hanno i loro pulsanti. In aria, il pulsante USA diventa uno schianto a terra, e un salto subito dopo arriva ancora più in alto. ROTOLA fa una capriola a terra e un tuffo in aria. Salta contro un muro, poi salta di nuovo per rimbalzare. Con il palloncino di Swift, tieni premuto SALTA in aria per planare. Gli accordi della chitarra hanno pulsanti tutti loro, quando Petey li conosce. Le icone in alto aprono la modalità foto, le missioni, la mappa e questo menu.
+Muoviti con WASD o le frecce. Spazio per saltare, E per agire, Maiusc per camminare piano. Premi E in aria per schiantarti a terra, e salta subito dopo per arrivare ancora più in alto. R fa una capriola a terra e un tuffo in aria. Salta contro un muro, poi salta di nuovo per rimbalzare. Con il palloncino di Swift, tieni premuto Spazio in aria per planare. Muovi il mouse per guardarti intorno, e la rotella per lo zoom. J apre le missioni, M la mappa, V la modalità foto. 1, 2 e 3 suonano gli accordi della chitarra, quando Petey li conosce. Funzionano anche i gamepad.
 Questa avventura
 Salva ora
 Sono bloccato
@@ -4970,3 +4970,7 @@ Il concerto è finito, e la chitarra canticchia ancora. Un accordo stordisce i C
 Riordina i sogni di qualcuno
 C’è un letto in piedi accanto alla piazza, e una piccola luna che non riesce a dormire. Le stanze, dentro, non sono mai le stesse.
 Prendi un portafortuna dopo ogni stanza. Si sommano.
+Una chitarra che canticchia, dei cuscini che dormono e una campana che nessuno riesce a raggiungere.
+Il posto migliore di tutti. Attento al bordo.
+Una stanzetta dopo l’altra, mai due volte le stesse.
+Lull è in fondo al letto.

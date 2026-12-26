@@ -40,6 +40,7 @@ npm run preview    # serves the built file
 | Roll, dive in the air | R, X or right mouse button | ROLL / DIVE | B |
 | Wall jump | Space again at a wall | JUMP again at a wall | A again at a wall |
 | Float with the balloon | hold Space in the air | hold JUMP in the air | hold A in the air |
+| The guitar's chords, once learned | 1, 2, 3 | three round buttons | LB, RB, RT |
 | Photo mode | V | camera icon | |
 
 **Outfits.** Coins buy hats, hoodies and backpacks at the Vend-O-Tron. Some cannot be bought: they are presents for daily challenges, or prizes for something Petey does. Everything can be tried on first and mixed freely, and the Bag has a button for changing what Petey wears anywhere.
@@ -69,6 +70,12 @@ npm run preview    # serves the built file
 **Room for Three More.** Petey met three people after the party on the Night Lake was over: a mole, a gopher and a mirror maker who is a hundred years late. Put out three more chairs, ring the bell, and take the picture again.
 
 **Back Tomorrow.** After the ending, Madame Vesper finally gets asked the other question: why could nobody see Petey? She lends him an eye that remembers. One tap swaps this evening for one a hundred years ago, even in the middle of a jump, and somewhere between the two is the person who made the mirrors.
+
+**Three Chords.** After the concert the guitar goes on humming. *The Loud One* dazes every gloom that hears it, *The Early One* wakes sleeping cushions to climb, and *The Long One* pulls Petey from one hanging star to the next. Together they open new routes in the park, the Cloudtop Isles, the Night Lake and the clockwork, with six hidden picks at the end of them.
+
+**The Endless Night.** East of the plaza a brass bed stands on its end, and a very tired moon called Lull sits on it. Inside is one small room after another, never the same ones twice. Each tidied room gives a choice of three charms out of sixteen, and they stack. Something large turns up every fifth room, with a twist.
+
+**Four new glooms.** One wears a lid and has to be rolled into, one throws popcorn that can be rolled back at it, one has two more inside, and one is only after your coins.
 
 **The festival programme.** Madame Vesper hands every newcomer a programme that suggests one good thing at a time, with a piece of the map and a hint. It moves on by itself, and it does not mind being ignored.
 
@@ -156,6 +163,9 @@ node tests/codes.mjs             # race codes: exact both ways, damaged ones ref
 node tests/crowd.mjs             # nobody can bump Petey out of the festival
 node tests/links.mjs [golf]      # links from friends: tapped, played, kept, and nothing else touched
 node tests/feel.mjs [0|1]        # sounds come from where things are, and controllers shake
+node tests/glooms.mjs            # the glooms with a lid, a throw, a zip and light fingers
+node tests/chords.mjs [picks]    # the guitar: three chords, and the six picks only they can reach
+node tests/endless.mjs [rooms|charms|run|gaps]  # the Endless Night: every room, every charm, no gap too wide
 node tests/mend.mjs              # things that once went wrong: two windows, sleeping controllers, races saved in mid-air
 node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
 node tests/mirror.mjs            # two adventures side by side: changing between them loses nothing

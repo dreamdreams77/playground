@@ -105,8 +105,8 @@ Vibration
 Off
 On
 Controls
-Slide your left thumb to move. Drag anywhere on the right to look around. Jump and use have their own buttons. In the air, the use button becomes a ground slam, and a jump right after a slam goes extra high. ROLL rolls on the ground and dives in the air. Jump at a wall, then jump again to kick off it. With Swift’s balloon, hold JUMP in the air to float. The icons at the top open photo mode, your quests, the map and this menu.
-Move with WASD or the arrow keys. Space jumps, E interacts, Shift walks slowly. Press E in the air for a ground slam, and jump right after it to go extra high. R rolls on the ground and dives in the air. Jump at a wall, then jump again to kick off it. With Swift’s balloon, hold Space in the air to float. Drag or move the mouse to look around, and scroll to zoom. J opens quests, M opens the map, V opens photo mode. Gamepads work too.
+Slide your left thumb to move. Drag anywhere on the right to look around. Jump and use have their own buttons. In the air, the use button becomes a ground slam, and a jump right after a slam goes extra high. ROLL rolls on the ground and dives in the air. Jump at a wall, then jump again to kick off it. With Swift’s balloon, hold JUMP in the air to float. The guitar’s chords get buttons of their own, once Petey knows them. The icons at the top open photo mode, your quests, the map and this menu.
+Move with WASD or the arrow keys. Space jumps, E interacts, Shift walks slowly. Press E in the air for a ground slam, and jump right after it to go extra high. R rolls on the ground and dives in the air. Jump at a wall, then jump again to kick off it. With Swift’s balloon, hold Space in the air to float. Drag or move the mouse to look around, and scroll to zoom. J opens quests, M opens the map, V opens photo mode. 1, 2 and 3 play the guitar’s chords, once Petey knows them. Gamepads work too.
 This adventure
 Save now
 I am stuck
@@ -4970,3 +4970,7 @@ It is leaning on an amp to the right of the main stage.
 Tidy somebody’s dreams
 There is a bed standing up beside the plaza, and a small moon who cannot sleep. The rooms inside are never the same twice.
 Take a charm after every room. They add up.
+A guitar that hums, some cushions that sleep, and a bell that nobody can reach.
+The best seat in the house. Mind the edge.
+One small room after another, never the same ones twice.
+Lull is on the end of the bed.

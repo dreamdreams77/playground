@@ -10,6 +10,7 @@ const CHAPTERS = [
   { id: 'mascot', name: 'The Cloudtop Isles', pic: [-61, -47], lock: 'Say hello to somebody first.', about: 'A very long way up, after a very pink rabbit.', best: ['race_isles'], region: 'isles' },
   { id: 'backstage', name: 'Access All Areas', pic: [6, -102], lock: 'Bring Bop home. He knows a way in.', about: 'Mirrors, a locked vault, and something in it, humming.', at: { x: 8, y: 0, z: -94, r: Math.PI } },
   { id: 'concert', name: 'Scream It Back', pic: [0, -72], lock: 'Find the guitar backstage.', about: 'One song, five frets, nobody on lead.', best: ['show'], at: { x: 2.9, y: 2.1, z: -69.8, r: Math.PI } },
+  { id: 'chords', name: 'Three Chords', pic: [25, -65], lock: 'Play the last song.', about: 'A guitar that hums, some cushions that sleep, and a bell that nobody can reach.', at: { x: 0, y: 20.55, z: -78.2, r: 0 }, note: 'The best seat in the house. Mind the edge.' },
   { id: 'hush', name: 'The Hush', pic: [0, -118], lock: 'Play the last song.', about: 'It is very big, very quiet, and it can’t get its headphones off.', best: ['boss_hush'], fight: (h) => G().hush.fight(true, h) },
   { id: 'band', name: 'Petey’s Band', pic: [-8, -76], lock: 'Make friends with the Hush.', about: 'One board of lights, four musicians, and a tune that won’t go away.', at: { x: -10.4, y: 2.1, z: -75, r: Math.PI }, note: 'The board is right behind you.' },
   { id: 'maze', name: 'The Mirror Palace', pic: [0, -145], lock: 'Finish the concert, and find five golden tickets.', about: 'Three trick rooms, three shards, eight ways out.', region: 'maze' },
@@ -30,6 +31,7 @@ const CHAPTERS = [
   { head: 'Between the chapters' },
   { id: 'tent', name: 'Reserved for Nobody', pic: [-16, 95], lock: 'Win at the midway. You will need somewhere to put the prizes.', about: 'One tent on a closed campsite, with the lights on.', region: 'tent' },
   { id: 'swift', name: 'Swift’s Races', pic: [-9, 10], lock: 'Say hello to somebody first.', about: 'Four races, one snail, no hurry.', best: ['race_dash', 'race_roofs', 'race_isles', 'race_glide'], at: { x: -7.4, y: 0, z: 11.4, r: -2.2 } },
+  { id: 'endless', name: 'The Endless Night', pic: [31, 25], lock: 'Play the last song.', about: 'One small room after another, never the same ones twice.', best: ['endless'], at: { x: 28.2, y: 0, z: 26.6, r: 2.2 }, note: 'Lull is on the end of the bed.' },
   { id: 'album', name: 'The Festival Album', pic: [12, 45], lock: 'Say hello to somebody first.', about: 'Twelve people who would like a picture of something in particular.' },
   { id: 'long', name: 'The Long Count', pic: [-9, 10], lock: 'Make friends with the Hush, Yetep, the Glub and Curfew.', about: 'All four of them, one after another, on one clock.', best: ['marathon', 'marathonHard'], st: () => (!G().marathon.open() ? 0 : G().state.best.marathon || G().state.best.marathonHard ? 2 : 1), play: async () => { const v = await G().marathon.menu(); if (v) await G().marathon.start(v === 2); } },
 ];

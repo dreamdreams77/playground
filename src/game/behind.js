@@ -26,7 +26,7 @@ export function buildBehind(G) {
   /* ---------- the reflection he leaves behind ---------- */
   const mat = M.skin.clone(); mat.onBeforeCompile = M.skin.onBeforeCompile; mat.customProgramCacheKey = M.skin.customProgramCacheKey; mat.transparent = true; mat.opacity = 0.55; mat.depthWrite = true; const twin = new Actor({ ...YETEP }); twin.mesh.material = mat; twin.mesh.castShadow = false; twin.group.add(glowSprite(0xb0a0ff, 2.4, 0.4)); twin.group.children[twin.group.children.length - 1].position.y = 0.8; twin.group.visible = false; R.add(twin.group);
   const puff = (x, y, z, c = [0x9affea, 0xffffff]) => G.fx.burst({ x, y: y + 0.8, z }, { n: 26, color: c, kind: 1, speed: 3.2, size: 0.24, life: 0.7 });
-  const drop = (at) => { S.echo = { x: at.x, y: at.y, z: at.z, yaw: at.yaw }; twin.group.position.set(at.x, at.y, at.z); twin.group.rotation.y = at.yaw; twin.group.visible = true; twin.play('idle'); twin.setMood('flat'); };
+  twin.thin = true; const drop = (at) => { S.echo = { x: at.x, y: at.y, z: at.z, yaw: at.yaw }; twin.group.position.set(at.x, at.y, at.z); twin.group.rotation.y = at.yaw; twin.group.visible = true; twin.play('idle'); twin.setMood('flat'); };
   S.call = (quiet) => { if (!S.echo) return; if (!quiet) { puff(S.echo.x, S.echo.y, S.echo.z, [0xb0a0ff, 0xffffff]); G.audio.sfx('whoosh'); } S.echo = null; twin.group.visible = false; };
   /** Tap once to leave a reflection, again to change places with it. Off the ground, the old place is simply gone. */
   R.onRoll = () => {

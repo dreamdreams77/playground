@@ -93,11 +93,12 @@ export function buildParty(G) {
 
   /** Do something that leaves the adventure exactly as it was: nothing counts, nothing is saved, and Petey ends up where he started. */
   S.apart = async (title, run) => {
-    const home = { id: G.region.id, x: P.pos.x, y: P.pos.y, z: P.pos.z, r: P.yaw }, quietly = G.noSave, lock = P.lockEmote, wear = { hat: st().hat, top: st().top, pack: st().pack }; G.events?.end?.(); G.setMode('cutscene');
-    if (!title) G.save(); const kept = JSON.stringify(st()); S.on = true; G.noSave = true; const real = G.started; G.started = true; P.lockEmote = false; P.setEmote(null); document.body.classList.add('together');
+    const firm = P.body.grounded && !P.body.ground?.moving && !P.body.ground?.unsafe, home = { id: G.region.id, ...(firm ? { x: P.pos.x, y: P.pos.y, z: P.pos.z, r: P.yaw } : P.safe) }, /* never back to thin air */ quietly = G.noSave, lock = P.lockEmote, wear = { hat: st().hat, top: st().top, pack: st().pack }; G.events?.end?.(); G.setMode('cutscene');
+    if (!title) G.save(); const kept = JSON.stringify(st()); S.on = true; G.noSave = true; const real = G.started; G.started = true; P.lockEmote = false; P.setEmote(null); document.body.classList.add('together'); let bad = null;
     try { await G.fade(1, 0.3); G.camera.shot = null; ui.show(false); await run(); }
+    catch (e) { bad = e; } /* whatever went wrong, the lights come back on */
     finally { G.setMode('cutscene'); await G.fade(1, 0.3); hide(); back(st(), JSON.parse(kept)); G.items.sync(); G.story.apply(); G.refresh(); S.on = false; G.started = real; G.noSave = quietly; document.body.classList.remove('together'); G.musicOverride = null; G._mv = -1; G.wardrobe.wear(wear); P.hidden = false; P.ctrl = true; P.lockEmote = lock; G.camera.shot = null; ui.show(!title); }
-    if (title) { await G.toTitle(); return; } G.enter(home.id, home); G.music(); G.camera.release(0); await G.fade(0, 0.3); G.setMode('play');
+    if (title) await G.toTitle(); else { G.enter(home.id, home); G.music(); G.camera.release(0); await G.fade(0, 0.3); G.setMode('play'); } if (bad) throw bad;
   };
   /** The whole evening. */
   S.open = async () => {

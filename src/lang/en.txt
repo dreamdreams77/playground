@@ -4767,3 +4767,11 @@ Sound comes from
 All around
 The middle
 Controller shakes
+No room left
+This browser has run out of space, so the game can’t be saved any more. Make a save code in the Menu.
+Open somewhere else
+This adventure is being played in another window now, so nothing is saved in this one any more.
+Carry on here
+Just look around
+Your link is waiting
+It opens as soon as you have finished here.

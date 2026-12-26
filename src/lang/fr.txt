@@ -4767,3 +4767,11 @@ Le son vient
 De partout
 Du milieu
 La manette vibre
+Plus de place
+Ce navigateur n’a plus de place : la partie ne peut plus être sauvegardée. Crée un code de sauvegarde dans le Menu.
+Ouvert ailleurs
+Cette aventure se joue maintenant dans une autre fenêtre : rien n’est plus sauvegardé dans celle-ci.
+Continuer ici
+Juste regarder
+Ton lien attend
+Il s’ouvrira dès que tu auras fini ici.

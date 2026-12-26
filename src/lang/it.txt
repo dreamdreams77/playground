@@ -4767,3 +4767,11 @@ Il suono arriva
 Da ogni parte
 Dal centro
 Il controller vibra
+Non c’è più posto
+Questo browser ha finito lo spazio, quindi la partita non si può più salvare. Crea un codice di salvataggio nel Menu.
+Aperto altrove
+Questa avventura ora si gioca in un’altra finestra, quindi in questa non si salva più niente.
+Continua qui
+Solo un’occhiata
+Il tuo link aspetta
+Si apre appena hai finito qui.

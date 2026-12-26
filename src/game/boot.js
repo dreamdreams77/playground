@@ -101,7 +101,9 @@ function title(G) {
     const act = async (a) => { G.audio.init(); G.audio.sfx('ui'); G.audio.music('main', G.realNow ? 'golden' : 'festival', 1, 0.8); if (a === 'swap') { G.backwards.ask(); return; } if (a === 'party') { el.style.display = 'none'; if (await G.together.open()) el.remove(); else el.style.display = ''; return; } if (a === 'set') { el.style.display = 'none'; G.ui.tab = 'settings'; G.setMode('menu'); G.ui.panel(); G.ui.pn.querySelector('.tabs')?.remove(); G.ui.onClose = () => { el.style.display = ''; G.setMode('title'); }; return; } if (a === 'new' && cont) { const ok = await G.ui.modal('<h2>Start again?</h2><p>This replaces the saved adventure.</p>', [{ t: 'Keep my save', v: 0 }, { t: 'New game', v: 1, gold: 1 }]); if (!ok) return; } el.remove(); G.begin(a === 'go'); };
     onLang(el); el.querySelectorAll('button[data-a]').forEach((b) => (b.onclick = () => act(b.dataset.a)));
   };
+  G.watch();
   G.begin = async (cont) => {
+    if (G.stale) { G.move.reload(); return; } /* somebody played on in another window: read it again */
     G.park.refs.crowd.clearing();
     G.player.lockEmote = false; G.player.setEmote(null); G.started = true; if (!cont) { G.wipe(); G.started = true; G.links.unwrap(); G.story.apply(); G.setMode('cutscene'); await G.fade(1, 0.4); G.camera.shot = null; G.enter('park'); G.ui.show(true); await G.story.intro(); }
     else { G.setMode('cutscene'); await G.fade(1, 0.4); G.camera.shot = null; G.camera.back = null; const p = G.saved?.pos || { region: 'park', ...G.park.spawn }; G.links.unwrap(); G.story.apply(); G.enter(p.region, p.x !== undefined ? p : null); G.ui.show(true); await G.fade(0, 0.5); G.setMode('play'); G.quests.checkAll(); G.quests.migrate(); }

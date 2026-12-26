@@ -9,7 +9,7 @@ export class Input {
     this.touch = matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window; document.body.classList.toggle('touch', !!this.touch);
     this.mode = 'play'; this.shaky = true; this.byPad = false; this.sens = 1; this.invertY = false; this.onLockLost = null; this.lookIdle = 10; this.flip = 1; /* -1 in the backwards festival */
     addEventListener('keydown', (e) => {
-      this.byPad = false;       if (e.target.matches?.('input,select,textarea') || (this.mode !== 'play' && /^(Space|Enter|Tab)$/.test(e.code) && e.target.matches?.('button'))) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return; /* the browser's own shortcuts */ this.byPad = false; if (e.target.matches?.('input,select,textarea') || (this.mode !== 'play' && /^(Space|Enter|Tab)$/.test(e.code) && e.target.matches?.('button'))) return;
       const a = KEYS[e.code]; if (a || e.code.startsWith('Digit')) e.preventDefault();
       if (e.repeat) return; if (a) this.press(a); this.raw.push(e.code); if (this.touch && a) this.setTouch(false);
     });
@@ -54,9 +54,9 @@ export class Input {
   rumble(k, ms = 120, buzz = k) { if (!this.shaky || !this.byPad || k <= 0.02) return; const now = performance.now(); if (this._ru && now < this._ru.end && this._ru.k > k) return; const a = this.pad()?.vibrationActuator; if (!a?.playEffect) return; this._ru = { k, end: now + ms }; try { a.playEffect('dual-rumble', { startDelay: 0, duration: ms, strongMagnitude: clamp(k), weakMagnitude: clamp(buzz) })?.catch?.(() => {}); } catch { /* a controller without motors */ } }
   poll(dt) {
     this.lookIdle += dt;
-    const pad = this.pad(); if (!pad) return;
+    const pad = this.pad(); if (!pad) { if (this._pads) { this._pads = false; for (const k in this._pb) if (this._pb[k] && this._map[k]) this.release(this._map[k]); this._pb = {}; this._pn = {}; if (this._ps) { this.stick.x = this.stick.y = 0; this._ps = 0; } } return; } /* it went to sleep with the stick held over */ this._pads = true;
     const b = (i) => pad.buttons[i]?.pressed, map = { 0: 'jump', 1: 'roll', 2: 'use', 3: 'journal', 9: 'pause', 8: 'map', 12: 'dance' };
-    this._pb ||= {};
+    this._pb ||= {}; this._map = map;
     for (const i of [0, 1, 12, 13, 14, 15]) { if (b(i) && !this._pn?.[i] && this.onPad?.(i)) this._pb[i] = true; (this._pn ||= {})[i] = b(i); } for (const i in map) { if (b(i) && !this._pb[i]) this.press(map[i]); if (!b(i) && this._pb[i]) this.release(map[i]); this._pb[i] = b(i); }
     const dz = (v) => (Math.abs(v) < 0.18 ? 0 : v); const [ax, ay, rx, ry] = pad.axes.map(dz);
     if (ax || ay || this._ps) { this.stick.x = ax; this.stick.y = ay; this._ps = ax || ay; }

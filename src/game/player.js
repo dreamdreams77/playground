@@ -13,7 +13,7 @@ export class Player {
     this.shadow = new THREE.Mesh(new THREE.PlaneGeometry(1.15, 1.15), new THREE.MeshBasicMaterial({ map: glowDot(), color: 0x140828, transparent: true, opacity: 0.75, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3 })); this.shadow.rotation.x = -Math.PI / 2; this.shadow.renderOrder = 1; G.engine.scene.add(this.shadow);
     this.hp = 3; this.maxHp = 3;
   }
-  place(p) { this.pos.set(p.x, p.y ?? 0, p.z); this.vel.set(0, 0, 0); this.calm(); if (p.r !== undefined) { this.yaw = p.r; this.G.camera.snap(p.r + Math.PI); } this.body.grounded = false; this.body.ground = null; this.checkpoint(p); this.sync(0); }
+  place(p) { this.pos.set(p.x, p.y ?? 0, p.z); this.vel.set(0, 0, 0); this.fallFrom = this.pos.y; this.calm(); if (p.r !== undefined) { this.yaw = p.r; this.G.camera.snap(p.r + Math.PI); } this.body.grounded = false; this.body.ground = null; this.checkpoint(p); this.sync(0); }
   /** Be somebody else for a while: the same body, another person to look at. */
   as(a) { const n = a || this.me; if (n === this.actor) return; this.actor.group.visible = false; this.actor = n; n.group.visible = true; n.speed = 0; this.setEmote(null); }
   /** Drop every special move. */

@@ -57,6 +57,8 @@ export function buildRaces(G) {
     for (const n of [3, 2, 1]) { if (!S.on) return; big(n); G.audio.sfx('blip', 0); S.count = n * 0.62; await G.clock.wait(0.62); } if (!S.on) return; S.count = 0; big('GO!'); G.audio.sfx('blip', 12); G.audio.sfx('whoosh'); P.ctrl = true; S.go = true; G.setMode('play');
   };
   S.setCourse = (c) => { COURSES.own = { name: c.name, where: 'A home-made race', tip: 'Every hoop is somewhere Petey has been.', at: c.at, hoops: c.hoops, course: { name: c.name, at: [...c.at], hoops: c.hoops.map((q) => [...q]) } }; };
+  /** Where the game is saved during a race: on the starting line, never at a hoop in the air. */
+  S.spot = () => { const c = COURSES[S.id]; return c && S.R ? { x: c.at[0] + S.R.ox, y: c.at[1], z: c.at[2], r: c.at[3] } : P.safe; };
   S.start = async (id, pal = null, guest = null) => {
     if (S.on || G.traveling) return; S.pal = pal; S.guest = guest; if (pal?.course) S.setCourse(pal.course); const c = COURSES[id]; S.id = id; S.R = G.regions[c.region || 'park']; S.on = true; S.result = null; quiet(true); G.musicOverride = 'race'; G.audio.music('stage', null, 0.4); G._mv = -1; const at = { x: c.at[0] + S.R.ox, y: c.at[1], z: c.at[2], r: c.at[3] };
     if (G.region !== S.R) await G.go(S.R.id, at, { name: '' }); else { G.setMode('cutscene'); await G.fade(1, 0.3); P.place(at); G.music(); } who = pal ? pals.actor(pal) : yet; who.group.visible = blob.visible = !!run(); who.setMood(pal ? 'happy' : 'smirk'); ui.area(c.name, pal ? `Against ${pal.shown}` : c.where); await line(true);

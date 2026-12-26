@@ -1,0 +1,30 @@
+/** Things that once went wrong, one after another: two windows, a race saved in mid-air, a controller that falls asleep.  node tests/mend.mjs */
+import { drive } from './drive.mjs';
+import { encodeRide } from '../src/game/ridecode.js'; import { surprise } from '../src/core/track.js';
+let bad = 0; const ok = (n, v, x = '') => { if (!v) bad++; console.log(v ? 'ok  ' : 'FAIL', n, v ? '' : JSON.stringify(x)); };
+await drive(async (p) => {
+  /* races are saved on the starting line */
+  let r = await p.evaluate(async () => { G.auto = null; G.state.flags.balloon = 1; G.race.start('isles'); for (let i = 0; i < 900 && !G.race.go; i++) { G.step(); await tick(); } G.race.n = 4; const h = G.race.COURSES.isles.hoops[4]; G.player.place({ x: h[0] + G.race.R.ox, y: h[1] - 1.2, z: h[2], r: 0 }); G.save(); const s = JSON.parse(localStorage.getItem('petey-festival-save-v1')).pos, c = G.race.COURSES.isles.at; const o = { s, want: [c[0] + G.race.R.ox, c[1], c[2]] }; G.race.menu(); await tick(); [...G.ui.mod.querySelectorAll('.btn')].at(-1).click(); for (let i = 0; i < 400 && G.race.on; i++) { G.step(); await tick(); } await sim(3); return { ...o, over: !G.race.on, mode: G.mode }; });
+  ok('a race is saved on its starting line', r.s.region === 'isles' && Math.hypot(r.s.x - r.want[0], r.s.y - r.want[1], r.s.z - r.want[2]) < 0.1 && r.over && r.mode === 'play', r);
+  /* a long way down only counts when it was fallen */
+  r = await p.evaluate(async () => { delete G.state.ach.free; let n = 0; G.bus.on('bigfall', () => n++); G.player.place({ x: 0, y: 60, z: 74, r: 0 }); await sim(0.2); G.player.place({ x: 0, y: 0.2, z: 74, r: 0 }); await sim(0.6); return n; }); ok('being put back is not a fall', r === 0, r);
+  /* removing two rides removes those two */
+  const codes = 'ABCD'.split('').map((n, i) => encodeRide({ l: surprise(), p: i, n: n + n + n, by: 'Sam', s: 50 }));
+  r = await p.evaluate(async (codes) => { G.state.rides = codes.slice(); const q = G.yard.more(); await tick(); const m = G.ui.mod, x = [...m.querySelectorAll('.rx')]; x[0].click(); x[1].click(); m.querySelector('.btns .btn').click(); await q; return [G.state.rides.length, G.state.rides[0] === codes[2], G.state.rides[1] === codes[3]]; }, codes); ok('two rides removed, and the right two', r[0] === 2 && r[1] && r[2], r);
+  /* a controller that goes away */
+  r = await p.evaluate(async () => { const real = navigator.getGamepads.bind(navigator), pad = { connected: true, mapping: 'standard', axes: [0, -1, 0, 0], buttons: Array.from({ length: 16 }, (_, i) => ({ pressed: i === 0, value: 0 })) }; let on = true; navigator.getGamepads = () => (on ? [pad] : []); await sim(0.5); const was = [G.input.stick.y, !!G.input.held.jump]; on = false; await sim(0.2); const now = [G.input.stick.x, G.input.stick.y, !!G.input.held.jump]; navigator.getGamepads = real; return { was, now }; }); ok('a sleeping controller lets go', r.was[0] === -1 && r.was[1] && !r.now[0] && !r.now[1] && !r.now[2], r);
+  /* the browser's own shortcuts */
+  r = await p.evaluate(() => { const e = (o) => { const k = new KeyboardEvent('keydown', { bubbles: true, cancelable: true, ...o }); document.body.dispatchEvent(k); return k.defaultPrevented; }; G.input.flush(); const a = [e({ code: 'KeyR', ctrlKey: true }), !!G.input.edge.roll, e({ code: 'KeyR' }), !!G.input.edge.roll]; G.input.flush(); return a; }); ok('Ctrl+R belongs to the browser', !r[0] && !r[1] && r[2] && r[3], r);
+  /* a dialog on top of the menu */
+  r = await p.evaluate(async () => { G.ui.open('settings'); const q = G.ui.modal('<h2>Hm?</h2>', [{ t: 'OK', v: 1 }]); G.input.press('pause'); await sim(0.1); const o = [G.mode, !!G.ui.mod]; G.ui.mod.querySelector('.btn').click(); await q; G.input.press('pause'); await sim(0.2); return [...o, G.mode]; }); ok('Escape does not pull the menu out from under a dialog', r[0] === 'menu' && r[1] && r[2] === 'play', r);
+  /* bosses introduce themselves again */
+  r = await p.evaluate(() => { for (const b of [G.hush, G.yetep, G.glub, G.works]) b.met = 1; G.wipe(); return [G.hush, G.yetep, G.glub, G.works].map((b) => b.met); }); ok('a new game starts from nothing', r.every((v) => !v), r);
+  /* something throws in the middle of a visit */
+  r = await p.evaluate(async () => { G.setMode('play'); G.player.place({ x: 3, y: 0, z: 60, r: 0 }); await sim(0.2); let e = null; const q = G.together.apart(false, async () => { throw new Error('oops'); }).catch((x) => { e = x.message; }); await sim(2.5); await q; return [e, G.mode, G.engine.fx.fade, Math.round(G.player.pos.z), G.together.on]; }); ok('the lights come back on', r[0] === 'oops' && r[1] === 'play' && r[2] < 0.01 && r[3] === 60 && !r[4], r);
+  /* the store is full */
+  r = await p.evaluate(() => { const S = Storage.prototype.setItem; let n = 0; Storage.prototype.setItem = function (k, v) { if (v.length > 50) throw new Error('full'); return S.call(this, k, v); }; const t = G.ui.toast; G.ui.toast = (a) => { if (/room/i.test(a)) n++; }; const a = G.save(); G.save(); G.ui.toast = t; Storage.prototype.setItem = S; return [a, n]; }); ok('a full browser is mentioned, once', r[0] === false && r[1] === 1, r);
+  /* two windows, one adventure */
+  const q = await p.context().newPage(); await q.goto(p.url()); await q.waitForFunction('window.G && document.getElementById("title")', null, { timeout: 60000 }); await q.evaluate(() => { G.halt = true; G.state.coins = 777; G.started = true; G.setMode('play'); G.save(); });
+  await p.waitForFunction('G.stale', null, { timeout: 5000 }).catch(() => 0); r = await p.evaluate(async () => { G.state.coins = 111; const s = G.save(); await sim(0.2); const told = !!G.ui.mod; G.ui.mod?.querySelectorAll('.btn')[1].click(); return { s, told, c: JSON.parse(localStorage.getItem('petey-festival-save-v1')).state.coins }; }); ok('the window played last keeps the adventure', r.s === false && r.told && r.c === 777, r); ok('and does not stop itself', await q.evaluate('!G.stale && G.save() === true')); await q.close();
+}, { quality: 'low', port: 5620 });
+console.log(bad ? 'FAILED' : 'all mended'); process.exit(bad ? 1 : 0);

@@ -83,8 +83,13 @@ export class Game {
   unstick() { const o = { quiet: ['park', { x: 3, y: 0, z: -114, r: 0 }], glass: ['maze', { x: 1200, y: 0, z: -46, r: Math.PI }], clock: ['works', { x: 6300, y: 0.35, z: -13.1, r: 0 }] }[this.region.id]; if (o) this.go(...o, { portal: false }); else this.go(this.region.id, null, { portal: false }); }
 
   /* ---------- saving ---------- */
-  save() { if (!this.started || this.noSave) return false; const p = this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id === 'quiet') pos = { region: 'park', x: 3, y: 0, z: -114, r: 0 }; if (id === 'glass') pos = { region: 'maze', x: 1200, y: 0, z: -46, r: Math.PI }; if (R[id].back) pos = { region: 'park', ...R[id].back }; if (R[id].form && !R[id].back) pos = { region: 'park', ...this.small.front(id), r: 0 }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; return Save.store({ state: this.state, pos }); }
-  wipe() { Save.clear(); this.state = this.mirror ? carry(this.state, { ...fresh(), mirror: 1 }) : fresh(); if (this.mirror) this.state.flags = {}; this.items.reset(); this.band?.refresh(); this.player.hp = 3; this.refresh(); this.player.hp = this.player.maxHp; }
+  save() { if (!this.started || this.noSave || this.stale) return false; const p = this.race?.on ? this.race.spot() : this.player.safe, id = this.region.id, R = this.regions; let pos = { region: id, ...p }; if (id === 'quiet') pos = { region: 'park', x: 3, y: 0, z: -114, r: 0 }; if (id === 'glass') pos = { region: 'maze', x: 1200, y: 0, z: -46, r: Math.PI }; if (R[id].back) pos = { region: 'park', ...R[id].back }; if (R[id].form && !R[id].back) pos = { region: 'park', ...this.small.front(id), r: 0 }; if (id.startsWith('room')) pos = { region: 'maze', ...R.maze.spawn }; const ok = Save.store({ state: this.state, pos }); if (!ok && !this.full && Save.lasting()) { this.full = true; this.ui.toast('No room left', 'This browser has run out of space, so the game can’t be saved any more. Make a save code in the Menu.', 'book', 12000); } return ok; }
+  /** Another window is playing the same adventure. The last one to be played keeps it; this one stops writing over it. */
+  watch() {
+    Save.watch(() => { this.stale = true; }); document.addEventListener('visibilitychange', () => { if (!document.hidden && this.stale && this.mode === 'title' && !this.links.on && !this.together.on) this.move.reload(); });
+    this.tickers.push(() => { if (!this.stale || this.staleTold || this.mode !== 'play' || this.together.on || this.ui.mod) return; this.staleTold = true; this.ui.modal('<h2>Open somewhere else</h2><p>This adventure is being played in another window now, so nothing is saved in this one any more.</p>', [{ t: 'Carry on here', v: 1, gold: 1 }, { t: 'Just look around', v: 0, auto: 1 }]).then((v) => { if (v) this.move.reload(); }); });
+  }
+  wipe() { for (const b of [this.hush, this.yetep, this.glub, this.works]) if (b) b.met = 0; Save.clear(); this.state = this.mirror ? carry(this.state, { ...fresh(), mirror: 1 }) : fresh(); if (this.mirror) this.state.flags = {}; this.items.reset(); this.band?.refresh(); this.player.hp = 3; this.refresh(); this.player.hp = this.player.maxHp; }
 
   /* ---------- loop ---------- */
   /** One fixed simulation step. Everything gameplay-related runs in here, so tests can fast-forward it. */
@@ -95,7 +100,7 @@ export class Game {
     if (this.mode === 'play') { this.interact(); { const p = this.player, g = p.body.grounded, o = this.region.btn?.(); if (o) this.ui.moveBtn(o[0], o[1]); else this.ui.moveBtn(g ? 'ROLL' : 'DIVE', g ? p.rollCd > 0 : p.canDive === false || !!p.slam); } this.hotkeys(); this.state.stats.time += dt; if ((this._sv = (this._sv || 0) + dt) > 20) { this._sv = 0; this.save(); } } else if (this.mode !== 'minigame') this.input.edge = {}; if (live) this.input.raw.length = 0; if (this.mode === 'play' || this.mode === 'cutscene') this.input.taps.length = 0;
   }
   dialogueKeys() { const i = this.input; if (i.hit('use') || i.hit('jump')) this.ui.adv?.(); for (const c of i.raw) if (/^Digit[1-9]$/.test(c)) this.ui.adv?.(+c[5] - 1); }
-  menuKeys() { const i = this.input; if (i.hit('pause') || i.hit('journal') || i.hit('map') || i.hit('bag')) this.ui.close(); i.edge = {}; i.raw.length = 0; }
+  menuKeys() { const i = this.input; if (!this.ui.mod && (i.hit('pause') || i.hit('journal') || i.hit('map') || i.hit('bag'))) this.ui.close(); i.edge = {}; i.raw.length = 0; }
   hotkeys() { const i = this.input; if (this.race?.on) { if (i.hit('pause')) this.race.menu(); return; } if (i.hit('journal')) this.ui.open('quests'); else if (i.hit('map')) this.ui.open('map'); else if (i.hit('bag')) this.ui.open('bag'); else if (i.hit('photo')) this.photo.open(); else if (i.hit('pause')) this.ui.open('settings'); }
   /** Finds the closest thing Petey can use, shows its prompt and runs it on request. */
   interact() {

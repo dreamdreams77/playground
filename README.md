@@ -156,6 +156,7 @@ node tests/codes.mjs             # race codes: exact both ways, damaged ones ref
 node tests/crowd.mjs             # nobody can bump Petey out of the festival
 node tests/links.mjs [golf]      # links from friends: tapped, played, kept, and nothing else touched
 node tests/feel.mjs [0|1]        # sounds come from where things are, and controllers shake
+node tests/mend.mjs              # things that once went wrong: two windows, sleeping controllers, races saved in mid-air
 node tests/touch.mjs             # two fingers on the ghost train, and no hidden button catching a tap in any game
 node tests/mirror.mjs            # two adventures side by side: changing between them loses nothing
 node tests/lang.mjs              # does every text exist in every language?

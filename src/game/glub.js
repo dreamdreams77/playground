@@ -60,7 +60,7 @@ export function buildGlub(G, R) {
       } else if (S.st === 'gulp') { j = 0; pos.x += Math.sin(k * 60) * 0.03; if (Math.random() < 0.6) G.fx.one(pos.x + (Math.random() - 0.5) * 3, 1 + Math.random() * 2, pos.z + (Math.random() - 0.5) * 3, 0, 1.4, 0, 0xffd860, 0.36, 0.7, 0, 1, 1, 1); if (t > 0.9) { set('toss'); S.fx = pos.x; S.fz = pos.z; { const d = angle(P.pos.x, P.pos.z) - S.a, e = Math.atan2(Math.sin(d), Math.cos(d)); S.la = S.a + (e > 0 ? -0.95 : 0.95); const [x, z] = at(S.la, 5.6); R.focus.x = x; R.focus.z = z; } G.audio.sfx('whoosh'); splash(26); } }
       else if (S.st === 'toss') { const q = clamp(t / 0.8), [x, z] = at(S.la, 5.6); pos.x = S.fx + (x - S.fx) * q; pos.z = S.fz + (z - S.fz) * q; pos.y = 1.05 + Math.sin(q * Math.PI) * 3.2 + q * (DECK - 0.6); roll = q * Math.PI; if (q >= 1) { set('flop'); G.audio.sfx('slam'); G.camera.shake(0.4); G.fx.ring({ x, y: DECK + 0.1, z }, { n: 30, color: 0xffe08a, speed: 6, size: 0.24 }); col.enabled = true; col.pose(x, DECK + 1.1, z); col.py = col.y1; col.px = x; col.pz = z; const e = Math.hypot(P.pos.x - x, P.pos.z - z); if (e < 2.4) { const w = e > 0.1 ? [(P.pos.x - x) / e, (P.pos.z - z) / e] : [0, 1]; P.pos.x = x + w[0] * 2.5; P.pos.z = z + w[1] * 2.5; } hud(G.input.touch ? 'Belly up! Jump on him, or SLAM' : 'Belly up! Jump on him, or slam'); } }
       else if (S.st === 'flop') { roll = Math.PI + Math.sin(k * 7) * 0.16; j = 0.25 + Math.sin(k * 9) * 0.15; pos.y = DECK + 0.45; if (t > 5.5 + S.ease - (S.tough ? 1.2 : 0)) { col.enabled = false; set('back'); S.fx = pos.x; S.fz = pos.z; hud('He got away. Again!'); } }
-      else if (S.st === 'ouch') { roll = Math.PI; M.top.scale.y = 1 - 0.3 * Math.exp(-t * 6) * Math.cos(t * 26); if (t > 0.9) { M.top.scale.y = 1; if (S.n >= S.need) { win(); return; } set('back'); S.fx = pos.x; S.fz = pos.z; } }
+      else if (S.st === 'ouch') { roll = Math.PI; M.top.scale.y = 1 - 0.3 * Math.exp(-t * 6) * Math.cos(t * 26); if (t > 0.9) { M.top.scale.y = 1; if (S.n >= S.need) { if (G.mode === 'play') win(); return; } set('back'); S.fx = pos.x; S.fz = pos.z; } }
       else if (S.st === 'back') { const q = clamp(t / 0.8), [x, z] = at(S.a, OUT); pos.x = S.fx + (x - S.fx) * q; pos.z = S.fz + (z - S.fz) * q; pos.y = DECK + 0.45 + Math.sin(q * Math.PI) * 2.4 - q * 2.7; roll = Math.PI * (1 - q); if (q >= 1) { splash(); lights.forEach((l) => { if (l.st === 'off') put(l); }); swim(); } }
       jaw = damp(jaw, j, 14, dt);
       for (const l of lights) {
@@ -76,7 +76,7 @@ export function buildGlub(G, R) {
   /** After the fight he stays by the bandstand with his nose over the edge. */
   S.rest = 0; S.apply = () => { if (S.on) return; S.idle = !!F().glub; g.visible = S.idle; if (S.idle) { S.st = 'off'; yaw = 0.25; roll = pitch = 0; pos.set(AX - 3, 0.2, AZ - 13.9); lights.forEach((l) => { l.o.visible = false; }); lane.visible = false; } };
   S.stop = () => { S.on = false; S.st = 'off'; clear(); lights.forEach((l) => { l.o.visible = false; l.st = 'off'; }); hud(''); S.apply(); if (!S.idle) g.visible = false; };
-  R.onRespawn = () => { if (!S.on) return; if (P.hp === P.maxHp) { S.losses++; } clear(); roll = pitch = 0; swim(2.6); };
+  R.onRespawn = () => { if (!S.on || (S.st === 'ouch' && S.n >= S.need)) return; /* a win is a win, however wet */ if (P.hp === P.maxHp) { S.losses++; } clear(); roll = pitch = 0; swim(2.6); };
 
   const spot = () => ({ x: AX, y: DECK + 0.02, z: AZ + 3, r: Math.PI });
   const first = async () => { await G.scene(async () => {
